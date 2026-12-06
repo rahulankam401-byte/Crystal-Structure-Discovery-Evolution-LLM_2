@@ -1,0 +1,744 @@
+{
+  "run_id": "run_1796459791_42",
+  "elements_query": "BaZrO3",
+  "target_formula": "BaZrO3",
+  "dataset_name": "perov_5",
+  "adaptive_mutation": false,
+  "initial_mutation_strength": 1.0,
+  "population_size": 6,
+  "generations": 4,
+  "max_candidates": 80,
+  "total_candidates_evaluated": 30,
+  "unique_candidates_count": 30,
+  "cache_hits": 312,
+  "stopped_early": false,
+  "runtime_seconds": 1.68,
+  "backend_used": "surrogate",
+  "llm_provider_used": "heuristic",
+  "reference_ids": [
+    "perov_05",
+    "perov_01",
+    "perov_06"
+  ],
+  "best_candidate": {
+    "candidate_id": "g1_d329c4570f73",
+    "fingerprint": "bea652b8688c",
+    "formula": "BaZrO3",
+    "full_formula": "Ba1 Zr1 O3",
+    "elements": [
+      "Ba",
+      "Zr",
+      "O"
+    ],
+    "atom_count": 5,
+    "num_sites": 5,
+    "generation": 1,
+    "origin": "crossover",
+    "operation": "crossover",
+    "mutation_strength": 1.0,
+    "parent_ids": [
+      "g0_5abc1bb553f1",
+      "g0_144000d7f7d7"
+    ],
+    "fitness": 0.76696,
+    "fitness_components": {
+      "energy_score": 0.80234,
+      "force_score": 0.97058,
+      "novelty_score": 0.41762,
+      "symmetry_score": 0.9607
+    },
+    "energy_per_atom": -7.61333,
+    "e_above_hull": null,
+    "e_hull_status": "unavailable",
+    "max_force": 0.02986,
+    "novelty_score": 0.4176,
+    "is_valid": true,
+    "relaxation_status": "converged",
+    "relaxation_comparison": {
+      "initial_volume": 62.1072,
+      "final_volume": 62.1072,
+      "volume_change_pct": 0.0,
+      "energy_delta_per_atom": -0.00085,
+      "force_reduction_pct": 91.48,
+      "max_atomic_displacement_angstrom": 0.0169
+    },
+    "backend_used": "surrogate",
+    "spacegroup_symbol": "Pm-3m",
+    "spacegroup_number": 221,
+    "volume": 62.107,
+    "density": 7.394,
+    "lattice": {
+      "a": 3.9177,
+      "b": 3.9841,
+      "c": 3.984,
+      "alpha": 88.75,
+      "beta": 92.03,
+      "gamma": 88.47
+    },
+    "sites": [
+      {
+        "species": "Ba",
+        "frac_coords": [
+          0.00145,
+          0.9994,
+          0.00079
+        ],
+        "coords": [
+          0.11509,
+          3.97925,
+          0.08982
+        ]
+      },
+      {
+        "species": "Zr",
+        "frac_coords": [
+          0.50095,
+          0.49944,
+          0.5007
+        ],
+        "coords": [
+          2.01605,
+          1.9886,
+          1.96882
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.50084,
+          0.49948,
+          0.00041
+        ],
+        "coords": [
+          2.01563,
+          1.98877,
+          -0.02428
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.50091,
+          -0.00034,
+          0.50069
+        ],
+        "coords": [
+          1.96118,
+          -0.00136,
+          1.92533
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.00064,
+          0.49964,
+          0.50043
+        ],
+        "coords": [
+          0.05719,
+          1.98938,
+          2.03704
+        ]
+      }
+    ],
+    "cif": "# generated using pymatgen\ndata_BaZrO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.91773878\n_cell_length_b   3.98410811\n_cell_length_c   3.98395572\n_cell_angle_alpha   88.74995379\n_cell_angle_beta   92.02528676\n_cell_angle_gamma   88.47039912\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   BaZrO3\n_chemical_formula_sum   'Ba1 Zr1 O3'\n_cell_volume   62.10723703\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Ba  Ba0  1  0.00144823  0.99939688  0.00079285  1\n  Zr  Zr1  1  0.50094953  0.49943955  0.50070085  1\n  O  O2  1  0.50084126  0.49948211  0.00041333  1\n  O  O3  1  0.50091119  -0.00034066  0.50068634  1\n  O  O4  1  0.00063593  0.49963642  0.50043222  1\n",
+    "poscar": "Ba1 Zr1 O3\n1.0\n   3.9152914798875180    0.0000000000000000   -0.1384550888968114\n   0.1094894518347228    3.9816548212972522    0.0869160732314983\n   0.0000000000000000    0.0000000000000000    3.9839557173269862\nBa Zr O\n1 1 3\ndirect\n   0.0014482286708913    0.9993968804046965    0.0007928503766742 Ba\n   0.5009495285879453    0.4994395510517268    0.5007008478027852 Zr\n   0.5008412570622419    0.4994821108187492    0.0004133342382198 O\n   0.5009111870310308   -0.0003406643636669    0.5006863439903083 O\n   0.0006359330316894    0.4996364177330863    0.5004322207809884 O\n",
+    "rationale": "Cut-and-splice crossover (z_cut=0.48, lattice_blend=0.61).",
+    "validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "min_distance": 1.9577,
+      "min_radius_ratio": 0.9007,
+      "volume_per_atom": 12.4214,
+      "density": 7.394,
+      "formula": "BaZrO3",
+      "elements": [
+        "Ba",
+        "Zr",
+        "O"
+      ],
+      "spacegroup_symbol": "Pm-3m",
+      "spacegroup_number": 221,
+      "composition_match": true,
+      "element_compatible": true,
+      "charge_balanced_heuristic": true
+    },
+    "stability": {
+      "predicted_energy_per_atom": -7.61333,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "stability_label": "hull_unavailable",
+      "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+      "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+    },
+    "export_paths": {
+      "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\BaZrO3_g1_d329c4570f73.cif",
+      "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\BaZrO3_g1_d329c4570f73.vasp",
+      "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\BaZrO3_g1_d329c4570f73.json"
+    }
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "g1_d329c4570f73",
+      "fingerprint": "bea652b8688c",
+      "formula": "BaZrO3",
+      "full_formula": "Ba1 Zr1 O3",
+      "elements": [
+        "Ba",
+        "Zr",
+        "O"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 1,
+      "origin": "crossover",
+      "operation": "crossover",
+      "mutation_strength": 1.0,
+      "parent_ids": [
+        "g0_5abc1bb553f1",
+        "g0_144000d7f7d7"
+      ],
+      "fitness": 0.76696,
+      "fitness_components": {
+        "energy_score": 0.80234,
+        "force_score": 0.97058,
+        "novelty_score": 0.41762,
+        "symmetry_score": 0.9607
+      },
+      "energy_per_atom": -7.61333,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.02986,
+      "novelty_score": 0.4176,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 62.1072,
+        "final_volume": 62.1072,
+        "volume_change_pct": 0.0,
+        "energy_delta_per_atom": -0.00085,
+        "force_reduction_pct": 91.48,
+        "max_atomic_displacement_angstrom": 0.0169
+      },
+      "backend_used": "surrogate",
+      "spacegroup_symbol": "Pm-3m",
+      "spacegroup_number": 221,
+      "volume": 62.107,
+      "density": 7.394,
+      "lattice": {
+        "a": 3.9177,
+        "b": 3.9841,
+        "c": 3.984,
+        "alpha": 88.75,
+        "beta": 92.03,
+        "gamma": 88.47
+      },
+      "sites": [
+        {
+          "species": "Ba",
+          "frac_coords": [
+            0.00145,
+            0.9994,
+            0.00079
+          ],
+          "coords": [
+            0.11509,
+            3.97925,
+            0.08982
+          ]
+        },
+        {
+          "species": "Zr",
+          "frac_coords": [
+            0.50095,
+            0.49944,
+            0.5007
+          ],
+          "coords": [
+            2.01605,
+            1.9886,
+            1.96882
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.50084,
+            0.49948,
+            0.00041
+          ],
+          "coords": [
+            2.01563,
+            1.98877,
+            -0.02428
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.50091,
+            -0.00034,
+            0.50069
+          ],
+          "coords": [
+            1.96118,
+            -0.00136,
+            1.92533
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.00064,
+            0.49964,
+            0.50043
+          ],
+          "coords": [
+            0.05719,
+            1.98938,
+            2.03704
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_BaZrO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.91773878\n_cell_length_b   3.98410811\n_cell_length_c   3.98395572\n_cell_angle_alpha   88.74995379\n_cell_angle_beta   92.02528676\n_cell_angle_gamma   88.47039912\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   BaZrO3\n_chemical_formula_sum   'Ba1 Zr1 O3'\n_cell_volume   62.10723703\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Ba  Ba0  1  0.00144823  0.99939688  0.00079285  1\n  Zr  Zr1  1  0.50094953  0.49943955  0.50070085  1\n  O  O2  1  0.50084126  0.49948211  0.00041333  1\n  O  O3  1  0.50091119  -0.00034066  0.50068634  1\n  O  O4  1  0.00063593  0.49963642  0.50043222  1\n",
+      "poscar": "Ba1 Zr1 O3\n1.0\n   3.9152914798875180    0.0000000000000000   -0.1384550888968114\n   0.1094894518347228    3.9816548212972522    0.0869160732314983\n   0.0000000000000000    0.0000000000000000    3.9839557173269862\nBa Zr O\n1 1 3\ndirect\n   0.0014482286708913    0.9993968804046965    0.0007928503766742 Ba\n   0.5009495285879453    0.4994395510517268    0.5007008478027852 Zr\n   0.5008412570622419    0.4994821108187492    0.0004133342382198 O\n   0.5009111870310308   -0.0003406643636669    0.5006863439903083 O\n   0.0006359330316894    0.4996364177330863    0.5004322207809884 O\n",
+      "rationale": "Cut-and-splice crossover (z_cut=0.48, lattice_blend=0.61).",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.9577,
+        "min_radius_ratio": 0.9007,
+        "volume_per_atom": 12.4214,
+        "density": 7.394,
+        "formula": "BaZrO3",
+        "elements": [
+          "Ba",
+          "Zr",
+          "O"
+        ],
+        "spacegroup_symbol": "Pm-3m",
+        "spacegroup_number": 221,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -7.61333,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\BaZrO3_g1_d329c4570f73.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\BaZrO3_g1_d329c4570f73.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\BaZrO3_g1_d329c4570f73.json"
+      }
+    },
+    {
+      "candidate_id": "g0_19da1a8d93ed",
+      "fingerprint": "19da1a8d93ed",
+      "formula": "BaZrO3",
+      "full_formula": "Ba1 Zr1 O3",
+      "elements": [
+        "Ba",
+        "Zr",
+        "O"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.71259,
+      "fitness_components": {
+        "energy_score": 0.7178,
+        "force_score": 1.0,
+        "novelty_score": 0.34884,
+        "symmetry_score": 0.9607
+      },
+      "energy_per_atom": -6.57458,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.0,
+      "novelty_score": 0.3488,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 76.6677,
+        "final_volume": 76.6677,
+        "volume_change_pct": 0.0,
+        "energy_delta_per_atom": 0.0,
+        "force_reduction_pct": 0.0,
+        "max_atomic_displacement_angstrom": 0.0
+      },
+      "backend_used": "surrogate",
+      "spacegroup_symbol": "Pm-3m",
+      "spacegroup_number": 221,
+      "volume": 76.668,
+      "density": 5.9898,
+      "lattice": {
+        "a": 4.2482,
+        "b": 4.2482,
+        "c": 4.2482,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Ba",
+          "frac_coords": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "coords": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "species": "Zr",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            2.1241,
+            2.1241,
+            2.1241
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "coords": [
+            2.1241,
+            2.1241,
+            0.0
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.0,
+            0.5
+          ],
+          "coords": [
+            2.1241,
+            0.0,
+            2.1241
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.0,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            0.0,
+            2.1241,
+            2.1241
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_BaZrO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.24819277\n_cell_length_b   4.24819277\n_cell_length_c   4.24819277\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   BaZrO3\n_chemical_formula_sum   'Ba1 Zr1 O3'\n_cell_volume   76.66773742\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Ba  Ba0  1  0.00000000  0.00000000  0.00000000  1\n  Zr  Zr1  1  0.50000000  0.50000000  0.50000000  1\n  O  O2  1  0.50000000  0.50000000  0.00000000  1\n  O  O3  1  0.50000000  0.00000000  0.50000000  1\n  O  O4  1  0.00000000  0.50000000  0.50000000  1\n",
+      "poscar": "Ba1 Zr1 O3\n1.0\n   4.2481927710843381    0.0000000000000000    0.0000000000000003\n   0.0000000000000007    4.2481927710843381    0.0000000000000003\n   0.0000000000000000    0.0000000000000000    4.2481927710843381\nBa Zr O\n1 1 3\ndirect\n   0.0000000000000000    0.0000000000000000    0.0000000000000000 Ba\n   0.5000000000000000    0.5000000000000000    0.5000000000000000 Zr\n   0.5000000000000000    0.5000000000000000    0.0000000000000000 O\n   0.5000000000000000    0.0000000000000000    0.5000000000000000 O\n   0.0000000000000000    0.5000000000000000    0.5000000000000000 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.1241,
+        "min_radius_ratio": 0.988,
+        "volume_per_atom": 15.3335,
+        "density": 5.9898,
+        "formula": "BaZrO3",
+        "elements": [
+          "Ba",
+          "Zr",
+          "O"
+        ],
+        "spacegroup_symbol": "Pm-3m",
+        "spacegroup_number": 221,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.57458,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\BaZrO3_g0_19da1a8d93ed.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\BaZrO3_g0_19da1a8d93ed.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\BaZrO3_g0_19da1a8d93ed.json"
+      }
+    },
+    {
+      "candidate_id": "g3_0c6676e91c93",
+      "fingerprint": "0c6676e91c93",
+      "formula": "BaZrO3",
+      "full_formula": "Ba1 Zr1 O3",
+      "elements": [
+        "Ba",
+        "Zr",
+        "O"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 3,
+      "origin": "mutation:rule_based",
+      "operation": "shear_deformation",
+      "mutation_strength": 1.0,
+      "parent_ids": [
+        "g0_19da1a8d93ed"
+      ],
+      "fitness": 0.69728,
+      "fitness_components": {
+        "energy_score": 0.71784,
+        "force_score": 1.0,
+        "novelty_score": 0.44247,
+        "symmetry_score": 0.27948
+      },
+      "energy_per_atom": -6.57507,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.0,
+      "novelty_score": 0.4425,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 76.6198,
+        "final_volume": 76.6198,
+        "volume_change_pct": 0.0,
+        "energy_delta_per_atom": 0.0,
+        "force_reduction_pct": 0.0,
+        "max_atomic_displacement_angstrom": 0.0
+      },
+      "backend_used": "surrogate",
+      "spacegroup_symbol": "Cmmm",
+      "spacegroup_number": 65,
+      "volume": 76.62,
+      "density": 5.9935,
+      "lattice": {
+        "a": 4.2495,
+        "b": 4.2495,
+        "c": 4.2482,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 87.14
+      },
+      "sites": [
+        {
+          "species": "Ba",
+          "frac_coords": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "coords": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "species": "Zr",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            2.1772,
+            2.1772,
+            2.1241
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "coords": [
+            2.1772,
+            2.1772,
+            0.0
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.0,
+            0.5
+          ],
+          "coords": [
+            2.1241,
+            0.0531,
+            2.1241
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.0,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            0.0531,
+            2.1241,
+            2.1241
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_BaZrO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.24952012\n_cell_length_b   4.24952012\n_cell_length_c   4.24819277\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   87.13580763\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   BaZrO3\n_chemical_formula_sum   'Ba1 Zr1 O3'\n_cell_volume   76.61982008\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Ba  Ba0  1  0.00000000  0.00000000  0.00000000  1\n  Zr  Zr1  1  0.50000000  0.50000000  0.50000000  1\n  O  O2  1  0.50000000  0.50000000  0.00000000  1\n  O  O3  1  0.50000000  0.00000000  0.50000000  1\n  O  O4  1  0.00000000  0.50000000  0.50000000  1\n",
+      "poscar": "Ba1 Zr1 O3\n1.0\n   4.2481927710843381    0.1062048192771085    0.0000000000000003\n   0.1062048192771091    4.2481927710843381    0.0000000000000003\n   0.0000000000000000    0.0000000000000000    4.2481927710843381\nBa Zr O\n1 1 3\ndirect\n   0.0000000000000000    0.0000000000000000    0.0000000000000000 Ba\n   0.5000000000000000    0.5000000000000000    0.5000000000000000 Zr\n   0.5000000000000000    0.5000000000000000    0.0000000000000000 O\n   0.5000000000000000    0.0000000000000000    0.5000000000000000 O\n   0.0000000000000000    0.5000000000000000    0.5000000000000000 O\n",
+      "rationale": "Low diversity; apply bounded lattice shear to explore new basin.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.1241,
+        "min_radius_ratio": 0.9778,
+        "volume_per_atom": 15.324,
+        "density": 5.9935,
+        "formula": "BaZrO3",
+        "elements": [
+          "Ba",
+          "Zr",
+          "O"
+        ],
+        "spacegroup_symbol": "Cmmm",
+        "spacegroup_number": 65,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.57507,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\BaZrO3_g3_0c6676e91c93.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\BaZrO3_g3_0c6676e91c93.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\BaZrO3_g3_0c6676e91c93.json"
+      }
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "population_size": 6,
+      "valid_count": 6,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.6667,
+      "best_fitness": 0.71259,
+      "mean_fitness": 0.56427,
+      "min_energy_per_atom": -7.99474,
+      "mean_energy_per_atom": -6.19224,
+      "diversity_score": 0.4158,
+      "mutation_rate": 0.45,
+      "mutation_strength": 1.0,
+      "adaptive_regime": "fixed",
+      "unique_candidates_total": 6,
+      "evaluated_total": 6
+    },
+    {
+      "generation": 1,
+      "population_size": 6,
+      "valid_count": 6,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 1.0,
+      "best_fitness": 0.76696,
+      "mean_fitness": 0.70022,
+      "min_energy_per_atom": -7.76423,
+      "mean_energy_per_atom": -7.36702,
+      "diversity_score": 0.314,
+      "mutation_rate": 0.45,
+      "mutation_strength": 1.0,
+      "adaptive_regime": "fixed",
+      "unique_candidates_total": 12,
+      "evaluated_total": 12
+    },
+    {
+      "generation": 2,
+      "population_size": 6,
+      "valid_count": 6,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 1.0,
+      "best_fitness": 0.76696,
+      "mean_fitness": 0.70706,
+      "min_energy_per_atom": -7.61812,
+      "mean_energy_per_atom": -7.38585,
+      "diversity_score": 0.1757,
+      "mutation_rate": 0.45,
+      "mutation_strength": 1.0,
+      "adaptive_regime": "fixed",
+      "unique_candidates_total": 18,
+      "evaluated_total": 18
+    },
+    {
+      "generation": 3,
+      "population_size": 6,
+      "valid_count": 6,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 1.0,
+      "best_fitness": 0.76696,
+      "mean_fitness": 0.69229,
+      "min_energy_per_atom": -7.61812,
+      "mean_energy_per_atom": -7.17432,
+      "diversity_score": 0.2929,
+      "mutation_rate": 0.45,
+      "mutation_strength": 1.0,
+      "adaptive_regime": "fixed",
+      "unique_candidates_total": 24,
+      "evaluated_total": 24
+    },
+    {
+      "generation": 4,
+      "population_size": 6,
+      "valid_count": 6,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 1.0,
+      "best_fitness": 0.76696,
+      "mean_fitness": 0.70715,
+      "min_energy_per_atom": -7.61812,
+      "mean_energy_per_atom": -7.3548,
+      "diversity_score": 0.2187,
+      "mutation_rate": 0.45,
+      "mutation_strength": 1.0,
+      "adaptive_regime": "fixed",
+      "unique_candidates_total": 30,
+      "evaluated_total": 30
+    }
+  ]
+}

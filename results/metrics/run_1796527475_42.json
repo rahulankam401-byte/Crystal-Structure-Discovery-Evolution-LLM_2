@@ -1,0 +1,1390 @@
+{
+  "run_id": "run_1796527475_42",
+  "elements_query": "CfO2",
+  "parsed_elements": [
+    "Cf",
+    "O"
+  ],
+  "target_formula": "Cf O",
+  "requested_formula": "",
+  "dataset_name": "auto",
+  "adaptive_mutation": true,
+  "initial_mutation_strength": 1.0,
+  "population_size": 4,
+  "generations": 1,
+  "max_candidates": 8,
+  "total_candidates_evaluated": 8,
+  "unique_candidates_count": 8,
+  "failed_candidates_count": 0,
+  "cache_hits": 0,
+  "stopped_early": false,
+  "runtime_seconds": 0.196,
+  "backend_used": "chgnet",
+  "operator_metadata": {
+    "total_proposals": 4,
+    "proposal_count": 4,
+    "successful_proposals": 4,
+    "rejected_proposals": 0,
+    "successful_proposal_rate": 1.0,
+    "rule_fallback_count": 0
+  },
+  "chgnet_metadata": {
+    "torch_installed": true,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "ase_installed": true,
+    "ase_version": "3.30.0",
+    "chgnet_installed": true,
+    "chgnet_version": "0.4.2",
+    "device_used": "cpu",
+    "checkpoint": "official_pretrained:0.3.0",
+    "pretrained_only": true,
+    "num_parameters": 412525,
+    "active_backend": "chgnet",
+    "screening_count": 0,
+    "incompatible_count": 8,
+    "unsupported_elements": [
+      "Cf"
+    ],
+    "evaluation_notice": "CHGNet unsupported for requested elements (Cf): CHGNet v0.3.0 supports atomic numbers Z=1\u201394. Energy prediction and relaxation were skipped for 8 candidate(s) without fabricating values.",
+    "cache_hits": 0,
+    "cache_misses": 0,
+    "relaxation_count": 0,
+    "relaxation_converged_count": 0,
+    "relaxation_success_rate": null
+  },
+  "reference_ids": [],
+  "selected_reference": {
+    "crystal_id": null,
+    "material_id": null,
+    "formula": null,
+    "atom_count": 0,
+    "dataset_name": "auto",
+    "selection_mode": "prototype_synthesis",
+    "match_mode": "no_compatible_reference",
+    "missing_elements": [
+      "Cf"
+    ],
+    "notice": "No dataset reference matches {Cf, O} without foreign elements. Element(s) absent from the 4 datasets: Cf. Composition-constrained de novo generation will be used."
+  },
+  "request_parameters": {
+    "elements_query": "CfO2",
+    "input_type": "chemical_formula",
+    "parsed_elements": [
+      "Cf",
+      "O"
+    ],
+    "target_formula": "CfO2",
+    "dataset_name": "auto",
+    "reference_crystal_id": null,
+    "population_size": 4,
+    "generations": 1,
+    "initial_mutation_strength": 1.0,
+    "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+    "adaptive_mutation": true,
+    "seed": 42
+  },
+  "compatibility_report": {
+    "reference_match_mode": "no_compatible_reference",
+    "missing_from_datasets": [
+      "Cf"
+    ],
+    "reference_notice": "No dataset reference matches {Cf, O} without foreign elements. Element(s) absent from the 4 datasets: Cf. Composition-constrained de novo generation will be used.",
+    "chgnet_supported": false,
+    "chgnet_unsupported_elements": [
+      "Cf"
+    ],
+    "chgnet_notice": "CHGNet unsupported for requested elements (Cf): CHGNet v0.3.0 supports atomic numbers Z=1\u201394. Energy prediction and relaxation were skipped for 8 candidate(s) without fabricating values."
+  },
+  "processing_report": {
+    "status_outcome": "success",
+    "status_message": "CHGNet unsupported for requested elements",
+    "reference_status": "De novo generation used",
+    "input_elements": [
+      "Cf",
+      "O"
+    ],
+    "parsed_formula": {
+      "input": "CfO2",
+      "reduced_formula": "CfO2",
+      "integer_formula": "CfO2",
+      "supercell_atom_count": 3,
+      "stoichiometric_ratios": {
+        "Cf": 1.0,
+        "O": 2.0
+      }
+    },
+    "reference_search_result": {
+      "datasets_searched": [
+        "mp20",
+        "perov_5",
+        "carbon_24",
+        "matbench_mp_gap"
+      ],
+      "references_found": 0,
+      "match_mode": "no_compatible_reference",
+      "missing_elements": [
+        "Cf"
+      ],
+      "selected_reference": {
+        "crystal_id": null,
+        "material_id": null,
+        "formula": null,
+        "atom_count": 0,
+        "dataset_name": "auto",
+        "selection_mode": "prototype_synthesis",
+        "match_mode": "no_compatible_reference",
+        "missing_elements": [
+          "Cf"
+        ],
+        "notice": "No dataset reference matches {Cf, O} without foreign elements. Element(s) absent from the 4 datasets: Cf. Composition-constrained de novo generation will be used."
+      },
+      "notice": "No dataset reference matches {Cf, O} without foreign elements. Element(s) absent from the 4 datasets: Cf. Composition-constrained de novo generation will be used."
+    },
+    "reference_compatibility": "none_found",
+    "generation_method_used": "de_novo_composition_constrained_prototype_synthesis",
+    "pymatgen_validation": {
+      "valid_count": 8,
+      "invalid_count": 0,
+      "valid_rate": 1.0,
+      "sample_rejection_reasons": []
+    },
+    "chgnet_compatibility": {
+      "supported": false,
+      "max_atomic_number": 94,
+      "unsupported_elements": [
+        "Cf"
+      ],
+      "compatible_candidates": 0,
+      "incompatible_candidates": 8,
+      "evaluation_failed_candidates": 0,
+      "notice": "CHGNet unsupported for requested elements (Cf): CHGNet v0.3.0 supports atomic numbers Z=1\u201394. Energy prediction and relaxation were skipped for 8 candidate(s) without fabricating values."
+    },
+    "energy_evaluation_status": "skipped_unsupported_species",
+    "energy_backend": "chgnet",
+    "relaxation_status": {
+      "status_counts": {
+        "unsupported_chgnet": 8
+      },
+      "relaxation_count": 0,
+      "converged_count": 0,
+      "not_converged_count": 0,
+      "failed_count": 0,
+      "not_attempted_count": 8,
+      "summary": "0 attempted (8 not attempted)",
+      "fmax_threshold": 0.05,
+      "max_steps_limit": 50,
+      "mean_energy_delta_per_atom": null,
+      "median_final_max_force": null,
+      "termination_reasons": [],
+      "converged_rate": 0.0
+    },
+    "generated_candidates_count": 8,
+    "failed_candidates_count": 0,
+    "operator_summary": {
+      "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+      "operator_proposals": 4,
+      "operator_accepted": 4,
+      "operator_rejected": 0,
+      "acceptance_rate": 1.0
+    },
+    "fitness_summary": {
+      "formula": "0.80 * novelty_score + 0.20 * symmetry_score (CHGNet unsupported)",
+      "weights": {
+        "novelty_score": 0.8,
+        "symmetry_score": 0.2
+      },
+      "terms_used": [
+        "novelty_score",
+        "symmetry_score"
+      ],
+      "chgnet_included": false,
+      "e_hull_included": false
+    },
+    "failure_reasons": [
+      "CHGNet unsupported for requested elements (Cf): CHGNet v0.3.0 supports atomic numbers Z=1\u201394. Energy prediction and relaxation were skipped for 8 candidate(s) without fabricating values."
+    ]
+  },
+  "energy_distribution": [],
+  "best_candidate": {
+    "candidate_id": "g0_051dd33bd875",
+    "fingerprint": "051dd33bd875",
+    "formula": "CfO2",
+    "full_formula": "Cf1 O2",
+    "elements": [
+      "Cf",
+      "O"
+    ],
+    "atom_count": 3,
+    "num_sites": 3,
+    "generation": 0,
+    "origin": "seed_template",
+    "operation": "init",
+    "mutation_strength": 1.0,
+    "parent_ids": [],
+    "fitness": 0.04749,
+    "fitness_components": {
+      "novelty_score": 0.05172,
+      "symmetry_score": 0.03057
+    },
+    "fitness_formula": "0.80 * novelty_score + 0.20 * symmetry_score (CHGNet unsupported)",
+    "fitness_weights": {
+      "novelty_score": 0.8,
+      "symmetry_score": 0.2
+    },
+    "energy_per_atom": null,
+    "e_above_hull": null,
+    "e_hull_status": "unavailable",
+    "max_force": null,
+    "novelty_score": 0.0517,
+    "is_valid": true,
+    "relaxation_status": "unsupported_chgnet",
+    "relaxation_outcome": "not_attempted",
+    "relaxation_comparison": {},
+    "backend_used": "chgnet",
+    "chgnet_compatible": false,
+    "chgnet_evaluation_failed": false,
+    "compatibility_reasons": [
+      "Element Cf (Z=98) outside supported Z=[1, 94]."
+    ],
+    "validation_reasons": [],
+    "spacegroup_symbol": "Cm",
+    "spacegroup_number": 8,
+    "volume": 46.375,
+    "density": 10.1332,
+    "lattice": {
+      "a": 3.341,
+      "b": 3.6879,
+      "c": 3.7768,
+      "alpha": 86.84,
+      "beta": 93.12,
+      "gamma": 88.55
+    },
+    "sites": [
+      {
+        "species": "Cf",
+        "frac_coords": [
+          0.17651,
+          0.13833,
+          0.13703
+        ],
+        "coords": [
+          0.58128,
+          0.5333,
+          0.51452
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.16407,
+          0.13404,
+          0.60816
+        ],
+        "coords": [
+          0.49069,
+          0.56841,
+          2.29317
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.15598,
+          0.59657,
+          0.129
+        ],
+        "coords": [
+          0.53357,
+          2.22065,
+          0.53102
+        ]
+      }
+    ],
+    "cif": "# generated using pymatgen\ndata_CfO2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.34097644\n_cell_length_b   3.68786113\n_cell_length_c   3.77678598\n_cell_angle_alpha   86.83652549\n_cell_angle_beta   93.11981303\n_cell_angle_gamma   88.54887959\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CfO2\n_chemical_formula_sum   'Cf1 O2'\n_cell_volume   46.37549185\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Cf  Cf0  1  0.17651353  0.13833030  0.13703143  1\n  O  O1  1  0.16406815  0.13403688  0.60815911  1\n  O  O2  1  0.15597681  0.59657057  0.12900074  1\n",
+    "poscar": "Cf1 O2\n1.0\n   3.3393830787402203    0.0474775971751881   -0.0915976090238705\n   0.0437155591718758    3.6862986889106160    0.0980337238245527\n  -0.1036885489609016    0.1093797558922868    3.7737775619854594\nCf O\n1 2\ndirect\n   0.1765135341570422    0.1383302957456313    0.1370314316416853 Cf\n   0.1640681511192273    0.1340368803334509    0.6081591057294888 O\n   0.1559768141210179    0.5965705737079683    0.1290007420213566 O\n",
+    "rationale": "Initial reference/prototype crystal",
+    "validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "min_distance": 1.6881,
+      "min_radius_ratio": 0.9125,
+      "volume_per_atom": 15.4585,
+      "density": 10.1332,
+      "formula": "CfO2",
+      "elements": [
+        "Cf",
+        "O"
+      ],
+      "spacegroup_symbol": "Cm",
+      "spacegroup_number": 8,
+      "composition_match": true,
+      "element_compatible": true,
+      "charge_balanced_heuristic": false
+    },
+    "stability": null,
+    "export_paths": {
+      "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CfO2_g0_051dd33bd875.cif",
+      "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CfO2_g0_051dd33bd875.vasp",
+      "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CfO2_g0_051dd33bd875.json"
+    }
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "g0_051dd33bd875",
+      "fingerprint": "051dd33bd875",
+      "formula": "CfO2",
+      "full_formula": "Cf1 O2",
+      "elements": [
+        "Cf",
+        "O"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.04749,
+      "fitness_components": {
+        "novelty_score": 0.05172,
+        "symmetry_score": 0.03057
+      },
+      "fitness_formula": "0.80 * novelty_score + 0.20 * symmetry_score (CHGNet unsupported)",
+      "fitness_weights": {
+        "novelty_score": 0.8,
+        "symmetry_score": 0.2
+      },
+      "energy_per_atom": null,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": null,
+      "novelty_score": 0.0517,
+      "is_valid": true,
+      "relaxation_status": "unsupported_chgnet",
+      "relaxation_outcome": "not_attempted",
+      "relaxation_comparison": {},
+      "backend_used": "chgnet",
+      "chgnet_compatible": false,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [
+        "Element Cf (Z=98) outside supported Z=[1, 94]."
+      ],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Cm",
+      "spacegroup_number": 8,
+      "volume": 46.375,
+      "density": 10.1332,
+      "lattice": {
+        "a": 3.341,
+        "b": 3.6879,
+        "c": 3.7768,
+        "alpha": 86.84,
+        "beta": 93.12,
+        "gamma": 88.55
+      },
+      "sites": [
+        {
+          "species": "Cf",
+          "frac_coords": [
+            0.17651,
+            0.13833,
+            0.13703
+          ],
+          "coords": [
+            0.58128,
+            0.5333,
+            0.51452
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.16407,
+            0.13404,
+            0.60816
+          ],
+          "coords": [
+            0.49069,
+            0.56841,
+            2.29317
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.15598,
+            0.59657,
+            0.129
+          ],
+          "coords": [
+            0.53357,
+            2.22065,
+            0.53102
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_CfO2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.34097644\n_cell_length_b   3.68786113\n_cell_length_c   3.77678598\n_cell_angle_alpha   86.83652549\n_cell_angle_beta   93.11981303\n_cell_angle_gamma   88.54887959\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CfO2\n_chemical_formula_sum   'Cf1 O2'\n_cell_volume   46.37549185\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Cf  Cf0  1  0.17651353  0.13833030  0.13703143  1\n  O  O1  1  0.16406815  0.13403688  0.60815911  1\n  O  O2  1  0.15597681  0.59657057  0.12900074  1\n",
+      "poscar": "Cf1 O2\n1.0\n   3.3393830787402203    0.0474775971751881   -0.0915976090238705\n   0.0437155591718758    3.6862986889106160    0.0980337238245527\n  -0.1036885489609016    0.1093797558922868    3.7737775619854594\nCf O\n1 2\ndirect\n   0.1765135341570422    0.1383302957456313    0.1370314316416853 Cf\n   0.1640681511192273    0.1340368803334509    0.6081591057294888 O\n   0.1559768141210179    0.5965705737079683    0.1290007420213566 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.6881,
+        "min_radius_ratio": 0.9125,
+        "volume_per_atom": 15.4585,
+        "density": 10.1332,
+        "formula": "CfO2",
+        "elements": [
+          "Cf",
+          "O"
+        ],
+        "spacegroup_symbol": "Cm",
+        "spacegroup_number": 8,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": null,
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CfO2_g0_051dd33bd875.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CfO2_g0_051dd33bd875.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CfO2_g0_051dd33bd875.json"
+      }
+    },
+    {
+      "candidate_id": "g0_49fd6e0b3389",
+      "fingerprint": "49fd6e0b3389",
+      "formula": "CfO2",
+      "full_formula": "Cf1 O2",
+      "elements": [
+        "Cf",
+        "O"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.04605,
+      "fitness_components": {
+        "novelty_score": 0.0521,
+        "symmetry_score": 0.02183
+      },
+      "fitness_formula": "0.80 * novelty_score + 0.20 * symmetry_score (CHGNet unsupported)",
+      "fitness_weights": {
+        "novelty_score": 0.8,
+        "symmetry_score": 0.2
+      },
+      "energy_per_atom": null,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": null,
+      "novelty_score": 0.0521,
+      "is_valid": true,
+      "relaxation_status": "unsupported_chgnet",
+      "relaxation_outcome": "not_attempted",
+      "relaxation_comparison": {},
+      "backend_used": "chgnet",
+      "chgnet_compatible": false,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [
+        "Element Cf (Z=98) outside supported Z=[1, 94]."
+      ],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm",
+      "spacegroup_number": 6,
+      "volume": 46.438,
+      "density": 10.1195,
+      "lattice": {
+        "a": 3.456,
+        "b": 3.456,
+        "c": 3.888,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Cf",
+          "frac_coords": [
+            0.15457,
+            0.1219,
+            0.13626
+          ],
+          "coords": [
+            0.5342,
+            0.42129,
+            0.52977
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.16411,
+            0.10823,
+            0.60547
+          ],
+          "coords": [
+            0.56716,
+            0.37406,
+            2.35406
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.15192,
+            0.63276,
+            0.12475
+          ],
+          "coords": [
+            0.52503,
+            2.18681,
+            0.48502
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_CfO2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.45600000\n_cell_length_b   3.45600000\n_cell_length_c   3.88800000\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CfO2\n_chemical_formula_sum   'Cf1 O2'\n_cell_volume   46.43802317\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Cf  Cf0  1  0.15457076  0.12190024  0.13625677  1\n  O  O1  1  0.16410847  0.10823447  0.60546731  1\n  O  O2  1  0.15191761  0.63275636  0.12474798  1\n",
+      "poscar": "Cf1 O2\n1.0\n   3.4560000000000000    0.0000000000000000    0.0000000000000002\n   0.0000000000000006    3.4560000000000000    0.0000000000000002\n   0.0000000000000000    0.0000000000000000    3.8880000000000003\nCf O\n1 2\ndirect\n   0.1545707561963165    0.1219002384063926    0.1362567679370968 Cf\n   0.1641084707458682    0.1082344721701925    0.6054673073970652 O\n   0.1519176060475093    0.6327563611148462    0.1247479826374357 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.6911,
+        "min_radius_ratio": 0.9141,
+        "volume_per_atom": 15.4793,
+        "density": 10.1195,
+        "formula": "CfO2",
+        "elements": [
+          "Cf",
+          "O"
+        ],
+        "spacegroup_symbol": "Pm",
+        "spacegroup_number": 6,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": null,
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CfO2_g0_49fd6e0b3389.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CfO2_g0_49fd6e0b3389.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CfO2_g0_49fd6e0b3389.json"
+      }
+    },
+    {
+      "candidate_id": "g0_db5681ad19cb",
+      "fingerprint": "db5681ad19cb",
+      "formula": "CfO2",
+      "full_formula": "Cf1 O2",
+      "elements": [
+        "Cf",
+        "O"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.04575,
+      "fitness_components": {
+        "novelty_score": 0.05172,
+        "symmetry_score": 0.02183
+      },
+      "fitness_formula": "0.80 * novelty_score + 0.20 * symmetry_score (CHGNet unsupported)",
+      "fitness_weights": {
+        "novelty_score": 0.8,
+        "symmetry_score": 0.2
+      },
+      "energy_per_atom": null,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": null,
+      "novelty_score": 0.0517,
+      "is_valid": true,
+      "relaxation_status": "unsupported_chgnet",
+      "relaxation_outcome": "not_attempted",
+      "relaxation_comparison": {},
+      "backend_used": "chgnet",
+      "chgnet_compatible": false,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [
+        "Element Cf (Z=98) outside supported Z=[1, 94]."
+      ],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm",
+      "spacegroup_number": 6,
+      "volume": 45.235,
+      "density": 10.3886,
+      "lattice": {
+        "a": 3.3533,
+        "b": 3.5932,
+        "c": 3.758,
+        "alpha": 88.33,
+        "beta": 90.15,
+        "gamma": 88.11
+      },
+      "sites": [
+        {
+          "species": "Cf",
+          "frac_coords": [
+            0.17214,
+            0.1209,
+            0.13256
+          ],
+          "coords": [
+            0.58333,
+            0.45171,
+            0.50336
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.15049,
+            0.13269,
+            0.60238
+          ],
+          "coords": [
+            0.50881,
+            0.51953,
+            2.26941
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.14335,
+            0.62571,
+            0.13539
+          ],
+          "coords": [
+            0.51566,
+            2.26368,
+            0.53969
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_CfO2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.35330697\n_cell_length_b   3.59316211\n_cell_length_c   3.75795013\n_cell_angle_alpha   88.32739135\n_cell_angle_beta   90.15395331\n_cell_angle_gamma   88.11243643\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CfO2\n_chemical_formula_sum   'Cf1 O2'\n_cell_volume   45.23529655\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Cf  Cf0  1  0.17213976  0.12090172  0.13255952  1\n  O  O1  1  0.15048988  0.13268530  0.60237672  1\n  O  O2  1  0.14335105  0.62571369  0.13539417  1\n",
+      "poscar": "Cf1 O2\n1.0\n   3.3528158065206997    0.0571795261082062   -0.0049291519004352\n   0.0571795261082068    3.5923510963948537    0.0505770124407134\n  -0.0055452958879899    0.0568991389958024    3.7575152556791904\nCf O\n1 2\ndirect\n   0.1721397622224619    0.1209017201866675    0.1325595206661916 Cf\n   0.1504898798577894    0.1326852989436731    0.6023767177556891 O\n   0.1433510496042471    0.6257136901050816    0.1353941663485027 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.7689,
+        "min_radius_ratio": 0.9562,
+        "volume_per_atom": 15.0784,
+        "density": 10.3886,
+        "formula": "CfO2",
+        "elements": [
+          "Cf",
+          "O"
+        ],
+        "spacegroup_symbol": "Pm",
+        "spacegroup_number": 6,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": null,
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CfO2_g0_db5681ad19cb.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CfO2_g0_db5681ad19cb.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CfO2_g0_db5681ad19cb.json"
+      }
+    },
+    {
+      "candidate_id": "g0_10f437985849",
+      "fingerprint": "10f437985849",
+      "formula": "CfO2",
+      "full_formula": "Cf1 O2",
+      "elements": [
+        "Cf",
+        "O"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.04517,
+      "fitness_components": {
+        "novelty_score": 0.0521,
+        "symmetry_score": 0.01747
+      },
+      "fitness_formula": "0.80 * novelty_score + 0.20 * symmetry_score (CHGNet unsupported)",
+      "fitness_weights": {
+        "novelty_score": 0.8,
+        "symmetry_score": 0.2
+      },
+      "energy_per_atom": null,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": null,
+      "novelty_score": 0.0521,
+      "is_valid": true,
+      "relaxation_status": "unsupported_chgnet",
+      "relaxation_outcome": "not_attempted",
+      "relaxation_comparison": {},
+      "backend_used": "chgnet",
+      "chgnet_compatible": false,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [
+        "Element Cf (Z=98) outside supported Z=[1, 94]."
+      ],
+      "validation_reasons": [],
+      "spacegroup_symbol": "C2",
+      "spacegroup_number": 5,
+      "volume": 46.656,
+      "density": 10.0722,
+      "lattice": {
+        "a": 3.6,
+        "b": 3.6,
+        "c": 3.6,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Cf",
+          "frac_coords": [
+            0.20548,
+            0.16869,
+            0.13146
+          ],
+          "coords": [
+            0.73973,
+            0.60729,
+            0.47326
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.23212,
+            0.1564,
+            0.61732
+          ],
+          "coords": [
+            0.83565,
+            0.56305,
+            2.22234
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.18779,
+            0.67174,
+            0.14193
+          ],
+          "coords": [
+            0.67606,
+            2.41826,
+            0.51096
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_CfO2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.60000000\n_cell_length_b   3.60000000\n_cell_length_c   3.60000000\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CfO2\n_chemical_formula_sum   'Cf1 O2'\n_cell_volume   46.65600000\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Cf  Cf0  1  0.20548166  0.16869099  0.13146232  1\n  O  O1  1  0.23212471  0.15640377  0.61731636  1\n  O  O2  1  0.18779341  0.67173969  0.14193458  1\n",
+      "poscar": "Cf1 O2\n1.0\n   3.6000000000000001    0.0000000000000000    0.0000000000000000\n   0.0000000000000000    3.6000000000000001    0.0000000000000000\n   0.0000000000000000    0.0000000000000000    3.6000000000000001\nCf O\n1 2\ndirect\n   0.2054816609654612    0.1686909891739398    0.1314623150451182 Cf\n   0.2321247140130569    0.1564037747542308    0.6173163590639269 O\n   0.1877934090762818    0.6717396913386324    0.1419345843908134 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.7523,
+        "min_radius_ratio": 0.9472,
+        "volume_per_atom": 15.552,
+        "density": 10.0722,
+        "formula": "CfO2",
+        "elements": [
+          "Cf",
+          "O"
+        ],
+        "spacegroup_symbol": "C2",
+        "spacegroup_number": 5,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": null,
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CfO2_g0_10f437985849.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CfO2_g0_10f437985849.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CfO2_g0_10f437985849.json"
+      }
+    },
+    {
+      "candidate_id": "g1_d998591d1868",
+      "fingerprint": "d998591d1868",
+      "formula": "CfO2",
+      "full_formula": "Cf1 O2",
+      "elements": [
+        "Cf",
+        "O"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 1,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "shear_deformation",
+      "mutation_strength": 1.25,
+      "parent_ids": [
+        "g0_051dd33bd875"
+      ],
+      "fitness": 0.03305,
+      "fitness_components": {
+        "novelty_score": 0.03368,
+        "symmetry_score": 0.03057
+      },
+      "fitness_formula": "0.80 * novelty_score + 0.20 * symmetry_score (CHGNet unsupported)",
+      "fitness_weights": {
+        "novelty_score": 0.8,
+        "symmetry_score": 0.2
+      },
+      "energy_per_atom": null,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": null,
+      "novelty_score": 0.0337,
+      "is_valid": true,
+      "relaxation_status": "unsupported_chgnet",
+      "relaxation_outcome": "not_attempted",
+      "relaxation_comparison": {},
+      "backend_used": "chgnet",
+      "chgnet_compatible": false,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [
+        "Element Cf (Z=98) outside supported Z=[1, 94]."
+      ],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Cm",
+      "spacegroup_number": 8,
+      "volume": 46.33,
+      "density": 10.1431,
+      "lattice": {
+        "a": 3.3396,
+        "b": 3.6869,
+        "c": 3.777,
+        "alpha": 86.74,
+        "beta": 93.22,
+        "gamma": 92.13
+      },
+      "sites": [
+        {
+          "species": "Cf",
+          "frac_coords": [
+            0.17651,
+            0.13833,
+            0.13703
+          ],
+          "coords": [
+            0.56462,
+            0.51513,
+            0.51452
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.16407,
+            0.13404,
+            0.60816
+          ],
+          "coords": [
+            0.47292,
+            0.55308,
+            2.29317
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.15598,
+            0.59657,
+            0.129
+          ],
+          "coords": [
+            0.46417,
+            2.20398,
+            0.53102
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_CfO2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.33964035\n_cell_length_b   3.68692938\n_cell_length_c   3.77697659\n_cell_angle_alpha   86.73706615\n_cell_angle_beta   93.22487542\n_cell_angle_gamma   92.12781924\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CfO2\n_chemical_formula_sum   'Cf1 O2'\n_cell_volume   46.33020328\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Cf  Cf0  1  0.17651353  0.13833030  0.13703143  1\n  O  O1  1  0.16406815  0.13403688  0.60815911  1\n  O  O2  1  0.15597681  0.59657057  0.12900074  1\n",
+      "poscar": "Cf1 O2\n1.0\n   3.3378994038284957   -0.0568781240354438   -0.0915976090238705\n  -0.0714812748565810    3.6849325776864950    0.0980337238245527\n  -0.1071066663325355    0.1126200230473150    3.7737775619854594\nCf O\n1 2\ndirect\n   0.1765135341570422    0.1383302957456313    0.1370314316416853 Cf\n   0.1640681511192273    0.1340368803334509    0.6081591057294888 O\n   0.1559768141210179    0.5965705737079683    0.1290007420213566 O\n",
+      "rationale": "Low diversity; apply bounded lattice shear to explore new basin.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.6919,
+        "min_radius_ratio": 0.9145,
+        "volume_per_atom": 15.4434,
+        "density": 10.1431,
+        "formula": "CfO2",
+        "elements": [
+          "Cf",
+          "O"
+        ],
+        "spacegroup_symbol": "Cm",
+        "spacegroup_number": 8,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": null,
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CfO2_g1_d998591d1868.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CfO2_g1_d998591d1868.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CfO2_g1_d998591d1868.json"
+      }
+    },
+    {
+      "candidate_id": "g1_7e810e6ec4b0",
+      "fingerprint": "7e810e6ec4b0",
+      "formula": "CfO2",
+      "full_formula": "Cf1 O2",
+      "elements": [
+        "Cf",
+        "O"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 1,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "shear_deformation",
+      "mutation_strength": 1.25,
+      "parent_ids": [
+        "g0_49fd6e0b3389"
+      ],
+      "fitness": 0.03133,
+      "fitness_components": {
+        "novelty_score": 0.0337,
+        "symmetry_score": 0.02183
+      },
+      "fitness_formula": "0.80 * novelty_score + 0.20 * symmetry_score (CHGNet unsupported)",
+      "fitness_weights": {
+        "novelty_score": 0.8,
+        "symmetry_score": 0.2
+      },
+      "energy_per_atom": null,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": null,
+      "novelty_score": 0.0337,
+      "is_valid": true,
+      "relaxation_status": "unsupported_chgnet",
+      "relaxation_outcome": "not_attempted",
+      "relaxation_comparison": {},
+      "backend_used": "chgnet",
+      "chgnet_compatible": false,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [
+        "Element Cf (Z=98) outside supported Z=[1, 94]."
+      ],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm",
+      "spacegroup_number": 6,
+      "volume": 46.393,
+      "density": 10.1294,
+      "lattice": {
+        "a": 3.4577,
+        "b": 3.456,
+        "c": 3.8899,
+        "alpha": 90.0,
+        "beta": 93.58,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Cf",
+          "frac_coords": [
+            0.15457,
+            0.1219,
+            0.13626
+          ],
+          "coords": [
+            0.51764,
+            0.42129,
+            0.51307
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.16411,
+            0.10823,
+            0.60547
+          ],
+          "coords": [
+            0.49359,
+            0.37406,
+            2.33633
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.15192,
+            0.63276,
+            0.12475
+          ],
+          "coords": [
+            0.50987,
+            2.18681,
+            0.46861
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_CfO2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.45768709\n_cell_length_b   3.45600000\n_cell_length_c   3.88989797\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   93.57982122\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CfO2\n_chemical_formula_sum   'Cf1 O2'\n_cell_volume   46.39267354\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Cf  Cf0  1  0.15457076  0.12190024  0.13625677  1\n  O  O1  1  0.16410847  0.10823447  0.60546731  1\n  O  O2  1  0.15191761  0.63275636  0.12474798  1\n",
+      "poscar": "Cf1 O2\n1.0\n   3.4560000000000000    0.0000000000000000   -0.1079999999999998\n   0.0000000000000005    3.4560000000000000    0.0000000000000002\n  -0.1215000000000000    0.0000000000000000    3.8880000000000003\nCf O\n1 2\ndirect\n   0.1545707561963165    0.1219002384063926    0.1362567679370968 Cf\n   0.1641084707458682    0.1082344721701925    0.6054673073970652 O\n   0.1519176060475093    0.6327563611148462    0.1247479826374357 O\n",
+      "rationale": "Low diversity; apply bounded lattice shear to explore new basin.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.6911,
+        "min_radius_ratio": 0.9141,
+        "volume_per_atom": 15.4642,
+        "density": 10.1294,
+        "formula": "CfO2",
+        "elements": [
+          "Cf",
+          "O"
+        ],
+        "spacegroup_symbol": "Pm",
+        "spacegroup_number": 6,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": null,
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CfO2_g1_7e810e6ec4b0.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CfO2_g1_7e810e6ec4b0.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CfO2_g1_7e810e6ec4b0.json"
+      }
+    },
+    {
+      "candidate_id": "g1_33699c9ebe9d",
+      "fingerprint": "33699c9ebe9d",
+      "formula": "CfO2",
+      "full_formula": "Cf1 O2",
+      "elements": [
+        "Cf",
+        "O"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 1,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "shear_deformation",
+      "mutation_strength": 1.25,
+      "parent_ids": [
+        "g0_051dd33bd875"
+      ],
+      "fitness": 0.02909,
+      "fitness_components": {
+        "novelty_score": 0.02872,
+        "symmetry_score": 0.03057
+      },
+      "fitness_formula": "0.80 * novelty_score + 0.20 * symmetry_score (CHGNet unsupported)",
+      "fitness_weights": {
+        "novelty_score": 0.8,
+        "symmetry_score": 0.2
+      },
+      "energy_per_atom": null,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": null,
+      "novelty_score": 0.0287,
+      "is_valid": true,
+      "relaxation_status": "unsupported_chgnet",
+      "relaxation_outcome": "not_attempted",
+      "relaxation_comparison": {},
+      "backend_used": "chgnet",
+      "chgnet_compatible": false,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [
+        "Element Cf (Z=98) outside supported Z=[1, 94]."
+      ],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Cm",
+      "spacegroup_number": 8,
+      "volume": 46.33,
+      "density": 10.1431,
+      "lattice": {
+        "a": 3.3369,
+        "b": 3.6879,
+        "c": 3.7722,
+        "alpha": 86.79,
+        "beta": 89.54,
+        "gamma": 88.45
+      },
+      "sites": [
+        {
+          "species": "Cf",
+          "frac_coords": [
+            0.17651,
+            0.13833,
+            0.13703
+          ],
+          "coords": [
+            0.59736,
+            0.5333,
+            0.53268
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.16407,
+            0.13404,
+            0.60816
+          ],
+          "coords": [
+            0.56235,
+            0.56841,
+            2.3085
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.15598,
+            0.59657,
+            0.129
+          ],
+          "coords": [
+            0.55016,
+            2.22065,
+            0.54769
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_CfO2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.33688282\n_cell_length_b   3.68793528\n_cell_length_c   3.77215035\n_cell_angle_alpha   86.79131432\n_cell_angle_beta   89.54108735\n_cell_angle_gamma   88.45237591\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CfO2\n_chemical_formula_sum   'Cf1 O2'\n_cell_volume   46.33020328\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Cf  Cf0  1  0.17651353  0.13833030  0.13703143  1\n  O  O1  1  0.16406815  0.13403688  0.60815911  1\n  O  O2  1  0.15597681  0.59657057  0.12900074  1\n",
+      "poscar": "Cf1 O2\n1.0\n   3.3365206534582246    0.0474775971751881    0.0127581121867614\n   0.0467791130413930    3.6862986889106160    0.0993998350486738\n   0.0142419998511440    0.1093797558922868    3.7705372948304312\nCf O\n1 2\ndirect\n   0.1765135341570422    0.1383302957456313    0.1370314316416853 Cf\n   0.1640681511192273    0.1340368803334509    0.6081591057294888 O\n   0.1559768141210179    0.5965705737079683    0.1290007420213566 O\n",
+      "rationale": "Low diversity; apply bounded lattice shear to explore new basin.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.6881,
+        "min_radius_ratio": 0.9125,
+        "volume_per_atom": 15.4434,
+        "density": 10.1431,
+        "formula": "CfO2",
+        "elements": [
+          "Cf",
+          "O"
+        ],
+        "spacegroup_symbol": "Cm",
+        "spacegroup_number": 8,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": null,
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CfO2_g1_33699c9ebe9d.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CfO2_g1_33699c9ebe9d.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CfO2_g1_33699c9ebe9d.json"
+      }
+    },
+    {
+      "candidate_id": "g1_9f42e38d7fdc",
+      "fingerprint": "9f42e38d7fdc",
+      "formula": "CfO2",
+      "full_formula": "Cf1 O2",
+      "elements": [
+        "Cf",
+        "O"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 1,
+      "origin": "crossover",
+      "operation": "crossover",
+      "mutation_strength": 1.25,
+      "parent_ids": [
+        "g0_051dd33bd875",
+        "g0_49fd6e0b3389"
+      ],
+      "fitness": 0.02298,
+      "fitness_components": {
+        "novelty_score": 0.02872,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.80 * novelty_score + 0.20 * symmetry_score (CHGNet unsupported)",
+      "fitness_weights": {
+        "novelty_score": 0.8,
+        "symmetry_score": 0.2
+      },
+      "energy_per_atom": null,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": null,
+      "novelty_score": 0.0287,
+      "is_valid": true,
+      "relaxation_status": "unsupported_chgnet",
+      "relaxation_outcome": "not_attempted",
+      "relaxation_comparison": {},
+      "backend_used": "chgnet",
+      "chgnet_compatible": false,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [
+        "Element Cf (Z=98) outside supported Z=[1, 94]."
+      ],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 46.472,
+      "density": 10.112,
+      "lattice": {
+        "a": 3.3859,
+        "b": 3.5973,
+        "c": 3.8202,
+        "alpha": 88.07,
+        "beta": 91.9,
+        "gamma": 89.12
+      },
+      "sites": [
+        {
+          "species": "Cf",
+          "frac_coords": [
+            0.17651,
+            0.13833,
+            0.13703
+          ],
+          "coords": [
+            0.60557,
+            0.49727,
+            0.5204
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.16411,
+            0.10823,
+            0.60547
+          ],
+          "coords": [
+            0.5618,
+            0.38908,
+            2.30767
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.15598,
+            0.59657,
+            0.129
+          ],
+          "coords": [
+            0.56338,
+            2.14456,
+            0.5475
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_CfO2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.38588366\n_cell_length_b   3.59733847\n_cell_length_c   3.82020589\n_cell_angle_alpha   88.07160156\n_cell_angle_beta   91.90178317\n_cell_angle_gamma   89.11542251\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CfO2\n_chemical_formula_sum   'Cf1 O2'\n_cell_volume   46.47240397\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Cf  Cf0  1  0.17651353  0.13833030  0.13703143  1\n  O  O1  1  0.16410847  0.10823447  0.60546731  1\n  O  O2  1  0.15597681  0.59657057  0.12900074  1\n",
+      "poscar": "Cf1 O2\n1.0\n   3.3840186613897130    0.0000000000000000   -0.1123648951741733\n   0.0595864466884643    3.5948073396777325    0.1210524111921181\n   0.0000000000000000    0.0000000000000000    3.8202058881954706\nCf O\n1 2\ndirect\n   0.1765135341570422    0.1383302957456313    0.1370314316416853 Cf\n   0.1641084707458682    0.1082344721701925    0.6054673073970652 O\n   0.1559768141210179    0.5965705737079683    0.1290007420213566 O\n",
+      "rationale": "Cut-and-splice crossover (z_cut=0.48, lattice_blend=0.61).",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.648,
+        "min_radius_ratio": 0.8908,
+        "volume_per_atom": 15.4908,
+        "density": 10.112,
+        "formula": "CfO2",
+        "elements": [
+          "Cf",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": null,
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CfO2_g1_9f42e38d7fdc.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CfO2_g1_9f42e38d7fdc.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CfO2_g1_9f42e38d7fdc.json"
+      }
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "population_size": 4,
+      "valid_count": 4,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.04749,
+      "mean_fitness": 0.04611,
+      "min_energy_per_atom": null,
+      "mean_energy_per_atom": null,
+      "diversity_score": 0.0391,
+      "mutation_rate": 0.53,
+      "mutation_strength": 1.25,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 4,
+      "evaluated_total": 4
+    },
+    {
+      "generation": 1,
+      "population_size": 4,
+      "valid_count": 4,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.04749,
+      "mean_fitness": 0.04294,
+      "min_energy_per_atom": null,
+      "mean_energy_per_atom": null,
+      "diversity_score": 0.0359,
+      "mutation_rate": 0.61,
+      "mutation_strength": 1.5,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 8,
+      "evaluated_total": 8
+    }
+  ],
+  "metrics": {
+    "total_candidates": 8,
+    "valid_rate": 1.0,
+    "relaxation_success_rate": 0.0,
+    "unique_structure_count": 8,
+    "uniqueness_rate": 1.0,
+    "mean_novelty": 0.0416,
+    "diversity": 0.0325,
+    "best_fitness": 0.04749,
+    "mean_fitness": 0.03761,
+    "min_energy_per_atom": null,
+    "mean_energy_per_atom": null,
+    "min_e_above_hull": null,
+    "e_hull_available_count": 0,
+    "mean_max_force": null
+  },
+  "job_id": "job_f8f615b494"
+}

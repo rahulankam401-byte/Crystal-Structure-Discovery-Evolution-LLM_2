@@ -1,0 +1,1530 @@
+{
+  "run_id": "run_1796475856_42",
+  "elements_query": "Pt O",
+  "parsed_elements": [
+    "Pt",
+    "O"
+  ],
+  "target_formula": "Pt O",
+  "requested_formula": "",
+  "dataset_name": "auto",
+  "adaptive_mutation": true,
+  "initial_mutation_strength": 1.0,
+  "population_size": 3,
+  "generations": 1,
+  "max_candidates": 6,
+  "total_candidates_evaluated": 6,
+  "unique_candidates_count": 6,
+  "cache_hits": 6,
+  "stopped_early": false,
+  "runtime_seconds": 35.673,
+  "backend_used": "chgnet",
+  "llm_provider_used": "gemini",
+  "llm_metadata": {
+    "paper_reference_model": "meta-llama/Llama-3.1-70B-Instruct",
+    "local_70b_feasible": false,
+    "local_70b_reason": "Llama 3.1 70B requires ~140 GB VRAM in FP16 (~35-42 GB VRAM in 4-bit), exceeding local 6 GB RTX 3050 VRAM and 15.69 GB system RAM.",
+    "configured_provider": "gemini",
+    "active_model": "gemini-3.5-flash-lite",
+    "mode": "api_substitute_pretrained",
+    "is_substitute_for_paper_model": true,
+    "pretrained_only": true,
+    "temperature": 0.95,
+    "active_provider": "gemini",
+    "calls_total": 4,
+    "json_parse_success": 4,
+    "json_parse_failed": 0,
+    "total_proposals": 4,
+    "proposal_count": 4,
+    "successful_proposals": 2,
+    "rejected_proposals": 2,
+    "successful_proposal_rate": 0.5,
+    "rule_fallback_count": 2,
+    "last_error": null,
+    "fallback_used": true,
+    "fallback_label": "Rule-based crystallographic fallback (not Gemini API)"
+  },
+  "chgnet_metadata": {
+    "torch_installed": true,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "ase_installed": true,
+    "ase_version": "3.30.0",
+    "chgnet_installed": true,
+    "chgnet_version": "0.4.2",
+    "device_used": "cpu",
+    "checkpoint": "official_pretrained:0.3.0",
+    "pretrained_only": true,
+    "num_parameters": 412525,
+    "active_backend": "chgnet",
+    "screening_count": 6,
+    "incompatible_count": 0,
+    "unsupported_elements": [],
+    "evaluation_notice": null,
+    "cache_hits": 6,
+    "cache_misses": 12,
+    "relaxation_count": 6,
+    "relaxation_converged_count": 2,
+    "relaxation_success_rate": 0.3333
+  },
+  "reference_ids": [
+    "mp-1265",
+    "mp-2133",
+    "mp-2657"
+  ],
+  "selected_reference": {
+    "crystal_id": "mp20__train__mp-1265",
+    "material_id": "mp-1265",
+    "formula": "MgO",
+    "atom_count": 8,
+    "dataset_name": "mp20",
+    "selection_mode": "user_selected",
+    "match_mode": "subset_match",
+    "missing_elements": [
+      "Pt"
+    ],
+    "notice": "No exact match found; element(s) Pt are absent from all four datasets. Showing 14 related subset template(s); full requested system will also use prototype synthesis."
+  },
+  "request_parameters": {
+    "elements_query": "Pt O",
+    "parsed_elements": [
+      "Pt",
+      "O"
+    ],
+    "target_formula": null,
+    "dataset_name": "auto",
+    "reference_crystal_id": "mp20__train__mp-1265",
+    "population_size": 3,
+    "generations": 1,
+    "initial_mutation_strength": 1.0,
+    "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+    "adaptive_mutation": true,
+    "seed": 42,
+    "llm_provider": "gemini"
+  },
+  "compatibility_report": {
+    "reference_match_mode": "subset_match",
+    "missing_from_datasets": [
+      "Pt"
+    ],
+    "reference_notice": "No exact match found; element(s) Pt are absent from all four datasets. Showing 14 related subset template(s); full requested system will also use prototype synthesis.",
+    "chgnet_supported": true,
+    "chgnet_unsupported_elements": [],
+    "chgnet_notice": null,
+    "gemini_error": null,
+    "fallback_used": true
+  },
+  "energy_distribution": [
+    {
+      "candidate_id": "g0_2eaacf9f9ba5",
+      "formula": "PtO",
+      "energy_per_atom": -5.20631,
+      "fitness": 0.68634,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_1c6da3f0b62b",
+      "formula": "PtO",
+      "energy_per_atom": -5.20637,
+      "fitness": 0.68262,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g0_332002f5a810",
+      "formula": "PtO2",
+      "energy_per_atom": -5.61293,
+      "fitness": 0.6281,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_177486ed9a43",
+      "formula": "PtO",
+      "energy_per_atom": -5.30056,
+      "fitness": 0.58629,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_220415e65a05",
+      "formula": "PtO",
+      "energy_per_atom": -5.37681,
+      "fitness": 0.43393,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_e478d377c068",
+      "formula": "PtO",
+      "energy_per_atom": -5.4159,
+      "fitness": 0.41219,
+      "generation": 1
+    }
+  ],
+  "best_candidate": {
+    "candidate_id": "g0_2eaacf9f9ba5",
+    "fingerprint": "7cab2bcbff3d",
+    "formula": "PtO",
+    "full_formula": "Pt4 O4",
+    "elements": [
+      "Pt",
+      "O"
+    ],
+    "atom_count": 8,
+    "num_sites": 8,
+    "generation": 0,
+    "origin": "seed_template",
+    "operation": "init",
+    "mutation_strength": 1.0,
+    "parent_ids": [],
+    "fitness": 0.68634,
+    "fitness_components": {
+      "energy_score": 0.5788,
+      "force_score": 0.99603,
+      "novelty_score": 0.59945,
+      "symmetry_score": 0.97817
+    },
+    "energy_per_atom": -5.20631,
+    "e_above_hull": null,
+    "e_hull_status": "unavailable",
+    "max_force": 0.00398,
+    "novelty_score": 0.5994,
+    "is_valid": true,
+    "relaxation_status": "converged",
+    "relaxation_comparison": {
+      "initial_volume": 59.7437,
+      "final_volume": 99.3224,
+      "volume_change_pct": 66.247,
+      "energy_delta_per_atom": -1.88315,
+      "force_reduction_pct": -19428.43,
+      "max_atomic_displacement_angstrom": 0.0002
+    },
+    "backend_used": "chgnet",
+    "chgnet_compatible": true,
+    "compatibility_reasons": [],
+    "validation_reasons": [],
+    "spacegroup_symbol": "Fm-3m",
+    "spacegroup_number": 225,
+    "volume": 99.322,
+    "density": 14.1161,
+    "lattice": {
+      "a": 4.6311,
+      "b": 4.6311,
+      "c": 4.6311,
+      "alpha": 90.0,
+      "beta": 90.0,
+      "gamma": 90.0
+    },
+    "sites": [
+      {
+        "species": "Pt",
+        "frac_coords": [
+          4e-05,
+          1e-05,
+          -0.0
+        ],
+        "coords": [
+          0.00018,
+          7e-05,
+          -2e-05
+        ]
+      },
+      {
+        "species": "Pt",
+        "frac_coords": [
+          0.49996,
+          0.49998,
+          -1e-05
+        ],
+        "coords": [
+          2.31534,
+          2.31545,
+          -4e-05
+        ]
+      },
+      {
+        "species": "Pt",
+        "frac_coords": [
+          0.49997,
+          2e-05,
+          0.5
+        ],
+        "coords": [
+          2.31539,
+          0.0001,
+          2.31555
+        ]
+      },
+      {
+        "species": "Pt",
+        "frac_coords": [
+          4e-05,
+          0.49998,
+          0.50001
+        ],
+        "coords": [
+          0.00018,
+          2.31545,
+          2.31559
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.50004,
+          0.50002,
+          0.49999
+        ],
+        "coords": [
+          2.31572,
+          2.31564,
+          2.3155
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          -3e-05,
+          -2e-05,
+          0.5
+        ],
+        "coords": [
+          -0.00015,
+          -8e-05,
+          2.31553
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          -4e-05,
+          0.50001,
+          1e-05
+        ],
+        "coords": [
+          -0.0002,
+          2.31561,
+          5e-05
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.50004,
+          -2e-05,
+          0.0
+        ],
+        "coords": [
+          2.31572,
+          -8e-05,
+          1e-05
+        ]
+      }
+    ],
+    "cif": "# generated using pymatgen\ndata_PtO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.63108151\n_cell_length_b   4.63108096\n_cell_length_c   4.63108097\n_cell_angle_alpha   89.99999755\n_cell_angle_beta   89.99999394\n_cell_angle_gamma   89.99999880\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   PtO\n_chemical_formula_sum   'Pt4 O4'\n_cell_volume   99.32239253\n_cell_formula_units_Z   4\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Pt  Pt0  1  0.00003876  0.00001436  -0.00000348  1\n  Pt  Pt1  1  0.49995599  0.49998140  -0.00000969  1\n  Pt  Pt2  1  0.49996661  0.00002230  0.50000164  1\n  Pt  Pt3  1  0.00003852  0.49998134  0.50001087  1\n  O  O4  1  0.50003823  0.50002249  0.49999068  1\n  O  O5  1  -0.00003297  -0.00001824  0.49999688  1\n  O  O6  1  -0.00004366  0.50001456  0.00001119  1\n  O  O7  1  0.50003853  -0.00001819  0.00000191  1\n",
+    "poscar": "Pt4 O4\n1.0\n   4.6310815096827049    0.0000000486107179    0.0000002448569212\n   0.0000000486107314    4.6310809569863958    0.0000000988906680\n   0.0000002448569294    0.0000000988906629    4.6310809728788280\nPt O\n4 4\ndirect\n   0.0000387625391103    0.0000143570237636   -0.0000034770681624 Pt\n   0.4999559927705075    0.4999813996173504   -0.0000096923915786 Pt\n   0.4999666139642475    0.0000223045948439    0.5000016395481146 Pt\n   0.0000385176589991    0.4999813390941835    0.5000108701255040 Pt\n   0.5000382301802345    0.5000224871234181    0.4999906829845977 O\n  -0.0000329670922599   -0.0000182398401207    0.4999968839103974 O\n  -0.0000436590414526    0.5000145568733327    0.0000111867205391 O\n   0.5000385269475742   -0.0000181885061223    0.0000019110447068 O\n",
+    "rationale": "Initial reference/prototype crystal",
+    "validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "min_distance": 2.3155,
+      "min_radius_ratio": 1.1875,
+      "volume_per_atom": 12.4153,
+      "density": 14.1161,
+      "formula": "PtO",
+      "elements": [
+        "Pt",
+        "O"
+      ],
+      "spacegroup_symbol": "Fm-3m",
+      "spacegroup_number": 225,
+      "composition_match": true,
+      "element_compatible": true,
+      "charge_balanced_heuristic": true
+    },
+    "stability": {
+      "predicted_energy_per_atom": -5.20631,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "stability_label": "hull_unavailable",
+      "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+      "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+    },
+    "export_paths": {
+      "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\PtO_g0_2eaacf9f9ba5.cif",
+      "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\PtO_g0_2eaacf9f9ba5.vasp",
+      "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\PtO_g0_2eaacf9f9ba5.json"
+    }
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "g0_2eaacf9f9ba5",
+      "fingerprint": "7cab2bcbff3d",
+      "formula": "PtO",
+      "full_formula": "Pt4 O4",
+      "elements": [
+        "Pt",
+        "O"
+      ],
+      "atom_count": 8,
+      "num_sites": 8,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.68634,
+      "fitness_components": {
+        "energy_score": 0.5788,
+        "force_score": 0.99603,
+        "novelty_score": 0.59945,
+        "symmetry_score": 0.97817
+      },
+      "energy_per_atom": -5.20631,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.00398,
+      "novelty_score": 0.5994,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 59.7437,
+        "final_volume": 99.3224,
+        "volume_change_pct": 66.247,
+        "energy_delta_per_atom": -1.88315,
+        "force_reduction_pct": -19428.43,
+        "max_atomic_displacement_angstrom": 0.0002
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Fm-3m",
+      "spacegroup_number": 225,
+      "volume": 99.322,
+      "density": 14.1161,
+      "lattice": {
+        "a": 4.6311,
+        "b": 4.6311,
+        "c": 4.6311,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Pt",
+          "frac_coords": [
+            4e-05,
+            1e-05,
+            -0.0
+          ],
+          "coords": [
+            0.00018,
+            7e-05,
+            -2e-05
+          ]
+        },
+        {
+          "species": "Pt",
+          "frac_coords": [
+            0.49996,
+            0.49998,
+            -1e-05
+          ],
+          "coords": [
+            2.31534,
+            2.31545,
+            -4e-05
+          ]
+        },
+        {
+          "species": "Pt",
+          "frac_coords": [
+            0.49997,
+            2e-05,
+            0.5
+          ],
+          "coords": [
+            2.31539,
+            0.0001,
+            2.31555
+          ]
+        },
+        {
+          "species": "Pt",
+          "frac_coords": [
+            4e-05,
+            0.49998,
+            0.50001
+          ],
+          "coords": [
+            0.00018,
+            2.31545,
+            2.31559
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.50004,
+            0.50002,
+            0.49999
+          ],
+          "coords": [
+            2.31572,
+            2.31564,
+            2.3155
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -3e-05,
+            -2e-05,
+            0.5
+          ],
+          "coords": [
+            -0.00015,
+            -8e-05,
+            2.31553
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -4e-05,
+            0.50001,
+            1e-05
+          ],
+          "coords": [
+            -0.0002,
+            2.31561,
+            5e-05
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.50004,
+            -2e-05,
+            0.0
+          ],
+          "coords": [
+            2.31572,
+            -8e-05,
+            1e-05
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_PtO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.63108151\n_cell_length_b   4.63108096\n_cell_length_c   4.63108097\n_cell_angle_alpha   89.99999755\n_cell_angle_beta   89.99999394\n_cell_angle_gamma   89.99999880\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   PtO\n_chemical_formula_sum   'Pt4 O4'\n_cell_volume   99.32239253\n_cell_formula_units_Z   4\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Pt  Pt0  1  0.00003876  0.00001436  -0.00000348  1\n  Pt  Pt1  1  0.49995599  0.49998140  -0.00000969  1\n  Pt  Pt2  1  0.49996661  0.00002230  0.50000164  1\n  Pt  Pt3  1  0.00003852  0.49998134  0.50001087  1\n  O  O4  1  0.50003823  0.50002249  0.49999068  1\n  O  O5  1  -0.00003297  -0.00001824  0.49999688  1\n  O  O6  1  -0.00004366  0.50001456  0.00001119  1\n  O  O7  1  0.50003853  -0.00001819  0.00000191  1\n",
+      "poscar": "Pt4 O4\n1.0\n   4.6310815096827049    0.0000000486107179    0.0000002448569212\n   0.0000000486107314    4.6310809569863958    0.0000000988906680\n   0.0000002448569294    0.0000000988906629    4.6310809728788280\nPt O\n4 4\ndirect\n   0.0000387625391103    0.0000143570237636   -0.0000034770681624 Pt\n   0.4999559927705075    0.4999813996173504   -0.0000096923915786 Pt\n   0.4999666139642475    0.0000223045948439    0.5000016395481146 Pt\n   0.0000385176589991    0.4999813390941835    0.5000108701255040 Pt\n   0.5000382301802345    0.5000224871234181    0.4999906829845977 O\n  -0.0000329670922599   -0.0000182398401207    0.4999968839103974 O\n  -0.0000436590414526    0.5000145568733327    0.0000111867205391 O\n   0.5000385269475742   -0.0000181885061223    0.0000019110447068 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.3155,
+        "min_radius_ratio": 1.1875,
+        "volume_per_atom": 12.4153,
+        "density": 14.1161,
+        "formula": "PtO",
+        "elements": [
+          "Pt",
+          "O"
+        ],
+        "spacegroup_symbol": "Fm-3m",
+        "spacegroup_number": 225,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -5.20631,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\PtO_g0_2eaacf9f9ba5.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\PtO_g0_2eaacf9f9ba5.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\PtO_g0_2eaacf9f9ba5.json"
+      }
+    },
+    {
+      "candidate_id": "g1_1c6da3f0b62b",
+      "fingerprint": "b055ec89c9c1",
+      "formula": "PtO",
+      "full_formula": "Pt4 O4",
+      "elements": [
+        "Pt",
+        "O"
+      ],
+      "atom_count": 8,
+      "num_sites": 8,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 0.92,
+      "parent_ids": [
+        "g0_2eaacf9f9ba5"
+      ],
+      "fitness": 0.68262,
+      "fitness_components": {
+        "energy_score": 0.5788,
+        "force_score": 0.99869,
+        "novelty_score": 0.57814,
+        "symmetry_score": 0.97817
+      },
+      "energy_per_atom": -5.20637,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.00131,
+      "novelty_score": 0.5781,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 114.9781,
+        "final_volume": 98.666,
+        "volume_change_pct": -14.187,
+        "energy_delta_per_atom": -0.11501,
+        "force_reduction_pct": -1.59,
+        "max_atomic_displacement_angstrom": 0.0003
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Fm-3m",
+      "spacegroup_number": 225,
+      "volume": 98.666,
+      "density": 14.2101,
+      "lattice": {
+        "a": 4.6209,
+        "b": 4.6209,
+        "c": 4.6209,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Pt",
+          "frac_coords": [
+            -1e-05,
+            -2e-05,
+            1e-05
+          ],
+          "coords": [
+            -6e-05,
+            -8e-05,
+            4e-05
+          ]
+        },
+        {
+          "species": "Pt",
+          "frac_coords": [
+            0.5,
+            0.50001,
+            -0.0
+          ],
+          "coords": [
+            2.31043,
+            2.31046,
+            -1e-05
+          ]
+        },
+        {
+          "species": "Pt",
+          "frac_coords": [
+            0.50002,
+            -0.0,
+            0.49999
+          ],
+          "coords": [
+            2.31053,
+            -1e-05,
+            2.31037
+          ]
+        },
+        {
+          "species": "Pt",
+          "frac_coords": [
+            -1e-05,
+            0.50001,
+            0.5
+          ],
+          "coords": [
+            -4e-05,
+            2.31046,
+            2.31045
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.50001,
+            0.50001,
+            0.5
+          ],
+          "coords": [
+            2.31046,
+            2.31047,
+            2.31041
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            1e-05,
+            0.0,
+            0.50001
+          ],
+          "coords": [
+            3e-05,
+            0.0,
+            2.31046
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -2e-05,
+            0.49999,
+            1e-05
+          ],
+          "coords": [
+            -8e-05,
+            2.3104,
+            4e-05
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.50001,
+            -0.0,
+            -1e-05
+          ],
+          "coords": [
+            2.31045,
+            -0.0,
+            -4e-05
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_PtO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.62085388\n_cell_length_b   4.62085560\n_cell_length_c   4.62085942\n_cell_angle_alpha   89.99999850\n_cell_angle_beta   90.00000101\n_cell_angle_gamma   90.00000014\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   PtO\n_chemical_formula_sum   'Pt4 O4'\n_cell_volume   98.66596981\n_cell_formula_units_Z   4\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Pt  Pt0  1  -0.00001327  -0.00001625  0.00000898  1\n  Pt  Pt1  1  0.49999974  0.50000779  -0.00000161  1\n  Pt  Pt2  1  0.50002244  -0.00000192  0.49998784  1\n  Pt  Pt3  1  -0.00000963  0.50000800  0.50000353  1\n  O  O4  1  0.50000738  0.50000825  0.49999550  1\n  O  O5  1  0.00000569  0.00000037  0.50000652  1\n  O  O6  1  -0.00001775  0.49999380  0.00000787  1\n  O  O7  1  0.50000543  -0.00000002  -0.00000863  1\n",
+      "poscar": "Pt4 O4\n1.0\n   4.6208538824408087   -0.0000000055464329   -0.0000000407644381\n  -0.0000000055464453    4.6208555969321470    0.0000000605813996\n  -0.0000000407650182    0.0000000605813264    4.6208594214157799\nPt O\n4 4\ndirect\n  -0.0000132690576243   -0.0000162508425226    0.0000089829731089 Pt\n   0.4999997427417193    0.5000077913477615   -0.0000016122088582 Pt\n   0.5000224367721960   -0.0000019211623105    0.4999878392066220 Pt\n  -0.0000096267501970    0.5000079976653090    0.5000035349242662 Pt\n   0.5000073776091886    0.5000082541958334    0.4999955008905044 O\n   0.0000056881213440    0.0000003651912543    0.5000065155056554 O\n  -0.0000177522550186    0.4999938022256355    0.0000078740343821 O\n   0.5000054271056564   -0.0000000213669697   -0.0000086328135099 O\n",
+      "rationale": "Applied a 5% volume expansion (isotropic scaling factor of ~1.05) to parent_0 to explore expanded lattice configurations for PtO.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.3103,
+        "min_radius_ratio": 1.1848,
+        "volume_per_atom": 12.3332,
+        "density": 14.2101,
+        "formula": "PtO",
+        "elements": [
+          "Pt",
+          "O"
+        ],
+        "spacegroup_symbol": "Fm-3m",
+        "spacegroup_number": 225,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -5.20637,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\PtO_g1_1c6da3f0b62b.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\PtO_g1_1c6da3f0b62b.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\PtO_g1_1c6da3f0b62b.json"
+      }
+    },
+    {
+      "candidate_id": "g0_332002f5a810",
+      "fingerprint": "ea6c46b45ced",
+      "formula": "PtO2",
+      "full_formula": "Pt1 O2",
+      "elements": [
+        "Pt",
+        "O"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.6281,
+      "fitness_components": {
+        "energy_score": 0.62265,
+        "force_score": 0.84421,
+        "novelty_score": 0.57856,
+        "symmetry_score": 0.02183
+      },
+      "energy_per_atom": -5.61293,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.16936,
+      "novelty_score": 0.5786,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 46.438,
+        "final_volume": 49.2872,
+        "volume_change_pct": 6.136,
+        "energy_delta_per_atom": -0.28838,
+        "force_reduction_pct": 95.48,
+        "max_atomic_displacement_angstrom": 0.073
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm",
+      "spacegroup_number": 6,
+      "volume": 49.287,
+      "density": 7.6507,
+      "lattice": {
+        "a": 3.4876,
+        "b": 3.7589,
+        "c": 3.7597,
+        "alpha": 90.0,
+        "beta": 89.96,
+        "gamma": 89.99
+      },
+      "sites": [
+        {
+          "species": "Pt",
+          "frac_coords": [
+            0.15482,
+            0.12516,
+            0.12352
+          ],
+          "coords": [
+            0.54013,
+            0.47053,
+            0.46457
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.16775,
+            0.1137,
+            0.62379
+          ],
+          "coords": [
+            0.58583,
+            0.42751,
+            2.34545
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.14803,
+            0.62403,
+            0.11917
+          ],
+          "coords": [
+            0.51658,
+            2.34573,
+            0.44831
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_PtO2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.48758401\n_cell_length_b   3.75890360\n_cell_length_c   3.75966214\n_cell_angle_alpha   89.99520079\n_cell_angle_beta   89.96295216\n_cell_angle_gamma   89.99095212\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   PtO2\n_chemical_formula_sum   'Pt1 O2'\n_cell_volume   49.28724987\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Pt  Pt0  1  0.15482019  0.12516190  0.12351568  1\n  O  O1  1  0.16774860  0.11369830  0.62379031  1\n  O  O2  1  0.14802804  0.62403086  0.11916606  1\n",
+      "poscar": "Pt1 O2\n1.0\n   3.4875838151465768    0.0002839485047797    0.0011246901118516\n   0.0002874887640448    3.7589035815096459    0.0001889455185480\n   0.0012185817868420    0.0001258400248247    3.7596619359516401\nPt O\n1 2\ndirect\n   0.1548201900503742    0.1251619028178357    0.1235156813429223 Pt\n   0.1677485985473602    0.1136983011447406    0.6237903113009150 O\n   0.1480280432959714    0.6240308609799698    0.1191660648488104 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.8754,
+        "min_radius_ratio": 0.9618,
+        "volume_per_atom": 16.4291,
+        "density": 7.6507,
+        "formula": "PtO2",
+        "elements": [
+          "Pt",
+          "O"
+        ],
+        "spacegroup_symbol": "Pm",
+        "spacegroup_number": 6,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -5.61293,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\PtO2_g0_332002f5a810.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\PtO2_g0_332002f5a810.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\PtO2_g0_332002f5a810.json"
+      }
+    },
+    {
+      "candidate_id": "g0_177486ed9a43",
+      "fingerprint": "0d5f4669c63d",
+      "formula": "PtO",
+      "full_formula": "Pt4 O4",
+      "elements": [
+        "Pt",
+        "O"
+      ],
+      "atom_count": 8,
+      "num_sites": 8,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.58629,
+      "fitness_components": {
+        "energy_score": 0.5891,
+        "force_score": 0.71195,
+        "novelty_score": 0.59945,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -5.30056,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.33974,
+      "novelty_score": 0.5994,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 58.1964,
+        "final_volume": 95.9033,
+        "volume_change_pct": 64.793,
+        "energy_delta_per_atom": -2.42014,
+        "force_reduction_pct": 95.84,
+        "max_atomic_displacement_angstrom": 0.3986
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 95.903,
+      "density": 14.6194,
+      "lattice": {
+        "a": 4.5288,
+        "b": 4.7481,
+        "c": 4.4674,
+        "alpha": 87.44,
+        "beta": 90.2,
+        "gamma": 87.93
+      },
+      "sites": [
+        {
+          "species": "Pt",
+          "frac_coords": [
+            0.03196,
+            0.98964,
+            1.02817
+          ],
+          "coords": [
+            0.21941,
+            4.8033,
+            4.6961
+          ]
+        },
+        {
+          "species": "Pt",
+          "frac_coords": [
+            0.47453,
+            0.51993,
+            0.98552
+          ],
+          "coords": [
+            2.1838,
+            2.60628,
+            4.45226
+          ]
+        },
+        {
+          "species": "Pt",
+          "frac_coords": [
+            0.46526,
+            0.98401,
+            0.51942
+          ],
+          "coords": [
+            2.1856,
+            4.76112,
+            2.41957
+          ]
+        },
+        {
+          "species": "Pt",
+          "frac_coords": [
+            0.03362,
+            0.51379,
+            0.48569
+          ],
+          "coords": [
+            0.19143,
+            2.49029,
+            2.22307
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.57699,
+            0.46593,
+            0.46821
+          ],
+          "coords": [
+            2.64793,
+            2.30632,
+            2.13523
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.94673,
+            0.04065,
+            0.52853
+          ],
+          "coords": [
+            4.28542,
+            0.32448,
+            2.35658
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.94703,
+            0.43357,
+            0.97698
+          ],
+          "coords": [
+            4.31605,
+            2.23458,
+            4.4009
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56386,
+            0.07941,
+            0.02667
+          ],
+          "coords": [
+            2.5597,
+            0.42618,
+            0.12259
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_PtO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.52878935\n_cell_length_b   4.74812118\n_cell_length_c   4.46738718\n_cell_angle_alpha   87.43694418\n_cell_angle_beta   90.20451876\n_cell_angle_gamma   87.93040477\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   PtO\n_chemical_formula_sum   'Pt4 O4'\n_cell_volume   95.90330804\n_cell_formula_units_Z   4\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Pt  Pt0  1  0.03196323  0.98963622  1.02816777  1\n  Pt  Pt1  1  0.47452522  0.51993019  0.98552014  1\n  Pt  Pt2  1  0.46525970  0.98400807  0.51942397  1\n  Pt  Pt3  1  0.03361625  0.51378991  0.48568697  1\n  O  O4  1  0.57698984  0.46593398  0.46820766  1\n  O  O5  1  0.94673300  0.04064804  0.52852611  1\n  O  O6  1  0.94703097  0.43356584  0.97697958  1\n  O  O7  1  0.56386495  0.07940528  0.02667067  1\n",
+      "poscar": "Pt4 O4\n1.0\n   4.5280262417676154    0.0826786237393047   -0.0086932764896115\n   0.0850399630448232    4.7461888402662584    0.1054248119550771\n  -0.0092152908004126    0.1008164038284528    4.4662399517908495\nPt O\n4 4\ndirect\n   0.0319632302769895    0.9896362215584054    1.0281677683311008 Pt\n   0.4745252186367384    0.5199301882878089    0.9855201378407715 Pt\n   0.4652596968662963    0.9840080655557788    0.5194239677443057 Pt\n   0.0336162516867062    0.5137899092276365    0.4856869654931598 Pt\n   0.5769898368911640    0.4659339811751050    0.4682076596387174 O\n   0.9467329983293306    0.0406480408244855    0.5285261119001019 O\n   0.9470309704328888    0.4335658397176708    0.9769795761467022 O\n   0.5638649487396982    0.0794052771893768    0.0266706657497070 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.0901,
+        "min_radius_ratio": 1.0719,
+        "volume_per_atom": 11.9879,
+        "density": 14.6194,
+        "formula": "PtO",
+        "elements": [
+          "Pt",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -5.30056,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\PtO_g0_177486ed9a43.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\PtO_g0_177486ed9a43.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\PtO_g0_177486ed9a43.json"
+      }
+    },
+    {
+      "candidate_id": "g1_220415e65a05",
+      "fingerprint": "4e383f55aa02",
+      "formula": "PtO",
+      "full_formula": "Pt4 O4",
+      "elements": [
+        "Pt",
+        "O"
+      ],
+      "atom_count": 8,
+      "num_sites": 8,
+      "generation": 1,
+      "origin": "mutation:rule_based",
+      "operation": "atomic_displacement",
+      "mutation_strength": 0.92,
+      "parent_ids": [
+        "g0_2eaacf9f9ba5"
+      ],
+      "fitness": 0.43393,
+      "fitness_components": {
+        "energy_score": 0.59738,
+        "force_score": 0.44468,
+        "novelty_score": 0.08216,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -5.37681,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.8104,
+      "novelty_score": 0.0822,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 99.3224,
+        "final_volume": 105.5355,
+        "volume_change_pct": 6.255,
+        "energy_delta_per_atom": -0.18306,
+        "force_reduction_pct": -141.66,
+        "max_atomic_displacement_angstrom": 0.6451
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 105.535,
+      "density": 13.2851,
+      "lattice": {
+        "a": 4.6783,
+        "b": 4.8154,
+        "c": 4.6901,
+        "alpha": 91.55,
+        "beta": 88.12,
+        "gamma": 91.31
+      },
+      "sites": [
+        {
+          "species": "Pt",
+          "frac_coords": [
+            0.02435,
+            0.96478,
+            -0.0017
+          ],
+          "coords": [
+            0.06219,
+            4.64384,
+            -0.06733
+          ]
+        },
+        {
+          "species": "Pt",
+          "frac_coords": [
+            0.53801,
+            0.44628,
+            1.00423
+          ],
+          "coords": [
+            2.56927,
+            2.05509,
+            4.72151
+          ]
+        },
+        {
+          "species": "Pt",
+          "frac_coords": [
+            0.49532,
+            0.97414,
+            0.49879
+          ],
+          "coords": [
+            2.30282,
+            4.63125,
+            2.31475
+          ]
+        },
+        {
+          "species": "Pt",
+          "frac_coords": [
+            1.01138,
+            0.45627,
+            0.52006
+          ],
+          "coords": [
+            4.7459,
+            2.10855,
+            2.48671
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.42397,
+            0.5846,
+            0.42086
+          ],
+          "coords": [
+            1.98393,
+            2.76463,
+            1.96864
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            1.00696,
+            0.04849,
+            0.42266
+          ],
+          "coords": [
+            4.73962,
+            0.1517,
+            2.05554
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.0681,
+            0.47933,
+            1.04566
+          ],
+          "coords": [
+            0.37273,
+            2.23708,
+            4.87786
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.43053,
+            0.05054,
+            1.07799
+          ],
+          "coords": [
+            2.09336,
+            0.15084,
+            5.0843
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_PtO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.67831135\n_cell_length_b   4.81535505\n_cell_length_c   4.69005493\n_cell_angle_alpha   91.54878990\n_cell_angle_beta   88.12458210\n_cell_angle_gamma   91.31310956\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   PtO\n_chemical_formula_sum   'Pt4 O4'\n_cell_volume   105.53545015\n_cell_formula_units_Z   4\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Pt  Pt0  1  0.02435129  0.96477780  -0.00169511  1\n  Pt  Pt1  1  0.53800531  0.44628019  1.00422887  1\n  Pt  Pt2  1  0.49532257  0.97413622  0.49879129  1\n  Pt  Pt3  1  1.01137617  0.45627423  0.52006461  1\n  O  O4  1  0.42396591  0.58459835  0.42086326  1\n  O  O5  1  1.00696183  0.04849006  0.42266214  1\n  O  O6  1  0.06809588  0.47933381  1.04565928  1\n  O  O7  1  0.43052887  0.05053905  1.07799001  1\n",
+      "poscar": "Pt4 O4\n1.0\n   4.6773752825369517   -0.0542843589682560    0.0762286474454656\n  -0.0534592295396709    4.8146398743788374   -0.0634765047568848\n   0.0763570870738933   -0.0641147076779366    4.6889949993570381\nPt O\n4 4\ndirect\n   0.0243512929010385    0.9647777958550681   -0.0016951066626621 Pt\n   0.5380053110706555    0.4462801880481746    1.0042288679209397 Pt\n   0.4953225679793772    0.9741362170729825    0.4987912914228029 Pt\n   1.0113761738603095    0.4562742276748402    0.5200646088184182 Pt\n   0.4239659088894342    0.5845983515707578    0.4208632647879044 O\n   1.0069618305933339    0.0484900556501293    0.4226621391915564 O\n   0.0680958793469999    0.4793338052953339    1.0456592816875236 O\n   0.4305288663219200    0.0505390523257024    1.0779900107799998 O\n",
+      "rationale": "Fine-tune internal fractional coordinates.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.925,
+        "min_radius_ratio": 0.9872,
+        "volume_per_atom": 13.1919,
+        "density": 13.2851,
+        "formula": "PtO",
+        "elements": [
+          "Pt",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -5.37681,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\PtO_g1_220415e65a05.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\PtO_g1_220415e65a05.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\PtO_g1_220415e65a05.json"
+      }
+    },
+    {
+      "candidate_id": "g1_e478d377c068",
+      "fingerprint": "bee0df796e3b",
+      "formula": "PtO",
+      "full_formula": "Pt4 O4",
+      "elements": [
+        "Pt",
+        "O"
+      ],
+      "atom_count": 8,
+      "num_sites": 8,
+      "generation": 1,
+      "origin": "mutation:rule_based",
+      "operation": "lattice_strain",
+      "mutation_strength": 0.92,
+      "parent_ids": [
+        "g0_2eaacf9f9ba5"
+      ],
+      "fitness": 0.41219,
+      "fitness_components": {
+        "energy_score": 0.6016,
+        "force_score": 0.27196,
+        "novelty_score": 0.08216,
+        "symmetry_score": 0.20961
+      },
+      "energy_per_atom": -5.4159,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1.30211,
+      "novelty_score": 0.0822,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 98.5905,
+        "final_volume": 102.8282,
+        "volume_change_pct": 4.298,
+        "energy_delta_per_atom": -0.20316,
+        "force_reduction_pct": -26919.32,
+        "max_atomic_displacement_angstrom": 0.5553
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pccm",
+      "spacegroup_number": 49,
+      "volume": 102.828,
+      "density": 13.6349,
+      "lattice": {
+        "a": 4.8854,
+        "b": 5.0995,
+        "c": 4.1275,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Pt",
+          "frac_coords": [
+            0.0031,
+            -0.00028,
+            -6e-05
+          ],
+          "coords": [
+            0.01514,
+            -0.00144,
+            -0.00027
+          ]
+        },
+        {
+          "species": "Pt",
+          "frac_coords": [
+            0.49789,
+            0.49992,
+            -7e-05
+          ],
+          "coords": [
+            2.43241,
+            2.54933,
+            -0.0003
+          ]
+        },
+        {
+          "species": "Pt",
+          "frac_coords": [
+            0.49871,
+            0.0005,
+            0.50004
+          ],
+          "coords": [
+            2.43641,
+            0.00257,
+            2.06391
+          ]
+        },
+        {
+          "species": "Pt",
+          "frac_coords": [
+            0.00344,
+            0.50093,
+            0.50004
+          ],
+          "coords": [
+            0.01681,
+            2.5545,
+            2.06389
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.58311,
+            0.57435,
+            0.49996
+          ],
+          "coords": [
+            2.84876,
+            2.92888,
+            2.06359
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.08343,
+            -0.07322,
+            0.49998
+          ],
+          "coords": [
+            -0.40758,
+            -0.37336,
+            2.06365
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.08449,
+            0.57247,
+            7e-05
+          ],
+          "coords": [
+            -0.41275,
+            2.91928,
+            0.00032
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.58166,
+            -0.07467,
+            4e-05
+          ],
+          "coords": [
+            2.84168,
+            -0.38075,
+            0.00016
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_PtO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.88544030\n_cell_length_b   5.09946063\n_cell_length_c   4.12747448\n_cell_angle_alpha   89.99945517\n_cell_angle_beta   90.00055778\n_cell_angle_gamma   89.99954537\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   PtO\n_chemical_formula_sum   'Pt4 O4'\n_cell_volume   102.82822760\n_cell_formula_units_Z   4\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Pt  Pt0  1  0.00309914  -0.00028336  -0.00006465  1\n  Pt  Pt1  1  0.49788803  0.49991935  -0.00007329  1\n  Pt  Pt2  1  0.49871013  0.00049947  0.50004410  1\n  Pt  Pt3  1  0.00344049  0.50093416  0.50003501  1\n  O  O4  1  0.58311123  0.57434686  0.49996416  1\n  O  O5  1  -0.08342504  -0.07321757  0.49997995  1\n  O  O6  1  -0.08448803  0.57246896  0.00007285  1\n  O  O7  1  0.58166410  -0.07466786  0.00004188  1\n",
+      "poscar": "Pt4 O4\n1.0\n   4.8854402960333863    0.0000204462168594   -0.0000223994619046\n   0.0000191210589649    5.0994606259395860    0.0000224940907296\n  -0.0000212572029117    0.0000210419749348    4.1274744836150852\nPt O\n4 4\ndirect\n   0.0030991357836368   -0.0002833646352602   -0.0000646465667732 Pt\n   0.4978880301852175    0.4999193491786662   -0.0000732883698874 Pt\n   0.4987101264126020    0.0004994703923260    0.5000441007106654 Pt\n   0.0034404944951117    0.5009341600066013    0.5000350092870958 Pt\n   0.5831112285595677    0.5743468615042955    0.4999641593967136 O\n  -0.0834250449198061   -0.0732175713715781    0.4999799513766302 O\n  -0.0844880327123157    0.5724689631956270    0.0000728479743147 O\n   0.5816640952153116   -0.0746678580717960    0.0000418751414690 O\n",
+      "rationale": "Explore anisotropic lattice relaxation around candidate basin.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.0736,
+        "min_radius_ratio": 1.0634,
+        "volume_per_atom": 12.8535,
+        "density": 13.6349,
+        "formula": "PtO",
+        "elements": [
+          "Pt",
+          "O"
+        ],
+        "spacegroup_symbol": "Pccm",
+        "spacegroup_number": 49,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -5.4159,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\PtO_g1_e478d377c068.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\PtO_g1_e478d377c068.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\PtO_g1_e478d377c068.json"
+      }
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.3333,
+      "best_fitness": 0.68634,
+      "mean_fitness": 0.63358,
+      "min_energy_per_atom": -5.61293,
+      "mean_energy_per_atom": -5.37327,
+      "diversity_score": 0.4676,
+      "mutation_rate": 0.432,
+      "mutation_strength": 0.92,
+      "adaptive_regime": "good_exploit_refine",
+      "unique_candidates_total": 3,
+      "evaluated_total": 3
+    },
+    {
+      "generation": 1,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.6667,
+      "best_fitness": 0.68634,
+      "mean_fitness": 0.66569,
+      "min_energy_per_atom": -5.61293,
+      "mean_energy_per_atom": -5.34187,
+      "diversity_score": 0.4395,
+      "mutation_rate": 0.4147,
+      "mutation_strength": 0.8464,
+      "adaptive_regime": "good_exploit_refine",
+      "unique_candidates_total": 6,
+      "evaluated_total": 6
+    }
+  ],
+  "metrics": {
+    "total_candidates": 6,
+    "valid_rate": 1.0,
+    "relaxation_success_rate": 0.3333,
+    "unique_structure_count": 6,
+    "uniqueness_rate": 1.0,
+    "mean_novelty": 0.42,
+    "diversity": 0.3497,
+    "best_fitness": 0.68634,
+    "mean_fitness": 0.57158,
+    "min_energy_per_atom": -5.61293,
+    "mean_energy_per_atom": -5.35315,
+    "min_e_above_hull": null,
+    "e_hull_available_count": 0,
+    "mean_max_force": 0.43782
+  },
+  "job_id": "job_46e7031ae9"
+}

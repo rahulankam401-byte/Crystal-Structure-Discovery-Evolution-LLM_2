@@ -1,0 +1,1680 @@
+{
+  "run_id": "run_1796527444_42",
+  "elements_query": "NaCl",
+  "parsed_elements": [
+    "Na",
+    "Cl"
+  ],
+  "target_formula": "Na Cl",
+  "requested_formula": "",
+  "dataset_name": "auto",
+  "adaptive_mutation": true,
+  "initial_mutation_strength": 1.0,
+  "population_size": 4,
+  "generations": 1,
+  "max_candidates": 8,
+  "total_candidates_evaluated": 8,
+  "unique_candidates_count": 8,
+  "failed_candidates_count": 0,
+  "cache_hits": 8,
+  "stopped_early": false,
+  "runtime_seconds": 14.045,
+  "backend_used": "chgnet",
+  "operator_metadata": {
+    "total_proposals": 6,
+    "proposal_count": 6,
+    "successful_proposals": 6,
+    "rejected_proposals": 0,
+    "successful_proposal_rate": 1.0,
+    "rule_fallback_count": 0
+  },
+  "chgnet_metadata": {
+    "torch_installed": true,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "ase_installed": true,
+    "ase_version": "3.30.0",
+    "chgnet_installed": true,
+    "chgnet_version": "0.4.2",
+    "device_used": "cpu",
+    "checkpoint": "official_pretrained:0.3.0",
+    "pretrained_only": true,
+    "num_parameters": 412525,
+    "active_backend": "chgnet",
+    "screening_count": 8,
+    "incompatible_count": 0,
+    "unsupported_elements": [],
+    "evaluation_notice": null,
+    "cache_hits": 8,
+    "cache_misses": 16,
+    "relaxation_count": 8,
+    "relaxation_converged_count": 8,
+    "relaxation_success_rate": 1.0
+  },
+  "reference_ids": [
+    "mp-22862"
+  ],
+  "selected_reference": {
+    "crystal_id": "mp20__train__mp-22862",
+    "material_id": "mp-22862",
+    "formula": "NaCl",
+    "atom_count": 8,
+    "dataset_name": "mp20",
+    "selection_mode": "auto_selected",
+    "match_mode": "exact_composition",
+    "missing_elements": [],
+    "notice": "Exact reference found (NaCl, 1 match(es)) across the crystal datasets."
+  },
+  "request_parameters": {
+    "elements_query": "NaCl",
+    "input_type": "chemical_formula",
+    "parsed_elements": [
+      "Na",
+      "Cl"
+    ],
+    "target_formula": "NaCl",
+    "dataset_name": "auto",
+    "reference_crystal_id": null,
+    "population_size": 4,
+    "generations": 1,
+    "initial_mutation_strength": 1.0,
+    "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+    "adaptive_mutation": true,
+    "seed": 42
+  },
+  "compatibility_report": {
+    "reference_match_mode": "exact_composition",
+    "missing_from_datasets": [],
+    "reference_notice": "Exact reference found (NaCl, 1 match(es)) across the crystal datasets.",
+    "chgnet_supported": true,
+    "chgnet_unsupported_elements": [],
+    "chgnet_notice": null
+  },
+  "processing_report": {
+    "status_outcome": "success",
+    "status_message": "Generation successful",
+    "reference_status": "Exact reference found",
+    "input_elements": [
+      "Na",
+      "Cl"
+    ],
+    "parsed_formula": {
+      "input": "NaCl",
+      "reduced_formula": "NaCl",
+      "integer_formula": "NaCl",
+      "supercell_atom_count": 2,
+      "stoichiometric_ratios": {
+        "Na": 1.0,
+        "Cl": 1.0
+      }
+    },
+    "reference_search_result": {
+      "datasets_searched": [
+        "mp20",
+        "perov_5",
+        "carbon_24",
+        "matbench_mp_gap"
+      ],
+      "references_found": 1,
+      "match_mode": "exact_composition",
+      "missing_elements": [],
+      "selected_reference": {
+        "crystal_id": "mp20__train__mp-22862",
+        "material_id": "mp-22862",
+        "formula": "NaCl",
+        "atom_count": 8,
+        "dataset_name": "mp20",
+        "selection_mode": "auto_selected",
+        "match_mode": "exact_composition",
+        "missing_elements": [],
+        "notice": "Exact reference found (NaCl, 1 match(es)) across the crystal datasets."
+      },
+      "notice": "Exact reference found (NaCl, 1 match(es)) across the crystal datasets."
+    },
+    "reference_compatibility": "exact_composition",
+    "generation_method_used": "reference_seed_adaptation_and_evolution",
+    "pymatgen_validation": {
+      "valid_count": 8,
+      "invalid_count": 0,
+      "valid_rate": 1.0,
+      "sample_rejection_reasons": []
+    },
+    "chgnet_compatibility": {
+      "supported": true,
+      "max_atomic_number": 94,
+      "unsupported_elements": [],
+      "compatible_candidates": 8,
+      "incompatible_candidates": 0,
+      "evaluation_failed_candidates": 0,
+      "notice": null
+    },
+    "energy_evaluation_status": "evaluated",
+    "energy_backend": "chgnet",
+    "relaxation_status": {
+      "status_counts": {
+        "converged": 8
+      },
+      "relaxation_count": 8,
+      "converged_count": 8,
+      "not_converged_count": 0,
+      "failed_count": 0,
+      "not_attempted_count": 0,
+      "summary": "8 / 8 converged",
+      "fmax_threshold": 0.05,
+      "max_steps_limit": 50,
+      "mean_energy_delta_per_atom": -0.32439,
+      "median_final_max_force": 0.0277,
+      "termination_reasons": [
+        "converged (fmax=0.0266 <= 0.05 eV/A in 24 steps)",
+        "converged (fmax=0.0346 <= 0.05 eV/A in 38 steps)",
+        "converged (fmax=0.0289 <= 0.05 eV/A in 26 steps)",
+        "converged (fmax=0.0000 <= 0.05 eV/A in 11 steps)"
+      ],
+      "converged_rate": 1.0
+    },
+    "generated_candidates_count": 8,
+    "failed_candidates_count": 0,
+    "operator_summary": {
+      "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+      "operator_proposals": 6,
+      "operator_accepted": 6,
+      "operator_rejected": 0,
+      "acceptance_rate": 1.0
+    },
+    "fitness_summary": {
+      "formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "terms_used": [
+        "energy_score",
+        "force_score",
+        "novelty_score",
+        "symmetry_score"
+      ],
+      "chgnet_included": true,
+      "e_hull_included": false
+    },
+    "failure_reasons": []
+  },
+  "energy_distribution": [
+    {
+      "candidate_id": "g0_c3eec06daec0",
+      "formula": "NaCl",
+      "energy_per_atom": -3.21285,
+      "fitness": 0.56644,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_4f112aad6da7",
+      "formula": "NaCl",
+      "energy_per_atom": -3.21253,
+      "fitness": 0.56144,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_f82c1006102d",
+      "formula": "NaCl",
+      "energy_per_atom": -3.66665,
+      "fitness": 0.47573,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_92c755c2b676",
+      "formula": "NaCl",
+      "energy_per_atom": -3.66776,
+      "fitness": 0.47301,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_ecdf10a4d76c",
+      "formula": "NaCl",
+      "energy_per_atom": -3.62255,
+      "fitness": 0.42198,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_697f1d17a45d",
+      "formula": "NaCl",
+      "energy_per_atom": -3.62248,
+      "fitness": 0.42183,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_828667af02f2",
+      "formula": "NaCl",
+      "energy_per_atom": -3.55531,
+      "fitness": 0.41874,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_0ac533e76c62",
+      "formula": "NaCl",
+      "energy_per_atom": -3.21251,
+      "fitness": 0.40289,
+      "generation": 1
+    }
+  ],
+  "best_candidate": {
+    "candidate_id": "g0_c3eec06daec0",
+    "fingerprint": "5205a5dcdfcf",
+    "formula": "NaCl",
+    "full_formula": "Na1 Cl1",
+    "elements": [
+      "Na",
+      "Cl"
+    ],
+    "atom_count": 2,
+    "num_sites": 2,
+    "generation": 0,
+    "origin": "seed_template",
+    "operation": "init",
+    "mutation_strength": 1.0,
+    "parent_ids": [],
+    "fitness": 0.56644,
+    "fitness_components": {
+      "energy_score": 0.35911,
+      "force_score": 0.97373,
+      "novelty_score": 0.8447,
+      "symmetry_score": 0.1048
+    },
+    "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+    "fitness_weights": {
+      "energy_score": 0.55,
+      "force_score": 0.2,
+      "novelty_score": 0.2,
+      "symmetry_score": 0.05
+    },
+    "energy_per_atom": -3.21285,
+    "e_above_hull": null,
+    "e_hull_status": "unavailable",
+    "max_force": 0.02663,
+    "novelty_score": 0.8447,
+    "is_valid": true,
+    "relaxation_status": "converged",
+    "relaxation_outcome": "converged",
+    "relaxation_comparison": {
+      "initial_volume": 71.2226,
+      "final_volume": 86.4842,
+      "volume_change_pct": 21.428,
+      "energy_delta_per_atom": -0.99598,
+      "force_reduction_pct": 97.98,
+      "max_atomic_displacement_angstrom": 0.028,
+      "steps_run": 24,
+      "max_steps_limit": 50,
+      "fmax_threshold": 0.05,
+      "initial_max_force": 1.31556,
+      "final_max_force": 0.02663,
+      "termination_reason": "converged (fmax=0.0266 <= 0.05 eV/A in 24 steps)"
+    },
+    "backend_used": "chgnet",
+    "chgnet_compatible": true,
+    "chgnet_evaluation_failed": false,
+    "compatibility_reasons": [],
+    "validation_reasons": [],
+    "spacegroup_symbol": "Pmm2",
+    "spacegroup_number": 25,
+    "volume": 86.484,
+    "density": 1.1221,
+    "lattice": {
+      "a": 4.1455,
+      "b": 4.1504,
+      "c": 5.0266,
+      "alpha": 89.99,
+      "beta": 90.02,
+      "gamma": 89.97
+    },
+    "sites": [
+      {
+        "species": "Na",
+        "frac_coords": [
+          0.21495,
+          0.17559,
+          0.12996
+        ],
+        "coords": [
+          0.89116,
+          0.72899,
+          0.65321
+        ]
+      },
+      {
+        "species": "Cl",
+        "frac_coords": [
+          0.18482,
+          0.16405,
+          0.62994
+        ],
+        "coords": [
+          0.76577,
+          0.68114,
+          3.16642
+        ]
+      }
+    ],
+    "cif": "# generated using pymatgen\ndata_NaCl\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.14552231\n_cell_length_b   4.15035916\n_cell_length_c   5.02657485\n_cell_angle_alpha   89.99245594\n_cell_angle_beta   90.01798777\n_cell_angle_gamma   89.96965092\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   NaCl\n_chemical_formula_sum   'Na1 Cl1'\n_cell_volume   86.48424641\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Na  Na0  1  0.21495326  0.17558509  0.12995715  1\n  Cl  Cl1  1  0.18482298  0.16404614  0.62994045  1\n",
+    "poscar": "Na1 Cl1\n1.0\n   4.1455221313949471    0.0010982119999754   -0.0005172787851997\n   0.0010989705011498    4.1503589898153432    0.0004385131858494\n  -0.0009508903847918    0.0001310030607327    5.0265747609466249\nNa Cl\n1 1\ndirect\n   0.2149532622062938    0.1755850918214219    0.1299571529775628 Na\n   0.1848229843157377    0.1640461401911199    0.6299404486152358 Cl\n",
+    "rationale": "Initial reference/prototype crystal",
+    "validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "min_distance": 2.5168,
+      "min_radius_ratio": 0.8989,
+      "volume_per_atom": 43.2421,
+      "density": 1.1221,
+      "formula": "NaCl",
+      "elements": [
+        "Na",
+        "Cl"
+      ],
+      "spacegroup_symbol": "Pmm2",
+      "spacegroup_number": 25,
+      "composition_match": true,
+      "element_compatible": true,
+      "charge_balanced_heuristic": true
+    },
+    "stability": {
+      "predicted_energy_per_atom": -3.21285,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "stability_label": "hull_unavailable",
+      "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+      "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+    },
+    "export_paths": {
+      "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\NaCl_g0_c3eec06daec0.cif",
+      "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\NaCl_g0_c3eec06daec0.vasp",
+      "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\NaCl_g0_c3eec06daec0.json"
+    }
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "g0_c3eec06daec0",
+      "fingerprint": "5205a5dcdfcf",
+      "formula": "NaCl",
+      "full_formula": "Na1 Cl1",
+      "elements": [
+        "Na",
+        "Cl"
+      ],
+      "atom_count": 2,
+      "num_sites": 2,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.56644,
+      "fitness_components": {
+        "energy_score": 0.35911,
+        "force_score": 0.97373,
+        "novelty_score": 0.8447,
+        "symmetry_score": 0.1048
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -3.21285,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.02663,
+      "novelty_score": 0.8447,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_outcome": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 71.2226,
+        "final_volume": 86.4842,
+        "volume_change_pct": 21.428,
+        "energy_delta_per_atom": -0.99598,
+        "force_reduction_pct": 97.98,
+        "max_atomic_displacement_angstrom": 0.028,
+        "steps_run": 24,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 1.31556,
+        "final_max_force": 0.02663,
+        "termination_reason": "converged (fmax=0.0266 <= 0.05 eV/A in 24 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pmm2",
+      "spacegroup_number": 25,
+      "volume": 86.484,
+      "density": 1.1221,
+      "lattice": {
+        "a": 4.1455,
+        "b": 4.1504,
+        "c": 5.0266,
+        "alpha": 89.99,
+        "beta": 90.02,
+        "gamma": 89.97
+      },
+      "sites": [
+        {
+          "species": "Na",
+          "frac_coords": [
+            0.21495,
+            0.17559,
+            0.12996
+          ],
+          "coords": [
+            0.89116,
+            0.72899,
+            0.65321
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.18482,
+            0.16405,
+            0.62994
+          ],
+          "coords": [
+            0.76577,
+            0.68114,
+            3.16642
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_NaCl\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.14552231\n_cell_length_b   4.15035916\n_cell_length_c   5.02657485\n_cell_angle_alpha   89.99245594\n_cell_angle_beta   90.01798777\n_cell_angle_gamma   89.96965092\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   NaCl\n_chemical_formula_sum   'Na1 Cl1'\n_cell_volume   86.48424641\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Na  Na0  1  0.21495326  0.17558509  0.12995715  1\n  Cl  Cl1  1  0.18482298  0.16404614  0.62994045  1\n",
+      "poscar": "Na1 Cl1\n1.0\n   4.1455221313949471    0.0010982119999754   -0.0005172787851997\n   0.0010989705011498    4.1503589898153432    0.0004385131858494\n  -0.0009508903847918    0.0001310030607327    5.0265747609466249\nNa Cl\n1 1\ndirect\n   0.2149532622062938    0.1755850918214219    0.1299571529775628 Na\n   0.1848229843157377    0.1640461401911199    0.6299404486152358 Cl\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.5168,
+        "min_radius_ratio": 0.8989,
+        "volume_per_atom": 43.2421,
+        "density": 1.1221,
+        "formula": "NaCl",
+        "elements": [
+          "Na",
+          "Cl"
+        ],
+        "spacegroup_symbol": "Pmm2",
+        "spacegroup_number": 25,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.21285,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\NaCl_g0_c3eec06daec0.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\NaCl_g0_c3eec06daec0.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\NaCl_g0_c3eec06daec0.json"
+      }
+    },
+    {
+      "candidate_id": "g0_4f112aad6da7",
+      "fingerprint": "3feee661b159",
+      "formula": "NaCl",
+      "full_formula": "Na1 Cl1",
+      "elements": [
+        "Na",
+        "Cl"
+      ],
+      "atom_count": 2,
+      "num_sites": 2,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.56144,
+      "fitness_components": {
+        "energy_score": 0.35908,
+        "force_score": 0.96597,
+        "novelty_score": 0.81335,
+        "symmetry_score": 0.16157
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -3.21253,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.03462,
+      "novelty_score": 0.8134,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_outcome": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 70.8898,
+        "final_volume": 86.9711,
+        "volume_change_pct": 22.685,
+        "energy_delta_per_atom": -0.3959,
+        "force_reduction_pct": 99.06,
+        "max_atomic_displacement_angstrom": 0.0781,
+        "steps_run": 38,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 3.68419,
+        "final_max_force": 0.03462,
+        "termination_reason": "converged (fmax=0.0346 <= 0.05 eV/A in 38 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Amm2",
+      "spacegroup_number": 38,
+      "volume": 86.971,
+      "density": 1.1158,
+      "lattice": {
+        "a": 4.1578,
+        "b": 4.1523,
+        "c": 5.0376,
+        "alpha": 90.21,
+        "beta": 89.87,
+        "gamma": 90.05
+      },
+      "sites": [
+        {
+          "species": "Na",
+          "frac_coords": [
+            0.15184,
+            0.1258,
+            0.12127
+          ],
+          "coords": [
+            0.63177,
+            0.52103,
+            0.61065
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.16684,
+            0.10434,
+            0.62046
+          ],
+          "coords": [
+            0.69695,
+            0.42754,
+            3.12559
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_NaCl\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.15784364\n_cell_length_b   4.15231372\n_cell_length_c   5.03756732\n_cell_angle_alpha   90.20686965\n_cell_angle_beta   89.86943756\n_cell_angle_gamma   90.04764618\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   NaCl\n_chemical_formula_sum   'Na1 Cl1'\n_cell_volume   86.97112131\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Na  Na0  1  0.15183852  0.12579738  0.12126730  1\n  Cl  Cl1  1  0.16684071  0.10433733  0.62045678  1\n",
+      "poscar": "Na1 Cl1\n1.0\n   4.1578403914896587   -0.0017229061943504    0.0049049587564023\n  -0.0017231753020126    4.1523060326674859   -0.0078043153495471\n   0.0055329649890302   -0.0087179632429837    5.0375567364181020\nNa Cl\n1 1\ndirect\n   0.1518385174792508    0.1257973752471445    0.1212672977026843 Na\n   0.1668407091288490    0.1043373349799882    0.6204567772091339 Cl\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.5175,
+        "min_radius_ratio": 0.8991,
+        "volume_per_atom": 43.4856,
+        "density": 1.1158,
+        "formula": "NaCl",
+        "elements": [
+          "Na",
+          "Cl"
+        ],
+        "spacegroup_symbol": "Amm2",
+        "spacegroup_number": 38,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.21253,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\NaCl_g0_4f112aad6da7.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\NaCl_g0_4f112aad6da7.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\NaCl_g0_4f112aad6da7.json"
+      }
+    },
+    {
+      "candidate_id": "g0_f82c1006102d",
+      "fingerprint": "17a2b2d05031",
+      "formula": "NaCl",
+      "full_formula": "Na4 Cl4",
+      "elements": [
+        "Na",
+        "Cl"
+      ],
+      "atom_count": 8,
+      "num_sites": 8,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.47573,
+      "fitness_components": {
+        "energy_score": 0.40733,
+        "force_score": 0.97156,
+        "novelty_score": 0.2749,
+        "symmetry_score": 0.04803
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -3.66665,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.02885,
+      "novelty_score": 0.2749,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_outcome": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 188.518,
+        "final_volume": 184.3095,
+        "volume_change_pct": -2.232,
+        "energy_delta_per_atom": -0.02367,
+        "force_reduction_pct": 95.81,
+        "max_atomic_displacement_angstrom": 0.2245,
+        "steps_run": 26,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.68855,
+        "final_max_force": 0.02885,
+        "termination_reason": "converged (fmax=0.0289 <= 0.05 eV/A in 26 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "C2/m",
+      "spacegroup_number": 12,
+      "volume": 184.309,
+      "density": 2.1062,
+      "lattice": {
+        "a": 5.6817,
+        "b": 5.7157,
+        "c": 5.6819,
+        "alpha": 87.68,
+        "beta": 89.81,
+        "gamma": 91.42
+      },
+      "sites": [
+        {
+          "species": "Na",
+          "frac_coords": [
+            1.00037,
+            0.00058,
+            0.99427
+          ],
+          "coords": [
+            5.69355,
+            0.04744,
+            5.65849
+          ]
+        },
+        {
+          "species": "Na",
+          "frac_coords": [
+            0.49897,
+            0.5019,
+            1.00271
+          ],
+          "coords": [
+            2.80952,
+            2.94821,
+            5.75919
+          ]
+        },
+        {
+          "species": "Na",
+          "frac_coords": [
+            0.5027,
+            0.0057,
+            0.49233
+          ],
+          "coords": [
+            2.86064,
+            0.05387,
+            2.8026
+          ]
+        },
+        {
+          "species": "Na",
+          "frac_coords": [
+            1.00286,
+            0.5014,
+            0.5049
+          ],
+          "coords": [
+            5.66712,
+            2.85269,
+            2.93633
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.50161,
+            0.5049,
+            0.50156
+          ],
+          "coords": [
+            2.81909,
+            2.9075,
+            2.91264
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.00538,
+            1.00172,
+            0.49599
+          ],
+          "coords": [
+            -0.0354,
+            5.78064,
+            2.93327
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.99854,
+            0.50121,
+            0.003
+          ],
+          "coords": [
+            5.63736,
+            2.7941,
+            0.08507
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.49935,
+            1.00202,
+            0.99438
+          ],
+          "coords": [
+            2.77608,
+            5.805,
+            5.7696
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_NaCl\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   5.68165069\n_cell_length_b   5.71569400\n_cell_length_c   5.68193634\n_cell_angle_alpha   87.68352716\n_cell_angle_beta   89.80749898\n_cell_angle_gamma   91.41776042\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   NaCl\n_chemical_formula_sum   'Na4 Cl4'\n_cell_volume   184.30949557\n_cell_formula_units_Z   4\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Na  Na0  1  1.00037304  0.00058100  0.99427389  1\n  Na  Na1  1  0.49897384  0.50189682  1.00271083  1\n  Na  Na2  1  0.50270376  0.00569501  0.49233150  1\n  Na  Na3  1  1.00286386  0.50140319  0.50490263  1\n  Cl  Cl4  1  0.50160737  0.50489812  0.50156038  1\n  Cl  Cl5  1  0.00537762  1.00172348  0.49598537  1\n  Cl  Cl6  1  0.99853689  0.50120512  0.00299811  1\n  Cl  Cl7  1  0.49934906  1.00202472  0.99437937  1\n",
+      "poscar": "Na4 Cl4\n1.0\n   5.6812068747910178   -0.0702791882737923    0.0101888654470696\n  -0.0709502080849816    5.7140875494742023    0.1154444504885094\n   0.0103270211439495    0.1150801978589038    5.6807614329997822\nNa Cl\n4 4\ndirect\n   1.0003730400561721    0.0005809983427110    0.9942738921384868 Na\n   0.4989738429130681    0.5018968225903345    1.0027108269579834 Na\n   0.5027037618361958    0.0056950067773331    0.4923315020827028 Na\n   1.0028638587450127    0.5014031888460703    0.5049026277358453 Na\n   0.5016073718094223    0.5048981207094609    0.5015603804425175 Cl\n   0.0053776198594812    1.0017234825022732    0.4959853720822735 Cl\n   0.9985368869318810    0.5012051237680948    0.0029981133132289 Cl\n   0.4993490565016083    1.0020247195860659    0.9943793675477501 Cl\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.8252,
+        "min_radius_ratio": 1.009,
+        "volume_per_atom": 23.0387,
+        "density": 2.1062,
+        "formula": "NaCl",
+        "elements": [
+          "Na",
+          "Cl"
+        ],
+        "spacegroup_symbol": "C2/m",
+        "spacegroup_number": 12,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.66665,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\NaCl_g0_f82c1006102d.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\NaCl_g0_f82c1006102d.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\NaCl_g0_f82c1006102d.json"
+      }
+    },
+    {
+      "candidate_id": "g0_92c755c2b676",
+      "fingerprint": "42ec27b2b90d",
+      "formula": "NaCl",
+      "full_formula": "Na4 Cl4",
+      "elements": [
+        "Na",
+        "Cl"
+      ],
+      "atom_count": 8,
+      "num_sites": 8,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.47301,
+      "fitness_components": {
+        "energy_score": 0.40745,
+        "force_score": 1.0,
+        "novelty_score": 0.0,
+        "symmetry_score": 0.97817
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -3.66776,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.0,
+      "novelty_score": 0.0,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_outcome": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 179.4061,
+        "final_volume": 182.5483,
+        "volume_change_pct": 1.751,
+        "energy_delta_per_atom": -0.00133,
+        "force_reduction_pct": 66.11,
+        "max_atomic_displacement_angstrom": 0.0,
+        "steps_run": 11,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.0,
+        "final_max_force": 0.0,
+        "termination_reason": "converged (fmax=0.0000 <= 0.05 eV/A in 11 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Fm-3m",
+      "spacegroup_number": 225,
+      "volume": 182.548,
+      "density": 2.1265,
+      "lattice": {
+        "a": 5.6727,
+        "b": 5.6727,
+        "c": 5.6727,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Na",
+          "frac_coords": [
+            -0.0,
+            -0.0,
+            0.0
+          ],
+          "coords": [
+            -0.0,
+            -0.0,
+            0.0
+          ]
+        },
+        {
+          "species": "Na",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "coords": [
+            2.83637,
+            2.83637,
+            0.0
+          ]
+        },
+        {
+          "species": "Na",
+          "frac_coords": [
+            0.5,
+            0.0,
+            0.5
+          ],
+          "coords": [
+            2.83637,
+            0.0,
+            2.83637
+          ]
+        },
+        {
+          "species": "Na",
+          "frac_coords": [
+            0.0,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            0.0,
+            2.83637,
+            2.83637
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            2.83637,
+            2.83637,
+            2.83637
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.0,
+            -0.0,
+            0.5
+          ],
+          "coords": [
+            0.0,
+            -0.0,
+            2.83637
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.0,
+            0.5,
+            -0.0
+          ],
+          "coords": [
+            0.0,
+            2.83637,
+            -0.0
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.5,
+            -0.0,
+            -0.0
+          ],
+          "coords": [
+            2.83637,
+            -0.0,
+            -0.0
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_NaCl\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   5.67273652\n_cell_length_b   5.67273652\n_cell_length_c   5.67273653\n_cell_angle_alpha   90.00000002\n_cell_angle_beta   89.99999998\n_cell_angle_gamma   89.99999996\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   NaCl\n_chemical_formula_sum   'Na4 Cl4'\n_cell_volume   182.54831888\n_cell_formula_units_Z   4\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Na  Na0  1  -0.00000000  -0.00000000  0.00000000  1\n  Na  Na1  1  0.50000000  0.50000000  0.00000000  1\n  Na  Na2  1  0.50000000  0.00000000  0.50000000  1\n  Na  Na3  1  0.00000000  0.50000000  0.50000000  1\n  Cl  Cl4  1  0.50000000  0.50000000  0.50000000  1\n  Cl  Cl5  1  0.00000000  -0.00000000  0.50000000  1\n  Cl  Cl6  1  0.00000000  0.50000000  -0.00000000  1\n  Cl  Cl7  1  0.50000000  -0.00000000  -0.00000000  1\n",
+      "poscar": "Na4 Cl4\n1.0\n   5.6727365182664595    0.0000000017967727    0.0000000010445796\n   0.0000000017967726    5.6727365202244924   -0.0000000011062175\n   0.0000000010445799   -0.0000000011062178    5.6727365262148428\nNa Cl\n4 4\ndirect\n  -0.0000000032845762   -0.0000000028923267    0.0000000012386619 Na\n   0.4999999991401163    0.5000000010907026    0.0000000005239117 Na\n   0.5000000005404149    0.0000000018326642    0.5000000015856786 Na\n   0.0000000017110578    0.5000000011263549    0.5000000027525844 Na\n   0.4999999970954749    0.4999999993619647    0.4999999998400128 Cl\n   0.0000000007956835   -0.0000000008949223    0.4999999975310617 Cl\n   0.0000000015733431    0.5000000020451401   -0.0000000026052593 Cl\n   0.5000000026439689   -0.0000000017344614   -0.0000000010520068 Cl\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.8364,
+        "min_radius_ratio": 1.013,
+        "volume_per_atom": 22.8185,
+        "density": 2.1265,
+        "formula": "NaCl",
+        "elements": [
+          "Na",
+          "Cl"
+        ],
+        "spacegroup_symbol": "Fm-3m",
+        "spacegroup_number": 225,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.66776,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\NaCl_g0_92c755c2b676.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\NaCl_g0_92c755c2b676.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\NaCl_g0_92c755c2b676.json"
+      }
+    },
+    {
+      "candidate_id": "g1_ecdf10a4d76c",
+      "fingerprint": "a9c79309f253",
+      "formula": "NaCl",
+      "full_formula": "Na1 Cl1",
+      "elements": [
+        "Na",
+        "Cl"
+      ],
+      "atom_count": 2,
+      "num_sites": 2,
+      "generation": 1,
+      "origin": "crossover",
+      "operation": "crossover",
+      "mutation_strength": 0.92,
+      "parent_ids": [
+        "g0_c3eec06daec0",
+        "g0_4f112aad6da7"
+      ],
+      "fitness": 0.42198,
+      "fitness_components": {
+        "energy_score": 0.40255,
+        "force_score": 0.96207,
+        "novelty_score": 0.00043,
+        "symmetry_score": 0.16157
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -3.62255,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.03867,
+      "novelty_score": 0.0004,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_outcome": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 86.6744,
+        "final_volume": 47.509,
+        "volume_change_pct": -45.187,
+        "energy_delta_per_atom": -0.40697,
+        "force_reduction_pct": 92.35,
+        "max_atomic_displacement_angstrom": 0.9101,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.50568,
+        "final_max_force": 0.03867,
+        "termination_reason": "converged (fmax=0.0387 <= 0.05 eV/A in 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Amm2",
+      "spacegroup_number": 38,
+      "volume": 47.509,
+      "density": 2.0427,
+      "lattice": {
+        "a": 3.8515,
+        "b": 3.9632,
+        "c": 3.6153,
+        "alpha": 89.63,
+        "beta": 91.87,
+        "gamma": 59.51
+      },
+      "sites": [
+        {
+          "species": "Na",
+          "frac_coords": [
+            0.34215,
+            0.31624,
+            0.12659
+          ],
+          "coords": [
+            1.59755,
+            1.55562,
+            0.4348
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.03964,
+            -0.03631,
+            0.62382
+          ],
+          "coords": [
+            0.06446,
+            -0.07041,
+            2.25218
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_NaCl\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.85152877\n_cell_length_b   3.96316974\n_cell_length_c   3.61526726\n_cell_angle_alpha   89.63007426\n_cell_angle_beta   91.86500956\n_cell_angle_gamma   59.50532059\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   NaCl\n_chemical_formula_sum   'Na1 Cl1'\n_cell_volume   47.50898007\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Na  Na0  1  0.34214980  0.31623544  0.12659176  1\n  Cl  Cl1  1  0.03964416  -0.03631301  0.62382216  1\n",
+      "poscar": "Na1 Cl1\n1.0\n   3.7191112603529501    0.9991619882964579   -0.0645031557419202\n   1.0565139832336858    3.8197497543634156   -0.0021010144847933\n  -0.0715172931372198    0.0459870679579117    3.6142672611642928\nNa Cl\n1 1\ndirect\n   0.3421498014766035    0.3162354359440698    0.1265917592024917 Na\n   0.0396441579552987   -0.0363130109624056    0.6238221615580142 Cl\n",
+      "rationale": "Cut-and-splice crossover (z_cut=0.48, lattice_blend=0.61).",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.8308,
+        "min_radius_ratio": 1.0042,
+        "volume_per_atom": 23.7545,
+        "density": 2.0427,
+        "formula": "NaCl",
+        "elements": [
+          "Na",
+          "Cl"
+        ],
+        "spacegroup_symbol": "Amm2",
+        "spacegroup_number": 38,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.62255,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\NaCl_g1_ecdf10a4d76c.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\NaCl_g1_ecdf10a4d76c.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\NaCl_g1_ecdf10a4d76c.json"
+      }
+    },
+    {
+      "candidate_id": "g1_697f1d17a45d",
+      "fingerprint": "bef0d884cd4e",
+      "formula": "NaCl",
+      "full_formula": "Na1 Cl1",
+      "elements": [
+        "Na",
+        "Cl"
+      ],
+      "atom_count": 2,
+      "num_sites": 2,
+      "generation": 1,
+      "origin": "crossover",
+      "operation": "crossover",
+      "mutation_strength": 0.92,
+      "parent_ids": [
+        "g0_c3eec06daec0",
+        "g0_4f112aad6da7"
+      ],
+      "fitness": 0.42183,
+      "fitness_components": {
+        "energy_score": 0.40254,
+        "force_score": 0.96136,
+        "novelty_score": 0.00043,
+        "symmetry_score": 0.16157
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -3.62248,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.03941,
+      "novelty_score": 0.0004,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_outcome": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 86.6579,
+        "final_volume": 47.5182,
+        "volume_change_pct": -45.166,
+        "energy_delta_per_atom": -0.40689,
+        "force_reduction_pct": 92.22,
+        "max_atomic_displacement_angstrom": 0.9097,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.5063,
+        "final_max_force": 0.03941,
+        "termination_reason": "converged (fmax=0.0394 <= 0.05 eV/A in 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Amm2",
+      "spacegroup_number": 38,
+      "volume": 47.518,
+      "density": 2.0423,
+      "lattice": {
+        "a": 3.8524,
+        "b": 3.9623,
+        "c": 3.6155,
+        "alpha": 89.63,
+        "beta": 91.95,
+        "gamma": 59.52
+      },
+      "sites": [
+        {
+          "species": "Na",
+          "frac_coords": [
+            0.34193,
+            0.31635,
+            0.12678
+          ],
+          "coords": [
+            1.59664,
+            1.55547,
+            0.43488
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.03987,
+            -0.03643,
+            0.62363
+          ],
+          "coords": [
+            0.06344,
+            -0.0706,
+            2.2515
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_NaCl\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.85244486\n_cell_length_b   3.96233768\n_cell_length_c   3.61554323\n_cell_angle_alpha   89.63306422\n_cell_angle_beta   91.94536783\n_cell_angle_gamma   59.52062336\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   NaCl\n_chemical_formula_sum   'Na1 Cl1'\n_cell_volume   47.51821574\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Na  Na0  1  0.34192657  0.31634877  0.12678085  1\n  Cl  Cl1  1  0.03986740  -0.03642635  0.62363308  1\n",
+      "poscar": "Na1 Cl1\n1.0\n   3.7201337680009590    0.9987270106793896   -0.0669363318279002\n   1.0559856679210675    3.8190328473819424   -0.0015024662857756\n  -0.0744207193812117    0.0460232627356441    3.6144842297150612\nNa Cl\n1 1\ndirect\n   0.3419265719413952    0.3163487749833961    0.1267808500350593 Na\n   0.0398674007671327   -0.0364263548455265    0.6236330795568380 Cl\n",
+      "rationale": "Cut-and-splice crossover (z_cut=0.58, lattice_blend=0.64).",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.8301,
+        "min_radius_ratio": 1.0043,
+        "volume_per_atom": 23.7591,
+        "density": 2.0423,
+        "formula": "NaCl",
+        "elements": [
+          "Na",
+          "Cl"
+        ],
+        "spacegroup_symbol": "Amm2",
+        "spacegroup_number": 38,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.62248,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\NaCl_g1_697f1d17a45d.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\NaCl_g1_697f1d17a45d.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\NaCl_g1_697f1d17a45d.json"
+      }
+    },
+    {
+      "candidate_id": "g1_828667af02f2",
+      "fingerprint": "2dae137b00f0",
+      "formula": "NaCl",
+      "full_formula": "Na1 Cl1",
+      "elements": [
+        "Na",
+        "Cl"
+      ],
+      "atom_count": 2,
+      "num_sites": 2,
+      "generation": 1,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "volume_scale",
+      "mutation_strength": 0.92,
+      "parent_ids": [
+        "g0_c3eec06daec0"
+      ],
+      "fitness": 0.41874,
+      "fitness_components": {
+        "energy_score": 0.39529,
+        "force_score": 0.98946,
+        "novelty_score": 0.01174,
+        "symmetry_score": 0.02183
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -3.55531,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.01059,
+      "novelty_score": 0.0117,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_outcome": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 80.5687,
+        "final_volume": 57.4161,
+        "volume_change_pct": -28.737,
+        "energy_delta_per_atom": -0.35423,
+        "force_reduction_pct": 80.53,
+        "max_atomic_displacement_angstrom": 0.9335,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.05439,
+        "final_max_force": 0.01059,
+        "termination_reason": "converged (fmax=0.0106 <= 0.05 eV/A in 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm",
+      "spacegroup_number": 6,
+      "volume": 57.416,
+      "density": 1.6902,
+      "lattice": {
+        "a": 3.8973,
+        "b": 4.0443,
+        "c": 3.7867,
+        "alpha": 89.5,
+        "beta": 89.98,
+        "gamma": 74.16
+      },
+      "sites": [
+        {
+          "species": "Na",
+          "frac_coords": [
+            0.43145,
+            0.23266,
+            0.12933
+          ],
+          "coords": [
+            1.78504,
+            1.18207,
+            0.49125
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            -0.03167,
+            0.10697,
+            0.63057
+          ],
+          "coords": [
+            -0.06525,
+            0.424,
+            2.38926
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_NaCl\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.89732486\n_cell_length_b   4.04430600\n_cell_length_c   3.78666680\n_cell_angle_alpha   89.49683872\n_cell_angle_beta   89.98408856\n_cell_angle_gamma   74.15820964\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   NaCl\n_chemical_formula_sum   'Na1 Cl1'\n_cell_volume   57.41609078\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Na  Na0  1  0.43144602  0.23266090  0.12932824  1\n  Cl  Cl1  1  -0.03166977  0.10697033  0.63056937  1\n",
+      "poscar": "Na1 Cl1\n1.0\n   3.8552818478028770    0.5709025023380854   -0.0036394491261622\n   0.5221977802870135    4.0104292661021885    0.0133282285184051\n   0.0015655292460519    0.0207460634925394    3.7866096409565957\nNa Cl\n1 1\ndirect\n   0.4314460214346804    0.2326609010746618    0.1293282401980470 Na\n  -0.0316697692131625    0.1069703256783722    0.6305693664262432 Cl\n",
+      "rationale": "High volume/atom (43.2 A^3); compress cell toward equilibrium packing.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.7569,
+        "min_radius_ratio": 0.9846,
+        "volume_per_atom": 28.708,
+        "density": 1.6902,
+        "formula": "NaCl",
+        "elements": [
+          "Na",
+          "Cl"
+        ],
+        "spacegroup_symbol": "Pm",
+        "spacegroup_number": 6,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.55531,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\NaCl_g1_828667af02f2.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\NaCl_g1_828667af02f2.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\NaCl_g1_828667af02f2.json"
+      }
+    },
+    {
+      "candidate_id": "g1_0ac533e76c62",
+      "fingerprint": "627cf31b1c7f",
+      "formula": "NaCl",
+      "full_formula": "Na1 Cl1",
+      "elements": [
+        "Na",
+        "Cl"
+      ],
+      "atom_count": 2,
+      "num_sites": 2,
+      "generation": 1,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "volume_scale",
+      "mutation_strength": 0.92,
+      "parent_ids": [
+        "g0_4f112aad6da7"
+      ],
+      "fitness": 0.40289,
+      "fitness_components": {
+        "energy_score": 0.35908,
+        "force_score": 0.97487,
+        "novelty_score": 0.01174,
+        "symmetry_score": 0.16157
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -3.21251,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.02545,
+      "novelty_score": 0.0117,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_outcome": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 81.0223,
+        "final_volume": 85.5882,
+        "volume_change_pct": 5.635,
+        "energy_delta_per_atom": -0.01018,
+        "force_reduction_pct": 50.4,
+        "max_atomic_displacement_angstrom": 0.0104,
+        "steps_run": 19,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.05132,
+        "final_max_force": 0.02545,
+        "termination_reason": "converged (fmax=0.0255 <= 0.05 eV/A in 19 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Amm2",
+      "spacegroup_number": 38,
+      "volume": 85.588,
+      "density": 1.1339,
+      "lattice": {
+        "a": 4.1318,
+        "b": 4.1234,
+        "c": 5.0238,
+        "alpha": 90.34,
+        "beta": 89.78,
+        "gamma": 90.08
+      },
+      "sites": [
+        {
+          "species": "Na",
+          "frac_coords": [
+            0.15047,
+            0.12786,
+            0.12096
+          ],
+          "coords": [
+            0.62242,
+            0.52505,
+            0.60728
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.16821,
+            0.10227,
+            0.62076
+          ],
+          "coords": [
+            0.7004,
+            0.41234,
+            3.11865
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_NaCl\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.13179184\n_cell_length_b   4.12337598\n_cell_length_c   5.02381309\n_cell_angle_alpha   90.33646255\n_cell_angle_beta   89.78486230\n_cell_angle_gamma   90.08413222\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   NaCl\n_chemical_formula_sum   'Na1 Cl1'\n_cell_volume   85.58818938\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Na  Na0  1  0.15046618  0.12786320  0.12096032  1\n  Cl  Cl1  1  0.16821305  0.10227151  0.62076376  1\n",
+      "poscar": "Na1 Cl1\n1.0\n   4.1317830479478168   -0.0030183812243163    0.0079701276342178\n  -0.0030183828770756    4.1233559386751626   -0.0124952511403356\n   0.0091625101778574   -0.0142711295777392    5.0237844681291737\nNa Cl\n1 1\ndirect\n   0.1504661795751276    0.1278631961797606    0.1209603165286346 Na\n   0.1682130472810988    0.1022715135283908    0.6207637583151344 Cl\n",
+      "rationale": "High volume/atom (43.5 A^3); compress cell toward equilibrium packing.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.5151,
+        "min_radius_ratio": 0.8983,
+        "volume_per_atom": 42.7941,
+        "density": 1.1339,
+        "formula": "NaCl",
+        "elements": [
+          "Na",
+          "Cl"
+        ],
+        "spacegroup_symbol": "Amm2",
+        "spacegroup_number": 38,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.21251,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\NaCl_g1_0ac533e76c62.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\NaCl_g1_0ac533e76c62.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\NaCl_g1_0ac533e76c62.json"
+      }
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "population_size": 4,
+      "valid_count": 4,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 1.0,
+      "best_fitness": 0.56644,
+      "mean_fitness": 0.51915,
+      "min_energy_per_atom": -3.66776,
+      "mean_energy_per_atom": -3.43995,
+      "diversity_score": 0.5037,
+      "mutation_rate": 0.432,
+      "mutation_strength": 0.92,
+      "adaptive_regime": "good_exploit_refine",
+      "unique_candidates_total": 4,
+      "evaluated_total": 4
+    },
+    {
+      "generation": 1,
+      "population_size": 4,
+      "valid_count": 4,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 1.0,
+      "best_fitness": 0.56644,
+      "mean_fitness": 0.50572,
+      "min_energy_per_atom": -3.66776,
+      "mean_energy_per_atom": -3.42892,
+      "diversity_score": 0.6085,
+      "mutation_rate": 0.4147,
+      "mutation_strength": 0.8464,
+      "adaptive_regime": "good_exploit_refine",
+      "unique_candidates_total": 8,
+      "evaluated_total": 8
+    }
+  ],
+  "metrics": {
+    "total_candidates": 8,
+    "valid_rate": 1.0,
+    "relaxation_success_rate": 1.0,
+    "unique_structure_count": 8,
+    "uniqueness_rate": 1.0,
+    "mean_novelty": 0.2447,
+    "diversity": 0.5478,
+    "best_fitness": 0.56644,
+    "mean_fitness": 0.46776,
+    "min_energy_per_atom": -3.66776,
+    "mean_energy_per_atom": -3.47158,
+    "min_e_above_hull": null,
+    "e_hull_available_count": 0,
+    "mean_max_force": 0.02553
+  },
+  "job_id": "job_0b80d2dcb5"
+}

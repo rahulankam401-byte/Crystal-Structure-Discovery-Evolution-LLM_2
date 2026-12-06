@@ -1,0 +1,5478 @@
+{
+  "run_id": "run_1796478863_42",
+  "elements_query": "La0.7Sr0.3MnO3",
+  "parsed_elements": [
+    "La",
+    "Sr",
+    "Mn",
+    "O"
+  ],
+  "target_formula": "La Sr Mn O",
+  "requested_formula": "",
+  "dataset_name": "auto",
+  "adaptive_mutation": true,
+  "initial_mutation_strength": 1.0,
+  "population_size": 3,
+  "generations": 1,
+  "max_candidates": 6,
+  "total_candidates_evaluated": 6,
+  "unique_candidates_count": 6,
+  "cache_hits": 0,
+  "stopped_early": false,
+  "runtime_seconds": 14.217,
+  "backend_used": "chgnet",
+  "llm_provider_used": "gemini",
+  "llm_metadata": {
+    "paper_reference_model": "meta-llama/Llama-3.1-70B-Instruct",
+    "local_70b_feasible": false,
+    "local_70b_reason": "Llama 3.1 70B requires ~140 GB VRAM in FP16 (~35-42 GB VRAM in 4-bit), exceeding local 6 GB RTX 3050 VRAM and 15.69 GB system RAM.",
+    "configured_provider": "gemini",
+    "active_model": "gemini-3.5-flash-lite",
+    "mode": "api_substitute_pretrained",
+    "is_substitute_for_paper_model": true,
+    "pretrained_only": true,
+    "temperature": 0.95,
+    "active_provider": "gemini",
+    "calls_total": 3,
+    "json_parse_success": 0,
+    "json_parse_failed": 3,
+    "total_proposals": 3,
+    "proposal_count": 3,
+    "successful_proposals": 0,
+    "rejected_proposals": 3,
+    "successful_proposal_rate": 0.0,
+    "rule_fallback_count": 3,
+    "last_error": "Malformed JSON from gemini: Unterminated string starting at: line 3 column 13 (char 45)",
+    "fallback_used": true,
+    "fallback_label": "Rule-based crystallographic fallback (not Gemini API)"
+  },
+  "chgnet_metadata": {
+    "torch_installed": true,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "ase_installed": true,
+    "ase_version": "3.30.0",
+    "chgnet_installed": true,
+    "chgnet_version": "0.4.2",
+    "device_used": "cpu",
+    "checkpoint": "official_pretrained:0.3.0",
+    "pretrained_only": true,
+    "num_parameters": 412525,
+    "active_backend": "chgnet",
+    "screening_count": 6,
+    "incompatible_count": 0,
+    "unsupported_elements": [],
+    "evaluation_notice": null,
+    "cache_hits": 0,
+    "cache_misses": 6,
+    "relaxation_count": 0,
+    "relaxation_converged_count": 0,
+    "relaxation_success_rate": null
+  },
+  "reference_ids": [
+    "mp-5229",
+    "perov_07",
+    "perov_06"
+  ],
+  "selected_reference": {
+    "crystal_id": "mp20__train__mp-5229",
+    "material_id": "mp-5229",
+    "formula": "SrTiO3",
+    "atom_count": 5,
+    "dataset_name": "mp20",
+    "selection_mode": "user_selected",
+    "match_mode": "subset_match",
+    "missing_elements": [
+      "Mn"
+    ],
+    "notice": "No exact match found; element(s) Mn are absent from all four datasets. Showing 14 related subset template(s); full requested system will also use prototype synthesis."
+  },
+  "request_parameters": {
+    "elements_query": "La0.7Sr0.3MnO3",
+    "input_type": "chemical_formula",
+    "parsed_elements": [
+      "La",
+      "Sr",
+      "Mn",
+      "O"
+    ],
+    "target_formula": "La0.7Sr0.3MnO3",
+    "dataset_name": "auto",
+    "reference_crystal_id": "mp20__train__mp-5229",
+    "population_size": 3,
+    "generations": 1,
+    "initial_mutation_strength": 1.0,
+    "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+    "adaptive_mutation": true,
+    "seed": 42,
+    "llm_provider": "gemini"
+  },
+  "compatibility_report": {
+    "reference_match_mode": "subset_match",
+    "missing_from_datasets": [
+      "Mn"
+    ],
+    "reference_notice": "No exact match found; element(s) Mn are absent from all four datasets. Showing 14 related subset template(s); full requested system will also use prototype synthesis.",
+    "chgnet_supported": true,
+    "chgnet_unsupported_elements": [],
+    "chgnet_notice": null,
+    "gemini_error": "Malformed JSON from gemini: Unterminated string starting at: line 3 column 13 (char 45)",
+    "fallback_used": true
+  },
+  "processing_report": {
+    "input_elements": [
+      "La",
+      "Sr",
+      "Mn",
+      "O"
+    ],
+    "parsed_formula": {
+      "input": "La0.7Sr0.3MnO3",
+      "reduced_formula": "Sr0.3La0.7Mn1O3",
+      "integer_formula": "Sr3La7Mn10O30",
+      "supercell_atom_count": 50,
+      "stoichiometric_ratios": {
+        "La": 0.7,
+        "Sr": 0.3,
+        "Mn": 1.0,
+        "O": 3.0
+      }
+    },
+    "reference_search_result": {
+      "datasets_searched": [
+        "mp20",
+        "perov_5",
+        "carbon_24",
+        "matbench_mp_gap"
+      ],
+      "references_found": 3,
+      "match_mode": "subset_match",
+      "missing_elements": [
+        "Mn"
+      ],
+      "selected_reference": {
+        "crystal_id": "mp20__train__mp-5229",
+        "material_id": "mp-5229",
+        "formula": "SrTiO3",
+        "atom_count": 5,
+        "dataset_name": "mp20",
+        "selection_mode": "user_selected",
+        "match_mode": "subset_match",
+        "missing_elements": [
+          "Mn"
+        ],
+        "notice": "No exact match found; element(s) Mn are absent from all four datasets. Showing 14 related subset template(s); full requested system will also use prototype synthesis."
+      },
+      "notice": "No exact match found; element(s) Mn are absent from all four datasets. Showing 14 related subset template(s); full requested system will also use prototype synthesis."
+    },
+    "reference_compatibility": "subset_match",
+    "generation_method_used": "subset_template_substitution_and_prototype_synthesis",
+    "pymatgen_validation": {
+      "valid_count": 6,
+      "invalid_count": 0,
+      "valid_rate": 1.0,
+      "sample_rejection_reasons": []
+    },
+    "chgnet_compatibility": {
+      "supported": true,
+      "max_atomic_number": 94,
+      "unsupported_elements": [],
+      "compatible_candidates": 6,
+      "incompatible_candidates": 0,
+      "notice": null
+    },
+    "energy_evaluation_status": "evaluated",
+    "energy_backend": "chgnet",
+    "relaxation_status": {
+      "status_counts": {
+        "not_relaxed": 6
+      },
+      "relaxation_count": 0,
+      "converged_count": 0,
+      "converged_rate": 0.0
+    },
+    "generated_candidates_count": 6,
+    "failure_reasons": [
+      "Gemini API error: Malformed JSON from gemini: Unterminated string starting at: line 3 column 13 (char 45)"
+    ]
+  },
+  "energy_distribution": [
+    {
+      "candidate_id": "g0_ed7a4f261340",
+      "formula": "Sr3La7Mn10O30",
+      "energy_per_atom": -3.88131,
+      "fitness": 0.29813,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_3f384560c74d",
+      "formula": "Sr3La7Mn10O30",
+      "energy_per_atom": -4.08807,
+      "fitness": 0.29404,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_bb1948bb146e",
+      "formula": "Sr3La7Mn10O30",
+      "energy_per_atom": -4.04126,
+      "fitness": 0.29049,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_d92f6ddc40f6",
+      "formula": "Sr3La7Mn10O30",
+      "energy_per_atom": -3.88494,
+      "fitness": 0.24538,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_3622717641aa",
+      "formula": "Sr3La7Mn10O30",
+      "energy_per_atom": -3.88412,
+      "fitness": 0.24495,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_a124c4f9265f",
+      "formula": "Sr3La7Mn10O30",
+      "energy_per_atom": -3.88076,
+      "fitness": 0.24474,
+      "generation": 1
+    }
+  ],
+  "best_candidate": {
+    "candidate_id": "g0_ed7a4f261340",
+    "fingerprint": "ed7a4f261340",
+    "formula": "Sr3La7Mn10O30",
+    "full_formula": "Sr3 La7 Mn10 O30",
+    "elements": [
+      "Sr",
+      "La",
+      "Mn",
+      "O"
+    ],
+    "atom_count": 50,
+    "num_sites": 50,
+    "generation": 0,
+    "origin": "seed_template",
+    "operation": "init",
+    "mutation_strength": 1.0,
+    "parent_ids": [],
+    "fitness": 0.29813,
+    "fitness_components": {
+      "energy_score": 0.43084,
+      "force_score": 0.00039,
+      "novelty_score": 0.30545,
+      "symmetry_score": 0.0
+    },
+    "energy_per_atom": -3.88131,
+    "e_above_hull": null,
+    "e_hull_status": "unavailable",
+    "max_force": 7.84319,
+    "novelty_score": 0.3055,
+    "is_valid": true,
+    "relaxation_status": "not_relaxed",
+    "relaxation_comparison": {},
+    "backend_used": "chgnet",
+    "chgnet_compatible": true,
+    "compatibility_reasons": [],
+    "validation_reasons": [],
+    "spacegroup_symbol": "P1",
+    "spacegroup_number": 1,
+    "volume": 889.334,
+    "density": 4.2283,
+    "lattice": {
+      "a": 9.6166,
+      "b": 9.6166,
+      "c": 9.6166,
+      "alpha": 90.0,
+      "beta": 90.0,
+      "gamma": 90.0
+    },
+    "sites": [
+      {
+        "species": "Sr",
+        "frac_coords": [
+          0.07632,
+          0.05023,
+          0.06941
+        ],
+        "coords": [
+          0.73393,
+          0.48303,
+          0.66749
+        ]
+      },
+      {
+        "species": "Sr",
+        "frac_coords": [
+          0.05987,
+          0.06201,
+          0.30408
+        ],
+        "coords": [
+          0.57576,
+          0.59632,
+          2.92419
+        ]
+      },
+      {
+        "species": "Sr",
+        "frac_coords": [
+          0.05982,
+          0.0729,
+          0.56716
+        ],
+        "coords": [
+          0.57531,
+          0.70105,
+          5.45416
+        ]
+      },
+      {
+        "species": "La",
+        "frac_coords": [
+          0.07636,
+          0.07192,
+          0.81601
+        ],
+        "coords": [
+          0.73431,
+          0.69162,
+          7.84727
+        ]
+      },
+      {
+        "species": "La",
+        "frac_coords": [
+          0.07645,
+          0.31601,
+          0.06912
+        ],
+        "coords": [
+          0.7352,
+          3.03896,
+          0.66474
+        ]
+      },
+      {
+        "species": "La",
+        "frac_coords": [
+          0.06013,
+          0.31303,
+          0.30692
+        ],
+        "coords": [
+          0.57822,
+          3.01031,
+          2.95153
+        ]
+      },
+      {
+        "species": "La",
+        "frac_coords": [
+          0.07042,
+          0.30307,
+          0.56876
+        ],
+        "coords": [
+          0.67717,
+          2.91454,
+          5.46953
+        ]
+      },
+      {
+        "species": "La",
+        "frac_coords": [
+          0.06097,
+          0.32187,
+          0.81851
+        ],
+        "coords": [
+          0.58637,
+          3.0953,
+          7.87126
+        ]
+      },
+      {
+        "species": "La",
+        "frac_coords": [
+          0.07707,
+          0.56835,
+          0.04992
+        ],
+        "coords": [
+          0.74111,
+          5.46556,
+          0.4801
+        ]
+      },
+      {
+        "species": "La",
+        "frac_coords": [
+          0.06196,
+          0.55312,
+          0.30835
+        ],
+        "coords": [
+          0.59589,
+          5.31917,
+          2.96532
+        ]
+      },
+      {
+        "species": "Mn",
+        "frac_coords": [
+          0.07459,
+          0.5676,
+          0.55691
+        ],
+        "coords": [
+          0.7173,
+          5.45839,
+          5.35557
+        ]
+      },
+      {
+        "species": "Mn",
+        "frac_coords": [
+          0.05439,
+          0.56276,
+          0.80277
+        ],
+        "coords": [
+          0.52305,
+          5.41186,
+          7.7199
+        ]
+      },
+      {
+        "species": "Mn",
+        "frac_coords": [
+          0.05713,
+          0.815,
+          0.07174
+        ],
+        "coords": [
+          0.5494,
+          7.83749,
+          0.68992
+        ]
+      },
+      {
+        "species": "Mn",
+        "frac_coords": [
+          0.06737,
+          0.79417,
+          0.31493
+        ],
+        "coords": [
+          0.64787,
+          7.63721,
+          3.0286
+        ]
+      },
+      {
+        "species": "Mn",
+        "frac_coords": [
+          0.06308,
+          0.81581,
+          0.57543
+        ],
+        "coords": [
+          0.60658,
+          7.84533,
+          5.53368
+        ]
+      },
+      {
+        "species": "Mn",
+        "frac_coords": [
+          0.04599,
+          0.80777,
+          0.81723
+        ],
+        "coords": [
+          0.44231,
+          7.76801,
+          7.85895
+        ]
+      },
+      {
+        "species": "Mn",
+        "frac_coords": [
+          0.29985,
+          0.07431,
+          0.06545
+        ],
+        "coords": [
+          2.88351,
+          0.71459,
+          0.62938
+        ]
+      },
+      {
+        "species": "Mn",
+        "frac_coords": [
+          0.31927,
+          0.05793,
+          0.31901
+        ],
+        "coords": [
+          3.07032,
+          0.55711,
+          3.06779
+        ]
+      },
+      {
+        "species": "Mn",
+        "frac_coords": [
+          0.32105,
+          0.06436,
+          0.56438
+        ],
+        "coords": [
+          3.08739,
+          0.61895,
+          5.42737
+        ]
+      },
+      {
+        "species": "Mn",
+        "frac_coords": [
+          0.31466,
+          0.05559,
+          0.81132
+        ],
+        "coords": [
+          3.02599,
+          0.53462,
+          7.80214
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.31128,
+          0.31557,
+          0.0705
+        ],
+        "coords": [
+          2.99345,
+          3.03468,
+          0.67796
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.30403,
+          0.3115,
+          0.32435
+        ],
+        "coords": [
+          2.92375,
+          2.99557,
+          3.11916
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.30655,
+          0.30592,
+          0.56412
+        ],
+        "coords": [
+          2.94798,
+          2.94193,
+          5.4249
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.31926,
+          0.31259,
+          0.82313
+        ],
+        "coords": [
+          3.07015,
+          3.00607,
+          7.91573
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.31935,
+          0.56923,
+          0.06693
+        ],
+        "coords": [
+          3.0711,
+          5.4741,
+          0.64367
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.33112,
+          0.56086,
+          0.29647
+        ],
+        "coords": [
+          3.18426,
+          5.39356,
+          2.85105
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.32533,
+          0.55884,
+          0.56336
+        ],
+        "coords": [
+          3.12861,
+          5.37413,
+          5.41764
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.32298,
+          0.54968,
+          0.80249
+        ],
+        "coords": [
+          3.10594,
+          5.28607,
+          7.7172
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.29969,
+          0.80615,
+          0.06602
+        ],
+        "coords": [
+          2.882,
+          7.75239,
+          0.63486
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.31669,
+          0.81471,
+          0.3012
+        ],
+        "coords": [
+          3.04552,
+          7.83474,
+          2.8965
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.29402,
+          0.81293,
+          0.55873
+        ],
+        "coords": [
+          2.82747,
+          7.81767,
+          5.37304
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.31618,
+          0.81812,
+          0.81361
+        ],
+        "coords": [
+          3.04053,
+          7.86749,
+          7.82412
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.56858,
+          0.06433,
+          0.06674
+        ],
+        "coords": [
+          5.46782,
+          0.61867,
+          0.64182
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.55686,
+          0.06106,
+          0.31407
+        ],
+        "coords": [
+          5.35513,
+          0.58722,
+          3.02033
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.56906,
+          0.05935,
+          0.56667
+        ],
+        "coords": [
+          5.47246,
+          0.57075,
+          5.44943
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.56037,
+          0.06156,
+          0.81914
+        ],
+        "coords": [
+          5.38889,
+          0.59199,
+          7.87731
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.54656,
+          0.30213,
+          0.05064
+        ],
+        "coords": [
+          5.25601,
+          2.90545,
+          0.48701
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.54383,
+          0.30707,
+          0.3185
+        ],
+        "coords": [
+          5.22981,
+          2.95301,
+          3.06284
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.56022,
+          0.31408,
+          0.57121
+        ],
+        "coords": [
+          5.38742,
+          3.0204,
+          5.49314
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.57312,
+          0.31195,
+          0.82333
+        ],
+        "coords": [
+          5.51148,
+          2.99987,
+          7.91762
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.56324,
+          0.5558,
+          0.05774
+        ],
+        "coords": [
+          5.41643,
+          5.34492,
+          0.55531
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.55066,
+          0.55539,
+          0.30964
+        ],
+        "coords": [
+          5.29544,
+          5.34101,
+          2.97764
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.56893,
+          0.57627,
+          0.55144
+        ],
+        "coords": [
+          5.47116,
+          5.54172,
+          5.303
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.56564,
+          0.55418,
+          0.8163
+        ],
+        "coords": [
+          5.43956,
+          5.32929,
+          7.85001
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.56145,
+          0.79785,
+          0.06993
+        ],
+        "coords": [
+          5.39925,
+          7.67263,
+          0.67245
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.55766,
+          0.80823,
+          0.30394
+        ],
+        "coords": [
+          5.36279,
+          7.77241,
+          2.92289
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.55727,
+          0.81592,
+          0.56099
+        ],
+        "coords": [
+          5.359,
+          7.84641,
+          5.39478
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.56513,
+          0.8154,
+          0.82307
+        ],
+        "coords": [
+          5.43462,
+          7.84133,
+          7.91509
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.80976,
+          0.05069,
+          0.07104
+        ],
+        "coords": [
+          7.78712,
+          0.48742,
+          0.68314
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.80985,
+          0.07142,
+          0.31557
+        ],
+        "coords": [
+          7.78799,
+          0.68679,
+          3.03468
+        ]
+      }
+    ],
+    "cif": "# generated using pymatgen\ndata_Sr3La7Mn10O30\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   9.61660219\n_cell_length_b   9.61660219\n_cell_length_c   9.61660219\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Sr3La7Mn10O30\n_chemical_formula_sum   'Sr3 La7 Mn10 O30'\n_cell_volume   889.33411642\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Sr  Sr0  1  0.07631880  0.05022911  0.06941062  1\n  Sr  Sr1  1  0.05987180  0.06200941  0.30407681  1\n  Sr  Sr2  1  0.05982435  0.07290036  0.56716124  1\n  La  La3  1  0.07635849  0.07191930  0.81601269  1\n  La  La4  1  0.07645148  0.31601195  0.06912391  1\n  La  La5  1  0.06012743  0.31303237  0.30692061  1\n  La  La6  1  0.07041667  0.30307357  0.56875880  1\n  La  La7  1  0.06097479  0.32186998  0.81850695  1\n  La  La8  1  0.07706517  0.56834620  0.04992368  1\n  La  La9  1  0.06196437  0.55312394  0.30835376  1\n  Mn  Mn10  1  0.07458983  0.56760027  0.55690856  1\n  Mn  Mn11  1  0.05439026  0.56276226  0.80276752  1\n  Mn  Mn12  1  0.05713088  0.81499608  0.07174250  1\n  Mn  Mn13  1  0.06737009  0.79416968  0.31493493  1\n  Mn  Mn14  1  0.06307627  0.81581112  0.57542968  1\n  Mn  Mn15  1  0.04599409  0.80777117  0.81722725  1\n  Mn  Mn16  1  0.29984724  0.07430759  0.06544685  1\n  Mn  Mn17  1  0.31927267  0.05793245  0.31901011  1\n  Mn  Mn18  1  0.32104777  0.06436302  0.56437521  1\n  Mn  Mn19  1  0.31466275  0.05559324  0.81131977  1\n  O  O20  1  0.31127982  0.31556715  0.07049859  1\n  O  O21  1  0.30403171  0.31149993  0.32435164  1\n  O  O22  1  0.30655129  0.30592200  0.56411845  1\n  O  O23  1  0.31925508  0.31259141  0.82313168  1\n  O  O24  1  0.31935435  0.56923456  0.06693293  1\n  O  O25  1  0.33112122  0.56085871  0.29647182  1\n  O  O26  1  0.32533403  0.55883840  0.56336304  1\n  O  O27  1  0.32297641  0.54968192  0.80248682  1\n  O  O28  1  0.29968978  0.80614691  0.06601709  1\n  O  O29  1  0.31669350  0.81471019  0.30119787  1\n  O  O30  1  0.29401917  0.81293483  0.55872579  1\n  O  O31  1  0.31617509  0.81811563  0.81360593  1\n  O  O32  1  0.56858106  0.06433369  0.06674052  1\n  O  O33  1  0.55686261  0.06106311  0.31407421  1\n  O  O34  1  0.56906423  0.05935007  0.56666934  1\n  O  O35  1  0.56037329  0.06155966  0.81913615  1\n  O  O36  1  0.54655552  0.30212822  0.05064252  1\n  O  O37  1  0.54383107  0.30707388  0.31849547  1\n  O  O38  1  0.56022093  0.31408232  0.57121374  1\n  O  O39  1  0.57312149  0.31194690  0.82332869  1\n  O  O40  1  0.56323701  0.55580081  0.05774480  1\n  O  O41  1  0.55065571  0.55539493  0.30963587  1\n  O  O42  1  0.56892868  0.57626616  0.55144255  1\n  O  O43  1  0.56564262  0.55417565  0.81629758  1\n  O  O44  1  0.56145131  0.79785275  0.06992638  1\n  O  O45  1  0.55765999  0.80822880  0.30394198  1\n  O  O46  1  0.55726573  0.81592312  0.56098605  1\n  O  O47  1  0.56512930  0.81539537  0.82306529  1\n  O  O48  1  0.80975771  0.05068514  0.07103778  1\n  O  O49  1  0.80984809  0.07141674  0.31556702  1\n",
+    "poscar": "Sr3 La7 Mn10 O30\n1.0\n   9.6166021904675780    0.0000000000000000    0.0000000000000000\n   0.0000000000000000    9.6166021904675780    0.0000000000000000\n   0.0000000000000000    0.0000000000000000    9.6166021904675780\nSr La Mn O\n3 7 10 30\ndirect\n   0.0763188017133135    0.0502291087606709    0.0694106241095855 Sr\n   0.0598717982150168    0.0620094052333692    0.3040768119143684 Sr\n   0.0598243506211530    0.0729003567575917    0.5671612419359017 Sr\n   0.0763584928432796    0.0719192951118215    0.8160126934314366 La\n   0.0764514762093423    0.3160119452699064    0.0691239054143765 La\n   0.0601274323717223    0.3130323665268737    0.3069206094135978 La\n   0.0704166714767588    0.3030735710150811    0.5687588027393413 La\n   0.0609747915399587    0.3218699767477385    0.8185069519098501 La\n   0.0770651692611744    0.5683461975291092    0.0499236779547741 La\n   0.0619643746168144    0.5531239424592415    0.3083537612610698 La\n   0.0745898274662138    0.5676002704871815    0.5569085565713701 Mn\n   0.0543902610684768    0.5627622567430101    0.8027675188049510 Mn\n   0.0571308777808274    0.8149960757724100    0.0717424962888536 Mn\n   0.0673700917777955    0.7941696839312152    0.3149349338322421 Mn\n   0.0630762685858606    0.8158111222829816    0.5754296774532096 Mn\n   0.0459940937855621    0.8077711725984712    0.8172272505823468 Mn\n   0.2998472448043685    0.0743075923844281    0.0654468529016053 Mn\n   0.3192726718867472    0.0579324507078256    0.3190101095197297 Mn\n   0.3210477724479123    0.0643630241610973    0.5643752071415896 Mn\n   0.3146627459142538    0.0555932378820849    0.8113197705580771 Mn\n   0.3112798197403811    0.3155671509148280    0.0704985939752824 O\n   0.3040317113441727    0.3114999277574434    0.3243516443812718 O\n   0.3065512941694995    0.3059219998616775    0.5641184495346495 O\n   0.3192550815238825    0.3125914084444853    0.8231316847234960 O\n   0.3193543518605322    0.5692345605351204    0.0669329320105927 O\n   0.3311212248027687    0.5608587064890717    0.2964718216634679 O\n   0.3253340348921371    0.5588384045523453    0.5633630435547443 O\n   0.3229764054788842    0.5496819236715286    0.8024868222871508 O\n   0.2996897765030492    0.8061469096797966    0.0660170928481359 O\n   0.3166935027425022    0.8147101934346285    0.3011978729288611 O\n   0.2940191725069389    0.8129348286831231    0.5587257917308933 O\n   0.3161750861737329    0.8181156290097702    0.8136059314564694 O\n   0.5685810646830068    0.0643336909929206    0.0667405176448117 O\n   0.5568626138970409    0.0610631086893483    0.3140742087732556 O\n   0.5690642278033393    0.0593500706222034    0.5666693380458570 O\n   0.5603732896646769    0.0615596626613750    0.8191361523361926 O\n   0.5465555170315668    0.3021282213754019    0.0506425168204574 O\n   0.5438310710412135    0.3070738844787586    0.3184954711978219 O\n   0.5602209274689394    0.3140823206555348    0.5712137399736863 O\n   0.5731214890581415    0.3119468965221909    0.8233286871165552 O\n   0.5632370132674729    0.5558008142093803    0.0577447971824101 O\n   0.5506557078994798    0.5553949291701308    0.3096358664954046 O\n   0.5689286801550288    0.5762661586493278    0.5514425478769837 O\n   0.5656426197460793    0.5541756484867397    0.8162975767077056 O\n   0.5614513067944982    0.7978527533932197    0.0699263759325479 O\n   0.5576599942975301    0.8082287980930115    0.3039419807096825 O\n   0.5572657337864996    0.8159231235255593    0.5609860452725087 O\n   0.5651292960182599    0.8153953748314308    0.8230652932442253 O\n   0.8097577107930850    0.0506851374652341    0.0710377793325759 O\n   0.8098480946232219    0.0714167395566190    0.3155670169054597 O\n",
+    "rationale": "Initial reference/prototype crystal",
+    "validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "min_distance": 2.1156,
+      "min_radius_ratio": 0.561,
+      "volume_per_atom": 17.7867,
+      "density": 4.2283,
+      "formula": "Sr3La7Mn10O30",
+      "elements": [
+        "Sr",
+        "La",
+        "Mn",
+        "O"
+      ],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "composition_match": true,
+      "element_compatible": true,
+      "charge_balanced_heuristic": true
+    },
+    "stability": {
+      "predicted_energy_per_atom": -3.88131,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "stability_label": "hull_unavailable",
+      "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+      "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+    },
+    "export_paths": {
+      "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Sr3La7Mn10O30_g0_ed7a4f261340.cif",
+      "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Sr3La7Mn10O30_g0_ed7a4f261340.vasp",
+      "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Sr3La7Mn10O30_g0_ed7a4f261340.json"
+    }
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "g0_ed7a4f261340",
+      "fingerprint": "ed7a4f261340",
+      "formula": "Sr3La7Mn10O30",
+      "full_formula": "Sr3 La7 Mn10 O30",
+      "elements": [
+        "Sr",
+        "La",
+        "Mn",
+        "O"
+      ],
+      "atom_count": 50,
+      "num_sites": 50,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.29813,
+      "fitness_components": {
+        "energy_score": 0.43084,
+        "force_score": 0.00039,
+        "novelty_score": 0.30545,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -3.88131,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 7.84319,
+      "novelty_score": 0.3055,
+      "is_valid": true,
+      "relaxation_status": "not_relaxed",
+      "relaxation_comparison": {},
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 889.334,
+      "density": 4.2283,
+      "lattice": {
+        "a": 9.6166,
+        "b": 9.6166,
+        "c": 9.6166,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.07632,
+            0.05023,
+            0.06941
+          ],
+          "coords": [
+            0.73393,
+            0.48303,
+            0.66749
+          ]
+        },
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.05987,
+            0.06201,
+            0.30408
+          ],
+          "coords": [
+            0.57576,
+            0.59632,
+            2.92419
+          ]
+        },
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.05982,
+            0.0729,
+            0.56716
+          ],
+          "coords": [
+            0.57531,
+            0.70105,
+            5.45416
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.07636,
+            0.07192,
+            0.81601
+          ],
+          "coords": [
+            0.73431,
+            0.69162,
+            7.84727
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.07645,
+            0.31601,
+            0.06912
+          ],
+          "coords": [
+            0.7352,
+            3.03896,
+            0.66474
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.06013,
+            0.31303,
+            0.30692
+          ],
+          "coords": [
+            0.57822,
+            3.01031,
+            2.95153
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.07042,
+            0.30307,
+            0.56876
+          ],
+          "coords": [
+            0.67717,
+            2.91454,
+            5.46953
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.06097,
+            0.32187,
+            0.81851
+          ],
+          "coords": [
+            0.58637,
+            3.0953,
+            7.87126
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.07707,
+            0.56835,
+            0.04992
+          ],
+          "coords": [
+            0.74111,
+            5.46556,
+            0.4801
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.06196,
+            0.55312,
+            0.30835
+          ],
+          "coords": [
+            0.59589,
+            5.31917,
+            2.96532
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.07459,
+            0.5676,
+            0.55691
+          ],
+          "coords": [
+            0.7173,
+            5.45839,
+            5.35557
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.05439,
+            0.56276,
+            0.80277
+          ],
+          "coords": [
+            0.52305,
+            5.41186,
+            7.7199
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.05713,
+            0.815,
+            0.07174
+          ],
+          "coords": [
+            0.5494,
+            7.83749,
+            0.68992
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.06737,
+            0.79417,
+            0.31493
+          ],
+          "coords": [
+            0.64787,
+            7.63721,
+            3.0286
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.06308,
+            0.81581,
+            0.57543
+          ],
+          "coords": [
+            0.60658,
+            7.84533,
+            5.53368
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.04599,
+            0.80777,
+            0.81723
+          ],
+          "coords": [
+            0.44231,
+            7.76801,
+            7.85895
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.29985,
+            0.07431,
+            0.06545
+          ],
+          "coords": [
+            2.88351,
+            0.71459,
+            0.62938
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.31927,
+            0.05793,
+            0.31901
+          ],
+          "coords": [
+            3.07032,
+            0.55711,
+            3.06779
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.32105,
+            0.06436,
+            0.56438
+          ],
+          "coords": [
+            3.08739,
+            0.61895,
+            5.42737
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.31466,
+            0.05559,
+            0.81132
+          ],
+          "coords": [
+            3.02599,
+            0.53462,
+            7.80214
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31128,
+            0.31557,
+            0.0705
+          ],
+          "coords": [
+            2.99345,
+            3.03468,
+            0.67796
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.30403,
+            0.3115,
+            0.32435
+          ],
+          "coords": [
+            2.92375,
+            2.99557,
+            3.11916
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.30655,
+            0.30592,
+            0.56412
+          ],
+          "coords": [
+            2.94798,
+            2.94193,
+            5.4249
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31926,
+            0.31259,
+            0.82313
+          ],
+          "coords": [
+            3.07015,
+            3.00607,
+            7.91573
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31935,
+            0.56923,
+            0.06693
+          ],
+          "coords": [
+            3.0711,
+            5.4741,
+            0.64367
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.33112,
+            0.56086,
+            0.29647
+          ],
+          "coords": [
+            3.18426,
+            5.39356,
+            2.85105
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.32533,
+            0.55884,
+            0.56336
+          ],
+          "coords": [
+            3.12861,
+            5.37413,
+            5.41764
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.32298,
+            0.54968,
+            0.80249
+          ],
+          "coords": [
+            3.10594,
+            5.28607,
+            7.7172
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.29969,
+            0.80615,
+            0.06602
+          ],
+          "coords": [
+            2.882,
+            7.75239,
+            0.63486
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31669,
+            0.81471,
+            0.3012
+          ],
+          "coords": [
+            3.04552,
+            7.83474,
+            2.8965
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.29402,
+            0.81293,
+            0.55873
+          ],
+          "coords": [
+            2.82747,
+            7.81767,
+            5.37304
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31618,
+            0.81812,
+            0.81361
+          ],
+          "coords": [
+            3.04053,
+            7.86749,
+            7.82412
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56858,
+            0.06433,
+            0.06674
+          ],
+          "coords": [
+            5.46782,
+            0.61867,
+            0.64182
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55686,
+            0.06106,
+            0.31407
+          ],
+          "coords": [
+            5.35513,
+            0.58722,
+            3.02033
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56906,
+            0.05935,
+            0.56667
+          ],
+          "coords": [
+            5.47246,
+            0.57075,
+            5.44943
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56037,
+            0.06156,
+            0.81914
+          ],
+          "coords": [
+            5.38889,
+            0.59199,
+            7.87731
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.54656,
+            0.30213,
+            0.05064
+          ],
+          "coords": [
+            5.25601,
+            2.90545,
+            0.48701
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.54383,
+            0.30707,
+            0.3185
+          ],
+          "coords": [
+            5.22981,
+            2.95301,
+            3.06284
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56022,
+            0.31408,
+            0.57121
+          ],
+          "coords": [
+            5.38742,
+            3.0204,
+            5.49314
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.57312,
+            0.31195,
+            0.82333
+          ],
+          "coords": [
+            5.51148,
+            2.99987,
+            7.91762
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56324,
+            0.5558,
+            0.05774
+          ],
+          "coords": [
+            5.41643,
+            5.34492,
+            0.55531
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55066,
+            0.55539,
+            0.30964
+          ],
+          "coords": [
+            5.29544,
+            5.34101,
+            2.97764
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56893,
+            0.57627,
+            0.55144
+          ],
+          "coords": [
+            5.47116,
+            5.54172,
+            5.303
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56564,
+            0.55418,
+            0.8163
+          ],
+          "coords": [
+            5.43956,
+            5.32929,
+            7.85001
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56145,
+            0.79785,
+            0.06993
+          ],
+          "coords": [
+            5.39925,
+            7.67263,
+            0.67245
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55766,
+            0.80823,
+            0.30394
+          ],
+          "coords": [
+            5.36279,
+            7.77241,
+            2.92289
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55727,
+            0.81592,
+            0.56099
+          ],
+          "coords": [
+            5.359,
+            7.84641,
+            5.39478
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56513,
+            0.8154,
+            0.82307
+          ],
+          "coords": [
+            5.43462,
+            7.84133,
+            7.91509
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.80976,
+            0.05069,
+            0.07104
+          ],
+          "coords": [
+            7.78712,
+            0.48742,
+            0.68314
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.80985,
+            0.07142,
+            0.31557
+          ],
+          "coords": [
+            7.78799,
+            0.68679,
+            3.03468
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Sr3La7Mn10O30\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   9.61660219\n_cell_length_b   9.61660219\n_cell_length_c   9.61660219\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Sr3La7Mn10O30\n_chemical_formula_sum   'Sr3 La7 Mn10 O30'\n_cell_volume   889.33411642\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Sr  Sr0  1  0.07631880  0.05022911  0.06941062  1\n  Sr  Sr1  1  0.05987180  0.06200941  0.30407681  1\n  Sr  Sr2  1  0.05982435  0.07290036  0.56716124  1\n  La  La3  1  0.07635849  0.07191930  0.81601269  1\n  La  La4  1  0.07645148  0.31601195  0.06912391  1\n  La  La5  1  0.06012743  0.31303237  0.30692061  1\n  La  La6  1  0.07041667  0.30307357  0.56875880  1\n  La  La7  1  0.06097479  0.32186998  0.81850695  1\n  La  La8  1  0.07706517  0.56834620  0.04992368  1\n  La  La9  1  0.06196437  0.55312394  0.30835376  1\n  Mn  Mn10  1  0.07458983  0.56760027  0.55690856  1\n  Mn  Mn11  1  0.05439026  0.56276226  0.80276752  1\n  Mn  Mn12  1  0.05713088  0.81499608  0.07174250  1\n  Mn  Mn13  1  0.06737009  0.79416968  0.31493493  1\n  Mn  Mn14  1  0.06307627  0.81581112  0.57542968  1\n  Mn  Mn15  1  0.04599409  0.80777117  0.81722725  1\n  Mn  Mn16  1  0.29984724  0.07430759  0.06544685  1\n  Mn  Mn17  1  0.31927267  0.05793245  0.31901011  1\n  Mn  Mn18  1  0.32104777  0.06436302  0.56437521  1\n  Mn  Mn19  1  0.31466275  0.05559324  0.81131977  1\n  O  O20  1  0.31127982  0.31556715  0.07049859  1\n  O  O21  1  0.30403171  0.31149993  0.32435164  1\n  O  O22  1  0.30655129  0.30592200  0.56411845  1\n  O  O23  1  0.31925508  0.31259141  0.82313168  1\n  O  O24  1  0.31935435  0.56923456  0.06693293  1\n  O  O25  1  0.33112122  0.56085871  0.29647182  1\n  O  O26  1  0.32533403  0.55883840  0.56336304  1\n  O  O27  1  0.32297641  0.54968192  0.80248682  1\n  O  O28  1  0.29968978  0.80614691  0.06601709  1\n  O  O29  1  0.31669350  0.81471019  0.30119787  1\n  O  O30  1  0.29401917  0.81293483  0.55872579  1\n  O  O31  1  0.31617509  0.81811563  0.81360593  1\n  O  O32  1  0.56858106  0.06433369  0.06674052  1\n  O  O33  1  0.55686261  0.06106311  0.31407421  1\n  O  O34  1  0.56906423  0.05935007  0.56666934  1\n  O  O35  1  0.56037329  0.06155966  0.81913615  1\n  O  O36  1  0.54655552  0.30212822  0.05064252  1\n  O  O37  1  0.54383107  0.30707388  0.31849547  1\n  O  O38  1  0.56022093  0.31408232  0.57121374  1\n  O  O39  1  0.57312149  0.31194690  0.82332869  1\n  O  O40  1  0.56323701  0.55580081  0.05774480  1\n  O  O41  1  0.55065571  0.55539493  0.30963587  1\n  O  O42  1  0.56892868  0.57626616  0.55144255  1\n  O  O43  1  0.56564262  0.55417565  0.81629758  1\n  O  O44  1  0.56145131  0.79785275  0.06992638  1\n  O  O45  1  0.55765999  0.80822880  0.30394198  1\n  O  O46  1  0.55726573  0.81592312  0.56098605  1\n  O  O47  1  0.56512930  0.81539537  0.82306529  1\n  O  O48  1  0.80975771  0.05068514  0.07103778  1\n  O  O49  1  0.80984809  0.07141674  0.31556702  1\n",
+      "poscar": "Sr3 La7 Mn10 O30\n1.0\n   9.6166021904675780    0.0000000000000000    0.0000000000000000\n   0.0000000000000000    9.6166021904675780    0.0000000000000000\n   0.0000000000000000    0.0000000000000000    9.6166021904675780\nSr La Mn O\n3 7 10 30\ndirect\n   0.0763188017133135    0.0502291087606709    0.0694106241095855 Sr\n   0.0598717982150168    0.0620094052333692    0.3040768119143684 Sr\n   0.0598243506211530    0.0729003567575917    0.5671612419359017 Sr\n   0.0763584928432796    0.0719192951118215    0.8160126934314366 La\n   0.0764514762093423    0.3160119452699064    0.0691239054143765 La\n   0.0601274323717223    0.3130323665268737    0.3069206094135978 La\n   0.0704166714767588    0.3030735710150811    0.5687588027393413 La\n   0.0609747915399587    0.3218699767477385    0.8185069519098501 La\n   0.0770651692611744    0.5683461975291092    0.0499236779547741 La\n   0.0619643746168144    0.5531239424592415    0.3083537612610698 La\n   0.0745898274662138    0.5676002704871815    0.5569085565713701 Mn\n   0.0543902610684768    0.5627622567430101    0.8027675188049510 Mn\n   0.0571308777808274    0.8149960757724100    0.0717424962888536 Mn\n   0.0673700917777955    0.7941696839312152    0.3149349338322421 Mn\n   0.0630762685858606    0.8158111222829816    0.5754296774532096 Mn\n   0.0459940937855621    0.8077711725984712    0.8172272505823468 Mn\n   0.2998472448043685    0.0743075923844281    0.0654468529016053 Mn\n   0.3192726718867472    0.0579324507078256    0.3190101095197297 Mn\n   0.3210477724479123    0.0643630241610973    0.5643752071415896 Mn\n   0.3146627459142538    0.0555932378820849    0.8113197705580771 Mn\n   0.3112798197403811    0.3155671509148280    0.0704985939752824 O\n   0.3040317113441727    0.3114999277574434    0.3243516443812718 O\n   0.3065512941694995    0.3059219998616775    0.5641184495346495 O\n   0.3192550815238825    0.3125914084444853    0.8231316847234960 O\n   0.3193543518605322    0.5692345605351204    0.0669329320105927 O\n   0.3311212248027687    0.5608587064890717    0.2964718216634679 O\n   0.3253340348921371    0.5588384045523453    0.5633630435547443 O\n   0.3229764054788842    0.5496819236715286    0.8024868222871508 O\n   0.2996897765030492    0.8061469096797966    0.0660170928481359 O\n   0.3166935027425022    0.8147101934346285    0.3011978729288611 O\n   0.2940191725069389    0.8129348286831231    0.5587257917308933 O\n   0.3161750861737329    0.8181156290097702    0.8136059314564694 O\n   0.5685810646830068    0.0643336909929206    0.0667405176448117 O\n   0.5568626138970409    0.0610631086893483    0.3140742087732556 O\n   0.5690642278033393    0.0593500706222034    0.5666693380458570 O\n   0.5603732896646769    0.0615596626613750    0.8191361523361926 O\n   0.5465555170315668    0.3021282213754019    0.0506425168204574 O\n   0.5438310710412135    0.3070738844787586    0.3184954711978219 O\n   0.5602209274689394    0.3140823206555348    0.5712137399736863 O\n   0.5731214890581415    0.3119468965221909    0.8233286871165552 O\n   0.5632370132674729    0.5558008142093803    0.0577447971824101 O\n   0.5506557078994798    0.5553949291701308    0.3096358664954046 O\n   0.5689286801550288    0.5762661586493278    0.5514425478769837 O\n   0.5656426197460793    0.5541756484867397    0.8162975767077056 O\n   0.5614513067944982    0.7978527533932197    0.0699263759325479 O\n   0.5576599942975301    0.8082287980930115    0.3039419807096825 O\n   0.5572657337864996    0.8159231235255593    0.5609860452725087 O\n   0.5651292960182599    0.8153953748314308    0.8230652932442253 O\n   0.8097577107930850    0.0506851374652341    0.0710377793325759 O\n   0.8098480946232219    0.0714167395566190    0.3155670169054597 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.1156,
+        "min_radius_ratio": 0.561,
+        "volume_per_atom": 17.7867,
+        "density": 4.2283,
+        "formula": "Sr3La7Mn10O30",
+        "elements": [
+          "Sr",
+          "La",
+          "Mn",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.88131,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Sr3La7Mn10O30_g0_ed7a4f261340.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Sr3La7Mn10O30_g0_ed7a4f261340.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Sr3La7Mn10O30_g0_ed7a4f261340.json"
+      }
+    },
+    {
+      "candidate_id": "g0_3f384560c74d",
+      "fingerprint": "3f384560c74d",
+      "formula": "Sr3La7Mn10O30",
+      "full_formula": "Sr3 La7 Mn10 O30",
+      "elements": [
+        "Sr",
+        "La",
+        "Mn",
+        "O"
+      ],
+      "atom_count": 50,
+      "num_sites": 50,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.29404,
+      "fitness_components": {
+        "energy_score": 0.45379,
+        "force_score": 0.00358,
+        "novelty_score": 0.21868,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -4.08807,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 5.63209,
+      "novelty_score": 0.2187,
+      "is_valid": true,
+      "relaxation_status": "not_relaxed",
+      "relaxation_comparison": {},
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 1158.4,
+      "density": 3.2462,
+      "lattice": {
+        "a": 10.5023,
+        "b": 10.5023,
+        "c": 10.5023,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.06123,
+            0.05421,
+            0.0491
+          ],
+          "coords": [
+            0.64307,
+            0.56938,
+            0.51569
+          ]
+        },
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.05861,
+            0.06207,
+            0.32664
+          ],
+          "coords": [
+            0.61554,
+            0.65188,
+            3.43052
+          ]
+        },
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.06354,
+            0.07036,
+            0.55851
+          ],
+          "coords": [
+            0.66734,
+            0.73896,
+            5.86562
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.05302,
+            0.05478,
+            0.8067
+          ],
+          "coords": [
+            0.55684,
+            0.57531,
+            8.47222
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.07953,
+            0.30593,
+            0.06921
+          ],
+          "coords": [
+            0.83523,
+            3.21297,
+            0.72685
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.05528,
+            0.31995,
+            0.31558
+          ],
+          "coords": [
+            0.58053,
+            3.36025,
+            3.31432
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.06125,
+            0.31217,
+            0.55726
+          ],
+          "coords": [
+            0.64324,
+            3.27856,
+            5.85255
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.06607,
+            0.30886,
+            0.8027
+          ],
+          "coords": [
+            0.69387,
+            3.24375,
+            8.43018
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.05228,
+            0.56388,
+            0.07513
+          ],
+          "coords": [
+            0.54903,
+            5.92207,
+            0.78907
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.06378,
+            0.56155,
+            0.31479
+          ],
+          "coords": [
+            0.66984,
+            5.8976,
+            3.306
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.07295,
+            0.56426,
+            0.55921
+          ],
+          "coords": [
+            0.76612,
+            5.926,
+            5.87304
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.07135,
+            0.56593,
+            0.82479
+          ],
+          "coords": [
+            0.74935,
+            5.94359,
+            8.66219
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.06397,
+            0.8027,
+            0.05155
+          ],
+          "coords": [
+            0.67179,
+            8.43027,
+            0.54145
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.07571,
+            0.82629,
+            0.31106
+          ],
+          "coords": [
+            0.79511,
+            8.67797,
+            3.2669
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.05943,
+            0.82419,
+            0.55364
+          ],
+          "coords": [
+            0.6242,
+            8.65594,
+            5.81455
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.05534,
+            0.81765,
+            0.80934
+          ],
+          "coords": [
+            0.58122,
+            8.5872,
+            8.5
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.31246,
+            0.06119,
+            0.0652
+          ],
+          "coords": [
+            3.28155,
+            0.64266,
+            0.68476
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.32376,
+            0.06322,
+            0.31765
+          ],
+          "coords": [
+            3.40024,
+            0.66401,
+            3.33608
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.2961,
+            0.06211,
+            0.55575
+          ],
+          "coords": [
+            3.10973,
+            0.6523,
+            5.83672
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.30275,
+            0.05547,
+            0.80983
+          ],
+          "coords": [
+            3.17958,
+            0.58262,
+            8.50508
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31983,
+            0.30189,
+            0.06275
+          ],
+          "coords": [
+            3.35893,
+            3.17054,
+            0.65897
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.30863,
+            0.30988,
+            0.32052
+          ],
+          "coords": [
+            3.2413,
+            3.25445,
+            3.36623
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.3168,
+            0.3232,
+            0.56126
+          ],
+          "coords": [
+            3.32719,
+            3.39435,
+            5.89459
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.30693,
+            0.31071,
+            0.81444
+          ],
+          "coords": [
+            3.22351,
+            3.26317,
+            8.55353
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31391,
+            0.55382,
+            0.06322
+          ],
+          "coords": [
+            3.29682,
+            5.81646,
+            0.664
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31433,
+            0.58264,
+            0.32751
+          ],
+          "coords": [
+            3.30116,
+            6.11908,
+            3.43967
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.30567,
+            0.5602,
+            0.55079
+          ],
+          "coords": [
+            3.21029,
+            5.88342,
+            5.78461
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.30777,
+            0.56502,
+            0.82215
+          ],
+          "coords": [
+            3.23235,
+            5.93408,
+            8.63447
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.30667,
+            0.80727,
+            0.04532
+          ],
+          "coords": [
+            3.22073,
+            8.47819,
+            0.47598
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.3112,
+            0.804,
+            0.30826
+          ],
+          "coords": [
+            3.26831,
+            8.44389,
+            3.2375
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.30549,
+            0.81175,
+            0.54844
+          ],
+          "coords": [
+            3.20831,
+            8.52523,
+            5.75989
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.30076,
+            0.82953,
+            0.8022
+          ],
+          "coords": [
+            3.15872,
+            8.71205,
+            8.42499
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55373,
+            0.0772,
+            0.08574
+          ],
+          "coords": [
+            5.81542,
+            0.81073,
+            0.90048
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55313,
+            0.05955,
+            0.31523
+          ],
+          "coords": [
+            5.80913,
+            0.62546,
+            3.31068
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.57633,
+            0.05461,
+            0.56054
+          ],
+          "coords": [
+            6.05281,
+            0.57348,
+            5.88696
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56872,
+            0.06598,
+            0.80949
+          ],
+          "coords": [
+            5.97288,
+            0.69292,
+            8.50155
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56143,
+            0.3015,
+            0.06059
+          ],
+          "coords": [
+            5.89632,
+            3.16646,
+            0.63639
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56037,
+            0.31436,
+            0.30806
+          ],
+          "coords": [
+            5.88519,
+            3.30149,
+            3.23532
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56627,
+            0.3206,
+            0.56374
+          ],
+          "coords": [
+            5.94719,
+            3.36707,
+            5.92063
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56531,
+            0.31293,
+            0.8125
+          ],
+          "coords": [
+            5.93712,
+            3.28645,
+            8.53316
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55673,
+            0.56503,
+            0.06172
+          ],
+          "coords": [
+            5.84694,
+            5.93416,
+            0.64822
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.57925,
+            0.57509,
+            0.31559
+          ],
+          "coords": [
+            6.08343,
+            6.03976,
+            3.3144
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5564,
+            0.5536,
+            0.57203
+          ],
+          "coords": [
+            5.84346,
+            5.8141,
+            6.00765
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5646,
+            0.56634,
+            0.79854
+          ],
+          "coords": [
+            5.92964,
+            5.94791,
+            8.38657
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56992,
+            0.81614,
+            0.05362
+          ],
+          "coords": [
+            5.98549,
+            8.57133,
+            0.5631
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55873,
+            0.81461,
+            0.31292
+          ],
+          "coords": [
+            5.86795,
+            8.55531,
+            3.28639
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56016,
+            0.81167,
+            0.56048
+          ],
+          "coords": [
+            5.88302,
+            8.52446,
+            5.8864
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56372,
+            0.82427,
+            0.79197
+          ],
+          "coords": [
+            5.92039,
+            8.65679,
+            8.31751
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.81061,
+            0.06391,
+            0.06487
+          ],
+          "coords": [
+            8.51325,
+            0.67123,
+            0.68127
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.80952,
+            0.04845,
+            0.31512
+          ],
+          "coords": [
+            8.5019,
+            0.5088,
+            3.30954
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Sr3La7Mn10O30\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   10.50234187\n_cell_length_b   10.50234187\n_cell_length_c   10.50234187\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Sr3La7Mn10O30\n_chemical_formula_sum   'Sr3 La7 Mn10 O30'\n_cell_volume   1158.39974492\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Sr  Sr0  1  0.06123092  0.05421477  0.04910254  1\n  Sr  Sr1  1  0.05860954  0.06206974  0.32664344  1\n  Sr  Sr2  1  0.06354220  0.07036192  0.55850564  1\n  La  La3  1  0.05302045  0.05477907  0.80669819  1\n  La  La4  1  0.07952776  0.30592891  0.06920791  1\n  La  La5  1  0.05527658  0.31995258  0.31557961  1\n  La  La6  1  0.06124690  0.31217390  0.55726170  1\n  La  La7  1  0.06606858  0.30886013  0.80269515  1\n  La  La8  1  0.05227650  0.56388070  0.07513273  1\n  La  La9  1  0.06377993  0.56155089  0.31478661  1\n  Mn  Mn10  1  0.07294801  0.56425506  0.55921258  1\n  Mn  Mn11  1  0.07135031  0.56593005  0.82478605  1\n  Mn  Mn12  1  0.06396588  0.80270425  0.05155473  1\n  Mn  Mn13  1  0.07570742  0.82628933  0.31106385  1\n  Mn  Mn14  1  0.05943450  0.82419155  0.55364363  1\n  Mn  Mn15  1  0.05534218  0.81764661  0.80934316  1\n  Mn  Mn16  1  0.31245903  0.06119246  0.06520060  1\n  Mn  Mn17  1  0.32375985  0.06322468  0.31765151  1\n  Mn  Mn18  1  0.29609862  0.06211025  0.55575416  1\n  Mn  Mn19  1  0.30274950  0.05547478  0.80982701  1\n  O  O20  1  0.31982722  0.30188886  0.06274505  1\n  O  O21  1  0.30862664  0.30987862  0.32052206  1\n  O  O22  1  0.31680492  0.32319918  0.56126395  1\n  O  O23  1  0.30693246  0.31070913  0.81443997  1\n  O  O24  1  0.31391259  0.55382490  0.06322392  1\n  O  O25  1  0.31432583  0.58263979  0.32751476  1\n  O  O26  1  0.30567405  0.56020093  0.55079246  1\n  O  O27  1  0.30777434  0.56502484  0.82214683  1\n  O  O28  1  0.30666733  0.80726683  0.04532169  1\n  O  O29  1  0.31119867  0.80400068  0.30826448  1\n  O  O30  1  0.30548511  0.81174590  0.54843817  1\n  O  O31  1  0.30076364  0.82953398  0.80220062  1\n  O  O32  1  0.55372572  0.07719531  0.08574054  1\n  O  O33  1  0.55312747  0.05955401  0.31523244  1\n  O  O34  1  0.57632958  0.05460514  0.56053778  1\n  O  O35  1  0.56871870  0.06597813  0.80949075  1\n  O  O36  1  0.56142942  0.30150083  0.06059461  1\n  O  O37  1  0.56036890  0.31435736  0.30805738  1\n  O  O38  1  0.56627231  0.32060173  0.56374343  1\n  O  O39  1  0.56531405  0.31292524  0.81250068  1\n  O  O40  1  0.55672754  0.56503195  0.06172171  1\n  O  O41  1  0.57924535  0.57508684  0.31558677  1\n  O  O42  1  0.55639554  0.55360071  0.57202914  1\n  O  O43  1  0.56460199  0.56634115  0.79854331  1\n  O  O44  1  0.56991951  0.81613536  0.05361655  1\n  O  O45  1  0.55872780  0.81460974  0.31291973  1\n  O  O46  1  0.56016263  0.81167209  0.56048418  1\n  O  O47  1  0.56372050  0.82427194  0.79196673  1\n  O  O48  1  0.81060520  0.06391210  0.06486795  1\n  O  O49  1  0.80952468  0.04844623  0.31512396  1\n",
+      "poscar": "Sr3 La7 Mn10 O30\n1.0\n  10.5023418659053771    0.0000000000000000    0.0000000000000000\n   0.0000000000000000   10.5023418659053771    0.0000000000000000\n   0.0000000000000000    0.0000000000000000   10.5023418659053771\nSr La Mn O\n3 7 10 30\ndirect\n   0.0612309213036905    0.0542147699773935    0.0491025364423651 Sr\n   0.0586095367274134    0.0620697395934534    0.3266434393086390 Sr\n   0.0635421961717831    0.0703619160881845    0.5585056352116868 Sr\n   0.0530204498686638    0.0547790659021410    0.8066981914837140 La\n   0.0795277578594813    0.3059289065662049    0.0692079136298908 La\n   0.0552765825753038    0.3199525841029939    0.3155796077288469 La\n   0.0612468968187353    0.3121738997909165    0.5572616984365649 La\n   0.0660685776118566    0.3088601321572738    0.8026951538898620 La\n   0.0522764994054430    0.5638807033417770    0.0751327300512835 La\n   0.0637799329085875    0.5615508933911210    0.3147866091168203 La\n   0.0729480139336546    0.5642550600109109    0.5592125821533301 Mn\n   0.0713503096804791    0.5659300515076929    0.8247860479359679 Mn\n   0.0639658754977752    0.8027042477462359    0.0515547264060347 Mn\n   0.0757074234578500    0.8262893257662663    0.3110638462937392 Mn\n   0.0594345014309121    0.8241915543379377    0.5536436345436521 Mn\n   0.0553421838483534    0.8176466143575124    0.8093431590171233 Mn\n   0.3124590250662394    0.0611924568118039    0.0652005963903915 Mn\n   0.3237598548905097    0.0632246792552140    0.3176515103462149 Mn\n   0.2960986231917518    0.0621102527845591    0.5557541578376570 Mn\n   0.3027494955166110    0.0554747810645700    0.8098270124743935 Mn\n   0.3198272203388481    0.3018888582580835    0.0627450519407553 O\n   0.3086266445333314    0.3098786152451043    0.3205220626024368 O\n   0.3168049234960314    0.3231991848595420    0.5612639545660008 O\n   0.3069324591066344    0.3107091294649560    0.8144399743301698 O\n   0.3139125868676297    0.5538248954221331    0.0632239182530230 O\n   0.3143258266411113    0.5826397923002714    0.3275147568902533 O\n   0.3056740531955294    0.5602009331076065    0.5507924639853040 O\n   0.3077743438882921    0.5650248400287228    0.8221468289671059 O\n   0.3066673292980511    0.8072668284794576    0.0453216877620908 O\n   0.3111986726356407    0.8040006847051235    0.3082644845810714 O\n   0.3054851137746593    0.8117458995659795    0.5484381728691470 O\n   0.3007636380368721    0.8295339768962264    0.8022006193498078 O\n   0.5537257153723629    0.0771953082265705    0.0857405373539233 O\n   0.5531274669693973    0.0595540083456958    0.3152324444075241 O\n   0.5763295811552447    0.0546051433725741    0.5605377772324631 O\n   0.5687187006084939    0.0659781285957329    0.8094907514301592 O\n   0.5614294162838717    0.3015008335330401    0.0605946100482027 O\n   0.5603689000799283    0.3143573591170101    0.3080573822494479 O\n   0.5662723081803611    0.3206017265425586    0.5637434346213477 O\n   0.5653140512671936    0.3129252427806229    0.8125006751447313 O\n   0.5567275357316572    0.5650319540933865    0.0617217072126921 O\n   0.5792453464714448    0.5750868392198020    0.3155867724204520 O\n   0.5563955423224418    0.5536007082241327    0.5720291436247109 O\n   0.5646019938011771    0.5663411472271329    0.7985433121042065 O\n   0.5699195078524655    0.8161353627057149    0.0536165545246842 O\n   0.5587278015404004    0.8146097376348521    0.3129197343868499 O\n   0.5601626305135715    0.8116720938554723    0.5604841809743449 O\n   0.5637205000968197    0.8242719357839453    0.7919667324725497 O\n   0.8106051978839225    0.0639120993709796    0.0648679519174968 O\n   0.8095246833494297    0.0484462257401713    0.3151239638697129 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.3338,
+        "min_radius_ratio": 0.6093,
+        "volume_per_atom": 23.168,
+        "density": 3.2462,
+        "formula": "Sr3La7Mn10O30",
+        "elements": [
+          "Sr",
+          "La",
+          "Mn",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.08807,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Sr3La7Mn10O30_g0_3f384560c74d.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Sr3La7Mn10O30_g0_3f384560c74d.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Sr3La7Mn10O30_g0_3f384560c74d.json"
+      }
+    },
+    {
+      "candidate_id": "g0_bb1948bb146e",
+      "fingerprint": "bb1948bb146e",
+      "formula": "Sr3La7Mn10O30",
+      "full_formula": "Sr3 La7 Mn10 O30",
+      "elements": [
+        "Sr",
+        "La",
+        "Mn",
+        "O"
+      ],
+      "atom_count": 50,
+      "num_sites": 50,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.29049,
+      "fitness_components": {
+        "energy_score": 0.44857,
+        "force_score": 0.00022,
+        "novelty_score": 0.21868,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -4.04126,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 8.43649,
+      "novelty_score": 0.2187,
+      "is_valid": true,
+      "relaxation_status": "not_relaxed",
+      "relaxation_comparison": {},
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 993.183,
+      "density": 3.7862,
+      "lattice": {
+        "a": 9.9772,
+        "b": 9.9772,
+        "c": 9.9772,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.06494,
+            0.05418,
+            0.0685
+          ],
+          "coords": [
+            0.6479,
+            0.54057,
+            0.68348
+          ]
+        },
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.07002,
+            0.04689,
+            0.30208
+          ],
+          "coords": [
+            0.69865,
+            0.46785,
+            3.01395
+          ]
+        },
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.06352,
+            0.05997,
+            0.56237
+          ],
+          "coords": [
+            0.63378,
+            0.59833,
+            5.61085
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.05568,
+            0.06954,
+            0.81872
+          ],
+          "coords": [
+            0.55549,
+            0.69377,
+            8.16858
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.06303,
+            0.32152,
+            0.06624
+          ],
+          "coords": [
+            0.62885,
+            3.20786,
+            0.66089
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.05563,
+            0.31545,
+            0.30483
+          ],
+          "coords": [
+            0.55499,
+            3.14732,
+            3.04135
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.06953,
+            0.3121,
+            0.56102
+          ],
+          "coords": [
+            0.69369,
+            3.1139,
+            5.59743
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.05705,
+            0.32228,
+            0.81126
+          ],
+          "coords": [
+            0.56923,
+            3.21546,
+            8.09416
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.05907,
+            0.55968,
+            0.06676
+          ],
+          "coords": [
+            0.58939,
+            5.58408,
+            0.66606
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.06542,
+            0.5658,
+            0.31595
+          ],
+          "coords": [
+            0.65275,
+            5.64513,
+            3.15227
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.07963,
+            0.55925,
+            0.5584
+          ],
+          "coords": [
+            0.79452,
+            5.57975,
+            5.5713
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.05599,
+            0.56743,
+            0.82153
+          ],
+          "coords": [
+            0.55862,
+            5.66136,
+            8.19661
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.06159,
+            0.80578,
+            0.0559
+          ],
+          "coords": [
+            0.61448,
+            8.03944,
+            0.55777
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.0677,
+            0.81845,
+            0.31685
+          ],
+          "coords": [
+            0.67551,
+            8.16582,
+            3.16124
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.05718,
+            0.81436,
+            0.56343
+          ],
+          "coords": [
+            0.57046,
+            8.12503,
+            5.6215
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.06425,
+            0.81947,
+            0.81429
+          ],
+          "coords": [
+            0.64103,
+            8.17605,
+            8.12434
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.31793,
+            0.06304,
+            0.06481
+          ],
+          "coords": [
+            3.17207,
+            0.62897,
+            0.64665
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.31755,
+            0.05084,
+            0.30994
+          ],
+          "coords": [
+            3.16827,
+            0.50727,
+            3.09237
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.30874,
+            0.05739,
+            0.5603
+          ],
+          "coords": [
+            3.08034,
+            0.57258,
+            5.59023
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.32446,
+            0.05557,
+            0.82025
+          ],
+          "coords": [
+            3.23721,
+            0.55447,
+            8.18378
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.29904,
+            0.30982,
+            0.0638
+          ],
+          "coords": [
+            2.98356,
+            3.09115,
+            0.63657
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31719,
+            0.31819,
+            0.31885
+          ],
+          "coords": [
+            3.16467,
+            3.17465,
+            3.18121
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.30971,
+            0.3088,
+            0.56936
+          ],
+          "coords": [
+            3.09005,
+            3.08098,
+            5.68067
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31097,
+            0.30229,
+            0.80343
+          ],
+          "coords": [
+            3.10261,
+            3.01606,
+            8.01604
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.30514,
+            0.56648,
+            0.06364
+          ],
+          "coords": [
+            3.04449,
+            5.65187,
+            0.63494
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31802,
+            0.55908,
+            0.31377
+          ],
+          "coords": [
+            3.173,
+            5.57809,
+            3.13054
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.3175,
+            0.56003,
+            0.56615
+          ],
+          "coords": [
+            3.16782,
+            5.5875,
+            5.64865
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.3072,
+            0.5596,
+            0.80945
+          ],
+          "coords": [
+            3.06505,
+            5.58321,
+            8.07603
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.30293,
+            0.8164,
+            0.05874
+          ],
+          "coords": [
+            3.02243,
+            8.14536,
+            0.58611
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.3126,
+            0.81635,
+            0.31607
+          ],
+          "coords": [
+            3.11888,
+            8.14487,
+            3.15352
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31782,
+            0.81171,
+            0.55911
+          ],
+          "coords": [
+            3.17099,
+            8.09863,
+            5.5784
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31186,
+            0.799,
+            0.80092
+          ],
+          "coords": [
+            3.11152,
+            7.97182,
+            7.99099
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55192,
+            0.05452,
+            0.0657
+          ],
+          "coords": [
+            5.50661,
+            0.54398,
+            0.65549
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55526,
+            0.05947,
+            0.32289
+          ],
+          "coords": [
+            5.53992,
+            0.59339,
+            3.22158
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55965,
+            0.0684,
+            0.55503
+          ],
+          "coords": [
+            5.58375,
+            0.68244,
+            5.53767
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56086,
+            0.0549,
+            0.80979
+          ],
+          "coords": [
+            5.59579,
+            0.54775,
+            8.07943
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56922,
+            0.29868,
+            0.06598
+          ],
+          "coords": [
+            5.67926,
+            2.98001,
+            0.65825
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5644,
+            0.30775,
+            0.30093
+          ],
+          "coords": [
+            5.63116,
+            3.07046,
+            3.00246
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56308,
+            0.30826,
+            0.56436
+          ],
+          "coords": [
+            5.61795,
+            3.07562,
+            5.63076
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56267,
+            0.32531,
+            0.81059
+          ],
+          "coords": [
+            5.61393,
+            3.24573,
+            8.08739
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55431,
+            0.56393,
+            0.06426
+          ],
+          "coords": [
+            5.5305,
+            5.6265,
+            0.64114
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.57337,
+            0.56918,
+            0.31535
+          ],
+          "coords": [
+            5.72068,
+            5.67885,
+            3.14637
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.57421,
+            0.55299,
+            0.55738
+          ],
+          "coords": [
+            5.72899,
+            5.5173,
+            5.56113
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55509,
+            0.55938,
+            0.80149
+          ],
+          "coords": [
+            5.53823,
+            5.58108,
+            7.99661
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56758,
+            0.81072,
+            0.05073
+          ],
+          "coords": [
+            5.66289,
+            8.08876,
+            0.50618
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55438,
+            0.81501,
+            0.31921
+          ],
+          "coords": [
+            5.53113,
+            8.13152,
+            3.18478
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.57847,
+            0.83581,
+            0.56582
+          ],
+          "coords": [
+            5.77156,
+            8.33907,
+            5.64527
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55458,
+            0.79544,
+            0.81464
+          ],
+          "coords": [
+            5.53321,
+            7.93632,
+            8.12786
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.806,
+            0.05918,
+            0.0576
+          ],
+          "coords": [
+            8.04161,
+            0.59042,
+            0.57472
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.81137,
+            0.07103,
+            0.31376
+          ],
+          "coords": [
+            8.09526,
+            0.70866,
+            3.13042
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Sr3La7Mn10O30\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   9.97722477\n_cell_length_b   9.97722477\n_cell_length_c   9.97722477\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Sr3La7Mn10O30\n_chemical_formula_sum   'Sr3 La7 Mn10 O30'\n_cell_volume   993.18298130\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Sr  Sr0  1  0.06493774  0.05418013  0.06850361  1\n  Sr  Sr1  1  0.07002452  0.04689172  0.30208256  1\n  Sr  Sr2  1  0.06352272  0.05997006  0.56236559  1\n  La  La3  1  0.05567565  0.06953518  0.81872234  1\n  La  La4  1  0.06302825  0.32151793  0.06624007  1\n  La  La5  1  0.05562566  0.31545001  0.30482894  1\n  La  La6  1  0.06952760  0.31210059  0.56102110  1\n  La  La7  1  0.05705256  0.32228033  0.81126376  1\n  La  La8  1  0.05907338  0.55968293  0.06675847  1\n  La  La9  1  0.06542355  0.56580186  0.31594657  1\n  Mn  Mn10  1  0.07963318  0.55924868  0.55840206  1\n  Mn  Mn11  1  0.05598982  0.56742784  0.82153178  1\n  Mn  Mn12  1  0.06158842  0.80577875  0.05590415  1\n  Mn  Mn13  1  0.06770474  0.81844603  0.31684523  1\n  Mn  Mn14  1  0.05717592  0.81435729  0.56343349  1\n  Mn  Mn15  1  0.06424951  0.81947143  0.81428876  1\n  Mn  Mn16  1  0.31793131  0.06304063  0.06481296  1\n  Mn  Mn17  1  0.31755031  0.05084275  0.30994263  1\n  Mn  Mn18  1  0.30873702  0.05738898  0.56029886  1\n  Mn  Mn19  1  0.32445953  0.05557335  0.82024623  1\n  O  O20  1  0.29903704  0.30982092  0.06380202  1\n  O  O21  1  0.31718978  0.31818981  0.31884678  1\n  O  O22  1  0.30971020  0.30880119  0.56936381  1\n  O  O23  1  0.31096957  0.30229451  0.80343370  1\n  O  O24  1  0.30514438  0.56647729  0.06363941  1\n  O  O25  1  0.31802388  0.55908198  0.31376832  1\n  O  O26  1  0.31750472  0.56002523  0.56615420  1\n  O  O27  1  0.30720459  0.55959557  0.80944610  1\n  O  O28  1  0.30293328  0.81639578  0.05874478  1\n  O  O29  1  0.31259995  0.81634597  0.31607225  1\n  O  O30  1  0.31782308  0.81171212  0.55911361  1\n  O  O31  1  0.31186225  0.79900132  0.80092310  1\n  O  O32  1  0.55191840  0.05452203  0.06569819  1\n  O  O33  1  0.55525617  0.05947470  0.32289383  1\n  O  O34  1  0.55964989  0.06840012  0.55503106  1\n  O  O35  1  0.56085650  0.05489982  0.80978774  1\n  O  O36  1  0.56922247  0.29868144  0.06597539  1\n  O  O37  1  0.56440188  0.30774680  0.30093154  1\n  O  O38  1  0.56307704  0.30826406  0.56436141  1\n  O  O39  1  0.56267482  0.32531423  0.81058515  1\n  O  O40  1  0.55431202  0.56393421  0.06425997  1\n  O  O41  1  0.57337350  0.56918089  0.31535497  1\n  O  O42  1  0.57420642  0.55298990  0.55738199  1\n  O  O43  1  0.55508739  0.55938152  0.80148651  1\n  O  O44  1  0.56758121  0.81072222  0.05073355  1\n  O  O45  1  0.55437537  0.81500811  0.31920501  1\n  O  O46  1  0.57847385  0.83581090  0.56581528  1\n  O  O47  1  0.55458370  0.79544363  0.81464169  1\n  O  O48  1  0.80599647  0.05917714  0.05760323  1\n  O  O49  1  0.81137367  0.07102784  0.31375639  1\n",
+      "poscar": "Sr3 La7 Mn10 O30\n1.0\n   9.9772247726101106    0.0000000000000000    0.0000000000000000\n   0.0000000000000000    9.9772247726101106    0.0000000000000000\n   0.0000000000000000    0.0000000000000000    9.9772247726101106\nSr La Mn O\n3 7 10 30\ndirect\n   0.0649377366380355    0.0541801271500760    0.0685036095664517 Sr\n   0.0700245177311297    0.0468917184907693    0.3020825639451015 Sr\n   0.0635227232253383    0.0599700592612513    0.5623655907399657 Sr\n   0.0556756485794114    0.0695351837989026    0.8187223354834315 La\n   0.0630282455804897    0.3215179296557443    0.0662400747380164 La\n   0.0556256602969341    0.3154500062726600    0.3048289391933680 La\n   0.0695276024104582    0.3121005927121100    0.5610211010916379 La\n   0.0570525636447685    0.3222803307093922    0.8112637641434496 La\n   0.0590733774226951    0.5596829315960942    0.0667584734844268 La\n   0.0654235525149126    0.5658018608927680    0.3159465680240631 La\n   0.0796331808069637    0.5592486798689231    0.5584020581674277 Mn\n   0.0559898181740170    0.5674278353806039    0.8215317783417672 Mn\n   0.0615884203387610    0.8057787481842997    0.0559041502744701 Mn\n   0.0677047423025976    0.8184460333696275    0.3168452341464416 Mn\n   0.0571759223416904    0.8143572905845338    0.5634334864731259 Mn\n   0.0642495087738321    0.8194714302235855    0.8142887643901975 Mn\n   0.3179313085045752    0.0630406325559111    0.0648129551895199 Mn\n   0.3175503058067083    0.0508427534411547    0.3099426302691416 Mn\n   0.3087370187656576    0.0573889772140533    0.5602988619901865 Mn\n   0.3244595304898752    0.0555733510744541    0.8202462268367319 Mn\n   0.2990370418270736    0.3098209197601138    0.0638020245208401 O\n   0.3171897786508742    0.3181898126383428    0.3188467778815994 O\n   0.3097101994220125    0.3088011856586835    0.5693638070500572 O\n   0.3109695654009471    0.3022945094132966    0.8034337022879722 O\n   0.3051443817119871    0.5664772859524301    0.0636394058885645 O\n   0.3180238828325421    0.5590819788293078    0.3137683175286137 O\n   0.3175047231517387    0.5600252276822381    0.5661542019004593 O\n   0.3072045924714668    0.5595955692274794    0.8094460968480134 O\n   0.3029332828352877    0.8163957798462846    0.0587447812783782 O\n   0.3125999529498215    0.8163459732712472    0.3160722494082395 O\n   0.3178230808717823    0.8117121161239246    0.5591136135036467 O\n   0.3118622543127488    0.7990013245283357    0.8009231002206153 O\n   0.5519184031011648    0.0545220253791881    0.0656981938137875 O\n   0.5552561675571195    0.0594746995676849    0.3228938263822885 O\n   0.5596498882315086    0.0684001245477367    0.5550310585599210 O\n   0.5608564995370590    0.0548998235607153    0.8097877353927955 O\n   0.5692224650996591    0.2986814366144612    0.0659753891483669 O\n   0.5644018848186583    0.3077468003544256    0.3009315371648923 O\n   0.5630770360617110    0.3082640583274896    0.5643614096908376 O\n   0.5626748171641875    0.3253142311305673    0.8105851549802158 O\n   0.5543120200590251    0.5639342050796505    0.0642599734717741 O\n   0.5733735006019235    0.5691808899673166    0.3153549684731961 O\n   0.5742064231297564    0.5529898955654172    0.5573819877380021 O\n   0.5550873924687558    0.5593815215747538    0.8014865108195496 O\n   0.5675812075745152    0.8107222184232098    0.0507335496439787 O\n   0.5543753673503397    0.8150081107796016    0.3192050125431550 O\n   0.5784738471335343    0.8358108997280587    0.5658152754662080 O\n   0.5545836950397451    0.7954436297541495    0.8146416916987507 O\n   0.8059964712375174    0.0591771419185625    0.0576032256075215 O\n   0.8113736729086689    0.0710278418463011    0.3137563885395628 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.2841,
+        "min_radius_ratio": 0.583,
+        "volume_per_atom": 19.8637,
+        "density": 3.7862,
+        "formula": "Sr3La7Mn10O30",
+        "elements": [
+          "Sr",
+          "La",
+          "Mn",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.04126,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Sr3La7Mn10O30_g0_bb1948bb146e.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Sr3La7Mn10O30_g0_bb1948bb146e.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Sr3La7Mn10O30_g0_bb1948bb146e.json"
+      }
+    },
+    {
+      "candidate_id": "g1_d92f6ddc40f6",
+      "fingerprint": "d92f6ddc40f6",
+      "formula": "Sr3La7Mn10O30",
+      "full_formula": "Sr3 La7 Mn10 O30",
+      "elements": [
+        "Sr",
+        "La",
+        "Mn",
+        "O"
+      ],
+      "atom_count": 50,
+      "num_sites": 50,
+      "generation": 1,
+      "origin": "mutation:rule_based",
+      "operation": "shear_deformation",
+      "mutation_strength": 1.1298,
+      "parent_ids": [
+        "g0_ed7a4f261340"
+      ],
+      "fitness": 0.24538,
+      "fitness_components": {
+        "energy_score": 0.43124,
+        "force_score": 0.00044,
+        "novelty_score": 0.04055,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -3.88494,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 7.73152,
+      "novelty_score": 0.0406,
+      "is_valid": true,
+      "relaxation_status": "not_relaxed",
+      "relaxation_comparison": {},
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 888.625,
+      "density": 4.2317,
+      "lattice": {
+        "a": 9.6204,
+        "b": 9.6166,
+        "c": 9.6204,
+        "alpha": 90.0,
+        "beta": 93.24,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.07632,
+            0.05023,
+            0.06941
+          ],
+          "coords": [
+            0.71507,
+            0.48303,
+            0.64676
+          ]
+        },
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.05987,
+            0.06201,
+            0.30408
+          ],
+          "coords": [
+            0.49317,
+            0.59632,
+            2.90792
+          ]
+        },
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.05982,
+            0.0729,
+            0.56716
+          ],
+          "coords": [
+            0.42125,
+            0.70105,
+            5.43791
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.07636,
+            0.07192,
+            0.81601
+          ],
+          "coords": [
+            0.51266,
+            0.69162,
+            7.82653
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.07645,
+            0.31601,
+            0.06912
+          ],
+          "coords": [
+            0.71643,
+            3.03896,
+            0.64397
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.06013,
+            0.31303,
+            0.30692
+          ],
+          "coords": [
+            0.49485,
+            3.01031,
+            2.9352
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.07042,
+            0.30307,
+            0.56876
+          ],
+          "coords": [
+            0.52268,
+            2.91454,
+            5.4504
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.06097,
+            0.32187,
+            0.81851
+          ],
+          "coords": [
+            0.36404,
+            3.0953,
+            7.85469
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.07707,
+            0.56835,
+            0.04992
+          ],
+          "coords": [
+            0.72754,
+            5.46556,
+            0.45916
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.06196,
+            0.55312,
+            0.30835
+          ],
+          "coords": [
+            0.51213,
+            5.31917,
+            2.94848
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.07459,
+            0.5676,
+            0.55691
+          ],
+          "coords": [
+            0.56603,
+            5.45839,
+            5.33531
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.05439,
+            0.56276,
+            0.80277
+          ],
+          "coords": [
+            0.305,
+            5.41186,
+            7.70512
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.05713,
+            0.815,
+            0.07174
+          ],
+          "coords": [
+            0.52992,
+            7.83749,
+            0.6744
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.06737,
+            0.79417,
+            0.31493
+          ],
+          "coords": [
+            0.56233,
+            7.63721,
+            3.0103
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.06308,
+            0.81581,
+            0.57543
+          ],
+          "coords": [
+            0.45028,
+            7.84533,
+            5.51655
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.04599,
+            0.80777,
+            0.81723
+          ],
+          "coords": [
+            0.22033,
+            7.76801,
+            7.84646
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.29985,
+            0.07431,
+            0.06545
+          ],
+          "coords": [
+            2.86573,
+            0.71459,
+            0.54793
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.31927,
+            0.05793,
+            0.31901
+          ],
+          "coords": [
+            2.98367,
+            0.55711,
+            2.98107
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.32105,
+            0.06436,
+            0.56438
+          ],
+          "coords": [
+            2.93409,
+            0.61895,
+            5.34017
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.31466,
+            0.05559,
+            0.81132
+          ],
+          "coords": [
+            2.80561,
+            0.53462,
+            7.71667
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31128,
+            0.31557,
+            0.0705
+          ],
+          "coords": [
+            2.97431,
+            3.03468,
+            0.59341
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.30403,
+            0.3115,
+            0.32435
+          ],
+          "coords": [
+            2.83565,
+            2.99557,
+            3.03658
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.30655,
+            0.30592,
+            0.56412
+          ],
+          "coords": [
+            2.79475,
+            2.94193,
+            5.34164
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31926,
+            0.31259,
+            0.82313
+          ],
+          "coords": [
+            2.84657,
+            3.00607,
+            7.82901
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31935,
+            0.56923,
+            0.06693
+          ],
+          "coords": [
+            3.05292,
+            5.4741,
+            0.55692
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.33112,
+            0.56086,
+            0.29647
+          ],
+          "coords": [
+            3.10373,
+            5.39356,
+            2.76111
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.32533,
+            0.55884,
+            0.56336
+          ],
+          "coords": [
+            2.97558,
+            5.37413,
+            5.32927
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.32298,
+            0.54968,
+            0.80249
+          ],
+          "coords": [
+            2.88796,
+            5.28607,
+            7.62947
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.29969,
+            0.80615,
+            0.06602
+          ],
+          "coords": [
+            2.86407,
+            7.75239,
+            0.55346
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31669,
+            0.81471,
+            0.3012
+          ],
+          "coords": [
+            2.9637,
+            7.83474,
+            2.81048
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.29402,
+            0.81293,
+            0.55873
+          ],
+          "coords": [
+            2.6757,
+            7.81767,
+            5.29318
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31618,
+            0.81812,
+            0.81361
+          ],
+          "coords": [
+            2.81953,
+            7.86749,
+            7.73824
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56858,
+            0.06433,
+            0.06674
+          ],
+          "coords": [
+            5.44969,
+            0.61867,
+            0.48738
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55686,
+            0.06106,
+            0.31407
+          ],
+          "coords": [
+            5.26982,
+            0.58722,
+            2.86907
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56906,
+            0.05935,
+            0.56667
+          ],
+          "coords": [
+            5.31854,
+            0.57075,
+            5.29486
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56037,
+            0.06156,
+            0.81914
+          ],
+          "coords": [
+            5.16639,
+            0.59199,
+            7.7251
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.54656,
+            0.30213,
+            0.05064
+          ],
+          "coords": [
+            5.24225,
+            2.90545,
+            0.33855
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.54383,
+            0.30707,
+            0.3185
+          ],
+          "coords": [
+            5.1433,
+            2.95301,
+            2.91513
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56022,
+            0.31408,
+            0.57121
+          ],
+          "coords": [
+            5.23227,
+            3.0204,
+            5.34097
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.57312,
+            0.31195,
+            0.82333
+          ],
+          "coords": [
+            5.28784,
+            2.99987,
+            7.76195
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56324,
+            0.5558,
+            0.05774
+          ],
+          "coords": [
+            5.40074,
+            5.34492,
+            0.40232
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55066,
+            0.55539,
+            0.30964
+          ],
+          "coords": [
+            5.21133,
+            5.34101,
+            2.82807
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56893,
+            0.57627,
+            0.55144
+          ],
+          "coords": [
+            5.32138,
+            5.54172,
+            5.14847
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56564,
+            0.55418,
+            0.8163
+          ],
+          "coords": [
+            5.21783,
+            5.32929,
+            7.69637
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56145,
+            0.79785,
+            0.06993
+          ],
+          "coords": [
+            5.38026,
+            7.67263,
+            0.51995
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55766,
+            0.80823,
+            0.30394
+          ],
+          "coords": [
+            5.28024,
+            7.77241,
+            2.77141
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55727,
+            0.81592,
+            0.56099
+          ],
+          "coords": [
+            5.20663,
+            7.84641,
+            5.24341
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56513,
+            0.8154,
+            0.82307
+          ],
+          "coords": [
+            5.21106,
+            7.84133,
+            7.76159
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.80976,
+            0.05069,
+            0.07104
+          ],
+          "coords": [
+            7.76782,
+            0.48742,
+            0.46319
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.80985,
+            0.07142,
+            0.31557
+          ],
+          "coords": [
+            7.70227,
+            0.68679,
+            2.81471
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Sr3La7Mn10O30\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   9.62043751\n_cell_length_b   9.61660219\n_cell_length_c   9.62043751\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   93.23582624\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Sr3La7Mn10O30\n_chemical_formula_sum   'Sr3 La7 Mn10 O30'\n_cell_volume   888.62460238\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Sr  Sr0  1  0.07631880  0.05022911  0.06941062  1\n  Sr  Sr1  1  0.05987180  0.06200941  0.30407681  1\n  Sr  Sr2  1  0.05982435  0.07290036  0.56716124  1\n  La  La3  1  0.07635849  0.07191930  0.81601269  1\n  La  La4  1  0.07645148  0.31601195  0.06912391  1\n  La  La5  1  0.06012743  0.31303237  0.30692061  1\n  La  La6  1  0.07041667  0.30307357  0.56875880  1\n  La  La7  1  0.06097479  0.32186998  0.81850695  1\n  La  La8  1  0.07706517  0.56834620  0.04992368  1\n  La  La9  1  0.06196437  0.55312394  0.30835376  1\n  Mn  Mn10  1  0.07458983  0.56760027  0.55690856  1\n  Mn  Mn11  1  0.05439026  0.56276226  0.80276752  1\n  Mn  Mn12  1  0.05713088  0.81499608  0.07174250  1\n  Mn  Mn13  1  0.06737009  0.79416968  0.31493493  1\n  Mn  Mn14  1  0.06307627  0.81581112  0.57542968  1\n  Mn  Mn15  1  0.04599409  0.80777117  0.81722725  1\n  Mn  Mn16  1  0.29984724  0.07430759  0.06544685  1\n  Mn  Mn17  1  0.31927267  0.05793245  0.31901011  1\n  Mn  Mn18  1  0.32104777  0.06436302  0.56437521  1\n  Mn  Mn19  1  0.31466275  0.05559324  0.81131977  1\n  O  O20  1  0.31127982  0.31556715  0.07049859  1\n  O  O21  1  0.30403171  0.31149993  0.32435164  1\n  O  O22  1  0.30655129  0.30592200  0.56411845  1\n  O  O23  1  0.31925508  0.31259141  0.82313168  1\n  O  O24  1  0.31935435  0.56923456  0.06693293  1\n  O  O25  1  0.33112122  0.56085871  0.29647182  1\n  O  O26  1  0.32533403  0.55883840  0.56336304  1\n  O  O27  1  0.32297641  0.54968192  0.80248682  1\n  O  O28  1  0.29968978  0.80614691  0.06601709  1\n  O  O29  1  0.31669350  0.81471019  0.30119787  1\n  O  O30  1  0.29401917  0.81293483  0.55872579  1\n  O  O31  1  0.31617509  0.81811563  0.81360593  1\n  O  O32  1  0.56858106  0.06433369  0.06674052  1\n  O  O33  1  0.55686261  0.06106311  0.31407421  1\n  O  O34  1  0.56906423  0.05935007  0.56666934  1\n  O  O35  1  0.56037329  0.06155966  0.81913615  1\n  O  O36  1  0.54655552  0.30212822  0.05064252  1\n  O  O37  1  0.54383107  0.30707388  0.31849547  1\n  O  O38  1  0.56022093  0.31408232  0.57121374  1\n  O  O39  1  0.57312149  0.31194690  0.82332869  1\n  O  O40  1  0.56323701  0.55580081  0.05774480  1\n  O  O41  1  0.55065571  0.55539493  0.30963587  1\n  O  O42  1  0.56892868  0.57626616  0.55144255  1\n  O  O43  1  0.56564262  0.55417565  0.81629758  1\n  O  O44  1  0.56145131  0.79785275  0.06992638  1\n  O  O45  1  0.55765999  0.80822880  0.30394198  1\n  O  O46  1  0.55726573  0.81592312  0.56098605  1\n  O  O47  1  0.56512930  0.81539537  0.82306529  1\n  O  O48  1  0.80975771  0.05068514  0.07103778  1\n  O  O49  1  0.80984809  0.07141674  0.31556702  1\n",
+      "poscar": "Sr3 La7 Mn10 O30\n1.0\n   9.6166021904675780    0.0000000000000000   -0.2716249564563320\n   0.0000000000000000    9.6166021904675780    0.0000000000000000\n  -0.2716249564563320    0.0000000000000000    9.6166021904675780\nSr La Mn O\n3 7 10 30\ndirect\n   0.0763188017133135    0.0502291087606709    0.0694106241095855 Sr\n   0.0598717982150168    0.0620094052333692    0.3040768119143684 Sr\n   0.0598243506211530    0.0729003567575917    0.5671612419359017 Sr\n   0.0763584928432796    0.0719192951118215    0.8160126934314366 La\n   0.0764514762093423    0.3160119452699064    0.0691239054143765 La\n   0.0601274323717223    0.3130323665268737    0.3069206094135978 La\n   0.0704166714767588    0.3030735710150811    0.5687588027393413 La\n   0.0609747915399587    0.3218699767477385    0.8185069519098501 La\n   0.0770651692611744    0.5683461975291092    0.0499236779547741 La\n   0.0619643746168144    0.5531239424592415    0.3083537612610698 La\n   0.0745898274662138    0.5676002704871815    0.5569085565713701 Mn\n   0.0543902610684768    0.5627622567430101    0.8027675188049510 Mn\n   0.0571308777808274    0.8149960757724100    0.0717424962888536 Mn\n   0.0673700917777955    0.7941696839312152    0.3149349338322421 Mn\n   0.0630762685858606    0.8158111222829816    0.5754296774532096 Mn\n   0.0459940937855621    0.8077711725984712    0.8172272505823468 Mn\n   0.2998472448043685    0.0743075923844281    0.0654468529016053 Mn\n   0.3192726718867472    0.0579324507078256    0.3190101095197297 Mn\n   0.3210477724479123    0.0643630241610973    0.5643752071415896 Mn\n   0.3146627459142538    0.0555932378820849    0.8113197705580771 Mn\n   0.3112798197403811    0.3155671509148280    0.0704985939752824 O\n   0.3040317113441727    0.3114999277574434    0.3243516443812718 O\n   0.3065512941694995    0.3059219998616775    0.5641184495346495 O\n   0.3192550815238825    0.3125914084444853    0.8231316847234960 O\n   0.3193543518605322    0.5692345605351204    0.0669329320105927 O\n   0.3311212248027687    0.5608587064890717    0.2964718216634679 O\n   0.3253340348921371    0.5588384045523453    0.5633630435547443 O\n   0.3229764054788842    0.5496819236715286    0.8024868222871508 O\n   0.2996897765030492    0.8061469096797966    0.0660170928481359 O\n   0.3166935027425022    0.8147101934346285    0.3011978729288611 O\n   0.2940191725069389    0.8129348286831231    0.5587257917308933 O\n   0.3161750861737329    0.8181156290097702    0.8136059314564694 O\n   0.5685810646830068    0.0643336909929206    0.0667405176448117 O\n   0.5568626138970409    0.0610631086893483    0.3140742087732556 O\n   0.5690642278033393    0.0593500706222034    0.5666693380458570 O\n   0.5603732896646769    0.0615596626613750    0.8191361523361926 O\n   0.5465555170315668    0.3021282213754019    0.0506425168204574 O\n   0.5438310710412135    0.3070738844787586    0.3184954711978219 O\n   0.5602209274689394    0.3140823206555348    0.5712137399736863 O\n   0.5731214890581415    0.3119468965221909    0.8233286871165552 O\n   0.5632370132674729    0.5558008142093803    0.0577447971824101 O\n   0.5506557078994798    0.5553949291701308    0.3096358664954046 O\n   0.5689286801550288    0.5762661586493278    0.5514425478769837 O\n   0.5656426197460793    0.5541756484867397    0.8162975767077056 O\n   0.5614513067944982    0.7978527533932197    0.0699263759325479 O\n   0.5576599942975301    0.8082287980930115    0.3039419807096825 O\n   0.5572657337864996    0.8159231235255593    0.5609860452725087 O\n   0.5651292960182599    0.8153953748314308    0.8230652932442253 O\n   0.8097577107930850    0.0506851374652341    0.0710377793325759 O\n   0.8098480946232219    0.0714167395566190    0.3155670169054597 O\n",
+      "rationale": "Low diversity; apply bounded lattice shear to explore new basin.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.1093,
+        "min_radius_ratio": 0.561,
+        "volume_per_atom": 17.7725,
+        "density": 4.2317,
+        "formula": "Sr3La7Mn10O30",
+        "elements": [
+          "Sr",
+          "La",
+          "Mn",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.88494,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Sr3La7Mn10O30_g1_d92f6ddc40f6.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Sr3La7Mn10O30_g1_d92f6ddc40f6.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Sr3La7Mn10O30_g1_d92f6ddc40f6.json"
+      }
+    },
+    {
+      "candidate_id": "g1_3622717641aa",
+      "fingerprint": "3622717641aa",
+      "formula": "Sr3La7Mn10O30",
+      "full_formula": "Sr3 La7 Mn10 O30",
+      "elements": [
+        "Sr",
+        "La",
+        "Mn",
+        "O"
+      ],
+      "atom_count": 50,
+      "num_sites": 50,
+      "generation": 1,
+      "origin": "mutation:rule_based",
+      "operation": "shear_deformation",
+      "mutation_strength": 1.1298,
+      "parent_ids": [
+        "g0_ed7a4f261340"
+      ],
+      "fitness": 0.24495,
+      "fitness_components": {
+        "energy_score": 0.43115,
+        "force_score": 0.00035,
+        "novelty_score": 0.03871,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -3.88412,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 7.95201,
+      "novelty_score": 0.0387,
+      "is_valid": true,
+      "relaxation_status": "not_relaxed",
+      "relaxation_comparison": {},
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 888.625,
+      "density": 4.2317,
+      "lattice": {
+        "a": 9.6204,
+        "b": 9.6204,
+        "c": 9.6166,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 93.24
+      },
+      "sites": [
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.07632,
+            0.05023,
+            0.06941
+          ],
+          "coords": [
+            0.72028,
+            0.4623,
+            0.66749
+          ]
+        },
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.05987,
+            0.06201,
+            0.30408
+          ],
+          "coords": [
+            0.55892,
+            0.58006,
+            2.92419
+          ]
+        },
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.05982,
+            0.0729,
+            0.56716
+          ],
+          "coords": [
+            0.55551,
+            0.6848,
+            5.45416
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.07636,
+            0.07192,
+            0.81601
+          ],
+          "coords": [
+            0.71477,
+            0.67088,
+            7.84727
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.07645,
+            0.31601,
+            0.06912
+          ],
+          "coords": [
+            0.64937,
+            3.0182,
+            0.66474
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.06013,
+            0.31303,
+            0.30692
+          ],
+          "coords": [
+            0.49319,
+            2.99398,
+            2.95153
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.07042,
+            0.30307,
+            0.56876
+          ],
+          "coords": [
+            0.59485,
+            2.89541,
+            5.46953
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.06097,
+            0.32187,
+            0.81851
+          ],
+          "coords": [
+            0.49894,
+            3.07873,
+            7.87126
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.07707,
+            0.56835,
+            0.04992
+          ],
+          "coords": [
+            0.58673,
+            5.44463,
+            0.4801
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.06196,
+            0.55312,
+            0.30835
+          ],
+          "coords": [
+            0.44564,
+            5.30234,
+            2.96532
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.07459,
+            0.5676,
+            0.55691
+          ],
+          "coords": [
+            0.56313,
+            5.43813,
+            5.35557
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.05439,
+            0.56276,
+            0.80277
+          ],
+          "coords": [
+            0.37019,
+            5.39709,
+            7.7199
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.05713,
+            0.815,
+            0.07174
+          ],
+          "coords": [
+            0.32803,
+            7.82197,
+            0.68992
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.06737,
+            0.79417,
+            0.31493
+          ],
+          "coords": [
+            0.43216,
+            7.61891,
+            3.0286
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.06308,
+            0.81581,
+            0.57543
+          ],
+          "coords": [
+            0.38498,
+            7.8282,
+            5.53368
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.04599,
+            0.80777,
+            0.81723
+          ],
+          "coords": [
+            0.2229,
+            7.75552,
+            7.85895
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.29985,
+            0.07431,
+            0.06545
+          ],
+          "coords": [
+            2.86333,
+            0.63314,
+            0.62938
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.31927,
+            0.05793,
+            0.31901
+          ],
+          "coords": [
+            3.05458,
+            0.47039,
+            3.06779
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.32105,
+            0.06436,
+            0.56438
+          ],
+          "coords": [
+            3.06991,
+            0.53175,
+            5.42737
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.31466,
+            0.05559,
+            0.81132
+          ],
+          "coords": [
+            3.01089,
+            0.44915,
+            7.80214
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31128,
+            0.31557,
+            0.0705
+          ],
+          "coords": [
+            2.90774,
+            2.95013,
+            0.67796
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.30403,
+            0.3115,
+            0.32435
+          ],
+          "coords": [
+            2.83914,
+            2.91299,
+            3.11916
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.30655,
+            0.30592,
+            0.56412
+          ],
+          "coords": [
+            2.86489,
+            2.85866,
+            5.4249
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31926,
+            0.31259,
+            0.82313
+          ],
+          "coords": [
+            2.98524,
+            2.91935,
+            7.91573
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31935,
+            0.56923,
+            0.06693
+          ],
+          "coords": [
+            2.91649,
+            5.38736,
+            0.64367
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.33112,
+            0.56086,
+            0.29647
+          ],
+          "coords": [
+            3.03192,
+            5.30361,
+            2.85105
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.32533,
+            0.55884,
+            0.56336
+          ],
+          "coords": [
+            2.97681,
+            5.28576,
+            5.41764
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.32298,
+            0.54968,
+            0.80249
+          ],
+          "coords": [
+            2.95663,
+            5.19834,
+            7.7172
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.29969,
+            0.80615,
+            0.06602
+          ],
+          "coords": [
+            2.66303,
+            7.67099,
+            0.63486
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31669,
+            0.81471,
+            0.3012
+          ],
+          "coords": [
+            2.82422,
+            7.74872,
+            2.8965
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.29402,
+            0.81293,
+            0.55873
+          ],
+          "coords": [
+            2.60665,
+            7.73781,
+            5.37304
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31618,
+            0.81812,
+            0.81361
+          ],
+          "coords": [
+            2.81831,
+            7.78161,
+            7.82412
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56858,
+            0.06433,
+            0.06674
+          ],
+          "coords": [
+            5.45034,
+            0.46423,
+            0.64182
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55686,
+            0.06106,
+            0.31407
+          ],
+          "coords": [
+            5.33854,
+            0.43596,
+            3.02033
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56906,
+            0.05935,
+            0.56667
+          ],
+          "coords": [
+            5.45634,
+            0.41617,
+            5.44943
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56037,
+            0.06156,
+            0.81914
+          ],
+          "coords": [
+            5.37217,
+            0.43978,
+            7.87731
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.54656,
+            0.30213,
+            0.05064
+          ],
+          "coords": [
+            5.17394,
+            2.75699,
+            0.48701
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.54383,
+            0.30707,
+            0.3185
+          ],
+          "coords": [
+            5.1464,
+            2.80529,
+            3.06284
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56022,
+            0.31408,
+            0.57121
+          ],
+          "coords": [
+            5.30211,
+            2.86823,
+            5.49314
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.57312,
+            0.31195,
+            0.82333
+          ],
+          "coords": [
+            5.42675,
+            2.8442,
+            7.91762
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56324,
+            0.5558,
+            0.05774
+          ],
+          "coords": [
+            5.26546,
+            5.19193,
+            0.55531
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55066,
+            0.55539,
+            0.30964
+          ],
+          "coords": [
+            5.14458,
+            5.19144,
+            2.97764
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56893,
+            0.57627,
+            0.55144
+          ],
+          "coords": [
+            5.31463,
+            5.38719,
+            5.303
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56564,
+            0.55418,
+            0.8163
+          ],
+          "coords": [
+            5.28903,
+            5.17564,
+            7.85001
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56145,
+            0.79785,
+            0.06993
+          ],
+          "coords": [
+            5.18254,
+            7.52013,
+            0.67245
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55766,
+            0.80823,
+            0.30394
+          ],
+          "coords": [
+            5.14326,
+            7.62094,
+            2.92289
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55727,
+            0.81592,
+            0.56099
+          ],
+          "coords": [
+            5.13738,
+            7.69504,
+            5.39478
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56513,
+            0.8154,
+            0.82307
+          ],
+          "coords": [
+            5.21314,
+            7.68783,
+            7.91509
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.80976,
+            0.05069,
+            0.07104
+          ],
+          "coords": [
+            7.77335,
+            0.26747,
+            0.68314
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.80985,
+            0.07142,
+            0.31557
+          ],
+          "coords": [
+            7.76859,
+            0.46681,
+            3.03468
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Sr3La7Mn10O30\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   9.62043751\n_cell_length_b   9.62043751\n_cell_length_c   9.61660219\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   93.23582624\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Sr3La7Mn10O30\n_chemical_formula_sum   'Sr3 La7 Mn10 O30'\n_cell_volume   888.62460238\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Sr  Sr0  1  0.07631880  0.05022911  0.06941062  1\n  Sr  Sr1  1  0.05987180  0.06200941  0.30407681  1\n  Sr  Sr2  1  0.05982435  0.07290036  0.56716124  1\n  La  La3  1  0.07635849  0.07191930  0.81601269  1\n  La  La4  1  0.07645148  0.31601195  0.06912391  1\n  La  La5  1  0.06012743  0.31303237  0.30692061  1\n  La  La6  1  0.07041667  0.30307357  0.56875880  1\n  La  La7  1  0.06097479  0.32186998  0.81850695  1\n  La  La8  1  0.07706517  0.56834620  0.04992368  1\n  La  La9  1  0.06196437  0.55312394  0.30835376  1\n  Mn  Mn10  1  0.07458983  0.56760027  0.55690856  1\n  Mn  Mn11  1  0.05439026  0.56276226  0.80276752  1\n  Mn  Mn12  1  0.05713088  0.81499608  0.07174250  1\n  Mn  Mn13  1  0.06737009  0.79416968  0.31493493  1\n  Mn  Mn14  1  0.06307627  0.81581112  0.57542968  1\n  Mn  Mn15  1  0.04599409  0.80777117  0.81722725  1\n  Mn  Mn16  1  0.29984724  0.07430759  0.06544685  1\n  Mn  Mn17  1  0.31927267  0.05793245  0.31901011  1\n  Mn  Mn18  1  0.32104777  0.06436302  0.56437521  1\n  Mn  Mn19  1  0.31466275  0.05559324  0.81131977  1\n  O  O20  1  0.31127982  0.31556715  0.07049859  1\n  O  O21  1  0.30403171  0.31149993  0.32435164  1\n  O  O22  1  0.30655129  0.30592200  0.56411845  1\n  O  O23  1  0.31925508  0.31259141  0.82313168  1\n  O  O24  1  0.31935435  0.56923456  0.06693293  1\n  O  O25  1  0.33112122  0.56085871  0.29647182  1\n  O  O26  1  0.32533403  0.55883840  0.56336304  1\n  O  O27  1  0.32297641  0.54968192  0.80248682  1\n  O  O28  1  0.29968978  0.80614691  0.06601709  1\n  O  O29  1  0.31669350  0.81471019  0.30119787  1\n  O  O30  1  0.29401917  0.81293483  0.55872579  1\n  O  O31  1  0.31617509  0.81811563  0.81360593  1\n  O  O32  1  0.56858106  0.06433369  0.06674052  1\n  O  O33  1  0.55686261  0.06106311  0.31407421  1\n  O  O34  1  0.56906423  0.05935007  0.56666934  1\n  O  O35  1  0.56037329  0.06155966  0.81913615  1\n  O  O36  1  0.54655552  0.30212822  0.05064252  1\n  O  O37  1  0.54383107  0.30707388  0.31849547  1\n  O  O38  1  0.56022093  0.31408232  0.57121374  1\n  O  O39  1  0.57312149  0.31194690  0.82332869  1\n  O  O40  1  0.56323701  0.55580081  0.05774480  1\n  O  O41  1  0.55065571  0.55539493  0.30963587  1\n  O  O42  1  0.56892868  0.57626616  0.55144255  1\n  O  O43  1  0.56564262  0.55417565  0.81629758  1\n  O  O44  1  0.56145131  0.79785275  0.06992638  1\n  O  O45  1  0.55765999  0.80822880  0.30394198  1\n  O  O46  1  0.55726573  0.81592312  0.56098605  1\n  O  O47  1  0.56512930  0.81539537  0.82306529  1\n  O  O48  1  0.80975771  0.05068514  0.07103778  1\n  O  O49  1  0.80984809  0.07141674  0.31556702  1\n",
+      "poscar": "Sr3 La7 Mn10 O30\n1.0\n   9.6166021904675780   -0.2716249564563320    0.0000000000000000\n  -0.2716249564563320    9.6166021904675780    0.0000000000000000\n   0.0000000000000000    0.0000000000000000    9.6166021904675780\nSr La Mn O\n3 7 10 30\ndirect\n   0.0763188017133135    0.0502291087606709    0.0694106241095855 Sr\n   0.0598717982150168    0.0620094052333692    0.3040768119143684 Sr\n   0.0598243506211530    0.0729003567575917    0.5671612419359017 Sr\n   0.0763584928432796    0.0719192951118215    0.8160126934314366 La\n   0.0764514762093423    0.3160119452699064    0.0691239054143765 La\n   0.0601274323717223    0.3130323665268737    0.3069206094135978 La\n   0.0704166714767588    0.3030735710150811    0.5687588027393413 La\n   0.0609747915399587    0.3218699767477385    0.8185069519098501 La\n   0.0770651692611744    0.5683461975291092    0.0499236779547741 La\n   0.0619643746168144    0.5531239424592415    0.3083537612610698 La\n   0.0745898274662138    0.5676002704871815    0.5569085565713701 Mn\n   0.0543902610684768    0.5627622567430101    0.8027675188049510 Mn\n   0.0571308777808274    0.8149960757724100    0.0717424962888536 Mn\n   0.0673700917777955    0.7941696839312152    0.3149349338322421 Mn\n   0.0630762685858606    0.8158111222829816    0.5754296774532096 Mn\n   0.0459940937855621    0.8077711725984712    0.8172272505823468 Mn\n   0.2998472448043685    0.0743075923844281    0.0654468529016053 Mn\n   0.3192726718867472    0.0579324507078256    0.3190101095197297 Mn\n   0.3210477724479123    0.0643630241610973    0.5643752071415896 Mn\n   0.3146627459142538    0.0555932378820849    0.8113197705580771 Mn\n   0.3112798197403811    0.3155671509148280    0.0704985939752824 O\n   0.3040317113441727    0.3114999277574434    0.3243516443812718 O\n   0.3065512941694995    0.3059219998616775    0.5641184495346495 O\n   0.3192550815238825    0.3125914084444853    0.8231316847234960 O\n   0.3193543518605322    0.5692345605351204    0.0669329320105927 O\n   0.3311212248027687    0.5608587064890717    0.2964718216634679 O\n   0.3253340348921371    0.5588384045523453    0.5633630435547443 O\n   0.3229764054788842    0.5496819236715286    0.8024868222871508 O\n   0.2996897765030492    0.8061469096797966    0.0660170928481359 O\n   0.3166935027425022    0.8147101934346285    0.3011978729288611 O\n   0.2940191725069389    0.8129348286831231    0.5587257917308933 O\n   0.3161750861737329    0.8181156290097702    0.8136059314564694 O\n   0.5685810646830068    0.0643336909929206    0.0667405176448117 O\n   0.5568626138970409    0.0610631086893483    0.3140742087732556 O\n   0.5690642278033393    0.0593500706222034    0.5666693380458570 O\n   0.5603732896646769    0.0615596626613750    0.8191361523361926 O\n   0.5465555170315668    0.3021282213754019    0.0506425168204574 O\n   0.5438310710412135    0.3070738844787586    0.3184954711978219 O\n   0.5602209274689394    0.3140823206555348    0.5712137399736863 O\n   0.5731214890581415    0.3119468965221909    0.8233286871165552 O\n   0.5632370132674729    0.5558008142093803    0.0577447971824101 O\n   0.5506557078994798    0.5553949291701308    0.3096358664954046 O\n   0.5689286801550288    0.5762661586493278    0.5514425478769837 O\n   0.5656426197460793    0.5541756484867397    0.8162975767077056 O\n   0.5614513067944982    0.7978527533932197    0.0699263759325479 O\n   0.5576599942975301    0.8082287980930115    0.3039419807096825 O\n   0.5572657337864996    0.8159231235255593    0.5609860452725087 O\n   0.5651292960182599    0.8153953748314308    0.8230652932442253 O\n   0.8097577107930850    0.0506851374652341    0.0710377793325759 O\n   0.8098480946232219    0.0714167395566190    0.3155670169054597 O\n",
+      "rationale": "Low diversity; apply bounded lattice shear to explore new basin.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.1194,
+        "min_radius_ratio": 0.5597,
+        "volume_per_atom": 17.7725,
+        "density": 4.2317,
+        "formula": "Sr3La7Mn10O30",
+        "elements": [
+          "Sr",
+          "La",
+          "Mn",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.88412,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Sr3La7Mn10O30_g1_3622717641aa.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Sr3La7Mn10O30_g1_3622717641aa.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Sr3La7Mn10O30_g1_3622717641aa.json"
+      }
+    },
+    {
+      "candidate_id": "g1_a124c4f9265f",
+      "fingerprint": "a124c4f9265f",
+      "formula": "Sr3La7Mn10O30",
+      "full_formula": "Sr3 La7 Mn10 O30",
+      "elements": [
+        "Sr",
+        "La",
+        "Mn",
+        "O"
+      ],
+      "atom_count": 50,
+      "num_sites": 50,
+      "generation": 1,
+      "origin": "mutation:rule_based",
+      "operation": "shear_deformation",
+      "mutation_strength": 1.1298,
+      "parent_ids": [
+        "g0_ed7a4f261340"
+      ],
+      "fitness": 0.24474,
+      "fitness_components": {
+        "energy_score": 0.43078,
+        "force_score": 0.00032,
+        "novelty_score": 0.03871,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -3.88076,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 8.06115,
+      "novelty_score": 0.0387,
+      "is_valid": true,
+      "relaxation_status": "not_relaxed",
+      "relaxation_comparison": {},
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 888.625,
+      "density": 4.2317,
+      "lattice": {
+        "a": 9.6204,
+        "b": 9.6166,
+        "c": 9.6204,
+        "alpha": 90.0,
+        "beta": 86.76,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.07632,
+            0.05023,
+            0.06941
+          ],
+          "coords": [
+            0.75278,
+            0.48303,
+            0.68822
+          ]
+        },
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.05987,
+            0.06201,
+            0.30408
+          ],
+          "coords": [
+            0.65836,
+            0.59632,
+            2.94045
+          ]
+        },
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.05982,
+            0.0729,
+            0.56716
+          ],
+          "coords": [
+            0.72936,
+            0.70105,
+            5.47041
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.07636,
+            0.07192,
+            0.81601
+          ],
+          "coords": [
+            0.95596,
+            0.69162,
+            7.86801
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.07645,
+            0.31601,
+            0.06912
+          ],
+          "coords": [
+            0.75398,
+            3.03896,
+            0.6855
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.06013,
+            0.31303,
+            0.30692
+          ],
+          "coords": [
+            0.66159,
+            3.01031,
+            2.96787
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.07042,
+            0.30307,
+            0.56876
+          ],
+          "coords": [
+            0.83166,
+            2.91454,
+            5.48865
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.06097,
+            0.32187,
+            0.81851
+          ],
+          "coords": [
+            0.8087,
+            3.0953,
+            7.88782
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.07707,
+            0.56835,
+            0.04992
+          ],
+          "coords": [
+            0.75467,
+            5.46556,
+            0.50103
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.06196,
+            0.55312,
+            0.30835
+          ],
+          "coords": [
+            0.67964,
+            5.31917,
+            2.98215
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.07459,
+            0.5676,
+            0.55691
+          ],
+          "coords": [
+            0.86857,
+            5.45839,
+            5.37583
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.05439,
+            0.56276,
+            0.80277
+          ],
+          "coords": [
+            0.7411,
+            5.41186,
+            7.73467
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.05713,
+            0.815,
+            0.07174
+          ],
+          "coords": [
+            0.56889,
+            7.83749,
+            0.70544
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.06737,
+            0.79417,
+            0.31493
+          ],
+          "coords": [
+            0.73342,
+            7.63721,
+            3.0469
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.06308,
+            0.81581,
+            0.57543
+          ],
+          "coords": [
+            0.76288,
+            7.84533,
+            5.55081
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.04599,
+            0.80777,
+            0.81723
+          ],
+          "coords": [
+            0.66429,
+            7.76801,
+            7.87144
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.29985,
+            0.07431,
+            0.06545
+          ],
+          "coords": [
+            2.90129,
+            0.71459,
+            0.71082
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.31927,
+            0.05793,
+            0.31901
+          ],
+          "coords": [
+            3.15697,
+            0.55711,
+            3.15452
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.32105,
+            0.06436,
+            0.56438
+          ],
+          "coords": [
+            3.24069,
+            0.61895,
+            5.51458
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.31466,
+            0.05559,
+            0.81132
+          ],
+          "coords": [
+            3.24636,
+            0.53462,
+            7.88761
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31128,
+            0.31557,
+            0.0705
+          ],
+          "coords": [
+            3.0126,
+            3.03468,
+            0.76251
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.30403,
+            0.3115,
+            0.32435
+          ],
+          "coords": [
+            3.01185,
+            2.99557,
+            3.20174
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.30655,
+            0.30592,
+            0.56412
+          ],
+          "coords": [
+            3.10121,
+            2.94193,
+            5.50817
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31926,
+            0.31259,
+            0.82313
+          ],
+          "coords": [
+            3.29373,
+            3.00607,
+            8.00245
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31935,
+            0.56923,
+            0.06693
+          ],
+          "coords": [
+            3.08928,
+            5.4741,
+            0.73041
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.33112,
+            0.56086,
+            0.29647
+          ],
+          "coords": [
+            3.26479,
+            5.39356,
+            2.94099
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.32533,
+            0.55884,
+            0.56336
+          ],
+          "coords": [
+            3.28163,
+            5.37413,
+            5.50601
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.32298,
+            0.54968,
+            0.80249
+          ],
+          "coords": [
+            3.32391,
+            5.28607,
+            7.80492
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.29969,
+            0.80615,
+            0.06602
+          ],
+          "coords": [
+            2.89993,
+            7.75239,
+            0.71626
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31669,
+            0.81471,
+            0.3012
+          ],
+          "coords": [
+            3.12733,
+            7.83474,
+            2.98252
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.29402,
+            0.81293,
+            0.55873
+          ],
+          "coords": [
+            2.97923,
+            7.81767,
+            5.45291
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31618,
+            0.81812,
+            0.81361
+          ],
+          "coords": [
+            3.26153,
+            7.86749,
+            7.91001
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56858,
+            0.06433,
+            0.06674
+          ],
+          "coords": [
+            5.48595,
+            0.61867,
+            0.79626
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55686,
+            0.06106,
+            0.31407
+          ],
+          "coords": [
+            5.44044,
+            0.58722,
+            3.17158
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56906,
+            0.05935,
+            0.56667
+          ],
+          "coords": [
+            5.62639,
+            0.57075,
+            5.60401
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56037,
+            0.06156,
+            0.81914
+          ],
+          "coords": [
+            5.61138,
+            0.59199,
+            8.02952
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.54656,
+            0.30213,
+            0.05064
+          ],
+          "coords": [
+            5.26976,
+            2.90545,
+            0.63547
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.54383,
+            0.30707,
+            0.3185
+          ],
+          "coords": [
+            5.31632,
+            2.95301,
+            3.21056
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56022,
+            0.31408,
+            0.57121
+          ],
+          "coords": [
+            5.54258,
+            3.0204,
+            5.64531
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.57312,
+            0.31195,
+            0.82333
+          ],
+          "coords": [
+            5.73512,
+            2.99987,
+            8.0733
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56324,
+            0.5558,
+            0.05774
+          ],
+          "coords": [
+            5.43211,
+            5.34492,
+            0.7083
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55066,
+            0.55539,
+            0.30964
+          ],
+          "coords": [
+            5.37954,
+            5.34101,
+            3.12722
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56893,
+            0.57627,
+            0.55144
+          ],
+          "coords": [
+            5.62095,
+            5.54172,
+            5.45754
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56564,
+            0.55418,
+            0.8163
+          ],
+          "coords": [
+            5.66129,
+            5.32929,
+            8.00365
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56145,
+            0.79785,
+            0.06993
+          ],
+          "coords": [
+            5.41825,
+            7.67263,
+            0.82496
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55766,
+            0.80823,
+            0.30394
+          ],
+          "coords": [
+            5.44535,
+            7.77241,
+            3.07436
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55727,
+            0.81592,
+            0.56099
+          ],
+          "coords": [
+            5.51138,
+            7.84641,
+            5.54615
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56513,
+            0.8154,
+            0.82307
+          ],
+          "coords": [
+            5.65819,
+            7.84133,
+            8.06859
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.80976,
+            0.05069,
+            0.07104
+          ],
+          "coords": [
+            7.80641,
+            0.48742,
+            0.90309
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.80985,
+            0.07142,
+            0.31557
+          ],
+          "coords": [
+            7.8737,
+            0.68679,
+            3.25466
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Sr3La7Mn10O30\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   9.62043751\n_cell_length_b   9.61660219\n_cell_length_c   9.62043751\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   86.76417376\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Sr3La7Mn10O30\n_chemical_formula_sum   'Sr3 La7 Mn10 O30'\n_cell_volume   888.62460238\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Sr  Sr0  1  0.07631880  0.05022911  0.06941062  1\n  Sr  Sr1  1  0.05987180  0.06200941  0.30407681  1\n  Sr  Sr2  1  0.05982435  0.07290036  0.56716124  1\n  La  La3  1  0.07635849  0.07191930  0.81601269  1\n  La  La4  1  0.07645148  0.31601195  0.06912391  1\n  La  La5  1  0.06012743  0.31303237  0.30692061  1\n  La  La6  1  0.07041667  0.30307357  0.56875880  1\n  La  La7  1  0.06097479  0.32186998  0.81850695  1\n  La  La8  1  0.07706517  0.56834620  0.04992368  1\n  La  La9  1  0.06196437  0.55312394  0.30835376  1\n  Mn  Mn10  1  0.07458983  0.56760027  0.55690856  1\n  Mn  Mn11  1  0.05439026  0.56276226  0.80276752  1\n  Mn  Mn12  1  0.05713088  0.81499608  0.07174250  1\n  Mn  Mn13  1  0.06737009  0.79416968  0.31493493  1\n  Mn  Mn14  1  0.06307627  0.81581112  0.57542968  1\n  Mn  Mn15  1  0.04599409  0.80777117  0.81722725  1\n  Mn  Mn16  1  0.29984724  0.07430759  0.06544685  1\n  Mn  Mn17  1  0.31927267  0.05793245  0.31901011  1\n  Mn  Mn18  1  0.32104777  0.06436302  0.56437521  1\n  Mn  Mn19  1  0.31466275  0.05559324  0.81131977  1\n  O  O20  1  0.31127982  0.31556715  0.07049859  1\n  O  O21  1  0.30403171  0.31149993  0.32435164  1\n  O  O22  1  0.30655129  0.30592200  0.56411845  1\n  O  O23  1  0.31925508  0.31259141  0.82313168  1\n  O  O24  1  0.31935435  0.56923456  0.06693293  1\n  O  O25  1  0.33112122  0.56085871  0.29647182  1\n  O  O26  1  0.32533403  0.55883840  0.56336304  1\n  O  O27  1  0.32297641  0.54968192  0.80248682  1\n  O  O28  1  0.29968978  0.80614691  0.06601709  1\n  O  O29  1  0.31669350  0.81471019  0.30119787  1\n  O  O30  1  0.29401917  0.81293483  0.55872579  1\n  O  O31  1  0.31617509  0.81811563  0.81360593  1\n  O  O32  1  0.56858106  0.06433369  0.06674052  1\n  O  O33  1  0.55686261  0.06106311  0.31407421  1\n  O  O34  1  0.56906423  0.05935007  0.56666934  1\n  O  O35  1  0.56037329  0.06155966  0.81913615  1\n  O  O36  1  0.54655552  0.30212822  0.05064252  1\n  O  O37  1  0.54383107  0.30707388  0.31849547  1\n  O  O38  1  0.56022093  0.31408232  0.57121374  1\n  O  O39  1  0.57312149  0.31194690  0.82332869  1\n  O  O40  1  0.56323701  0.55580081  0.05774480  1\n  O  O41  1  0.55065571  0.55539493  0.30963587  1\n  O  O42  1  0.56892868  0.57626616  0.55144255  1\n  O  O43  1  0.56564262  0.55417565  0.81629758  1\n  O  O44  1  0.56145131  0.79785275  0.06992638  1\n  O  O45  1  0.55765999  0.80822880  0.30394198  1\n  O  O46  1  0.55726573  0.81592312  0.56098605  1\n  O  O47  1  0.56512930  0.81539537  0.82306529  1\n  O  O48  1  0.80975771  0.05068514  0.07103778  1\n  O  O49  1  0.80984809  0.07141674  0.31556702  1\n",
+      "poscar": "Sr3 La7 Mn10 O30\n1.0\n   9.6166021904675780    0.0000000000000000    0.2716249564563320\n   0.0000000000000000    9.6166021904675780    0.0000000000000000\n   0.2716249564563320    0.0000000000000000    9.6166021904675780\nSr La Mn O\n3 7 10 30\ndirect\n   0.0763188017133135    0.0502291087606709    0.0694106241095855 Sr\n   0.0598717982150168    0.0620094052333692    0.3040768119143684 Sr\n   0.0598243506211530    0.0729003567575917    0.5671612419359017 Sr\n   0.0763584928432796    0.0719192951118215    0.8160126934314366 La\n   0.0764514762093423    0.3160119452699064    0.0691239054143765 La\n   0.0601274323717223    0.3130323665268737    0.3069206094135978 La\n   0.0704166714767588    0.3030735710150811    0.5687588027393413 La\n   0.0609747915399587    0.3218699767477385    0.8185069519098501 La\n   0.0770651692611744    0.5683461975291092    0.0499236779547741 La\n   0.0619643746168144    0.5531239424592415    0.3083537612610698 La\n   0.0745898274662138    0.5676002704871815    0.5569085565713701 Mn\n   0.0543902610684768    0.5627622567430101    0.8027675188049510 Mn\n   0.0571308777808274    0.8149960757724100    0.0717424962888536 Mn\n   0.0673700917777955    0.7941696839312152    0.3149349338322421 Mn\n   0.0630762685858606    0.8158111222829816    0.5754296774532096 Mn\n   0.0459940937855621    0.8077711725984712    0.8172272505823468 Mn\n   0.2998472448043685    0.0743075923844281    0.0654468529016053 Mn\n   0.3192726718867472    0.0579324507078256    0.3190101095197297 Mn\n   0.3210477724479123    0.0643630241610973    0.5643752071415896 Mn\n   0.3146627459142538    0.0555932378820849    0.8113197705580771 Mn\n   0.3112798197403811    0.3155671509148280    0.0704985939752824 O\n   0.3040317113441727    0.3114999277574434    0.3243516443812718 O\n   0.3065512941694995    0.3059219998616775    0.5641184495346495 O\n   0.3192550815238825    0.3125914084444853    0.8231316847234960 O\n   0.3193543518605322    0.5692345605351204    0.0669329320105927 O\n   0.3311212248027687    0.5608587064890717    0.2964718216634679 O\n   0.3253340348921371    0.5588384045523453    0.5633630435547443 O\n   0.3229764054788842    0.5496819236715286    0.8024868222871508 O\n   0.2996897765030492    0.8061469096797966    0.0660170928481359 O\n   0.3166935027425022    0.8147101934346285    0.3011978729288611 O\n   0.2940191725069389    0.8129348286831231    0.5587257917308933 O\n   0.3161750861737329    0.8181156290097702    0.8136059314564694 O\n   0.5685810646830068    0.0643336909929206    0.0667405176448117 O\n   0.5568626138970409    0.0610631086893483    0.3140742087732556 O\n   0.5690642278033393    0.0593500706222034    0.5666693380458570 O\n   0.5603732896646769    0.0615596626613750    0.8191361523361926 O\n   0.5465555170315668    0.3021282213754019    0.0506425168204574 O\n   0.5438310710412135    0.3070738844787586    0.3184954711978219 O\n   0.5602209274689394    0.3140823206555348    0.5712137399736863 O\n   0.5731214890581415    0.3119468965221909    0.8233286871165552 O\n   0.5632370132674729    0.5558008142093803    0.0577447971824101 O\n   0.5506557078994798    0.5553949291701308    0.3096358664954046 O\n   0.5689286801550288    0.5762661586493278    0.5514425478769837 O\n   0.5656426197460793    0.5541756484867397    0.8162975767077056 O\n   0.5614513067944982    0.7978527533932197    0.0699263759325479 O\n   0.5576599942975301    0.8082287980930115    0.3039419807096825 O\n   0.5572657337864996    0.8159231235255593    0.5609860452725087 O\n   0.5651292960182599    0.8153953748314308    0.8230652932442253 O\n   0.8097577107930850    0.0506851374652341    0.0710377793325759 O\n   0.8098480946232219    0.0714167395566190    0.3155670169054597 O\n",
+      "rationale": "Low diversity; apply bounded lattice shear to explore new basin.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.1236,
+        "min_radius_ratio": 0.561,
+        "volume_per_atom": 17.7725,
+        "density": 4.2317,
+        "formula": "Sr3La7Mn10O30",
+        "elements": [
+          "Sr",
+          "La",
+          "Mn",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.88076,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Sr3La7Mn10O30_g1_a124c4f9265f.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Sr3La7Mn10O30_g1_a124c4f9265f.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Sr3La7Mn10O30_g1_a124c4f9265f.json"
+      }
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.29813,
+      "mean_fitness": 0.29422,
+      "min_energy_per_atom": -4.08807,
+      "mean_energy_per_atom": -4.00355,
+      "diversity_score": 0.2169,
+      "mutation_rate": 0.53,
+      "mutation_strength": 1.1298,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 3,
+      "evaluated_total": 3
+    },
+    {
+      "generation": 1,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.29813,
+      "mean_fitness": 0.27904,
+      "min_energy_per_atom": -4.08807,
+      "mean_energy_per_atom": -3.95117,
+      "diversity_score": 0.1961,
+      "mutation_rate": 0.61,
+      "mutation_strength": 1.2784,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 6,
+      "evaluated_total": 6
+    }
+  ],
+  "metrics": {
+    "total_candidates": 6,
+    "valid_rate": 1.0,
+    "relaxation_success_rate": 0.0,
+    "unique_structure_count": 6,
+    "uniqueness_rate": 1.0,
+    "mean_novelty": 0.1435,
+    "diversity": 0.1545,
+    "best_fitness": 0.29813,
+    "mean_fitness": 0.26962,
+    "min_energy_per_atom": -4.08807,
+    "mean_energy_per_atom": -3.94341,
+    "min_e_above_hull": null,
+    "e_hull_available_count": 0,
+    "mean_max_force": 7.60941
+  },
+  "job_id": "job_7267af66e0"
+}

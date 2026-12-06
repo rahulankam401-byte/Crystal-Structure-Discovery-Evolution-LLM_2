@@ -1,0 +1,222 @@
+{
+  "run_id": "run_1796527656_42",
+  "elements_query": "SO4Cl2",
+  "parsed_elements": [
+    "S",
+    "O",
+    "Cl"
+  ],
+  "target_formula": "S O Cl",
+  "requested_formula": "",
+  "dataset_name": "auto",
+  "adaptive_mutation": true,
+  "initial_mutation_strength": 1.0,
+  "population_size": 6,
+  "generations": 3,
+  "max_candidates": 24,
+  "total_candidates_evaluated": 0,
+  "unique_candidates_count": 0,
+  "failed_candidates_count": 0,
+  "cache_hits": 0,
+  "stopped_early": false,
+  "runtime_seconds": 0.471,
+  "backend_used": "chgnet",
+  "operator_metadata": {
+    "total_proposals": 0,
+    "proposal_count": 0,
+    "successful_proposals": 0,
+    "rejected_proposals": 0,
+    "successful_proposal_rate": null,
+    "rule_fallback_count": 0
+  },
+  "chgnet_metadata": {
+    "torch_installed": true,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "ase_installed": true,
+    "ase_version": "3.30.0",
+    "chgnet_installed": true,
+    "chgnet_version": "0.4.2",
+    "device_used": "cpu",
+    "checkpoint": "official_pretrained:0.3.0",
+    "pretrained_only": true,
+    "num_parameters": 412525,
+    "active_backend": "chgnet",
+    "screening_count": 0,
+    "incompatible_count": 0,
+    "unsupported_elements": [],
+    "evaluation_notice": null,
+    "cache_hits": 0,
+    "cache_misses": 0,
+    "relaxation_count": 0,
+    "relaxation_converged_count": 0,
+    "relaxation_success_rate": null
+  },
+  "reference_ids": [],
+  "selected_reference": {
+    "crystal_id": null,
+    "material_id": null,
+    "formula": null,
+    "atom_count": 0,
+    "dataset_name": "auto",
+    "selection_mode": "prototype_synthesis",
+    "match_mode": "no_compatible_reference",
+    "missing_elements": [
+      "S"
+    ],
+    "notice": "No dataset reference matches {Cl, O, S} without foreign elements. Element(s) absent from the 4 datasets: S. Composition-constrained de novo generation will be used."
+  },
+  "request_parameters": {
+    "elements_query": "SO4Cl2",
+    "input_type": "chemical_formula",
+    "parsed_elements": [
+      "S",
+      "O",
+      "Cl"
+    ],
+    "target_formula": "SO4Cl2",
+    "dataset_name": "auto",
+    "reference_crystal_id": null,
+    "population_size": 6,
+    "generations": 3,
+    "initial_mutation_strength": 1.0,
+    "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+    "adaptive_mutation": true,
+    "seed": 42
+  },
+  "compatibility_report": {
+    "reference_match_mode": "no_compatible_reference",
+    "missing_from_datasets": [
+      "S"
+    ],
+    "reference_notice": "No dataset reference matches {Cl, O, S} without foreign elements. Element(s) absent from the 4 datasets: S. Composition-constrained de novo generation will be used.",
+    "chgnet_supported": true,
+    "chgnet_unsupported_elements": [],
+    "chgnet_notice": null
+  },
+  "processing_report": {
+    "status_outcome": "no_valid_candidates",
+    "status_message": "No valid structure generated",
+    "reference_status": "De novo generation used",
+    "input_elements": [
+      "S",
+      "O",
+      "Cl"
+    ],
+    "parsed_formula": {
+      "input": "SO4Cl2",
+      "reduced_formula": "S(ClO2)2",
+      "integer_formula": "S(ClO2)2",
+      "supercell_atom_count": 7,
+      "stoichiometric_ratios": {
+        "S": 1.0,
+        "O": 4.0,
+        "Cl": 2.0
+      }
+    },
+    "reference_search_result": {
+      "datasets_searched": [
+        "mp20",
+        "perov_5",
+        "carbon_24",
+        "matbench_mp_gap"
+      ],
+      "references_found": 0,
+      "match_mode": "no_compatible_reference",
+      "missing_elements": [
+        "S"
+      ],
+      "selected_reference": {
+        "crystal_id": null,
+        "material_id": null,
+        "formula": null,
+        "atom_count": 0,
+        "dataset_name": "auto",
+        "selection_mode": "prototype_synthesis",
+        "match_mode": "no_compatible_reference",
+        "missing_elements": [
+          "S"
+        ],
+        "notice": "No dataset reference matches {Cl, O, S} without foreign elements. Element(s) absent from the 4 datasets: S. Composition-constrained de novo generation will be used."
+      },
+      "notice": "No dataset reference matches {Cl, O, S} without foreign elements. Element(s) absent from the 4 datasets: S. Composition-constrained de novo generation will be used."
+    },
+    "reference_compatibility": "none_found",
+    "generation_method_used": "de_novo_composition_constrained_prototype_synthesis",
+    "pymatgen_validation": {
+      "valid_count": 0,
+      "invalid_count": 0,
+      "valid_rate": 0.0,
+      "sample_rejection_reasons": [
+        "Chemically invalid stoichiometry for periodic inorganic solid: non-metal composition S(ClO2)2 has no charge-balanced oxidation state assignment."
+      ]
+    },
+    "chgnet_compatibility": {
+      "supported": true,
+      "max_atomic_number": 94,
+      "unsupported_elements": [],
+      "compatible_candidates": 0,
+      "incompatible_candidates": 0,
+      "evaluation_failed_candidates": 0,
+      "notice": null
+    },
+    "energy_evaluation_status": "not_run",
+    "energy_backend": "chgnet",
+    "relaxation_status": {
+      "status_counts": {},
+      "relaxation_count": 0,
+      "converged_count": 0,
+      "not_converged_count": 0,
+      "failed_count": 0,
+      "not_attempted_count": 0,
+      "summary": "0 attempted (0 not attempted)",
+      "fmax_threshold": 0.05,
+      "max_steps_limit": 50,
+      "mean_energy_delta_per_atom": null,
+      "median_final_max_force": null,
+      "termination_reasons": [],
+      "converged_rate": 0.0
+    },
+    "generated_candidates_count": 0,
+    "failed_candidates_count": 0,
+    "operator_summary": {
+      "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+      "operator_proposals": 0,
+      "operator_accepted": 0,
+      "operator_rejected": 0,
+      "acceptance_rate": null
+    },
+    "fitness_summary": {
+      "formula": "\u2014",
+      "weights": {},
+      "terms_used": [],
+      "chgnet_included": false,
+      "e_hull_included": false
+    },
+    "failure_reasons": [
+      "No valid structure generated: requested composition failed Pymatgen crystallographic or chemical valence validation."
+    ]
+  },
+  "energy_distribution": [],
+  "best_candidate": null,
+  "top_candidates": [],
+  "history": [],
+  "metrics": {
+    "total_candidates": 0,
+    "valid_rate": 0.0,
+    "relaxation_success_rate": 0.0,
+    "unique_structure_count": 0,
+    "uniqueness_rate": 0.0,
+    "mean_novelty": 0.0,
+    "diversity": 0.0,
+    "best_fitness": 0.0,
+    "mean_fitness": 0.0,
+    "min_energy_per_atom": null,
+    "mean_energy_per_atom": null,
+    "min_e_above_hull": null,
+    "e_hull_available_count": 0,
+    "mean_max_force": null
+  },
+  "job_id": "job_1bb8067ace"
+}

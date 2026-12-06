@@ -1,0 +1,1291 @@
+{
+  "run_id": "run_1796475759_42",
+  "elements_query": "Fe Ni Cr",
+  "parsed_elements": [
+    "Fe",
+    "Ni",
+    "Cr"
+  ],
+  "target_formula": "Fe Ni Cr",
+  "requested_formula": "",
+  "dataset_name": "auto",
+  "adaptive_mutation": true,
+  "initial_mutation_strength": 1.0,
+  "population_size": 3,
+  "generations": 1,
+  "max_candidates": 6,
+  "total_candidates_evaluated": 6,
+  "unique_candidates_count": 6,
+  "cache_hits": 7,
+  "stopped_early": false,
+  "runtime_seconds": 23.749,
+  "backend_used": "chgnet",
+  "llm_provider_used": "gemini",
+  "llm_metadata": {
+    "paper_reference_model": "meta-llama/Llama-3.1-70B-Instruct",
+    "local_70b_feasible": false,
+    "local_70b_reason": "Llama 3.1 70B requires ~140 GB VRAM in FP16 (~35-42 GB VRAM in 4-bit), exceeding local 6 GB RTX 3050 VRAM and 15.69 GB system RAM.",
+    "configured_provider": "gemini",
+    "active_model": "gemini-3.5-flash-lite",
+    "mode": "api_substitute_pretrained",
+    "is_substitute_for_paper_model": true,
+    "pretrained_only": true,
+    "temperature": 0.95,
+    "active_provider": "gemini",
+    "calls_total": 4,
+    "json_parse_success": 4,
+    "json_parse_failed": 0,
+    "total_proposals": 4,
+    "proposal_count": 4,
+    "successful_proposals": 4,
+    "rejected_proposals": 0,
+    "successful_proposal_rate": 1.0,
+    "rule_fallback_count": 0,
+    "last_error": null,
+    "fallback_used": false,
+    "fallback_label": null
+  },
+  "chgnet_metadata": {
+    "torch_installed": true,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "ase_installed": true,
+    "ase_version": "3.30.0",
+    "chgnet_installed": true,
+    "chgnet_version": "0.4.2",
+    "device_used": "cpu",
+    "checkpoint": "official_pretrained:0.3.0",
+    "pretrained_only": true,
+    "num_parameters": 412525,
+    "active_backend": "chgnet",
+    "screening_count": 6,
+    "incompatible_count": 0,
+    "unsupported_elements": [],
+    "evaluation_notice": null,
+    "cache_hits": 7,
+    "cache_misses": 11,
+    "relaxation_count": 6,
+    "relaxation_converged_count": 4,
+    "relaxation_success_rate": 0.6667
+  },
+  "reference_ids": [
+    "mp-19306",
+    "mp-2998",
+    "mp-5229"
+  ],
+  "selected_reference": {
+    "crystal_id": "matbench_mp_gap__all__mp-19306",
+    "material_id": "mp-19306",
+    "formula": "Fe2O5",
+    "atom_count": 56,
+    "dataset_name": "matbench_mp_gap",
+    "selection_mode": "user_selected",
+    "match_mode": "subset_match",
+    "missing_elements": [
+      "Cr",
+      "Ni"
+    ],
+    "notice": "No exact match found; element(s) Cr, Ni are absent from all four datasets. Showing 1 related subset template(s); full requested system will also use prototype synthesis."
+  },
+  "request_parameters": {
+    "elements_query": "Fe Ni Cr",
+    "parsed_elements": [
+      "Fe",
+      "Ni",
+      "Cr"
+    ],
+    "target_formula": null,
+    "dataset_name": "auto",
+    "reference_crystal_id": "matbench_mp_gap__all__mp-19306",
+    "population_size": 3,
+    "generations": 1,
+    "initial_mutation_strength": 1.0,
+    "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+    "adaptive_mutation": true,
+    "seed": 42,
+    "llm_provider": "gemini"
+  },
+  "compatibility_report": {
+    "reference_match_mode": "subset_match",
+    "missing_from_datasets": [
+      "Cr",
+      "Ni"
+    ],
+    "reference_notice": "No exact match found; element(s) Cr, Ni are absent from all four datasets. Showing 1 related subset template(s); full requested system will also use prototype synthesis.",
+    "chgnet_supported": true,
+    "chgnet_unsupported_elements": [],
+    "chgnet_notice": null,
+    "gemini_error": null,
+    "fallback_used": false
+  },
+  "energy_distribution": [
+    {
+      "candidate_id": "g1_c1938d7dd8b5",
+      "formula": "CrFeNi",
+      "energy_per_atom": -6.81399,
+      "fitness": 0.74546,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g0_f9d3dfc7ca6e",
+      "formula": "CrFeNi3",
+      "energy_per_atom": -6.07712,
+      "fitness": 0.65215,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_8d1b3af1860a",
+      "formula": "Cr3FeNi",
+      "energy_per_atom": -7.36041,
+      "fitness": 0.64215,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_5f5addf9d239",
+      "formula": "CrFeNi3",
+      "energy_per_atom": -6.07712,
+      "fitness": 0.62681,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_67b8aabecb40",
+      "formula": "CrFeNi3",
+      "energy_per_atom": -6.07706,
+      "fitness": 0.62681,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g0_1260135eea9a",
+      "formula": "CrFeNi3",
+      "energy_per_atom": -6.34709,
+      "fitness": 0.5711,
+      "generation": 0
+    }
+  ],
+  "best_candidate": {
+    "candidate_id": "g1_c1938d7dd8b5",
+    "fingerprint": "8774f62bca03",
+    "formula": "CrFeNi",
+    "full_formula": "Cr1 Fe1 Ni1",
+    "elements": [
+      "Fe",
+      "Ni",
+      "Cr"
+    ],
+    "atom_count": 3,
+    "num_sites": 3,
+    "generation": 1,
+    "origin": "mutation:gemini",
+    "operation": "element_substitution",
+    "mutation_strength": 0.92,
+    "parent_ids": [
+      "g0_f9d3dfc7ca6e"
+    ],
+    "fitness": 0.74546,
+    "fitness_components": {
+      "energy_score": 0.7391,
+      "force_score": 0.99999,
+      "novelty_score": 0.56157,
+      "symmetry_score": 0.53275
+    },
+    "energy_per_atom": -6.81399,
+    "e_above_hull": null,
+    "e_hull_status": "unavailable",
+    "max_force": 1e-05,
+    "novelty_score": 0.5616,
+    "is_valid": true,
+    "relaxation_status": "converged",
+    "relaxation_comparison": {
+      "initial_volume": 71.7713,
+      "final_volume": 47.0875,
+      "volume_change_pct": -34.392,
+      "energy_delta_per_atom": -0.79376,
+      "force_reduction_pct": -14.66,
+      "max_atomic_displacement_angstrom": 0.0
+    },
+    "backend_used": "chgnet",
+    "chgnet_compatible": true,
+    "compatibility_reasons": [],
+    "validation_reasons": [],
+    "spacegroup_symbol": "P4/mmm",
+    "spacegroup_number": 123,
+    "volume": 47.087,
+    "density": 5.8728,
+    "lattice": {
+      "a": 3.263,
+      "b": 3.263,
+      "c": 4.4226,
+      "alpha": 90.0,
+      "beta": 90.0,
+      "gamma": 90.0
+    },
+    "sites": [
+      {
+        "species": "Fe",
+        "frac_coords": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "coords": [
+          1.63148,
+          1.63148,
+          2.21132
+        ]
+      },
+      {
+        "species": "Ni",
+        "frac_coords": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "coords": [
+          1.63148,
+          1.63148,
+          0.0
+        ]
+      },
+      {
+        "species": "Cr",
+        "frac_coords": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "coords": [
+          0.0,
+          -0.0,
+          -0.0
+        ]
+      }
+    ],
+    "cif": "# generated using pymatgen\ndata_CrFeNi\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.26296216\n_cell_length_b   3.26296198\n_cell_length_c   4.42263615\n_cell_angle_alpha   89.99993700\n_cell_angle_beta   90.00000413\n_cell_angle_gamma   89.99999692\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CrFeNi\n_chemical_formula_sum   'Cr1 Fe1 Ni1'\n_cell_volume   47.08745979\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Fe  Fe0  1  0.49999973  0.50000040  0.50000002  1\n  Ni  Ni1  1  0.50000013  0.49999976  0.00000005  1\n  Cr  Cr2  1  0.00000011  -0.00000015  -0.00000001  1\n",
+    "poscar": "Cr1 Fe1 Ni1\n1.0\n   3.2629621565684945    0.0000000876684338   -0.0000001274259922\n   0.0000000876683727    3.2629619821672398    0.0000021891592759\n  -0.0000001460385011    0.0000018954448466    4.4226361523903615\nFe Ni Cr\n1 1 1\ndirect\n   0.4999997292360076    0.5000004002990390    0.5000000242779293 Fe\n   0.5000001318795477    0.4999997578272886    0.0000000462149008 Ni\n   0.0000001103691319   -0.0000001506325605   -0.0000000054504811 Cr\n",
+    "rationale": "Substituted excess Ni atoms in the parent CrFeNi3 structure with a balanced combination of Fe, Ni, and Cr to form an equiatomic FeNiCr ternary alloy phase while maintaining the cubic lattice framework.",
+    "validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "min_distance": 2.2113,
+      "min_radius_ratio": 0.8041,
+      "volume_per_atom": 15.6958,
+      "density": 5.8728,
+      "formula": "CrFeNi",
+      "elements": [
+        "Fe",
+        "Ni",
+        "Cr"
+      ],
+      "spacegroup_symbol": "P4/mmm",
+      "spacegroup_number": 123,
+      "composition_match": true,
+      "element_compatible": true,
+      "charge_balanced_heuristic": false
+    },
+    "stability": {
+      "predicted_energy_per_atom": -6.81399,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "stability_label": "hull_unavailable",
+      "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+      "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+    },
+    "export_paths": {
+      "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CrFeNi_g1_c1938d7dd8b5.cif",
+      "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CrFeNi_g1_c1938d7dd8b5.vasp",
+      "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CrFeNi_g1_c1938d7dd8b5.json"
+    }
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "g1_c1938d7dd8b5",
+      "fingerprint": "8774f62bca03",
+      "formula": "CrFeNi",
+      "full_formula": "Cr1 Fe1 Ni1",
+      "elements": [
+        "Fe",
+        "Ni",
+        "Cr"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "element_substitution",
+      "mutation_strength": 0.92,
+      "parent_ids": [
+        "g0_f9d3dfc7ca6e"
+      ],
+      "fitness": 0.74546,
+      "fitness_components": {
+        "energy_score": 0.7391,
+        "force_score": 0.99999,
+        "novelty_score": 0.56157,
+        "symmetry_score": 0.53275
+      },
+      "energy_per_atom": -6.81399,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1e-05,
+      "novelty_score": 0.5616,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 71.7713,
+        "final_volume": 47.0875,
+        "volume_change_pct": -34.392,
+        "energy_delta_per_atom": -0.79376,
+        "force_reduction_pct": -14.66,
+        "max_atomic_displacement_angstrom": 0.0
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P4/mmm",
+      "spacegroup_number": 123,
+      "volume": 47.087,
+      "density": 5.8728,
+      "lattice": {
+        "a": 3.263,
+        "b": 3.263,
+        "c": 4.4226,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Fe",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            1.63148,
+            1.63148,
+            2.21132
+          ]
+        },
+        {
+          "species": "Ni",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "coords": [
+            1.63148,
+            1.63148,
+            0.0
+          ]
+        },
+        {
+          "species": "Cr",
+          "frac_coords": [
+            0.0,
+            -0.0,
+            -0.0
+          ],
+          "coords": [
+            0.0,
+            -0.0,
+            -0.0
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_CrFeNi\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.26296216\n_cell_length_b   3.26296198\n_cell_length_c   4.42263615\n_cell_angle_alpha   89.99993700\n_cell_angle_beta   90.00000413\n_cell_angle_gamma   89.99999692\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CrFeNi\n_chemical_formula_sum   'Cr1 Fe1 Ni1'\n_cell_volume   47.08745979\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Fe  Fe0  1  0.49999973  0.50000040  0.50000002  1\n  Ni  Ni1  1  0.50000013  0.49999976  0.00000005  1\n  Cr  Cr2  1  0.00000011  -0.00000015  -0.00000001  1\n",
+      "poscar": "Cr1 Fe1 Ni1\n1.0\n   3.2629621565684945    0.0000000876684338   -0.0000001274259922\n   0.0000000876683727    3.2629619821672398    0.0000021891592759\n  -0.0000001460385011    0.0000018954448466    4.4226361523903615\nFe Ni Cr\n1 1 1\ndirect\n   0.4999997292360076    0.5000004002990390    0.5000000242779293 Fe\n   0.5000001318795477    0.4999997578272886    0.0000000462149008 Ni\n   0.0000001103691319   -0.0000001506325605   -0.0000000054504811 Cr\n",
+      "rationale": "Substituted excess Ni atoms in the parent CrFeNi3 structure with a balanced combination of Fe, Ni, and Cr to form an equiatomic FeNiCr ternary alloy phase while maintaining the cubic lattice framework.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.2113,
+        "min_radius_ratio": 0.8041,
+        "volume_per_atom": 15.6958,
+        "density": 5.8728,
+        "formula": "CrFeNi",
+        "elements": [
+          "Fe",
+          "Ni",
+          "Cr"
+        ],
+        "spacegroup_symbol": "P4/mmm",
+        "spacegroup_number": 123,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.81399,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CrFeNi_g1_c1938d7dd8b5.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CrFeNi_g1_c1938d7dd8b5.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CrFeNi_g1_c1938d7dd8b5.json"
+      }
+    },
+    {
+      "candidate_id": "g0_f9d3dfc7ca6e",
+      "fingerprint": "99cf83e1a59e",
+      "formula": "CrFeNi3",
+      "full_formula": "Cr1 Fe1 Ni3",
+      "elements": [
+        "Cr",
+        "Fe",
+        "Ni"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.65215,
+      "fitness_components": {
+        "energy_score": 0.67034,
+        "force_score": 0.99999,
+        "novelty_score": 0.17715,
+        "symmetry_score": 0.9607
+      },
+      "energy_per_atom": -6.07712,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1e-05,
+      "novelty_score": 0.1772,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 64.8028,
+        "final_volume": 71.7713,
+        "volume_change_pct": 10.753,
+        "energy_delta_per_atom": -0.06342,
+        "force_reduction_pct": -198.13,
+        "max_atomic_displacement_angstrom": 0.0
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm-3m",
+      "spacegroup_number": 221,
+      "volume": 71.771,
+      "density": 6.569,
+      "lattice": {
+        "a": 4.1558,
+        "b": 4.1558,
+        "c": 4.1557,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Cr",
+          "frac_coords": [
+            -0.0,
+            0.0,
+            -0.0
+          ],
+          "coords": [
+            -0.0,
+            0.0,
+            -0.0
+          ]
+        },
+        {
+          "species": "Fe",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            2.07789,
+            2.07789,
+            2.07785
+          ]
+        },
+        {
+          "species": "Ni",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "coords": [
+            2.07789,
+            2.07789,
+            0.0
+          ]
+        },
+        {
+          "species": "Ni",
+          "frac_coords": [
+            0.5,
+            -0.0,
+            0.5
+          ],
+          "coords": [
+            2.07789,
+            0.0,
+            2.07785
+          ]
+        },
+        {
+          "species": "Ni",
+          "frac_coords": [
+            0.0,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            0.0,
+            2.07789,
+            2.07785
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_CrFeNi3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.15578931\n_cell_length_b   4.15578934\n_cell_length_c   4.15569781\n_cell_angle_alpha   89.99999216\n_cell_angle_beta   89.99999838\n_cell_angle_gamma   89.99999736\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CrFeNi3\n_chemical_formula_sum   'Cr1 Fe1 Ni3'\n_cell_volume   71.77133190\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Cr  Cr0  1  -0.00000002  0.00000009  -0.00000003  1\n  Fe  Fe1  1  0.49999997  0.50000003  0.49999999  1\n  Ni  Ni2  1  0.50000002  0.49999989  0.00000011  1\n  Ni  Ni3  1  0.49999999  -0.00000003  0.49999996  1\n  Ni  Ni4  1  0.00000004  0.50000003  0.49999997  1\n",
+      "poscar": "Cr1 Fe1 Ni3\n1.0\n   4.1557893063337525    0.0000000957646129    0.0000000589361685\n   0.0000000957646254    4.1557893419704692    0.0000002829607920\n   0.0000000588346037    0.0000002855595856    4.1556978114069114\nCr Fe Ni\n1 1 3\ndirect\n  -0.0000000207845431    0.0000000901442286   -0.0000000342570561 Cr\n   0.4999999684505839    0.5000000318968371    0.4999999934999254 Fe\n   0.5000000242259680    0.4999998862153014    0.0000001112179185 Ni\n   0.4999999925385408   -0.0000000297427257    0.4999999614863425 Ni\n   0.0000000359538236    0.5000000292473356    0.4999999688383558 Ni\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.0778,
+        "min_radius_ratio": 0.7556,
+        "volume_per_atom": 14.3543,
+        "density": 6.569,
+        "formula": "CrFeNi3",
+        "elements": [
+          "Cr",
+          "Fe",
+          "Ni"
+        ],
+        "spacegroup_symbol": "Pm-3m",
+        "spacegroup_number": 221,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.07712,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CrFeNi3_g0_f9d3dfc7ca6e.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CrFeNi3_g0_f9d3dfc7ca6e.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CrFeNi3_g0_f9d3dfc7ca6e.json"
+      }
+    },
+    {
+      "candidate_id": "g0_8d1b3af1860a",
+      "fingerprint": "0976e37bcbb0",
+      "formula": "Cr3FeNi",
+      "full_formula": "Cr3 Fe1 Ni1",
+      "elements": [
+        "Fe",
+        "Ni",
+        "Cr"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.64215,
+      "fitness_components": {
+        "energy_score": 0.78367,
+        "force_score": 0.255,
+        "novelty_score": 0.80066,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -7.36041,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1.36647,
+      "novelty_score": 0.8007,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 173.454,
+        "final_volume": 79.441,
+        "volume_change_pct": -54.201,
+        "energy_delta_per_atom": -1.02213,
+        "force_reduction_pct": -270.63,
+        "max_atomic_displacement_angstrom": 0.4287
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 79.441,
+      "density": 5.6548,
+      "lattice": {
+        "a": 4.1072,
+        "b": 4.503,
+        "c": 4.2966,
+        "alpha": 89.21,
+        "beta": 91.1,
+        "gamma": 90.2
+      },
+      "sites": [
+        {
+          "species": "Fe",
+          "frac_coords": [
+            0.14029,
+            0.09087,
+            0.04309
+          ],
+          "coords": [
+            0.57356,
+            0.4096,
+            0.18259
+          ]
+        },
+        {
+          "species": "Ni",
+          "frac_coords": [
+            0.22083,
+            0.14081,
+            0.55943
+          ],
+          "coords": [
+            0.88074,
+            0.65093,
+            2.39939
+          ]
+        },
+        {
+          "species": "Cr",
+          "frac_coords": [
+            0.16641,
+            0.58125,
+            0.17009
+          ],
+          "coords": [
+            0.67138,
+            2.62173,
+            0.74083
+          ]
+        },
+        {
+          "species": "Cr",
+          "frac_coords": [
+            0.0777,
+            0.64514,
+            0.67709
+          ],
+          "coords": [
+            0.28375,
+            2.92675,
+            2.92398
+          ]
+        },
+        {
+          "species": "Cr",
+          "frac_coords": [
+            0.65357,
+            0.20991,
+            0.18545
+          ],
+          "coords": [
+            2.6743,
+            0.94662,
+            0.77905
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Cr3FeNi\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.10722701\n_cell_length_b   4.50296079\n_cell_length_c   4.29657108\n_cell_angle_alpha   89.20774795\n_cell_angle_beta   91.10122577\n_cell_angle_gamma   90.19985567\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Cr3FeNi\n_chemical_formula_sum   'Cr3 Fe1 Ni1'\n_cell_volume   79.44103214\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Fe  Fe0  1  0.14029318  0.09087146  0.04308766  1\n  Ni  Ni1  1  0.22082777  0.14081489  0.55943151  1\n  Cr  Cr2  1  0.16640994  0.58125497  0.17008920  1\n  Cr  Cr3  1  0.07769500  0.64514235  0.67709384  1\n  Cr  Cr4  1  0.65356573  0.20990699  0.18544937  1\n",
+      "poscar": "Cr3 Fe1 Ni1\n1.0\n   4.1070636611415559   -0.0071466050354009   -0.0359270292390053\n  -0.0076303558157189    4.5028694474974822    0.0276481045341282\n  -0.0449394131386286    0.0329544047741647    4.2962096698587029\nFe Ni Cr\n1 1 3\ndirect\n   0.1402931814281350    0.0908714560431170    0.0430876609082403 Fe\n   0.2208277698850074    0.1408148918143337    0.5594315138699552 Ni\n   0.1664099431439605    0.5812549740477444    0.1700891998801934 Cr\n   0.0776950040249165    0.6451423530412437    0.6770938377163481 Cr\n   0.6535657336985985    0.2099069917711431    0.1854493657894495 Cr\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.1193,
+        "min_radius_ratio": 0.7706,
+        "volume_per_atom": 15.8882,
+        "density": 5.6548,
+        "formula": "Cr3FeNi",
+        "elements": [
+          "Fe",
+          "Ni",
+          "Cr"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -7.36041,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Cr3FeNi_g0_8d1b3af1860a.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Cr3FeNi_g0_8d1b3af1860a.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Cr3FeNi_g0_8d1b3af1860a.json"
+      }
+    },
+    {
+      "candidate_id": "g1_5f5addf9d239",
+      "fingerprint": "5f5addf9d239",
+      "formula": "CrFeNi3",
+      "full_formula": "Cr1 Fe1 Ni3",
+      "elements": [
+        "Cr",
+        "Fe",
+        "Ni"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 1,
+      "origin": "crossover",
+      "operation": "crossover",
+      "mutation_strength": 0.92,
+      "parent_ids": [
+        "g0_f9d3dfc7ca6e",
+        "g0_f9d3dfc7ca6e"
+      ],
+      "fitness": 0.62681,
+      "fitness_components": {
+        "energy_score": 0.67034,
+        "force_score": 0.99998,
+        "novelty_score": 0.05048,
+        "symmetry_score": 0.9607
+      },
+      "energy_per_atom": -6.07712,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 2e-05,
+      "novelty_score": 0.0505,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 71.7713,
+        "final_volume": 71.7713,
+        "volume_change_pct": 0.0,
+        "energy_delta_per_atom": 0.0,
+        "force_reduction_pct": 0.0,
+        "max_atomic_displacement_angstrom": 0.0
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm-3m",
+      "spacegroup_number": 221,
+      "volume": 71.771,
+      "density": 6.569,
+      "lattice": {
+        "a": 4.1558,
+        "b": 4.1558,
+        "c": 4.1557,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Cr",
+          "frac_coords": [
+            1.0,
+            0.0,
+            1.0
+          ],
+          "coords": [
+            4.15579,
+            0.0,
+            4.1557
+          ]
+        },
+        {
+          "species": "Fe",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            2.07789,
+            2.07789,
+            2.07785
+          ]
+        },
+        {
+          "species": "Ni",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "coords": [
+            2.07789,
+            2.07789,
+            0.0
+          ]
+        },
+        {
+          "species": "Ni",
+          "frac_coords": [
+            0.5,
+            1.0,
+            0.5
+          ],
+          "coords": [
+            2.07789,
+            4.15579,
+            2.07785
+          ]
+        },
+        {
+          "species": "Ni",
+          "frac_coords": [
+            0.0,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            0.0,
+            2.07789,
+            2.07785
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_CrFeNi3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.15578931\n_cell_length_b   4.15578934\n_cell_length_c   4.15569781\n_cell_angle_alpha   89.99999216\n_cell_angle_beta   89.99999838\n_cell_angle_gamma   89.99999736\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CrFeNi3\n_chemical_formula_sum   'Cr1 Fe1 Ni3'\n_cell_volume   71.77133190\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Cr  Cr0  1  0.99999998  0.00000009  0.99999997  1\n  Fe  Fe1  1  0.49999997  0.50000003  0.49999999  1\n  Ni  Ni2  1  0.50000002  0.49999989  0.00000011  1\n  Ni  Ni3  1  0.49999999  0.99999997  0.49999996  1\n  Ni  Ni4  1  0.00000004  0.50000003  0.49999997  1\n",
+      "poscar": "Cr1 Fe1 Ni3\n1.0\n   4.1557893063337525    0.0000000000000000    0.0000001177720744\n   0.0000001915292270    4.1557893419704364    0.0000005685266672\n   0.0000000000000000    0.0000000000000000    4.1556978114069212\nCr Fe Ni\n1 1 3\ndirect\n   0.9999999792154569    0.0000000901442286    0.9999999657429440 Cr\n   0.4999999684505840    0.5000000318968371    0.4999999934999254 Fe\n   0.5000000242259681    0.4999998862153014    0.0000001112179185 Ni\n   0.4999999925385408    0.9999999702572743    0.4999999614863425 Ni\n   0.0000000359538236    0.5000000292473356    0.4999999688383559 Ni\n",
+      "rationale": "Cut-and-splice crossover (z_cut=0.48, lattice_blend=0.61).",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.0778,
+        "min_radius_ratio": 0.7556,
+        "volume_per_atom": 14.3543,
+        "density": 6.569,
+        "formula": "CrFeNi3",
+        "elements": [
+          "Cr",
+          "Fe",
+          "Ni"
+        ],
+        "spacegroup_symbol": "Pm-3m",
+        "spacegroup_number": 221,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.07712,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CrFeNi3_g1_5f5addf9d239.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CrFeNi3_g1_5f5addf9d239.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CrFeNi3_g1_5f5addf9d239.json"
+      }
+    },
+    {
+      "candidate_id": "g1_67b8aabecb40",
+      "fingerprint": "826f771675a8",
+      "formula": "CrFeNi3",
+      "full_formula": "Cr1 Fe1 Ni3",
+      "elements": [
+        "Cr",
+        "Fe",
+        "Ni"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 0.92,
+      "parent_ids": [
+        "g0_f9d3dfc7ca6e"
+      ],
+      "fitness": 0.62681,
+      "fitness_components": {
+        "energy_score": 0.67033,
+        "force_score": 0.99999,
+        "novelty_score": 0.05048,
+        "symmetry_score": 0.9607
+      },
+      "energy_per_atom": -6.07706,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1e-05,
+      "novelty_score": 0.0505,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 68.921,
+        "final_volume": 71.8642,
+        "volume_change_pct": 4.27,
+        "energy_delta_per_atom": -0.01061,
+        "force_reduction_pct": -92.5,
+        "max_atomic_displacement_angstrom": 0.0
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm-3m",
+      "spacegroup_number": 221,
+      "volume": 71.864,
+      "density": 6.5605,
+      "lattice": {
+        "a": 4.1576,
+        "b": 4.1576,
+        "c": 4.1576,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Cr",
+          "frac_coords": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "coords": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "species": "Fe",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            2.07878,
+            2.07878,
+            2.07878
+          ]
+        },
+        {
+          "species": "Ni",
+          "frac_coords": [
+            0.5,
+            0.5,
+            -0.0
+          ],
+          "coords": [
+            2.07878,
+            2.07878,
+            -0.0
+          ]
+        },
+        {
+          "species": "Ni",
+          "frac_coords": [
+            0.5,
+            0.0,
+            0.5
+          ],
+          "coords": [
+            2.07878,
+            0.0,
+            2.07878
+          ]
+        },
+        {
+          "species": "Ni",
+          "frac_coords": [
+            0.0,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            -0.0,
+            2.07878,
+            2.07878
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_CrFeNi3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.15755125\n_cell_length_b   4.15755138\n_cell_length_c   4.15755127\n_cell_angle_alpha   90.00000038\n_cell_angle_beta   90.00000091\n_cell_angle_gamma   90.00000213\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CrFeNi3\n_chemical_formula_sum   'Cr1 Fe1 Ni3'\n_cell_volume   71.86424215\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Cr  Cr0  1  0.00000002  0.00000000  0.00000001  1\n  Fe  Fe1  1  0.50000002  0.50000002  0.50000000  1\n  Ni  Ni2  1  0.49999997  0.50000001  -0.00000003  1\n  Ni  Ni3  1  0.49999999  0.00000003  0.49999996  1\n  Ni  Ni4  1  0.00000000  0.49999994  0.50000005  1\n",
+      "poscar": "Cr1 Fe1 Ni3\n1.0\n   4.1575512490569890   -0.0000000773360441   -0.0000000330905130\n  -0.0000000773360447    4.1575513800695720   -0.0000000136171650\n  -0.0000000330905132   -0.0000000136171632    4.1575512710913394\nCr Fe Ni\n1 1 3\ndirect\n   0.0000000222187860    0.0000000048462975    0.0000000119068307 Cr\n   0.5000000171513695    0.5000000191729737    0.4999999990736898 Fe\n   0.4999999655778055    0.5000000084997596   -0.0000000255300695 Ni\n   0.4999999943463682    0.0000000264337622    0.4999999614725997 Ni\n   0.0000000040947127    0.4999999425172549    0.5000000546198088 Ni\n",
+      "rationale": "Applied isotropic volume scaling to the parent CrFeNi3 structure to evaluate lattice relaxation behavior at a slightly compressed atomic density.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.0788,
+        "min_radius_ratio": 0.7559,
+        "volume_per_atom": 14.3728,
+        "density": 6.5605,
+        "formula": "CrFeNi3",
+        "elements": [
+          "Cr",
+          "Fe",
+          "Ni"
+        ],
+        "spacegroup_symbol": "Pm-3m",
+        "spacegroup_number": 221,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.07706,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CrFeNi3_g1_67b8aabecb40.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CrFeNi3_g1_67b8aabecb40.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CrFeNi3_g1_67b8aabecb40.json"
+      }
+    },
+    {
+      "candidate_id": "g0_1260135eea9a",
+      "fingerprint": "22327c0c1a88",
+      "formula": "CrFeNi3",
+      "full_formula": "Cr1 Fe1 Ni3",
+      "elements": [
+        "Cr",
+        "Fe",
+        "Ni"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.5711,
+      "fitness_components": {
+        "energy_score": 0.69661,
+        "force_score": 0.24619,
+        "novelty_score": 0.69363,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -6.34709,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1.40166,
+      "novelty_score": 0.6936,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 62.2985,
+        "final_volume": 68.5861,
+        "volume_change_pct": 10.093,
+        "energy_delta_per_atom": -0.43639,
+        "force_reduction_pct": 61.96,
+        "max_atomic_displacement_angstrom": 0.4764
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 68.586,
+      "density": 6.874,
+      "lattice": {
+        "a": 4.0555,
+        "b": 4.221,
+        "c": 4.0324,
+        "alpha": 86.43,
+        "beta": 94.53,
+        "gamma": 87.32
+      },
+      "sites": [
+        {
+          "species": "Cr",
+          "frac_coords": [
+            1.01021,
+            0.97019,
+            0.00696
+          ],
+          "coords": [
+            4.188,
+            4.19322,
+            -0.00674
+          ]
+        },
+        {
+          "species": "Fe",
+          "frac_coords": [
+            0.45991,
+            0.60823,
+            0.46218
+          ],
+          "coords": [
+            1.84738,
+            2.67228,
+            1.86664
+          ]
+        },
+        {
+          "species": "Ni",
+          "frac_coords": [
+            0.58882,
+            0.44028,
+            0.98776
+          ],
+          "coords": [
+            2.26605,
+            2.04626,
+            3.94119
+          ]
+        },
+        {
+          "species": "Ni",
+          "frac_coords": [
+            0.48603,
+            0.07762,
+            0.58107
+          ],
+          "coords": [
+            1.88071,
+            0.45255,
+            2.27322
+          ]
+        },
+        {
+          "species": "Ni",
+          "frac_coords": [
+            0.97806,
+            0.39227,
+            0.47713
+          ],
+          "coords": [
+            3.92252,
+            1.8147,
+            1.81747
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_CrFeNi3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.05547620\n_cell_length_b   4.22104362\n_cell_length_c   4.03237109\n_cell_angle_alpha   86.43394788\n_cell_angle_beta   94.52723540\n_cell_angle_gamma   87.31779051\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CrFeNi3\n_chemical_formula_sum   'Cr1 Fe1 Ni3'\n_cell_volume   68.58609576\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Cr  Cr0  1  1.01021133  0.97019013  0.00696410  1\n  Fe  Fe1  1  0.45991129  0.60823396  0.46218305  1\n  Ni  Ni2  1  0.58881688  0.44027962  0.98776206  1\n  Ni  Ni3  1  0.48602540  0.07762489  0.58107112  1\n  Ni  Ni4  1  0.97805596  0.39227153  0.47712724  1\n",
+      "poscar": "Cr1 Fe1 Ni3\n1.0\n   4.0512008765254279    0.0991025351383082   -0.1575987230177576\n   0.0995457275455584    4.2179204366407861    0.1282462754789954\n  -0.1652134469987451    0.1324595608652070    4.0268071187249390\nCr Fe Ni\n1 1 3\ndirect\n   1.0102113332702070    0.9701901316258378    0.0069640997566617 Cr\n   0.4599112892057451    0.6082339603636007    0.4621830519753939 Fe\n   0.5888168805940119    0.4402796220461179    0.9877620573190889 Ni\n   0.4860253974592167    0.0776248913086112    0.5810711241064630 Ni\n   0.9780559580849083    0.3922715302296764    0.4771272402309675 Ni\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.0728,
+        "min_radius_ratio": 0.7537,
+        "volume_per_atom": 13.7172,
+        "density": 6.874,
+        "formula": "CrFeNi3",
+        "elements": [
+          "Cr",
+          "Fe",
+          "Ni"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.34709,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CrFeNi3_g0_1260135eea9a.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CrFeNi3_g0_1260135eea9a.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CrFeNi3_g0_1260135eea9a.json"
+      }
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.3333,
+      "best_fitness": 0.65215,
+      "mean_fitness": 0.6218,
+      "min_energy_per_atom": -7.36041,
+      "mean_energy_per_atom": -6.59488,
+      "diversity_score": 0.4896,
+      "mutation_rate": 0.432,
+      "mutation_strength": 0.92,
+      "adaptive_regime": "good_exploit_refine",
+      "unique_candidates_total": 3,
+      "evaluated_total": 3
+    },
+    {
+      "generation": 1,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 1.0,
+      "best_fitness": 0.74546,
+      "mean_fitness": 0.6748,
+      "min_energy_per_atom": -6.81399,
+      "mean_energy_per_atom": -6.32272,
+      "diversity_score": 0.3673,
+      "mutation_rate": 0.432,
+      "mutation_strength": 0.92,
+      "adaptive_regime": "steady",
+      "unique_candidates_total": 6,
+      "evaluated_total": 6
+    }
+  ],
+  "metrics": {
+    "total_candidates": 6,
+    "valid_rate": 1.0,
+    "relaxation_success_rate": 0.6667,
+    "unique_structure_count": 6,
+    "uniqueness_rate": 1.0,
+    "mean_novelty": 0.389,
+    "diversity": 0.418,
+    "best_fitness": 0.74546,
+    "mean_fitness": 0.64408,
+    "min_energy_per_atom": -7.36041,
+    "mean_energy_per_atom": -6.4588,
+    "min_e_above_hull": null,
+    "e_hull_available_count": 0,
+    "mean_max_force": 0.46137
+  },
+  "job_id": "job_3d91fc6633"
+}

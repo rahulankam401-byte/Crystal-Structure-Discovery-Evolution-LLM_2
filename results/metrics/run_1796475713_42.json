@@ -1,0 +1,1334 @@
+{
+  "run_id": "run_1796475713_42",
+  "elements_query": "Mg Al O",
+  "parsed_elements": [
+    "Mg",
+    "Al",
+    "O"
+  ],
+  "target_formula": "Mg Al O",
+  "requested_formula": "",
+  "dataset_name": "auto",
+  "adaptive_mutation": true,
+  "initial_mutation_strength": 1.0,
+  "population_size": 3,
+  "generations": 1,
+  "max_candidates": 6,
+  "total_candidates_evaluated": 6,
+  "unique_candidates_count": 6,
+  "cache_hits": 6,
+  "stopped_early": false,
+  "runtime_seconds": 21.951,
+  "backend_used": "chgnet",
+  "llm_provider_used": "gemini",
+  "llm_metadata": {
+    "paper_reference_model": "meta-llama/Llama-3.1-70B-Instruct",
+    "local_70b_feasible": false,
+    "local_70b_reason": "Llama 3.1 70B requires ~140 GB VRAM in FP16 (~35-42 GB VRAM in 4-bit), exceeding local 6 GB RTX 3050 VRAM and 15.69 GB system RAM.",
+    "configured_provider": "gemini",
+    "active_model": "gemini-3.5-flash-lite",
+    "mode": "api_substitute_pretrained",
+    "is_substitute_for_paper_model": true,
+    "pretrained_only": true,
+    "temperature": 0.95,
+    "active_provider": "gemini",
+    "calls_total": 3,
+    "json_parse_success": 2,
+    "json_parse_failed": 0,
+    "total_proposals": 3,
+    "proposal_count": 3,
+    "successful_proposals": 2,
+    "rejected_proposals": 1,
+    "successful_proposal_rate": 0.6667,
+    "rule_fallback_count": 1,
+    "last_error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+    "fallback_used": true,
+    "fallback_label": "Rule-based crystallographic fallback (not Gemini API)"
+  },
+  "chgnet_metadata": {
+    "torch_installed": true,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "ase_installed": true,
+    "ase_version": "3.30.0",
+    "chgnet_installed": true,
+    "chgnet_version": "0.4.2",
+    "device_used": "cpu",
+    "checkpoint": "official_pretrained:0.3.0",
+    "pretrained_only": true,
+    "num_parameters": 412525,
+    "active_backend": "chgnet",
+    "screening_count": 6,
+    "incompatible_count": 0,
+    "unsupported_elements": [],
+    "evaluation_notice": null,
+    "cache_hits": 6,
+    "cache_misses": 12,
+    "relaxation_count": 6,
+    "relaxation_converged_count": 4,
+    "relaxation_success_rate": 0.6667
+  },
+  "reference_ids": [
+    "perov_07",
+    "mp-1265",
+    "mp-2998"
+  ],
+  "selected_reference": {
+    "crystal_id": "perov_5__train__perov_07",
+    "material_id": "perov_07",
+    "formula": "LaAlO3",
+    "atom_count": 5,
+    "dataset_name": "perov_5",
+    "selection_mode": "user_selected",
+    "match_mode": "subset_match",
+    "missing_elements": [],
+    "notice": "All requested elements (Al, Mg, O) exist individually across datasets (15 subset match(es)), though no single entry contains the full combination; compatible templates & stoichiometry-aware prototype synthesis will be used."
+  },
+  "request_parameters": {
+    "elements_query": "Mg Al O",
+    "parsed_elements": [
+      "Mg",
+      "Al",
+      "O"
+    ],
+    "target_formula": null,
+    "dataset_name": "auto",
+    "reference_crystal_id": "perov_5__train__perov_07",
+    "population_size": 3,
+    "generations": 1,
+    "initial_mutation_strength": 1.0,
+    "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+    "adaptive_mutation": true,
+    "seed": 42,
+    "llm_provider": "gemini"
+  },
+  "compatibility_report": {
+    "reference_match_mode": "subset_match",
+    "missing_from_datasets": [],
+    "reference_notice": "All requested elements (Al, Mg, O) exist individually across datasets (15 subset match(es)), though no single entry contains the full combination; compatible templates & stoichiometry-aware prototype synthesis will be used.",
+    "chgnet_supported": true,
+    "chgnet_unsupported_elements": [],
+    "chgnet_notice": null,
+    "gemini_error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+    "fallback_used": true
+  },
+  "energy_distribution": [
+    {
+      "candidate_id": "g0_42573fb8312f",
+      "formula": "MgAlO3",
+      "energy_per_atom": -6.61279,
+      "fitness": 0.68394,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_62ba5c2bc887",
+      "formula": "MgAlO3",
+      "energy_per_atom": -6.61279,
+      "fitness": 0.65762,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_a9e959f10cab",
+      "formula": "MgAlO3",
+      "energy_per_atom": -6.61274,
+      "fitness": 0.64487,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_c0a82ae7f214",
+      "formula": "MgAlO3",
+      "energy_per_atom": -6.61275,
+      "fitness": 0.64487,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g0_53cf12b5608e",
+      "formula": "MgAlO3",
+      "energy_per_atom": -6.64859,
+      "fitness": 0.55698,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_171726505ace",
+      "formula": "MgAlO3",
+      "energy_per_atom": -5.96522,
+      "fitness": 0.52071,
+      "generation": 0
+    }
+  ],
+  "best_candidate": {
+    "candidate_id": "g0_42573fb8312f",
+    "fingerprint": "35f895b8b6ca",
+    "formula": "MgAlO3",
+    "full_formula": "Mg1 Al1 O3",
+    "elements": [
+      "Mg",
+      "Al",
+      "O"
+    ],
+    "atom_count": 5,
+    "num_sites": 5,
+    "generation": 0,
+    "origin": "seed_template",
+    "operation": "init",
+    "mutation_strength": 1.0,
+    "parent_ids": [],
+    "fitness": 0.68394,
+    "fitness_components": {
+      "energy_score": 0.72127,
+      "force_score": 0.99995,
+      "novelty_score": 0.19608,
+      "symmetry_score": 0.9607
+    },
+    "energy_per_atom": -6.61279,
+    "e_above_hull": null,
+    "e_hull_status": "unavailable",
+    "max_force": 5e-05,
+    "novelty_score": 0.1961,
+    "is_valid": true,
+    "relaxation_status": "converged",
+    "relaxation_comparison": {
+      "initial_volume": 37.2993,
+      "final_volume": 49.4546,
+      "volume_change_pct": 32.588,
+      "energy_delta_per_atom": -0.47525,
+      "force_reduction_pct": -741.3,
+      "max_atomic_displacement_angstrom": 0.0
+    },
+    "backend_used": "chgnet",
+    "chgnet_compatible": true,
+    "compatibility_reasons": [],
+    "validation_reasons": [],
+    "spacegroup_symbol": "Pm-3m",
+    "spacegroup_number": 221,
+    "volume": 49.455,
+    "density": 3.3337,
+    "lattice": {
+      "a": 3.6706,
+      "b": 3.6706,
+      "c": 3.6706,
+      "alpha": 90.0,
+      "beta": 90.0,
+      "gamma": 90.0
+    },
+    "sites": [
+      {
+        "species": "Mg",
+        "frac_coords": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "coords": [
+          -0.0,
+          -0.0,
+          -0.0
+        ]
+      },
+      {
+        "species": "Al",
+        "frac_coords": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "coords": [
+          1.83529,
+          1.83529,
+          1.83529
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.5,
+          0.5,
+          -0.0
+        ],
+        "coords": [
+          1.83529,
+          1.8353,
+          -0.0
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.5,
+          -0.0,
+          0.5
+        ],
+        "coords": [
+          1.8353,
+          -0.0,
+          1.83529
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          -0.0,
+          0.5,
+          0.5
+        ],
+        "coords": [
+          -0.0,
+          1.83529,
+          1.8353
+        ]
+      }
+    ],
+    "cif": "# generated using pymatgen\ndata_MgAlO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.67058774\n_cell_length_b   3.67058770\n_cell_length_c   3.67058783\n_cell_angle_alpha   90.00000260\n_cell_angle_beta   90.00000426\n_cell_angle_gamma   89.99999673\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   MgAlO3\n_chemical_formula_sum   'Mg1 Al1 O3'\n_cell_volume   49.45461604\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Mg  Mg0  1  -0.00000010  -0.00000007  -0.00000034  1\n  Al  Al1  1  0.49999990  0.49999984  0.49999984  1\n  O  O2  1  0.49999964  0.50000122  -0.00000003  1\n  O  O3  1  0.50000064  -0.00000002  0.50000021  1\n  O  O4  1  -0.00000008  0.49999904  0.50000033  1\n",
+    "poscar": "Mg1 Al1 O3\n1.0\n   3.6705877373291376    0.0000001049008777   -0.0000001365366680\n   0.0000001049008837    3.6705876975630249   -0.0000000833428953\n  -0.0000001365366747   -0.0000000833428968    3.6705878294700698\nMg Al O\n1 1 3\ndirect\n  -0.0000001007032029   -0.0000000749041252   -0.0000003376293673 Mg\n   0.4999999007942061    0.4999998367107168    0.4999998405451075 Al\n   0.4999996367062205    0.5000012157560157   -0.0000000342561998 O\n   0.5000006438160475   -0.0000000206945924    0.5000002062243878 O\n  -0.0000000772586062    0.4999990400461753    0.5000003321133103 O\n",
+    "rationale": "Initial reference/prototype crystal",
+    "validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "min_distance": 1.8353,
+      "min_radius_ratio": 0.9921,
+      "volume_per_atom": 9.8909,
+      "density": 3.3337,
+      "formula": "MgAlO3",
+      "elements": [
+        "Mg",
+        "Al",
+        "O"
+      ],
+      "spacegroup_symbol": "Pm-3m",
+      "spacegroup_number": 221,
+      "composition_match": true,
+      "element_compatible": true,
+      "charge_balanced_heuristic": false
+    },
+    "stability": {
+      "predicted_energy_per_atom": -6.61279,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "stability_label": "hull_unavailable",
+      "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+      "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+    },
+    "export_paths": {
+      "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\MgAlO3_g0_42573fb8312f.cif",
+      "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\MgAlO3_g0_42573fb8312f.vasp",
+      "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\MgAlO3_g0_42573fb8312f.json"
+    }
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "g0_42573fb8312f",
+      "fingerprint": "35f895b8b6ca",
+      "formula": "MgAlO3",
+      "full_formula": "Mg1 Al1 O3",
+      "elements": [
+        "Mg",
+        "Al",
+        "O"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.68394,
+      "fitness_components": {
+        "energy_score": 0.72127,
+        "force_score": 0.99995,
+        "novelty_score": 0.19608,
+        "symmetry_score": 0.9607
+      },
+      "energy_per_atom": -6.61279,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 5e-05,
+      "novelty_score": 0.1961,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 37.2993,
+        "final_volume": 49.4546,
+        "volume_change_pct": 32.588,
+        "energy_delta_per_atom": -0.47525,
+        "force_reduction_pct": -741.3,
+        "max_atomic_displacement_angstrom": 0.0
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm-3m",
+      "spacegroup_number": 221,
+      "volume": 49.455,
+      "density": 3.3337,
+      "lattice": {
+        "a": 3.6706,
+        "b": 3.6706,
+        "c": 3.6706,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Mg",
+          "frac_coords": [
+            -0.0,
+            -0.0,
+            -0.0
+          ],
+          "coords": [
+            -0.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "species": "Al",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            1.83529,
+            1.83529,
+            1.83529
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.5,
+            -0.0
+          ],
+          "coords": [
+            1.83529,
+            1.8353,
+            -0.0
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            -0.0,
+            0.5
+          ],
+          "coords": [
+            1.8353,
+            -0.0,
+            1.83529
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.0,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            -0.0,
+            1.83529,
+            1.8353
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_MgAlO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.67058774\n_cell_length_b   3.67058770\n_cell_length_c   3.67058783\n_cell_angle_alpha   90.00000260\n_cell_angle_beta   90.00000426\n_cell_angle_gamma   89.99999673\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   MgAlO3\n_chemical_formula_sum   'Mg1 Al1 O3'\n_cell_volume   49.45461604\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Mg  Mg0  1  -0.00000010  -0.00000007  -0.00000034  1\n  Al  Al1  1  0.49999990  0.49999984  0.49999984  1\n  O  O2  1  0.49999964  0.50000122  -0.00000003  1\n  O  O3  1  0.50000064  -0.00000002  0.50000021  1\n  O  O4  1  -0.00000008  0.49999904  0.50000033  1\n",
+      "poscar": "Mg1 Al1 O3\n1.0\n   3.6705877373291376    0.0000001049008777   -0.0000001365366680\n   0.0000001049008837    3.6705876975630249   -0.0000000833428953\n  -0.0000001365366747   -0.0000000833428968    3.6705878294700698\nMg Al O\n1 1 3\ndirect\n  -0.0000001007032029   -0.0000000749041252   -0.0000003376293673 Mg\n   0.4999999007942061    0.4999998367107168    0.4999998405451075 Al\n   0.4999996367062205    0.5000012157560157   -0.0000000342561998 O\n   0.5000006438160475   -0.0000000206945924    0.5000002062243878 O\n  -0.0000000772586062    0.4999990400461753    0.5000003321133103 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.8353,
+        "min_radius_ratio": 0.9921,
+        "volume_per_atom": 9.8909,
+        "density": 3.3337,
+        "formula": "MgAlO3",
+        "elements": [
+          "Mg",
+          "Al",
+          "O"
+        ],
+        "spacegroup_symbol": "Pm-3m",
+        "spacegroup_number": 221,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.61279,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\MgAlO3_g0_42573fb8312f.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\MgAlO3_g0_42573fb8312f.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\MgAlO3_g0_42573fb8312f.json"
+      }
+    },
+    {
+      "candidate_id": "g1_62ba5c2bc887",
+      "fingerprint": "dc0cea6fc65f",
+      "formula": "MgAlO3",
+      "full_formula": "Mg1 Al1 O3",
+      "elements": [
+        "Mg",
+        "Al",
+        "O"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.1376,
+      "parent_ids": [
+        "g0_42573fb8312f"
+      ],
+      "fitness": 0.65762,
+      "fitness_components": {
+        "energy_score": 0.72127,
+        "force_score": 0.99968,
+        "novelty_score": 0.06474,
+        "symmetry_score": 0.9607
+      },
+      "energy_per_atom": -6.61279,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.00032,
+      "novelty_score": 0.0647,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 57.25,
+        "final_volume": 49.4507,
+        "volume_change_pct": -13.623,
+        "energy_delta_per_atom": -0.10674,
+        "force_reduction_pct": -465.7,
+        "max_atomic_displacement_angstrom": 0.0
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm-3m",
+      "spacegroup_number": 221,
+      "volume": 49.451,
+      "density": 3.334,
+      "lattice": {
+        "a": 3.6705,
+        "b": 3.6705,
+        "c": 3.6705,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Mg",
+          "frac_coords": [
+            -0.0,
+            -0.0,
+            -0.0
+          ],
+          "coords": [
+            -0.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "species": "Al",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            1.83524,
+            1.83524,
+            1.83524
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.50001,
+            -0.0
+          ],
+          "coords": [
+            1.83524,
+            1.83527,
+            -0.0
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            -0.0,
+            0.5
+          ],
+          "coords": [
+            1.83526,
+            -0.0,
+            1.83525
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.0,
+            0.49999,
+            0.5
+          ],
+          "coords": [
+            -0.0,
+            1.83522,
+            1.83525
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_MgAlO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.67048971\n_cell_length_b   3.67048996\n_cell_length_c   3.67049311\n_cell_angle_alpha   89.99999862\n_cell_angle_beta   90.00000281\n_cell_angle_gamma   89.99999600\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   MgAlO3\n_chemical_formula_sum   'Mg1 Al1 O3'\n_cell_volume   49.45070248\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Mg  Mg0  1  -0.00000030  -0.00000019  -0.00000109  1\n  Al  Al1  1  0.49999944  0.49999943  0.49999856  1\n  O  O2  1  0.49999775  0.50000659  -0.00000033  1\n  O  O3  1  0.50000336  -0.00000024  0.50000094  1\n  O  O4  1  -0.00000024  0.49999441  0.50000193  1\n",
+      "poscar": "Mg1 Al1 O3\n1.0\n   3.6704897121332416    0.0000001280799772   -0.0000000899146361\n   0.0000001280799843    3.6704899614977444    0.0000000443605589\n  -0.0000000899146715    0.0000000443606698    3.6704931135010832\nMg Al O\n1 1 3\ndirect\n  -0.0000002981485217   -0.0000001877278092   -0.0000010871113276 Mg\n   0.4999994364140373    0.4999994278960849    0.4999985609509082 Al\n   0.4999977467905057    0.5000065913408521   -0.0000003332951318 O\n   0.5000033611680200   -0.0000002362880052    0.5000009356564846 O\n  -0.0000002387285472    0.4999944100346616    0.5000019317265986 O\n",
+      "rationale": "Applied a 5% volume expansion (approx 1.05 scale factor on lattice parameters) to parent_0 to explore relaxed density states for the Mg-Al-O system.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.8352,
+        "min_radius_ratio": 0.992,
+        "volume_per_atom": 9.8901,
+        "density": 3.334,
+        "formula": "MgAlO3",
+        "elements": [
+          "Mg",
+          "Al",
+          "O"
+        ],
+        "spacegroup_symbol": "Pm-3m",
+        "spacegroup_number": 221,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.61279,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\MgAlO3_g1_62ba5c2bc887.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\MgAlO3_g1_62ba5c2bc887.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\MgAlO3_g1_62ba5c2bc887.json"
+      }
+    },
+    {
+      "candidate_id": "g1_a9e959f10cab",
+      "fingerprint": "e0530ee7b0f2",
+      "formula": "MgAlO3",
+      "full_formula": "Mg1 Al1 O3",
+      "elements": [
+        "Mg",
+        "Al",
+        "O"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 1,
+      "origin": "mutation:rule_based",
+      "operation": "volume_scale",
+      "mutation_strength": 1.1376,
+      "parent_ids": [
+        "g0_42573fb8312f"
+      ],
+      "fitness": 0.64487,
+      "fitness_components": {
+        "energy_score": 0.72126,
+        "force_score": 0.99958,
+        "novelty_score": 0.00113,
+        "symmetry_score": 0.9607
+      },
+      "energy_per_atom": -6.61274,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.00042,
+      "novelty_score": 0.0011,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 52.558,
+        "final_volume": 49.2688,
+        "volume_change_pct": -6.258,
+        "energy_delta_per_atom": -0.01958,
+        "force_reduction_pct": -561.85,
+        "max_atomic_displacement_angstrom": 0.0
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm-3m",
+      "spacegroup_number": 221,
+      "volume": 49.269,
+      "density": 3.3463,
+      "lattice": {
+        "a": 3.666,
+        "b": 3.666,
+        "c": 3.666,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Mg",
+          "frac_coords": [
+            -0.0,
+            -0.0,
+            -0.0
+          ],
+          "coords": [
+            -0.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "species": "Al",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            1.83299,
+            1.83299,
+            1.83299
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.50001,
+            -0.0
+          ],
+          "coords": [
+            1.83298,
+            1.83302,
+            -0.0
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            -0.0,
+            0.5
+          ],
+          "coords": [
+            1.83301,
+            -0.0,
+            1.83299
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.0,
+            0.49999,
+            0.5
+          ],
+          "coords": [
+            -0.0,
+            1.83296,
+            1.833
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_MgAlO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.66598412\n_cell_length_b   3.66598393\n_cell_length_c   3.66598411\n_cell_angle_alpha   90.00000332\n_cell_angle_beta   90.00000740\n_cell_angle_gamma   89.99999845\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   MgAlO3\n_chemical_formula_sum   'Mg1 Al1 O3'\n_cell_volume   49.26876935\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Mg  Mg0  1  -0.00000049  -0.00000029  -0.00000086  1\n  Al  Al1  1  0.49999944  0.49999948  0.49999899  1\n  O  O2  1  0.49999704  0.50000857  -0.00000032  1\n  O  O3  1  0.50000406  -0.00000020  0.50000076  1\n  O  O4  1  -0.00000006  0.49999244  0.50000143  1\n",
+      "poscar": "Mg1 Al1 O3\n1.0\n   3.6659841233730872    0.0000000494832588   -0.0000002368176517\n   0.0000000494832709    3.6659839276860660   -0.0000001061647875\n  -0.0000002368176675   -0.0000001061647854    3.6659841085451288\nMg Al O\n1 1 3\ndirect\n  -0.0000004851454209   -0.0000002898406938   -0.0000008564372636 Mg\n   0.4999994432600937    0.4999994761507494    0.4999989879849032 Al\n   0.4999970356272312    0.5000085717044964   -0.0000003202666248 O\n   0.5000040628028535   -0.0000002035287196    0.5000007643262384 O\n  -0.0000000627348155    0.4999924380746864    0.5000014250366992 O\n",
+      "rationale": "Compact volume/atom (9.9 A^3); expand lattice to relieve repulsion.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.833,
+        "min_radius_ratio": 0.9908,
+        "volume_per_atom": 9.8538,
+        "density": 3.3463,
+        "formula": "MgAlO3",
+        "elements": [
+          "Mg",
+          "Al",
+          "O"
+        ],
+        "spacegroup_symbol": "Pm-3m",
+        "spacegroup_number": 221,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.61274,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\MgAlO3_g1_a9e959f10cab.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\MgAlO3_g1_a9e959f10cab.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\MgAlO3_g1_a9e959f10cab.json"
+      }
+    },
+    {
+      "candidate_id": "g1_c0a82ae7f214",
+      "fingerprint": "29128e8ac586",
+      "formula": "MgAlO3",
+      "full_formula": "Mg1 Al1 O3",
+      "elements": [
+        "Mg",
+        "Al",
+        "O"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.1376,
+      "parent_ids": [
+        "g0_42573fb8312f"
+      ],
+      "fitness": 0.64487,
+      "fitness_components": {
+        "energy_score": 0.72126,
+        "force_score": 0.99958,
+        "novelty_score": 0.00113,
+        "symmetry_score": 0.9607
+      },
+      "energy_per_atom": -6.61275,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.00042,
+      "novelty_score": 0.0011,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 52.4816,
+        "final_volume": 49.2866,
+        "volume_change_pct": -6.088,
+        "energy_delta_per_atom": -0.01866,
+        "force_reduction_pct": -502.71,
+        "max_atomic_displacement_angstrom": 0.0
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm-3m",
+      "spacegroup_number": 221,
+      "volume": 49.287,
+      "density": 3.3451,
+      "lattice": {
+        "a": 3.6664,
+        "b": 3.6664,
+        "c": 3.6664,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Mg",
+          "frac_coords": [
+            -0.0,
+            -0.0,
+            -0.0
+          ],
+          "coords": [
+            -0.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "species": "Al",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            1.83321,
+            1.83321,
+            1.83321
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.50001,
+            -0.0
+          ],
+          "coords": [
+            1.8332,
+            1.83324,
+            -0.0
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            -0.0,
+            0.5
+          ],
+          "coords": [
+            1.83323,
+            -0.0,
+            1.83321
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.0,
+            0.49999,
+            0.5
+          ],
+          "coords": [
+            -0.0,
+            1.83319,
+            1.83322
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_MgAlO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.66642546\n_cell_length_b   3.66642554\n_cell_length_c   3.66642547\n_cell_angle_alpha   89.99999882\n_cell_angle_beta   90.00000403\n_cell_angle_gamma   90.00000087\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   MgAlO3\n_chemical_formula_sum   'Mg1 Al1 O3'\n_cell_volume   49.28656956\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Mg  Mg0  1  -0.00000033  -0.00000053  -0.00000086  1\n  Al  Al1  1  0.49999956  0.49999937  0.49999916  1\n  O  O2  1  0.49999655  0.50000863  -0.00000024  1\n  O  O3  1  0.50000440  -0.00000014  0.50000033  1\n  O  O4  1  -0.00000018  0.49999267  0.50000161  1\n",
+      "poscar": "Mg1 Al1 O3\n1.0\n   3.6664254648839640   -0.0000000279806848   -0.0000001288190386\n  -0.0000000279806808    3.6664255372126240    0.0000000376673127\n  -0.0000001288190416    0.0000000376673135    3.6664254743183546\nMg Al O\n1 1 3\ndirect\n  -0.0000003268585079   -0.0000005349183686   -0.0000008574891748 Mg\n   0.4999995626887946    0.4999993712701021    0.4999991573049822 Al\n   0.4999965463454804    0.5000086258775601   -0.0000002437162944 O\n   0.5000044032742480   -0.0000001446064341    0.5000003279749958 O\n  -0.0000001835290533    0.4999926714609387    0.5000016109454387 O\n",
+      "rationale": "Applied a uniform volume expansion of approximately 2% to parent_0 by scaling the lattice vectors to evaluate expanded interatomic distances.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.8332,
+        "min_radius_ratio": 0.9909,
+        "volume_per_atom": 9.8573,
+        "density": 3.3451,
+        "formula": "MgAlO3",
+        "elements": [
+          "Mg",
+          "Al",
+          "O"
+        ],
+        "spacegroup_symbol": "Pm-3m",
+        "spacegroup_number": 221,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.61275,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\MgAlO3_g1_c0a82ae7f214.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\MgAlO3_g1_c0a82ae7f214.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\MgAlO3_g1_c0a82ae7f214.json"
+      }
+    },
+    {
+      "candidate_id": "g0_53cf12b5608e",
+      "fingerprint": "cafd2491b3af",
+      "formula": "MgAlO3",
+      "full_formula": "Mg1 Al1 O3",
+      "elements": [
+        "Mg",
+        "Al",
+        "O"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.55698,
+      "fitness_components": {
+        "energy_score": 0.72449,
+        "force_score": 0.59645,
+        "novelty_score": 0.19608,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -6.64859,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.51677,
+      "novelty_score": 0.1961,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 35.8579,
+        "final_volume": 48.5576,
+        "volume_change_pct": 35.417,
+        "energy_delta_per_atom": -0.7232,
+        "force_reduction_pct": 87.74,
+        "max_atomic_displacement_angstrom": 0.2587
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 48.558,
+      "density": 3.3953,
+      "lattice": {
+        "a": 3.6507,
+        "b": 3.6443,
+        "c": 3.6538,
+        "alpha": 88.99,
+        "beta": 92.02,
+        "gamma": 88.55
+      },
+      "sites": [
+        {
+          "species": "Mg",
+          "frac_coords": [
+            0.92574,
+            1.01708,
+            0.02245
+          ],
+          "coords": [
+            3.42474,
+            3.74946,
+            0.05585
+          ]
+        },
+        {
+          "species": "Al",
+          "frac_coords": [
+            0.5076,
+            0.49843,
+            0.50058
+          ],
+          "coords": [
+            1.84337,
+            1.85588,
+            1.81239
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.57139,
+            0.48221,
+            1.00008
+          ],
+          "coords": [
+            2.04299,
+            1.81597,
+            3.63248
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.50408,
+            -0.00348,
+            0.52344
+          ],
+          "coords": [
+            1.80563,
+            0.02755,
+            1.87979
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            1.01421,
+            0.49435,
+            0.46855
+          ],
+          "coords": [
+            3.69431,
+            1.8633,
+            1.66278
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_MgAlO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.65070300\n_cell_length_b   3.64432558\n_cell_length_c   3.65380653\n_cell_angle_alpha   88.99129126\n_cell_angle_beta   92.01769625\n_cell_angle_gamma   88.55390313\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   MgAlO3\n_chemical_formula_sum   'Mg1 Al1 O3'\n_cell_volume   48.55758947\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Mg  Mg0  1  0.92573749  1.01707843  0.02245479  1\n  Al  Al1  1  0.50760260  0.49843211  0.50058246  1\n  O  O2  1  0.57139488  0.48221471  1.00007929  1\n  O  O3  1  0.50407650  -0.00348006  0.52344426  1\n  O  O4  1  1.01420941  0.49435493  0.46854675  1\n",
+      "poscar": "Mg1 Al1 O3\n1.0\n   3.6498508017386380    0.0460357205512555   -0.0640484436013075\n   0.0466022436471166    3.6438821820161502    0.0325552158936915\n  -0.0649789119039816    0.0325244236035487    3.6530839092535516\nMg Al O\n1 1 3\ndirect\n   0.9257374873030434    1.0170784346582260    0.0224547913221498 Mg\n   0.5076026029768501    0.4984321129838744    0.5005824637925493 Al\n   0.5713948789977648    0.4822147134292085    1.0000792862874066 O\n   0.5040765041690184   -0.0034800646245556    0.5234442556849870 O\n   1.0142094111098034    0.4943549345818433    0.4685467505569588 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.8014,
+        "min_radius_ratio": 0.9737,
+        "volume_per_atom": 9.7115,
+        "density": 3.3953,
+        "formula": "MgAlO3",
+        "elements": [
+          "Mg",
+          "Al",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.64859,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\MgAlO3_g0_53cf12b5608e.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\MgAlO3_g0_53cf12b5608e.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\MgAlO3_g0_53cf12b5608e.json"
+      }
+    },
+    {
+      "candidate_id": "g0_171726505ace",
+      "fingerprint": "8c2e2e55ab37",
+      "formula": "MgAlO3",
+      "full_formula": "Mg1 Al1 O3",
+      "elements": [
+        "Mg",
+        "Al",
+        "O"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.52071,
+      "fitness_components": {
+        "energy_score": 0.65911,
+        "force_score": 0.40682,
+        "novelty_score": 0.37871,
+        "symmetry_score": 0.02183
+      },
+      "energy_per_atom": -5.96522,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.89938,
+      "novelty_score": 0.3787,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 48.6703,
+        "final_volume": 72.7023,
+        "volume_change_pct": 49.377,
+        "energy_delta_per_atom": -1.8694,
+        "force_reduction_pct": 82.38,
+        "max_atomic_displacement_angstrom": 0.7417
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm",
+      "spacegroup_number": 6,
+      "volume": 72.702,
+      "density": 2.2677,
+      "lattice": {
+        "a": 3.7806,
+        "b": 3.5128,
+        "c": 5.4802,
+        "alpha": 90.62,
+        "beta": 87.4,
+        "gamma": 90.06
+      },
+      "sites": [
+        {
+          "species": "Mg",
+          "frac_coords": [
+            0.06405,
+            0.13357,
+            0.05317
+          ],
+          "coords": [
+            0.24707,
+            0.46777,
+            0.295
+          ]
+        },
+        {
+          "species": "Al",
+          "frac_coords": [
+            0.28718,
+            0.12248,
+            0.50752
+          ],
+          "coords": [
+            1.13501,
+            0.41723,
+            2.80787
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.15433,
+            0.63649,
+            0.1654
+          ],
+          "coords": [
+            0.59852,
+            2.23151,
+            0.90816
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.16904,
+            0.64562,
+            0.64885
+          ],
+          "coords": [
+            0.70166,
+            2.25166,
+            3.55849
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.58419,
+            0.12983,
+            0.26022
+          ],
+          "coords": [
+            2.23317,
+            0.44861,
+            1.48346
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_MgAlO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.78061446\n_cell_length_b   3.51284047\n_cell_length_c   5.48023763\n_cell_angle_alpha   90.61860330\n_cell_angle_beta   87.40161071\n_cell_angle_gamma   90.06208391\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   MgAlO3\n_chemical_formula_sum   'Mg1 Al1 O3'\n_cell_volume   72.70228601\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Mg  Mg0  1  0.06404714  0.13356852  0.05316846  1\n  Al  Al1  1  0.28717758  0.12247565  0.50751543  1\n  O  O2  1  0.15432819  0.63649263  0.16539633  1\n  O  O3  1  0.16904491  0.64562381  0.64885315  1\n  O  O4  1  0.58419382  0.12983004  0.26021822  1\n",
+      "poscar": "Mg1 Al1 O3\n1.0\n   3.7791943812436330   -0.0017922765331664    0.1035968615663488\n  -0.0015352316126782    3.5127704136566198   -0.0221314429284723\n   0.0983268640630108   -0.0246042086980816    5.4793002239066277\nMg Al O\n1 1 3\ndirect\n   0.0640471370699370    0.1335685173858847    0.0531684625391254 Mg\n   0.2871775793162136    0.1224756544080047    0.5075154294636131 Al\n   0.1543281853557841    0.6364926272109722    0.1653963267799426 O\n   0.1690449118953453    0.6456238131751900    0.6488531454675794 O\n   0.5841938245012109    0.1298300364109150    0.2602182175548169 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.7208,
+        "min_radius_ratio": 0.9019,
+        "volume_per_atom": 14.5405,
+        "density": 2.2677,
+        "formula": "MgAlO3",
+        "elements": [
+          "Mg",
+          "Al",
+          "O"
+        ],
+        "spacegroup_symbol": "Pm",
+        "spacegroup_number": 6,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -5.96522,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\MgAlO3_g0_171726505ace.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\MgAlO3_g0_171726505ace.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\MgAlO3_g0_171726505ace.json"
+      }
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.3333,
+      "best_fitness": 0.68394,
+      "mean_fitness": 0.58721,
+      "min_energy_per_atom": -6.64859,
+      "mean_energy_per_atom": -6.40887,
+      "diversity_score": 0.2082,
+      "mutation_rate": 0.53,
+      "mutation_strength": 1.1376,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 3,
+      "evaluated_total": 3
+    },
+    {
+      "generation": 1,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.6667,
+      "best_fitness": 0.68394,
+      "mean_fitness": 0.63284,
+      "min_energy_per_atom": -6.64859,
+      "mean_energy_per_atom": -6.62472,
+      "diversity_score": 0.0116,
+      "mutation_rate": 0.61,
+      "mutation_strength": 1.3876,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 6,
+      "evaluated_total": 6
+    }
+  ],
+  "metrics": {
+    "total_candidates": 6,
+    "valid_rate": 1.0,
+    "relaxation_success_rate": 0.6667,
+    "unique_structure_count": 6,
+    "uniqueness_rate": 1.0,
+    "mean_novelty": 0.1396,
+    "diversity": 0.1059,
+    "best_fitness": 0.68394,
+    "mean_fitness": 0.61816,
+    "min_energy_per_atom": -6.64859,
+    "mean_energy_per_atom": -6.51081,
+    "min_e_above_hull": null,
+    "e_hull_available_count": 0,
+    "mean_max_force": 0.23623
+  },
+  "job_id": "job_c195a38c84"
+}

@@ -1,0 +1,1089 @@
+{
+  "run_id": "run_1796465583_42",
+  "elements_query": "Mg O",
+  "target_formula": "MgO",
+  "dataset_name": "mp20",
+  "adaptive_mutation": true,
+  "initial_mutation_strength": 1.0,
+  "population_size": 4,
+  "generations": 2,
+  "max_candidates": 80,
+  "total_candidates_evaluated": 12,
+  "unique_candidates_count": 12,
+  "cache_hits": 0,
+  "stopped_early": false,
+  "runtime_seconds": 1.294,
+  "backend_used": "chgnet",
+  "llm_provider_used": "heuristic",
+  "llm_metadata": {
+    "paper_reference_model": "meta-llama/Llama-3.1-70B-Instruct",
+    "local_70b_feasible": false,
+    "local_70b_reason": "Llama 3.1 70B requires ~140 GB VRAM in FP16 (~35-42 GB VRAM in 4-bit), exceeding local 6 GB RTX 3050 VRAM and 15.69 GB system RAM.",
+    "configured_provider": "heuristic",
+    "active_model": "rule_based_fallback",
+    "mode": "offline_rule_based",
+    "is_substitute_for_paper_model": true,
+    "pretrained_only": true,
+    "temperature": 0.95,
+    "active_provider": "heuristic",
+    "calls_total": 0,
+    "json_parse_success": 0,
+    "json_parse_failed": 0
+  },
+  "chgnet_metadata": {
+    "torch_installed": true,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "ase_installed": true,
+    "ase_version": "3.30.0",
+    "chgnet_installed": true,
+    "chgnet_version": "0.4.2",
+    "device_used": "cpu",
+    "checkpoint": "official_pretrained:0.3.0",
+    "pretrained_only": true,
+    "num_parameters": 412525
+  },
+  "reference_ids": [
+    "mp-1265",
+    "mp-2133"
+  ],
+  "best_candidate": {
+    "candidate_id": "g0_e95ca747f646",
+    "fingerprint": "e95ca747f646",
+    "formula": "MgO",
+    "full_formula": "Mg2 O2",
+    "elements": [
+      "Mg",
+      "O"
+    ],
+    "atom_count": 4,
+    "num_sites": 4,
+    "generation": 0,
+    "origin": "seed_template",
+    "operation": "init",
+    "mutation_strength": 1.0,
+    "parent_ids": [],
+    "fitness": 0.72052,
+    "fitness_components": {
+      "energy_score": 0.67252,
+      "force_score": 0.94484,
+      "novelty_score": 0.60636,
+      "symmetry_score": 0.80786
+    },
+    "energy_per_atom": -6.09914,
+    "e_above_hull": null,
+    "e_hull_status": "unavailable",
+    "max_force": 0.05674,
+    "novelty_score": 0.6064,
+    "is_valid": true,
+    "relaxation_status": "not_relaxed",
+    "relaxation_comparison": {},
+    "backend_used": "chgnet",
+    "spacegroup_symbol": "P6_3mc",
+    "spacegroup_number": 186,
+    "volume": 59.524,
+    "density": 2.2488,
+    "lattice": {
+      "a": 3.5,
+      "b": 3.5,
+      "c": 5.6108,
+      "alpha": 90.0,
+      "beta": 90.0,
+      "gamma": 120.0
+    },
+    "sites": [
+      {
+        "species": "Mg",
+        "frac_coords": [
+          0.66667,
+          0.33333,
+          0.5
+        ],
+        "coords": [
+          1.75,
+          1.01036,
+          2.80538
+        ]
+      },
+      {
+        "species": "Mg",
+        "frac_coords": [
+          0.33333,
+          0.66667,
+          0.0
+        ],
+        "coords": [
+          0.0,
+          2.02073,
+          0.0
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.66667,
+          0.33333,
+          0.882
+        ],
+        "coords": [
+          1.75,
+          1.01036,
+          4.9487
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.33333,
+          0.66667,
+          0.382
+        ],
+        "coords": [
+          0.0,
+          2.02073,
+          2.14331
+        ]
+      }
+    ],
+    "cif": "# generated using pymatgen\ndata_MgO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.50000000\n_cell_length_b   3.50000000\n_cell_length_c   5.61076923\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   120.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   MgO\n_chemical_formula_sum   'Mg2 O2'\n_cell_volume   59.52359144\n_cell_formula_units_Z   2\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Mg  Mg0  1  0.66666667  0.33333333  0.50000000  1\n  Mg  Mg1  1  0.33333333  0.66666667  0.00000000  1\n  O  O2  1  0.66666667  0.33333333  0.88200000  1\n  O  O3  1  0.33333333  0.66666667  0.38200000  1\n",
+    "poscar": "Mg2 O2\n1.0\n   3.5000000000000000    0.0000000000000000    0.0000000000000002\n  -1.7499999999999993    3.0310889132455352    0.0000000000000002\n   0.0000000000000000    0.0000000000000000    5.6107692307692307\nMg O\n2 2\ndirect\n   0.6666666666666666    0.3333333333333333    0.5000000000000000 Mg\n   0.3333333333333333    0.6666666666666666    0.0000000000000000 Mg\n   0.6666666666666666    0.3333333333333333    0.8820000000000000 O\n   0.3333333333333333    0.6666666666666666    0.3820000000000000 O\n",
+    "rationale": "Initial reference/prototype crystal",
+    "validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "min_distance": 2.1264,
+      "min_radius_ratio": 1.0126,
+      "volume_per_atom": 14.8809,
+      "density": 2.2488,
+      "formula": "MgO",
+      "elements": [
+        "Mg",
+        "O"
+      ],
+      "spacegroup_symbol": "P6_3mc",
+      "spacegroup_number": 186,
+      "composition_match": true,
+      "element_compatible": true,
+      "charge_balanced_heuristic": true
+    },
+    "stability": {
+      "predicted_energy_per_atom": -6.09914,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "stability_label": "hull_unavailable",
+      "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+      "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+    },
+    "export_paths": {
+      "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\MgO_g0_e95ca747f646.cif",
+      "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\MgO_g0_e95ca747f646.vasp",
+      "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\MgO_g0_e95ca747f646.json"
+    }
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "g0_e95ca747f646",
+      "fingerprint": "e95ca747f646",
+      "formula": "MgO",
+      "full_formula": "Mg2 O2",
+      "elements": [
+        "Mg",
+        "O"
+      ],
+      "atom_count": 4,
+      "num_sites": 4,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.72052,
+      "fitness_components": {
+        "energy_score": 0.67252,
+        "force_score": 0.94484,
+        "novelty_score": 0.60636,
+        "symmetry_score": 0.80786
+      },
+      "energy_per_atom": -6.09914,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.05674,
+      "novelty_score": 0.6064,
+      "is_valid": true,
+      "relaxation_status": "not_relaxed",
+      "relaxation_comparison": {},
+      "backend_used": "chgnet",
+      "spacegroup_symbol": "P6_3mc",
+      "spacegroup_number": 186,
+      "volume": 59.524,
+      "density": 2.2488,
+      "lattice": {
+        "a": 3.5,
+        "b": 3.5,
+        "c": 5.6108,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 120.0
+      },
+      "sites": [
+        {
+          "species": "Mg",
+          "frac_coords": [
+            0.66667,
+            0.33333,
+            0.5
+          ],
+          "coords": [
+            1.75,
+            1.01036,
+            2.80538
+          ]
+        },
+        {
+          "species": "Mg",
+          "frac_coords": [
+            0.33333,
+            0.66667,
+            0.0
+          ],
+          "coords": [
+            0.0,
+            2.02073,
+            0.0
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.66667,
+            0.33333,
+            0.882
+          ],
+          "coords": [
+            1.75,
+            1.01036,
+            4.9487
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.33333,
+            0.66667,
+            0.382
+          ],
+          "coords": [
+            0.0,
+            2.02073,
+            2.14331
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_MgO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.50000000\n_cell_length_b   3.50000000\n_cell_length_c   5.61076923\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   120.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   MgO\n_chemical_formula_sum   'Mg2 O2'\n_cell_volume   59.52359144\n_cell_formula_units_Z   2\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Mg  Mg0  1  0.66666667  0.33333333  0.50000000  1\n  Mg  Mg1  1  0.33333333  0.66666667  0.00000000  1\n  O  O2  1  0.66666667  0.33333333  0.88200000  1\n  O  O3  1  0.33333333  0.66666667  0.38200000  1\n",
+      "poscar": "Mg2 O2\n1.0\n   3.5000000000000000    0.0000000000000000    0.0000000000000002\n  -1.7499999999999993    3.0310889132455352    0.0000000000000002\n   0.0000000000000000    0.0000000000000000    5.6107692307692307\nMg O\n2 2\ndirect\n   0.6666666666666666    0.3333333333333333    0.5000000000000000 Mg\n   0.3333333333333333    0.6666666666666666    0.0000000000000000 Mg\n   0.6666666666666666    0.3333333333333333    0.8820000000000000 O\n   0.3333333333333333    0.6666666666666666    0.3820000000000000 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.1264,
+        "min_radius_ratio": 1.0126,
+        "volume_per_atom": 14.8809,
+        "density": 2.2488,
+        "formula": "MgO",
+        "elements": [
+          "Mg",
+          "O"
+        ],
+        "spacegroup_symbol": "P6_3mc",
+        "spacegroup_number": 186,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.09914,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\MgO_g0_e95ca747f646.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\MgO_g0_e95ca747f646.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\MgO_g0_e95ca747f646.json"
+      }
+    },
+    {
+      "candidate_id": "g2_76aad44ab6ad",
+      "fingerprint": "76aad44ab6ad",
+      "formula": "MgO",
+      "full_formula": "Mg4 O4",
+      "elements": [
+        "Mg",
+        "O"
+      ],
+      "atom_count": 8,
+      "num_sites": 8,
+      "generation": 2,
+      "origin": "mutation:rule_based",
+      "operation": "volume_scale",
+      "mutation_strength": 0.8464,
+      "parent_ids": [
+        "g1_33848821c0db"
+      ],
+      "fitness": 0.64616,
+      "fitness_components": {
+        "energy_score": 0.69106,
+        "force_score": 1.0,
+        "novelty_score": 0.08584,
+        "symmetry_score": 0.97817
+      },
+      "energy_per_atom": -6.28902,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.0,
+      "novelty_score": 0.0858,
+      "is_valid": true,
+      "relaxation_status": "not_relaxed",
+      "relaxation_comparison": {},
+      "backend_used": "chgnet",
+      "spacegroup_symbol": "Fm-3m",
+      "spacegroup_number": 225,
+      "volume": 83.472,
+      "density": 3.2072,
+      "lattice": {
+        "a": 4.3703,
+        "b": 4.3703,
+        "c": 4.3703,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Mg",
+          "frac_coords": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "coords": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "species": "Mg",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "coords": [
+            2.18516,
+            2.18516,
+            0.0
+          ]
+        },
+        {
+          "species": "Mg",
+          "frac_coords": [
+            0.5,
+            0.0,
+            0.5
+          ],
+          "coords": [
+            2.18516,
+            0.0,
+            2.18516
+          ]
+        },
+        {
+          "species": "Mg",
+          "frac_coords": [
+            0.0,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            0.0,
+            2.18516,
+            2.18516
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            2.18516,
+            2.18516,
+            2.18516
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "coords": [
+            0.0,
+            0.0,
+            2.18516
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.0,
+            0.5,
+            0.0
+          ],
+          "coords": [
+            0.0,
+            2.18516,
+            0.0
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.0,
+            0.0
+          ],
+          "coords": [
+            2.18516,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_MgO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.37032607\n_cell_length_b   4.37032607\n_cell_length_c   4.37032607\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   MgO\n_chemical_formula_sum   'Mg4 O4'\n_cell_volume   83.47213505\n_cell_formula_units_Z   4\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Mg  Mg0  1  0.00000000  0.00000000  0.00000000  1\n  Mg  Mg1  1  0.50000000  0.50000000  0.00000000  1\n  Mg  Mg2  1  0.50000000  0.00000000  0.50000000  1\n  Mg  Mg3  1  0.00000000  0.50000000  0.50000000  1\n  O  O4  1  0.50000000  0.50000000  0.50000000  1\n  O  O5  1  0.00000000  0.00000000  0.50000000  1\n  O  O6  1  0.00000000  0.50000000  0.00000000  1\n  O  O7  1  0.50000000  0.00000000  0.00000000  1\n",
+      "poscar": "Mg4 O4\n1.0\n   4.3703260678188114    0.0000000000000000    0.0000000000000003\n   0.0000000000000007    4.3703260678188114    0.0000000000000003\n   0.0000000000000000    0.0000000000000000    4.3703260678188114\nMg O\n4 4\ndirect\n   0.0000000000000000    0.0000000000000000    0.0000000000000000 Mg\n   0.5000000000000000    0.5000000000000000    0.0000000000000000 Mg\n   0.5000000000000000    0.0000000000000000    0.5000000000000000 Mg\n   0.0000000000000000    0.5000000000000000    0.5000000000000000 Mg\n   0.5000000000000000    0.5000000000000000    0.5000000000000000 O\n   0.0000000000000000    0.0000000000000000    0.5000000000000000 O\n   0.0000000000000000    0.5000000000000000    0.0000000000000000 O\n   0.5000000000000000    0.0000000000000000    0.0000000000000000 O\n",
+      "rationale": "Compact volume/atom (9.9 A^3); expand lattice to relieve repulsion.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.1852,
+        "min_radius_ratio": 1.0301,
+        "volume_per_atom": 10.434,
+        "density": 3.2072,
+        "formula": "MgO",
+        "elements": [
+          "Mg",
+          "O"
+        ],
+        "spacegroup_symbol": "Fm-3m",
+        "spacegroup_number": 225,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.28902,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\MgO_g2_76aad44ab6ad.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\MgO_g2_76aad44ab6ad.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\MgO_g2_76aad44ab6ad.json"
+      }
+    },
+    {
+      "candidate_id": "g1_33848821c0db",
+      "fingerprint": "33848821c0db",
+      "formula": "MgO",
+      "full_formula": "Mg4 O4",
+      "elements": [
+        "Mg",
+        "O"
+      ],
+      "atom_count": 8,
+      "num_sites": 8,
+      "generation": 1,
+      "origin": "mutation:rule_based",
+      "operation": "volume_scale",
+      "mutation_strength": 0.92,
+      "parent_ids": [
+        "g0_154cc3bb1cdc"
+      ],
+      "fitness": 0.63906,
+      "fitness_components": {
+        "energy_score": 0.69322,
+        "force_score": 1.0,
+        "novelty_score": 0.04437,
+        "symmetry_score": 0.97817
+      },
+      "energy_per_atom": -6.31162,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.0,
+      "novelty_score": 0.0444,
+      "is_valid": true,
+      "relaxation_status": "not_relaxed",
+      "relaxation_comparison": {},
+      "backend_used": "chgnet",
+      "spacegroup_symbol": "Fm-3m",
+      "spacegroup_number": 225,
+      "volume": 78.976,
+      "density": 3.3897,
+      "lattice": {
+        "a": 4.2904,
+        "b": 4.2904,
+        "c": 4.2904,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Mg",
+          "frac_coords": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "coords": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "species": "Mg",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "coords": [
+            2.1452,
+            2.1452,
+            0.0
+          ]
+        },
+        {
+          "species": "Mg",
+          "frac_coords": [
+            0.5,
+            0.0,
+            0.5
+          ],
+          "coords": [
+            2.1452,
+            0.0,
+            2.1452
+          ]
+        },
+        {
+          "species": "Mg",
+          "frac_coords": [
+            0.0,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            0.0,
+            2.1452,
+            2.1452
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            2.1452,
+            2.1452,
+            2.1452
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "coords": [
+            0.0,
+            0.0,
+            2.1452
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.0,
+            0.5,
+            0.0
+          ],
+          "coords": [
+            0.0,
+            2.1452,
+            0.0
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.0,
+            0.0
+          ],
+          "coords": [
+            2.1452,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_MgO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.29040911\n_cell_length_b   4.29040911\n_cell_length_c   4.29040911\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   MgO\n_chemical_formula_sum   'Mg4 O4'\n_cell_volume   78.97617912\n_cell_formula_units_Z   4\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Mg  Mg0  1  0.00000000  0.00000000  0.00000000  1\n  Mg  Mg1  1  0.50000000  0.50000000  0.00000000  1\n  Mg  Mg2  1  0.50000000  0.00000000  0.50000000  1\n  Mg  Mg3  1  0.00000000  0.50000000  0.50000000  1\n  O  O4  1  0.50000000  0.50000000  0.50000000  1\n  O  O5  1  0.00000000  0.00000000  0.50000000  1\n  O  O6  1  0.00000000  0.50000000  0.00000000  1\n  O  O7  1  0.50000000  0.00000000  0.00000000  1\n",
+      "poscar": "Mg4 O4\n1.0\n   4.2904091111628135    0.0000000000000000    0.0000000000000003\n   0.0000000000000007    4.2904091111628135    0.0000000000000003\n   0.0000000000000000    0.0000000000000000    4.2904091111628135\nMg O\n4 4\ndirect\n   0.0000000000000000    0.0000000000000000    0.0000000000000000 Mg\n   0.5000000000000000    0.5000000000000000    0.0000000000000000 Mg\n   0.5000000000000000    0.0000000000000000    0.5000000000000000 Mg\n   0.0000000000000000    0.5000000000000000    0.5000000000000000 Mg\n   0.5000000000000000    0.5000000000000000    0.5000000000000000 O\n   0.0000000000000000    0.0000000000000000    0.5000000000000000 O\n   0.0000000000000000    0.5000000000000000    0.0000000000000000 O\n   0.5000000000000000    0.0000000000000000    0.0000000000000000 O\n",
+      "rationale": "Compact volume/atom (9.3 A^3); expand lattice to relieve repulsion.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.1452,
+        "min_radius_ratio": 1.0113,
+        "volume_per_atom": 9.872,
+        "density": 3.3897,
+        "formula": "MgO",
+        "elements": [
+          "Mg",
+          "O"
+        ],
+        "spacegroup_symbol": "Fm-3m",
+        "spacegroup_number": 225,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.31162,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\MgO_g1_33848821c0db.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\MgO_g1_33848821c0db.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\MgO_g1_33848821c0db.json"
+      }
+    },
+    {
+      "candidate_id": "g1_7769b90eb1ab",
+      "fingerprint": "7769b90eb1ab",
+      "formula": "MgO",
+      "full_formula": "Mg2 O2",
+      "elements": [
+        "Mg",
+        "O"
+      ],
+      "atom_count": 4,
+      "num_sites": 4,
+      "generation": 1,
+      "origin": "mutation:rule_based",
+      "operation": "lattice_strain",
+      "mutation_strength": 0.92,
+      "parent_ids": [
+        "g0_e95ca747f646"
+      ],
+      "fitness": 0.63551,
+      "fitness_components": {
+        "energy_score": 0.67265,
+        "force_score": 0.82635,
+        "novelty_score": 0.29945,
+        "symmetry_score": 0.80786
+      },
+      "energy_per_atom": -6.10042,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.19073,
+      "novelty_score": 0.2995,
+      "is_valid": true,
+      "relaxation_status": "not_relaxed",
+      "relaxation_comparison": {},
+      "backend_used": "chgnet",
+      "spacegroup_symbol": "P6_3mc",
+      "spacegroup_number": 186,
+      "volume": 59.085,
+      "density": 2.2655,
+      "lattice": {
+        "a": 3.5604,
+        "b": 3.5719,
+        "c": 5.359,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 119.89
+      },
+      "sites": [
+        {
+          "species": "Mg",
+          "frac_coords": [
+            0.66667,
+            0.33333,
+            0.5
+          ],
+          "coords": [
+            1.78021,
+            1.03222,
+            2.6795
+          ]
+        },
+        {
+          "species": "Mg",
+          "frac_coords": [
+            0.33333,
+            0.66667,
+            0.0
+          ],
+          "coords": [
+            0.0,
+            2.06444,
+            0.0
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.66667,
+            0.33333,
+            0.882
+          ],
+          "coords": [
+            1.78021,
+            1.03222,
+            4.72663
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.33333,
+            0.66667,
+            0.382
+          ],
+          "coords": [
+            0.0,
+            2.06444,
+            2.04714
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_MgO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.56041132\n_cell_length_b   3.57189557\n_cell_length_c   5.35899264\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   119.89369991\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   MgO\n_chemical_formula_sum   'Mg2 O2'\n_cell_volume   59.08495620\n_cell_formula_units_Z   2\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Mg  Mg0  1  0.66666667  0.33333333  0.50000000  1\n  Mg  Mg1  1  0.33333333  0.66666667  0.00000000  1\n  O  O2  1  0.66666667  0.33333333  0.88200000  1\n  O  O3  1  0.33333333  0.66666667  0.38200000  1\n",
+      "poscar": "Mg2 O2\n1.0\n   3.5604113212624195    0.0000000000000000    0.0000000000000002\n  -1.7802056606312091    3.0966604247785319    0.0000000000000002\n   0.0000000000000000    0.0000000000000000    5.3589926420623497\nMg O\n2 2\ndirect\n   0.6666666666666666    0.3333333333333333    0.5000000000000000 Mg\n   0.3333333333333333    0.6666666666666666    0.0000000000000000 Mg\n   0.6666666666666666    0.3333333333333333    0.8820000000000000 O\n   0.3333333333333333    0.6666666666666666    0.3820000000000000 O\n",
+      "rationale": "Explore anisotropic lattice relaxation around candidate basin.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.0471,
+        "min_radius_ratio": 0.9748,
+        "volume_per_atom": 14.7712,
+        "density": 2.2655,
+        "formula": "MgO",
+        "elements": [
+          "Mg",
+          "O"
+        ],
+        "spacegroup_symbol": "P6_3mc",
+        "spacegroup_number": 186,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.10042,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\MgO_g1_7769b90eb1ab.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\MgO_g1_7769b90eb1ab.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\MgO_g1_7769b90eb1ab.json"
+      }
+    },
+    {
+      "candidate_id": "g0_154cc3bb1cdc",
+      "fingerprint": "154cc3bb1cdc",
+      "formula": "MgO",
+      "full_formula": "Mg4 O4",
+      "elements": [
+        "Mg",
+        "O"
+      ],
+      "atom_count": 8,
+      "num_sites": 8,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.6301,
+      "fitness_components": {
+        "energy_score": 0.69309,
+        "force_score": 0.99998,
+        "novelty_score": 0.0,
+        "symmetry_score": 0.97817
+      },
+      "energy_per_atom": -6.31022,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 2e-05,
+      "novelty_score": 0.0,
+      "is_valid": true,
+      "relaxation_status": "not_relaxed",
+      "relaxation_comparison": {},
+      "backend_used": "chgnet",
+      "spacegroup_symbol": "Fm-3m",
+      "spacegroup_number": 225,
+      "volume": 74.618,
+      "density": 3.5877,
+      "lattice": {
+        "a": 4.21,
+        "b": 4.21,
+        "c": 4.21,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Mg",
+          "frac_coords": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "coords": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "species": "Mg",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "coords": [
+            2.105,
+            2.105,
+            0.0
+          ]
+        },
+        {
+          "species": "Mg",
+          "frac_coords": [
+            0.5,
+            0.0,
+            0.5
+          ],
+          "coords": [
+            2.105,
+            0.0,
+            2.105
+          ]
+        },
+        {
+          "species": "Mg",
+          "frac_coords": [
+            0.0,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            0.0,
+            2.105,
+            2.105
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            2.105,
+            2.105,
+            2.105
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "coords": [
+            0.0,
+            0.0,
+            2.105
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.0,
+            0.5,
+            0.0
+          ],
+          "coords": [
+            0.0,
+            2.105,
+            0.0
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.0,
+            0.0
+          ],
+          "coords": [
+            2.105,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_MgO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.21000000\n_cell_length_b   4.21000000\n_cell_length_c   4.21000000\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   MgO\n_chemical_formula_sum   'Mg4 O4'\n_cell_volume   74.61846100\n_cell_formula_units_Z   4\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Mg  Mg0  1  0.00000000  0.00000000  0.00000000  1.0\n  Mg  Mg1  1  0.50000000  0.50000000  0.00000000  1.0\n  Mg  Mg2  1  0.50000000  0.00000000  0.50000000  1.0\n  Mg  Mg3  1  0.00000000  0.50000000  0.50000000  1.0\n  O  O4  1  0.50000000  0.50000000  0.50000000  1.0\n  O  O5  1  0.00000000  0.00000000  0.50000000  1.0\n  O  O6  1  0.00000000  0.50000000  0.00000000  1.0\n  O  O7  1  0.50000000  0.00000000  0.00000000  1.0\n",
+      "poscar": "Mg4 O4\n1.0\n   4.2100000000000000    0.0000000000000000    0.0000000000000003\n   0.0000000000000007    4.2100000000000000    0.0000000000000003\n   0.0000000000000000    0.0000000000000000    4.2100000000000000\nMg O\n4 4\ndirect\n   0.0000000000000000    0.0000000000000000    0.0000000000000000 Mg\n   0.5000000000000000    0.5000000000000000    0.0000000000000000 Mg\n   0.5000000000000000    0.0000000000000000    0.5000000000000000 Mg\n   0.0000000000000000    0.5000000000000000    0.5000000000000000 Mg\n   0.5000000000000000    0.5000000000000000    0.5000000000000000 O\n   0.0000000000000000    0.0000000000000000    0.5000000000000000 O\n   0.0000000000000000    0.5000000000000000    0.0000000000000000 O\n   0.5000000000000000    0.0000000000000000    0.0000000000000000 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.105,
+        "min_radius_ratio": 0.9923,
+        "volume_per_atom": 9.3273,
+        "density": 3.5877,
+        "formula": "MgO",
+        "elements": [
+          "Mg",
+          "O"
+        ],
+        "spacegroup_symbol": "Fm-3m",
+        "spacegroup_number": 225,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.31022,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\MgO_g0_154cc3bb1cdc.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\MgO_g0_154cc3bb1cdc.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\MgO_g0_154cc3bb1cdc.json"
+      }
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "population_size": 4,
+      "valid_count": 4,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.72052,
+      "mean_fitness": 0.51139,
+      "min_energy_per_atom": -6.31022,
+      "mean_energy_per_atom": -5.43738,
+      "diversity_score": 0.5702,
+      "mutation_rate": 0.432,
+      "mutation_strength": 0.92,
+      "adaptive_regime": "good_exploit_refine",
+      "unique_candidates_total": 4,
+      "evaluated_total": 4
+    },
+    {
+      "generation": 1,
+      "population_size": 4,
+      "valid_count": 4,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.72052,
+      "mean_fitness": 0.56251,
+      "min_energy_per_atom": -6.31162,
+      "mean_energy_per_atom": -5.78913,
+      "diversity_score": 0.5539,
+      "mutation_rate": 0.4147,
+      "mutation_strength": 0.8464,
+      "adaptive_regime": "good_exploit_refine",
+      "unique_candidates_total": 8,
+      "evaluated_total": 8
+    },
+    {
+      "generation": 2,
+      "population_size": 4,
+      "valid_count": 4,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.72052,
+      "mean_fitness": 0.60906,
+      "min_energy_per_atom": -6.28902,
+      "mean_energy_per_atom": -6.13651,
+      "diversity_score": 0.3536,
+      "mutation_rate": 0.4147,
+      "mutation_strength": 0.8464,
+      "adaptive_regime": "steady",
+      "unique_candidates_total": 12,
+      "evaluated_total": 12
+    }
+  ],
+  "metrics": {
+    "total_candidates": 12,
+    "valid_rate": 1.0,
+    "relaxation_success_rate": 0.0,
+    "unique_structure_count": 12,
+    "uniqueness_rate": 1.0,
+    "mean_novelty": 0.2512,
+    "diversity": 0.4396,
+    "best_fitness": 0.72052,
+    "mean_fitness": 0.53872,
+    "min_energy_per_atom": -6.31162,
+    "mean_energy_per_atom": -5.84079,
+    "min_e_above_hull": null,
+    "e_hull_available_count": 0,
+    "mean_max_force": 0.85577
+  },
+  "job_id": "job_a86e9cbfa4"
+}

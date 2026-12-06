@@ -1,0 +1,3451 @@
+{
+  "run_id": "run_1796479161_42",
+  "elements_query": "SO4Cl2",
+  "parsed_elements": [
+    "S",
+    "O",
+    "Cl"
+  ],
+  "target_formula": "S O Cl",
+  "requested_formula": "",
+  "dataset_name": "auto",
+  "adaptive_mutation": true,
+  "initial_mutation_strength": 1.0,
+  "population_size": 6,
+  "generations": 3,
+  "max_candidates": 24,
+  "total_candidates_evaluated": 24,
+  "unique_candidates_count": 24,
+  "cache_hits": 25,
+  "stopped_early": false,
+  "runtime_seconds": 148.699,
+  "backend_used": "chgnet",
+  "llm_provider_used": "gemini",
+  "llm_metadata": {
+    "paper_reference_model": "meta-llama/Llama-3.1-70B-Instruct",
+    "local_70b_feasible": false,
+    "local_70b_reason": "Llama 3.1 70B requires ~140 GB VRAM in FP16 (~35-42 GB VRAM in 4-bit), exceeding local 6 GB RTX 3050 VRAM and 15.69 GB system RAM.",
+    "configured_provider": "gemini",
+    "active_model": "gemini-3.5-flash-lite",
+    "mode": "api_substitute_pretrained",
+    "is_substitute_for_paper_model": true,
+    "pretrained_only": true,
+    "temperature": 0.95,
+    "active_provider": "gemini",
+    "calls_total": 19,
+    "json_parse_success": 17,
+    "json_parse_failed": 0,
+    "total_proposals": 19,
+    "proposal_count": 19,
+    "successful_proposals": 17,
+    "rejected_proposals": 2,
+    "successful_proposal_rate": 0.8947,
+    "rule_fallback_count": 2,
+    "last_error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+    "fallback_used": true,
+    "fallback_label": "Rule-based crystallographic fallback (not Gemini API)"
+  },
+  "chgnet_metadata": {
+    "torch_installed": true,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "ase_installed": true,
+    "ase_version": "3.30.0",
+    "chgnet_installed": true,
+    "chgnet_version": "0.4.2",
+    "device_used": "cpu",
+    "checkpoint": "official_pretrained:0.3.0",
+    "pretrained_only": true,
+    "num_parameters": 412525,
+    "active_backend": "chgnet",
+    "screening_count": 24,
+    "incompatible_count": 0,
+    "unsupported_elements": [],
+    "evaluation_notice": null,
+    "cache_hits": 25,
+    "cache_misses": 47,
+    "relaxation_count": 24,
+    "relaxation_converged_count": 0,
+    "relaxation_success_rate": 0.0
+  },
+  "reference_ids": [
+    "mp-2998",
+    "mp-5229",
+    "perov_04"
+  ],
+  "selected_reference": {
+    "crystal_id": "mp20__train__mp-2998",
+    "material_id": "mp-2998",
+    "formula": "BaTiO3",
+    "atom_count": 5,
+    "dataset_name": "mp20",
+    "selection_mode": "user_selected",
+    "match_mode": "subset_match",
+    "missing_elements": [
+      "S"
+    ],
+    "notice": "No exact match found; element(s) S are absent from all four datasets. Showing 15 related subset template(s); full requested system will also use prototype synthesis."
+  },
+  "request_parameters": {
+    "elements_query": "SO4Cl2",
+    "input_type": "chemical_formula",
+    "parsed_elements": [
+      "S",
+      "O",
+      "Cl"
+    ],
+    "target_formula": "SO4Cl2",
+    "dataset_name": "auto",
+    "reference_crystal_id": null,
+    "population_size": 6,
+    "generations": 3,
+    "initial_mutation_strength": 1.0,
+    "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+    "adaptive_mutation": true,
+    "seed": 42,
+    "llm_provider": "gemini"
+  },
+  "compatibility_report": {
+    "reference_match_mode": "subset_match",
+    "missing_from_datasets": [
+      "S"
+    ],
+    "reference_notice": "No exact match found; element(s) S are absent from all four datasets. Showing 15 related subset template(s); full requested system will also use prototype synthesis.",
+    "chgnet_supported": true,
+    "chgnet_unsupported_elements": [],
+    "chgnet_notice": null,
+    "gemini_error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+    "fallback_used": true
+  },
+  "processing_report": {
+    "input_elements": [
+      "S",
+      "O",
+      "Cl"
+    ],
+    "parsed_formula": {
+      "input": "SO4Cl2",
+      "reduced_formula": "S(ClO2)2",
+      "integer_formula": "S(ClO2)2",
+      "supercell_atom_count": 7,
+      "stoichiometric_ratios": {
+        "S": 1.0,
+        "O": 4.0,
+        "Cl": 2.0
+      }
+    },
+    "reference_search_result": {
+      "datasets_searched": [
+        "mp20",
+        "perov_5",
+        "carbon_24",
+        "matbench_mp_gap"
+      ],
+      "references_found": 3,
+      "match_mode": "subset_match",
+      "missing_elements": [
+        "S"
+      ],
+      "selected_reference": {
+        "crystal_id": "mp20__train__mp-2998",
+        "material_id": "mp-2998",
+        "formula": "BaTiO3",
+        "atom_count": 5,
+        "dataset_name": "mp20",
+        "selection_mode": "user_selected",
+        "match_mode": "subset_match",
+        "missing_elements": [
+          "S"
+        ],
+        "notice": "No exact match found; element(s) S are absent from all four datasets. Showing 15 related subset template(s); full requested system will also use prototype synthesis."
+      },
+      "notice": "No exact match found; element(s) S are absent from all four datasets. Showing 15 related subset template(s); full requested system will also use prototype synthesis."
+    },
+    "reference_compatibility": "subset_match",
+    "generation_method_used": "subset_template_substitution_and_prototype_synthesis",
+    "pymatgen_validation": {
+      "valid_count": 24,
+      "invalid_count": 0,
+      "valid_rate": 1.0,
+      "sample_rejection_reasons": []
+    },
+    "chgnet_compatibility": {
+      "supported": true,
+      "max_atomic_number": 94,
+      "unsupported_elements": [],
+      "compatible_candidates": 24,
+      "incompatible_candidates": 0,
+      "notice": null
+    },
+    "energy_evaluation_status": "evaluated",
+    "energy_backend": "chgnet",
+    "relaxation_status": {
+      "status_counts": {
+        "max_steps_reached": 24
+      },
+      "relaxation_count": 24,
+      "converged_count": 0,
+      "converged_rate": 0.0
+    },
+    "generated_candidates_count": 24,
+    "failure_reasons": [
+      "Gemini API error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    ]
+  },
+  "energy_distribution": [
+    {
+      "candidate_id": "g3_29fd86517fa3",
+      "formula": "S(ClO2)2",
+      "energy_per_atom": -4.31207,
+      "fitness": 0.45504,
+      "generation": 3
+    },
+    {
+      "candidate_id": "g3_42e5e3517305",
+      "formula": "S(ClO2)2",
+      "energy_per_atom": -4.29056,
+      "fitness": 0.4467,
+      "generation": 3
+    },
+    {
+      "candidate_id": "g3_2a0641c331c8",
+      "formula": "S(ClO2)2",
+      "energy_per_atom": -4.29698,
+      "fitness": 0.44301,
+      "generation": 3
+    },
+    {
+      "candidate_id": "g3_c431e9f371f8",
+      "formula": "S(ClO2)2",
+      "energy_per_atom": -4.31358,
+      "fitness": 0.44016,
+      "generation": 3
+    },
+    {
+      "candidate_id": "g2_372562de99d0",
+      "formula": "S(ClO2)2",
+      "energy_per_atom": -4.28923,
+      "fitness": 0.43797,
+      "generation": 2
+    },
+    {
+      "candidate_id": "g2_8ff925534d47",
+      "formula": "S(ClO2)2",
+      "energy_per_atom": -4.31125,
+      "fitness": 0.42866,
+      "generation": 2
+    },
+    {
+      "candidate_id": "g1_5ef6b256ff9d",
+      "formula": "S(ClO2)2",
+      "energy_per_atom": -4.28492,
+      "fitness": 0.42328,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_9ed430944fcb",
+      "formula": "S(ClO2)2",
+      "energy_per_atom": -4.28489,
+      "fitness": 0.42311,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g2_cebe2583cd9f",
+      "formula": "S(ClO2)2",
+      "energy_per_atom": -4.25984,
+      "fitness": 0.41573,
+      "generation": 2
+    },
+    {
+      "candidate_id": "g3_a3e0e866d2c7",
+      "formula": "S(ClO2)2",
+      "energy_per_atom": -4.30427,
+      "fitness": 0.41332,
+      "generation": 3
+    },
+    {
+      "candidate_id": "g2_108dd699ed19",
+      "formula": "S(ClO2)2",
+      "energy_per_atom": -4.29663,
+      "fitness": 0.40616,
+      "generation": 2
+    },
+    {
+      "candidate_id": "g2_4812b0eecc16",
+      "formula": "S(ClO2)2",
+      "energy_per_atom": -4.29498,
+      "fitness": 0.40465,
+      "generation": 2
+    },
+    {
+      "candidate_id": "g2_e786380495c8",
+      "formula": "S(ClO2)2",
+      "energy_per_atom": -4.31017,
+      "fitness": 0.37403,
+      "generation": 2
+    },
+    {
+      "candidate_id": "g1_8990a17f7458",
+      "formula": "S(ClO2)2",
+      "energy_per_atom": -4.17258,
+      "fitness": 0.3617,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g3_a45a96845a64",
+      "formula": "S(ClO2)2",
+      "energy_per_atom": -4.31252,
+      "fitness": 0.34707,
+      "generation": 3
+    },
+    {
+      "candidate_id": "g1_afa46fe040dd",
+      "formula": "S(ClO2)2",
+      "energy_per_atom": -4.24157,
+      "fitness": 0.33253,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_97c91f158719",
+      "formula": "S(ClO2)2",
+      "energy_per_atom": -4.30076,
+      "fitness": 0.31132,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_5dff00b179a8",
+      "formula": "S(ClO2)2",
+      "energy_per_atom": -4.29897,
+      "fitness": 0.29483,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g0_7c7d419b5ce3",
+      "formula": "S(ClO2)2",
+      "energy_per_atom": -4.1657,
+      "fitness": 0.26719,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_543664320657",
+      "formula": "S(ClO2)2",
+      "energy_per_atom": -4.18868,
+      "fitness": 0.26635,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_d680d0063b91",
+      "formula": "S(ClO2)2",
+      "energy_per_atom": -3.77911,
+      "fitness": 0.25158,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_302370324487",
+      "formula": "S(ClO2)2",
+      "energy_per_atom": -3.90205,
+      "fitness": 0.24527,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_7cf960e9e21b",
+      "formula": "S(ClO2)2",
+      "energy_per_atom": -3.48519,
+      "fitness": 0.22276,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_415dc8963a9e",
+      "formula": "S(ClO2)2",
+      "energy_per_atom": -3.2076,
+      "fitness": 0.20722,
+      "generation": 0
+    }
+  ],
+  "best_candidate": {
+    "candidate_id": "g3_29fd86517fa3",
+    "fingerprint": "b5dd6a46b12a",
+    "formula": "S(ClO2)2",
+    "full_formula": "S1 Cl2 O4",
+    "elements": [
+      "S",
+      "Cl",
+      "O"
+    ],
+    "atom_count": 7,
+    "num_sites": 7,
+    "generation": 3,
+    "origin": "mutation:gemini",
+    "operation": "volume_scale",
+    "mutation_strength": 1.6123,
+    "parent_ids": [
+      "g3_c8ab74ef78f2"
+    ],
+    "fitness": 0.45504,
+    "fitness_components": {
+      "energy_score": 0.47887,
+      "force_score": 0.84116,
+      "novelty_score": 0.11716,
+      "symmetry_score": 0.0
+    },
+    "energy_per_atom": -4.31207,
+    "e_above_hull": null,
+    "e_hull_status": "unavailable",
+    "max_force": 0.17298,
+    "novelty_score": 0.1172,
+    "is_valid": true,
+    "relaxation_status": "max_steps_reached",
+    "relaxation_comparison": {
+      "initial_volume": 129.688,
+      "final_volume": 129.657,
+      "volume_change_pct": -0.024,
+      "energy_delta_per_atom": -0.01469,
+      "force_reduction_pct": 93.22,
+      "max_atomic_displacement_angstrom": 0.0313
+    },
+    "backend_used": "chgnet",
+    "chgnet_compatible": true,
+    "compatibility_reasons": [],
+    "validation_reasons": [],
+    "spacegroup_symbol": "P1",
+    "spacegroup_number": 1,
+    "volume": 129.657,
+    "density": 2.1384,
+    "lattice": {
+      "a": 4.291,
+      "b": 5.8104,
+      "c": 5.2004,
+      "alpha": 90.02,
+      "beta": 90.02,
+      "gamma": 89.93
+    },
+    "sites": [
+      {
+        "species": "S",
+        "frac_coords": [
+          0.08174,
+          0.09858,
+          0.15529
+        ],
+        "coords": [
+          0.35096,
+          0.57291,
+          0.80742
+        ]
+      },
+      {
+        "species": "Cl",
+        "frac_coords": [
+          0.1588,
+          0.10338,
+          0.56365
+        ],
+        "coords": [
+          0.68135,
+          0.60069,
+          2.931
+        ]
+      },
+      {
+        "species": "Cl",
+        "frac_coords": [
+          0.04605,
+          0.61954,
+          0.04307
+        ],
+        "coords": [
+          0.19966,
+          3.59987,
+          0.22345
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.08402,
+          0.61556,
+          0.75903
+        ],
+        "coords": [
+          0.36206,
+          3.57634,
+          3.94671
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.76107,
+          0.16278,
+          0.09551
+        ],
+        "coords": [
+          3.26622,
+          0.94763,
+          0.49612
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.52014,
+          0.07956,
+          0.58915
+        ],
+        "coords": [
+          2.23176,
+          0.46313,
+          3.06343
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.72702,
+          0.65334,
+          0.15048
+        ],
+        "coords": [
+          3.12169,
+          3.79786,
+          0.78161
+        ]
+      }
+    ],
+    "cif": "# generated using pymatgen\ndata_S(ClO2)2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.29097465\n_cell_length_b   5.81042144\n_cell_length_c   5.20035304\n_cell_angle_alpha   90.01563026\n_cell_angle_beta   90.01526842\n_cell_angle_gamma   89.93371238\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   S(ClO2)2\n_chemical_formula_sum   'S1 Cl2 O4'\n_cell_volume   129.65703575\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  S  S0  1  0.08173876  0.09858477  0.15528625  1\n  Cl  Cl1  1  0.15879701  0.10338224  0.56364879  1\n  Cl  Cl2  1  0.04605234  0.61954055  0.04306836  1\n  O  O3  1  0.08401877  0.61556157  0.75903461  1\n  O  O4  1  0.76107193  0.16277797  0.09550956  1\n  O  O5  1  0.52013777  0.07955610  0.58915058  1\n  O  O6  1  0.72701537  0.65333678  0.15047873  1\n",
+    "poscar": "S1 Cl2 O4\n1.0\n   4.2909738906877282    0.0024862620036912   -0.0005722906917316\n   0.0033555321344309    5.8104204162889355   -0.0007913893879918\n  -0.0006918252641078   -0.0007099570452532    5.2003529501951444\nS Cl O\n1 2 4\ndirect\n   0.0817387567277950    0.0985847708889865    0.1552862451935480 S\n   0.1587970120421289    0.1033822443561311    0.5636487912061056 Cl\n   0.0460523406191157    0.6195405456489202    0.0430683558628991 Cl\n   0.0840187739295136    0.6155615676104265    0.7590346116788561 O\n   0.7610719296883073    0.1627779652194829    0.0955095581445869 O\n   0.5201377692312384    0.0795561016861999    0.5891505823340020 O\n   0.7270153688791954    0.6533367830760730    0.1504787340423290 O\n",
+    "rationale": "Applied a slight volume scaling and orthogonalized the lattice vectors slightly to relax internal stress while preserving the exact atomic coordinates and composition of S(ClO2)2.",
+    "validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "min_distance": 1.4587,
+      "min_radius_ratio": 0.9117,
+      "volume_per_atom": 18.5224,
+      "density": 2.1384,
+      "formula": "S(ClO2)2",
+      "elements": [
+        "S",
+        "Cl",
+        "O"
+      ],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "composition_match": true,
+      "element_compatible": true,
+      "charge_balanced_heuristic": false
+    },
+    "stability": {
+      "predicted_energy_per_atom": -4.31207,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "stability_label": "hull_unavailable",
+      "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+      "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+    },
+    "export_paths": {
+      "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\S_ClO2_2_g3_29fd86517fa3.cif",
+      "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\S_ClO2_2_g3_29fd86517fa3.vasp",
+      "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\S_ClO2_2_g3_29fd86517fa3.json"
+    }
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "g3_29fd86517fa3",
+      "fingerprint": "b5dd6a46b12a",
+      "formula": "S(ClO2)2",
+      "full_formula": "S1 Cl2 O4",
+      "elements": [
+        "S",
+        "Cl",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 3,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.6123,
+      "parent_ids": [
+        "g3_c8ab74ef78f2"
+      ],
+      "fitness": 0.45504,
+      "fitness_components": {
+        "energy_score": 0.47887,
+        "force_score": 0.84116,
+        "novelty_score": 0.11716,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -4.31207,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.17298,
+      "novelty_score": 0.1172,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 129.688,
+        "final_volume": 129.657,
+        "volume_change_pct": -0.024,
+        "energy_delta_per_atom": -0.01469,
+        "force_reduction_pct": 93.22,
+        "max_atomic_displacement_angstrom": 0.0313
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 129.657,
+      "density": 2.1384,
+      "lattice": {
+        "a": 4.291,
+        "b": 5.8104,
+        "c": 5.2004,
+        "alpha": 90.02,
+        "beta": 90.02,
+        "gamma": 89.93
+      },
+      "sites": [
+        {
+          "species": "S",
+          "frac_coords": [
+            0.08174,
+            0.09858,
+            0.15529
+          ],
+          "coords": [
+            0.35096,
+            0.57291,
+            0.80742
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.1588,
+            0.10338,
+            0.56365
+          ],
+          "coords": [
+            0.68135,
+            0.60069,
+            2.931
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.04605,
+            0.61954,
+            0.04307
+          ],
+          "coords": [
+            0.19966,
+            3.59987,
+            0.22345
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.08402,
+            0.61556,
+            0.75903
+          ],
+          "coords": [
+            0.36206,
+            3.57634,
+            3.94671
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.76107,
+            0.16278,
+            0.09551
+          ],
+          "coords": [
+            3.26622,
+            0.94763,
+            0.49612
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.52014,
+            0.07956,
+            0.58915
+          ],
+          "coords": [
+            2.23176,
+            0.46313,
+            3.06343
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.72702,
+            0.65334,
+            0.15048
+          ],
+          "coords": [
+            3.12169,
+            3.79786,
+            0.78161
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_S(ClO2)2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.29097465\n_cell_length_b   5.81042144\n_cell_length_c   5.20035304\n_cell_angle_alpha   90.01563026\n_cell_angle_beta   90.01526842\n_cell_angle_gamma   89.93371238\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   S(ClO2)2\n_chemical_formula_sum   'S1 Cl2 O4'\n_cell_volume   129.65703575\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  S  S0  1  0.08173876  0.09858477  0.15528625  1\n  Cl  Cl1  1  0.15879701  0.10338224  0.56364879  1\n  Cl  Cl2  1  0.04605234  0.61954055  0.04306836  1\n  O  O3  1  0.08401877  0.61556157  0.75903461  1\n  O  O4  1  0.76107193  0.16277797  0.09550956  1\n  O  O5  1  0.52013777  0.07955610  0.58915058  1\n  O  O6  1  0.72701537  0.65333678  0.15047873  1\n",
+      "poscar": "S1 Cl2 O4\n1.0\n   4.2909738906877282    0.0024862620036912   -0.0005722906917316\n   0.0033555321344309    5.8104204162889355   -0.0007913893879918\n  -0.0006918252641078   -0.0007099570452532    5.2003529501951444\nS Cl O\n1 2 4\ndirect\n   0.0817387567277950    0.0985847708889865    0.1552862451935480 S\n   0.1587970120421289    0.1033822443561311    0.5636487912061056 Cl\n   0.0460523406191157    0.6195405456489202    0.0430683558628991 Cl\n   0.0840187739295136    0.6155615676104265    0.7590346116788561 O\n   0.7610719296883073    0.1627779652194829    0.0955095581445869 O\n   0.5201377692312384    0.0795561016861999    0.5891505823340020 O\n   0.7270153688791954    0.6533367830760730    0.1504787340423290 O\n",
+      "rationale": "Applied a slight volume scaling and orthogonalized the lattice vectors slightly to relax internal stress while preserving the exact atomic coordinates and composition of S(ClO2)2.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.4587,
+        "min_radius_ratio": 0.9117,
+        "volume_per_atom": 18.5224,
+        "density": 2.1384,
+        "formula": "S(ClO2)2",
+        "elements": [
+          "S",
+          "Cl",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.31207,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\S_ClO2_2_g3_29fd86517fa3.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\S_ClO2_2_g3_29fd86517fa3.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\S_ClO2_2_g3_29fd86517fa3.json"
+      }
+    },
+    {
+      "candidate_id": "g3_42e5e3517305",
+      "fingerprint": "cae61377947a",
+      "formula": "S(ClO2)2",
+      "full_formula": "S1 Cl2 O4",
+      "elements": [
+        "S",
+        "Cl",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 3,
+      "origin": "mutation:rule_based",
+      "operation": "shear_deformation",
+      "mutation_strength": 1.6123,
+      "parent_ids": [
+        "g1_5ef6b256ff9d"
+      ],
+      "fitness": 0.4467,
+      "fitness_components": {
+        "energy_score": 0.47645,
+        "force_score": 0.7656,
+        "novelty_score": 0.15763,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -4.29056,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.26709,
+      "novelty_score": 0.1576,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 115.2754,
+        "final_volume": 117.4582,
+        "volume_change_pct": 1.894,
+        "energy_delta_per_atom": -0.01125,
+        "force_reduction_pct": 75.84,
+        "max_atomic_displacement_angstrom": 0.0398
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 117.458,
+      "density": 2.3605,
+      "lattice": {
+        "a": 4.2034,
+        "b": 5.556,
+        "c": 5.0406,
+        "alpha": 93.12,
+        "beta": 90.65,
+        "gamma": 87.87
+      },
+      "sites": [
+        {
+          "species": "S",
+          "frac_coords": [
+            0.07208,
+            0.10682,
+            0.14753
+          ],
+          "coords": [
+            0.30476,
+            0.58047,
+            0.72623
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.1761,
+            0.10578,
+            0.56581
+          ],
+          "coords": [
+            0.7322,
+            0.5265,
+            2.83129
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.05269,
+            0.60539,
+            0.04186
+          ],
+          "coords": [
+            0.25044,
+            3.36248,
+            0.12284
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.08443,
+            0.62224,
+            0.74959
+          ],
+          "coords": [
+            0.3684,
+            3.35746,
+            3.68556
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.73343,
+            0.16113,
+            0.10459
+          ],
+          "coords": [
+            3.08726,
+            0.9667,
+            0.48566
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.54389,
+            0.07923,
+            0.59032
+          ],
+          "coords": [
+            2.27562,
+            0.41908,
+            2.94946
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.72797,
+            0.65482,
+            0.15335
+          ],
+          "coords": [
+            3.08766,
+            3.70092,
+            0.66074
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_S(ClO2)2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.20343294\n_cell_length_b   5.55599572\n_cell_length_c   5.04061534\n_cell_angle_alpha   93.12449430\n_cell_angle_beta   90.64549079\n_cell_angle_gamma   87.86500090\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   S(ClO2)2\n_chemical_formula_sum   'S1 Cl2 O4'\n_cell_volume   117.45819490\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  S  S0  1  0.07207687  0.10681988  0.14752885  1\n  Cl  Cl1  1  0.17610444  0.10577921  0.56580942  1\n  Cl  Cl2  1  0.05268527  0.60539091  0.04185521  1\n  O  O3  1  0.08442656  0.62224320  0.74959128  1\n  O  O4  1  0.73343495  0.16113403  0.10458649  1\n  O  O5  1  0.54388546  0.07923004  0.59032010  1\n  O  O6  1  0.72796798  0.65482426  0.15334738  1\n",
+      "poscar": "S1 Cl2 O4\n1.0\n   4.2016892671160919    0.1184858690782684   -0.0248367217342635\n   0.0496044693147805    5.5539267072911880   -0.1432688811876254\n  -0.0229469460214888   -0.1446670016195023    5.0384866668454693\nS Cl O\n1 2 4\ndirect\n   0.0720768703614759    0.1068198766528319    0.1475288494327386 S\n   0.1761044411855350    0.1057792099538682    0.5658094227822322 Cl\n   0.0526852694764424    0.6053909133014841    0.0418552068689084 Cl\n   0.0844265589487305    0.6222432017854802    0.7495912794547439 O\n   0.7334349475791807    0.1611340255419232    0.1045864855713528 O\n   0.5438854575190201    0.0792300395419872    0.5903200952142474 O\n   0.7279679834448255    0.6548242587040429    0.1533473845460254 O\n",
+      "rationale": "Low diversity; apply bounded lattice shear to explore new basin.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.4602,
+        "min_radius_ratio": 0.9127,
+        "volume_per_atom": 16.7797,
+        "density": 2.3605,
+        "formula": "S(ClO2)2",
+        "elements": [
+          "S",
+          "Cl",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.29056,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\S_ClO2_2_g3_42e5e3517305.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\S_ClO2_2_g3_42e5e3517305.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\S_ClO2_2_g3_42e5e3517305.json"
+      }
+    },
+    {
+      "candidate_id": "g3_2a0641c331c8",
+      "fingerprint": "882a36236c38",
+      "formula": "S(ClO2)2",
+      "full_formula": "S1 Cl2 O4",
+      "elements": [
+        "S",
+        "Cl",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 3,
+      "origin": "mutation:gemini",
+      "operation": "atomic_displacement",
+      "mutation_strength": 1.6123,
+      "parent_ids": [
+        "g2_372562de99d0"
+      ],
+      "fitness": 0.44301,
+      "fitness_components": {
+        "energy_score": 0.47718,
+        "force_score": 0.84094,
+        "novelty_score": 0.06187,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -4.29698,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.17324,
+      "novelty_score": 0.0619,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 125.3186,
+        "final_volume": 126.9574,
+        "volume_change_pct": 1.308,
+        "energy_delta_per_atom": -0.01424,
+        "force_reduction_pct": 88.36,
+        "max_atomic_displacement_angstrom": 0.0495
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 126.957,
+      "density": 2.1839,
+      "lattice": {
+        "a": 4.2895,
+        "b": 5.5479,
+        "c": 5.3387,
+        "alpha": 90.02,
+        "beta": 92.0,
+        "gamma": 89.16
+      },
+      "sites": [
+        {
+          "species": "S",
+          "frac_coords": [
+            0.21119,
+            0.09655,
+            0.0546
+          ],
+          "coords": [
+            0.91024,
+            0.5353,
+            0.27027
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.21185,
+            0.11836,
+            0.65539
+          ],
+          "coords": [
+            0.8801,
+            0.65199,
+            3.47761
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.07592,
+            0.592,
+            0.30633
+          ],
+          "coords": [
+            0.35557,
+            3.28187,
+            1.63133
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.07531,
+            0.62189,
+            0.58239
+          ],
+          "coords": [
+            0.3394,
+            3.44566,
+            3.10531
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5412,
+            0.11998,
+            0.12598
+          ],
+          "coords": [
+            2.32319,
+            0.66488,
+            0.61733
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56859,
+            0.15106,
+            0.61055
+          ],
+          "coords": [
+            2.41512,
+            0.83382,
+            3.20151
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.7735,
+            0.61988,
+            0.16479
+          ],
+          "coords": [
+            3.35741,
+            3.43775,
+            0.80369
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_S(ClO2)2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.28947664\n_cell_length_b   5.54788058\n_cell_length_c   5.33873123\n_cell_angle_alpha   90.01833059\n_cell_angle_beta   92.00259377\n_cell_angle_gamma   89.16407365\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   S(ClO2)2\n_chemical_formula_sum   'S1 Cl2 O4'\n_cell_volume   126.95736787\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  S  S0  1  0.21118678  0.09655252  0.05460368  1\n  Cl  Cl1  1  0.21184575  0.11835997  0.65539313  1\n  Cl  Cl2  1  0.07591834  0.59200464  0.30633223  1\n  O  O3  1  0.07530625  0.62188591  0.58239266  1\n  O  O4  1  0.54120218  0.11998151  0.12598223  1\n  O  O5  1  0.56858838  0.15105571  0.61054827  1\n  O  O6  1  0.77350484  0.61987570  0.16478543  1\n",
+      "poscar": "S1 Cl2 O4\n1.0\n   4.2882285019267643    0.0003865848342143   -0.1034699309057438\n   0.0806193412921990    5.5472909713114280    0.0065072747139626\n  -0.0578045612966039   -0.0071303676149347    5.3384135227829281\nS Cl O\n1 2 4\ndirect\n   0.2111867764350263    0.0965525235878009    0.0546036829122276 S\n   0.2118457450076615    0.1183599674382437    0.6553931316697454 Cl\n   0.0759183446558790    0.5920046377310380    0.3063322316728433 Cl\n   0.0753062505364521    0.6218859124312933    0.5823926589129073 O\n   0.5412021825104538    0.1199815079252105    0.1259822314894514 O\n   0.5685883800059619    0.1510557076043409    0.6105482735513826 O\n   0.7735048379012422    0.6198756987940648    0.1647854255639274 O\n",
+      "rationale": "Applied slight atomic displacements to chlorine and sulfur positions to explore local minima while preserving the stoichiometry and crystal lattice of S(ClO2)2.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.4607,
+        "min_radius_ratio": 0.9129,
+        "volume_per_atom": 18.1368,
+        "density": 2.1839,
+        "formula": "S(ClO2)2",
+        "elements": [
+          "S",
+          "Cl",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.29698,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\S_ClO2_2_g3_2a0641c331c8.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\S_ClO2_2_g3_2a0641c331c8.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\S_ClO2_2_g3_2a0641c331c8.json"
+      }
+    },
+    {
+      "candidate_id": "g3_c431e9f371f8",
+      "fingerprint": "625a6746db25",
+      "formula": "S(ClO2)2",
+      "full_formula": "S1 Cl2 O4",
+      "elements": [
+        "S",
+        "Cl",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 3,
+      "origin": "mutation:rule_based",
+      "operation": "shear_deformation",
+      "mutation_strength": 1.6123,
+      "parent_ids": [
+        "g2_8ff925534d47"
+      ],
+      "fitness": 0.44016,
+      "fitness_components": {
+        "energy_score": 0.47904,
+        "force_score": 0.76627,
+        "novelty_score": 0.11716,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -4.31358,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.26622,
+      "novelty_score": 0.1172,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 126.3102,
+        "final_volume": 126.9466,
+        "volume_change_pct": 0.504,
+        "energy_delta_per_atom": -0.01428,
+        "force_reduction_pct": 84.2,
+        "max_atomic_displacement_angstrom": 0.0475
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 126.947,
+      "density": 2.1841,
+      "lattice": {
+        "a": 4.2636,
+        "b": 5.8193,
+        "c": 5.1689,
+        "alpha": 92.54,
+        "beta": 86.95,
+        "gamma": 83.01
+      },
+      "sites": [
+        {
+          "species": "S",
+          "frac_coords": [
+            0.09404,
+            0.09714,
+            0.15368
+          ],
+          "coords": [
+            0.49104,
+            0.5644,
+            0.77516
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.15074,
+            0.1036,
+            0.56355
+          ],
+          "coords": [
+            0.80414,
+            0.6047,
+            2.89609
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.04926,
+            0.61892,
+            0.04103
+          ],
+          "coords": [
+            0.63113,
+            3.57527,
+            0.04167
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.09289,
+            0.61523,
+            0.75367
+          ],
+          "coords": [
+            0.93128,
+            3.55731,
+            3.7285
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.76535,
+            0.16438,
+            0.09363
+          ],
+          "coords": [
+            3.3877,
+            0.97495,
+            0.50769
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.51772,
+            0.07954,
+            0.58713
+          ],
+          "coords": [
+            2.35614,
+            0.47808,
+            3.05847
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.72058,
+            0.6566,
+            0.16036
+          ],
+          "coords": [
+            3.5374,
+            3.81559,
+            0.70927
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_S(ClO2)2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.26363551\n_cell_length_b   5.81931035\n_cell_length_c   5.16893891\n_cell_angle_alpha   92.54261555\n_cell_angle_beta   86.94880739\n_cell_angle_gamma   83.00595346\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   S(ClO2)2\n_chemical_formula_sum   'S1 Cl2 O4'\n_cell_volume   126.94656896\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  S  S0  1  0.09403919  0.09713741  0.15367584  1\n  Cl  Cl1  1  0.15073780  0.10360099  0.56354810  1\n  Cl  Cl2  1  0.04926438  0.61892406  0.04102781  1\n  O  O3  1  0.09289274  0.61523480  0.75367253  1\n  O  O4  1  0.76534706  0.16438408  0.09362914  1\n  O  O5  1  0.51771751  0.07953600  0.58712958  1\n  O  O6  1  0.72058284  0.65660418  0.16035570  1\n",
+      "poscar": "S1 Cl2 O4\n1.0\n   4.2625119471226931    0.0334317619512728    0.0919890762899326\n   0.6695931780870328    5.7737538725638506   -0.2824609575219338\n   0.1636903618901284    0.0026460486058750    5.1663457037217588\nS Cl O\n1 2 4\ndirect\n   0.0940391882819189    0.0971374139830409    0.1536758441749838 S\n   0.1507378009603818    0.1036009900435972    0.5635481048997509 Cl\n   0.0492643813904353    0.6189240559679414    0.0410278118947687 Cl\n   0.0928927380836530    0.6152348028609161    0.7536725342602300 O\n   0.7653470649987986    0.1643840816823551    0.0936291428880437 O\n   0.5177175104543826    0.0795360019025966    0.5871295818731046 O\n   0.7205828369641277    0.6566041767971375    0.1603557032355530 O\n",
+      "rationale": "Low diversity; apply bounded lattice shear to explore new basin.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.4618,
+        "min_radius_ratio": 0.9137,
+        "volume_per_atom": 18.1352,
+        "density": 2.1841,
+        "formula": "S(ClO2)2",
+        "elements": [
+          "S",
+          "Cl",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.31358,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\S_ClO2_2_g3_c431e9f371f8.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\S_ClO2_2_g3_c431e9f371f8.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\S_ClO2_2_g3_c431e9f371f8.json"
+      }
+    },
+    {
+      "candidate_id": "g2_372562de99d0",
+      "fingerprint": "da941ef8e65b",
+      "formula": "S(ClO2)2",
+      "full_formula": "S1 Cl2 O4",
+      "elements": [
+        "S",
+        "Cl",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 2,
+      "origin": "mutation:gemini",
+      "operation": "atomic_displacement",
+      "mutation_strength": 1.37,
+      "parent_ids": [
+        "g1_8990a17f7458"
+      ],
+      "fitness": 0.43797,
+      "fitness_components": {
+        "energy_score": 0.47631,
+        "force_score": 0.67238,
+        "novelty_score": 0.20764,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -4.28923,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.39693,
+      "novelty_score": 0.2076,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 99.869,
+        "final_volume": 125.3186,
+        "volume_change_pct": 25.483,
+        "energy_delta_per_atom": -0.11665,
+        "force_reduction_pct": 71.6,
+        "max_atomic_displacement_angstrom": 0.2017
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 125.319,
+      "density": 2.2124,
+      "lattice": {
+        "a": 4.2876,
+        "b": 5.5144,
+        "c": 5.3046,
+        "alpha": 90.03,
+        "beta": 92.13,
+        "gamma": 89.15
+      },
+      "sites": [
+        {
+          "species": "S",
+          "frac_coords": [
+            0.20579,
+            0.09604,
+            0.06263
+          ],
+          "coords": [
+            0.88591,
+            0.52925,
+            0.31061
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.21116,
+            0.11907,
+            0.65757
+          ],
+          "coords": [
+            0.87287,
+            0.65176,
+            3.46588
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.07049,
+            0.59172,
+            0.3068
+          ],
+          "coords": [
+            0.33068,
+            3.26035,
+            1.62323
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.07772,
+            0.61955,
+            0.58621
+          ],
+          "coords": [
+            0.34614,
+            3.41169,
+            3.10467
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.54033,
+            0.12107,
+            0.11831
+          ],
+          "coords": [
+            2.31829,
+            0.66713,
+            0.57014
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56454,
+            0.15204,
+            0.60711
+          ],
+          "coords": [
+            2.39344,
+            0.83426,
+            3.16038
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.76752,
+            0.62022,
+            0.1614
+          ],
+          "coords": [
+            3.3299,
+            3.41924,
+            0.77719
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_S(ClO2)2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.28762399\n_cell_length_b   5.51436855\n_cell_length_c   5.30457253\n_cell_angle_alpha   90.03076943\n_cell_angle_beta   92.12570419\n_cell_angle_gamma   89.14543810\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   S(ClO2)2\n_chemical_formula_sum   'S1 Cl2 O4'\n_cell_volume   125.31862013\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  S  S0  1  0.20579484  0.09603978  0.06262598  1\n  Cl  Cl1  1  0.21115995  0.11907393  0.65757419  1\n  Cl  Cl2  1  0.07049252  0.59172122  0.30680230  1\n  O  O3  1  0.07772449  0.61954980  0.58621325  1\n  O  O4  1  0.54032681  0.12106570  0.11831205  1\n  O  O5  1  0.56453681  0.15204399  0.60710791  1\n  O  O6  1  0.76751710  0.62022153  0.16140194  1\n",
+      "poscar": "S1 Cl2 O4\n1.0\n   4.2862743049372103    0.0009130156132340   -0.1075695462981068\n   0.0812423589043487    5.5137669163219174    0.0058827113502508\n  -0.0637023779992084   -0.0075694996488877    5.3041846125247245\nS Cl O\n1 2 4\ndirect\n   0.2057948410832258    0.0960397845990297    0.0626259815227776 S\n   0.2111599475805893    0.1190739276389013    0.6575741932300946 Cl\n   0.0704925213895199    0.5917212150815073    0.3068023038803596 Cl\n   0.0777244896794911    0.6195498015174872    0.5862132528305218 O\n   0.5403268059755055    0.1210657028935402    0.1183120494713212 O\n   0.5645368086033193    0.1520439939903617    0.6071079105314487 O\n   0.7675171007345863    0.6202215297669008    0.1614019441688976 O\n",
+      "rationale": "Applied a minor atomic displacement to the oxygen atoms in parent_0 to explore nearby local potential energy minima while strictly preserving the chemical composition and stoichiometry of SO4Cl2.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.4622,
+        "min_radius_ratio": 0.9139,
+        "volume_per_atom": 17.9027,
+        "density": 2.2124,
+        "formula": "S(ClO2)2",
+        "elements": [
+          "S",
+          "Cl",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.28923,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\S_ClO2_2_g2_372562de99d0.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\S_ClO2_2_g2_372562de99d0.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\S_ClO2_2_g2_372562de99d0.json"
+      }
+    },
+    {
+      "candidate_id": "g2_8ff925534d47",
+      "fingerprint": "9cd7d26de9f1",
+      "formula": "S(ClO2)2",
+      "full_formula": "S1 Cl2 O4",
+      "elements": [
+        "S",
+        "Cl",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 2,
+      "origin": "crossover",
+      "operation": "crossover",
+      "mutation_strength": 1.37,
+      "parent_ids": [
+        "g1_5ef6b256ff9d",
+        "g1_5ef6b256ff9d"
+      ],
+      "fitness": 0.42866,
+      "fitness_components": {
+        "energy_score": 0.47878,
+        "force_score": 0.79697,
+        "novelty_score": 0.0297,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -4.31125,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.22694,
+      "novelty_score": 0.0297,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 115.463,
+        "final_volume": 126.5157,
+        "volume_change_pct": 9.572,
+        "energy_delta_per_atom": -0.02633,
+        "force_reduction_pct": -6.35,
+        "max_atomic_displacement_angstrom": 0.1687
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 126.516,
+      "density": 2.1915,
+      "lattice": {
+        "a": 4.2707,
+        "b": 5.7977,
+        "c": 5.1581,
+        "alpha": 93.1,
+        "beta": 91.19,
+        "gamma": 82.82
+      },
+      "sites": [
+        {
+          "species": "S",
+          "frac_coords": [
+            0.08903,
+            0.10242,
+            0.15406
+          ],
+          "coords": [
+            0.44545,
+            0.5916,
+            0.75698
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.15652,
+            0.10337,
+            0.56503
+          ],
+          "coords": [
+            0.72307,
+            0.5992,
+            2.87202
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.05121,
+            0.61341,
+            0.04448
+          ],
+          "coords": [
+            0.63352,
+            3.5284,
+            0.03601
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.08532,
+            0.61619,
+            0.75795
+          ],
+          "coords": [
+            0.76163,
+            3.54549,
+            3.71296
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.75678,
+            0.16555,
+            0.0894
+          ],
+          "coords": [
+            3.34137,
+            0.97498,
+            0.35954
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.52479,
+            0.07919,
+            0.58964
+          ],
+          "coords": [
+            2.27855,
+            0.47142,
+            2.98196
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.72692,
+            0.65529,
+            0.15247
+          ],
+          "coords": [
+            3.54431,
+            3.78988,
+            0.53512
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_S(ClO2)2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.27069887\n_cell_length_b   5.79765622\n_cell_length_c   5.15806182\n_cell_angle_alpha   93.09671389\n_cell_angle_beta   91.19468954\n_cell_angle_gamma   82.82430524\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   S(ClO2)2\n_chemical_formula_sum   'S1 Cl2 O4'\n_cell_volume   126.51570504\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  S  S0  1  0.08903316  0.10241822  0.15405779  1\n  Cl  Cl1  1  0.15652206  0.10337176  0.56503491  1\n  Cl  Cl2  1  0.05120825  0.61341344  0.04448091  1\n  O  O3  1  0.08532277  0.61618913  0.75795122  1\n  O  O4  1  0.75678376  0.16554677  0.08940086  1\n  O  O5  1  0.52479359  0.07918752  0.58964452  1\n  O  O6  1  0.72691792  0.65529468  0.15246851  1\n",
+      "poscar": "S1 Cl2 O4\n1.0\n   4.2700718150204082    0.0305951848162685   -0.0664793812993417\n   0.6782872915488425    5.7495034409435100   -0.3097647859607965\n  -0.0272579684964964    0.0001314816833666    5.1579897943330497\nS Cl O\n1 2 4\ndirect\n   0.0890331648246284    0.1024182157227537    0.1540577946889803 S\n   0.1565220594102604    0.1033717609762128    0.5650349051856148 Cl\n   0.0512082491647290    0.6134134445997314    0.0444809118294835 Cl\n   0.0853227724945925    0.6161891250455378    0.7579512229129522 O\n   0.7567837629571209    0.1655467739932902    0.0894008614359270 O\n   0.5247935927066918    0.0791875189776044    0.5896445205745365 O\n   0.7269179195176306    0.6552946837384612    0.1524685073410907 O\n",
+      "rationale": "Cut-and-splice crossover (z_cut=0.48, lattice_blend=0.35).",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.4568,
+        "min_radius_ratio": 0.9105,
+        "volume_per_atom": 18.0737,
+        "density": 2.1915,
+        "formula": "S(ClO2)2",
+        "elements": [
+          "S",
+          "Cl",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.31125,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\S_ClO2_2_g2_8ff925534d47.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\S_ClO2_2_g2_8ff925534d47.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\S_ClO2_2_g2_8ff925534d47.json"
+      }
+    },
+    {
+      "candidate_id": "g1_5ef6b256ff9d",
+      "fingerprint": "8a0b83cea8f8",
+      "formula": "S(ClO2)2",
+      "full_formula": "S1 Cl2 O4",
+      "elements": [
+        "S",
+        "Cl",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.1507,
+      "parent_ids": [
+        "g0_7c7d419b5ce3"
+      ],
+      "fitness": 0.42328,
+      "fitness_components": {
+        "energy_score": 0.47582,
+        "force_score": 0.8079,
+        "novelty_score": 0.0,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -4.28492,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.21332,
+      "novelty_score": 0.0,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 114.9282,
+        "final_volume": 115.463,
+        "volume_change_pct": 0.465,
+        "energy_delta_per_atom": -0.11891,
+        "force_reduction_pct": 96.83,
+        "max_atomic_displacement_angstrom": 0.1093
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 115.463,
+      "density": 2.4013,
+      "lattice": {
+        "a": 4.211,
+        "b": 5.5118,
+        "c": 5.015,
+        "alpha": 93.1,
+        "beta": 90.58,
+        "gamma": 83.43
+      },
+      "sites": [
+        {
+          "species": "S",
+          "frac_coords": [
+            0.0681,
+            0.10512,
+            0.1445
+          ],
+          "coords": [
+            0.31093,
+            0.57713,
+            0.70839
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.18221,
+            0.10404,
+            0.56454
+          ],
+          "coords": [
+            0.7817,
+            0.54348,
+            2.81215
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.05386,
+            0.604,
+            0.0413
+          ],
+          "coords": [
+            0.3848,
+            3.33348,
+            0.12107
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.08579,
+            0.625,
+            0.74797
+          ],
+          "coords": [
+            0.5103,
+            3.35749,
+            3.66002
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.72467,
+            0.16298,
+            0.10703
+          ],
+          "coords": [
+            3.08558,
+            1.08539,
+            0.50075
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55038,
+            0.07927,
+            0.59366
+          ],
+          "coords": [
+            2.32144,
+            0.50648,
+            2.95506
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.72557,
+            0.65501,
+            0.15403
+          ],
+          "coords": [
+            3.21822,
+            3.78696,
+            0.6671
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_S(ClO2)2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.21097381\n_cell_length_b   5.51183118\n_cell_length_c   5.01497454\n_cell_angle_alpha   93.09880952\n_cell_angle_beta   90.57793232\n_cell_angle_gamma   83.42550725\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   S(ClO2)2\n_chemical_formula_sum   'S1 Cl2 O4'\n_cell_volume   115.46301984\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  S  S0  1  0.06809502  0.10512154  0.14450448  1\n  Cl  Cl1  1  0.18221493  0.10404271  0.56454492  1\n  Cl  Cl2  1  0.05386311  0.60399623  0.04130188  1\n  O  O3  1  0.08578851  0.62500204  0.74797169  1\n  O  O4  1  0.72467016  0.16297554  0.10702613  1\n  O  O5  1  0.55037727  0.07927396  0.59365830  1\n  O  O6  1  0.72557253  0.65500951  0.15403132  1\n",
+      "poscar": "S1 Cl2 O4\n1.0\n   4.2015490683758721    0.2810209050076627   -0.0176954551895963\n   0.2637829178816765    5.5037156954206878   -0.1407662063629301\n  -0.0200657274035032   -0.1423246699761400    5.0129143893187988\nS Cl O\n1 2 4\ndirect\n   0.0680950182842295    0.1051215368999325    0.1445044787538218 S\n   0.1822149312335579    0.1040427095729508    0.5645449223715473 Cl\n   0.0538631096343327    0.6039962320946709    0.0413018819907694 Cl\n   0.0857885063172732    0.6250020359433286    0.7479716899175065 O\n   0.7246701587164199    0.1629755421773690    0.1070261338498099 O\n   0.5503772747231134    0.0792739575510417    0.5936582970423071 O\n   0.7255725293404176    0.6550095115072153    0.1540313204323210 O\n",
+      "rationale": "Applied a minor volume scaling operation to the parent S(ClO2)2 structure to explore local density variations while preserving fractional coordinates and exact stoichiometry.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.4573,
+        "min_radius_ratio": 0.9108,
+        "volume_per_atom": 16.4947,
+        "density": 2.4013,
+        "formula": "S(ClO2)2",
+        "elements": [
+          "S",
+          "Cl",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.28492,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\S_ClO2_2_g1_5ef6b256ff9d.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\S_ClO2_2_g1_5ef6b256ff9d.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\S_ClO2_2_g1_5ef6b256ff9d.json"
+      }
+    },
+    {
+      "candidate_id": "g1_9ed430944fcb",
+      "fingerprint": "b25dd5cf5c6e",
+      "formula": "S(ClO2)2",
+      "full_formula": "S1 Cl2 O4",
+      "elements": [
+        "S",
+        "Cl",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 1,
+      "origin": "crossover",
+      "operation": "crossover",
+      "mutation_strength": 1.1507,
+      "parent_ids": [
+        "g0_7c7d419b5ce3",
+        "g0_7c7d419b5ce3"
+      ],
+      "fitness": 0.42311,
+      "fitness_components": {
+        "energy_score": 0.47582,
+        "force_score": 0.80704,
+        "novelty_score": 0.0,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -4.28489,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.21438,
+      "novelty_score": 0.0,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 114.9282,
+        "final_volume": 115.4781,
+        "volume_change_pct": 0.478,
+        "energy_delta_per_atom": -0.1192,
+        "force_reduction_pct": 96.81,
+        "max_atomic_displacement_angstrom": 0.109
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 115.478,
+      "density": 2.401,
+      "lattice": {
+        "a": 4.2111,
+        "b": 5.5101,
+        "c": 5.0172,
+        "alpha": 93.1,
+        "beta": 90.63,
+        "gamma": 83.42
+      },
+      "sites": [
+        {
+          "species": "S",
+          "frac_coords": [
+            0.06811,
+            0.10512,
+            0.14446
+          ],
+          "coords": [
+            0.35094,
+            0.57518,
+            0.69077
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.18224,
+            0.10396,
+            0.56453
+          ],
+          "coords": [
+            0.8278,
+            0.56982,
+            2.79407
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.05099,
+            0.60471,
+            0.04022
+          ],
+          "coords": [
+            0.58937,
+            3.30628,
+            0.01982
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.07239,
+            0.62455,
+            0.74625
+          ],
+          "coords": [
+            0.68674,
+            3.41533,
+            3.55532
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.72462,
+            0.163,
+            0.10704
+          ],
+          "coords": [
+            3.15157,
+            0.89567,
+            0.45944
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55032,
+            0.07934,
+            0.59371
+          ],
+          "coords": [
+            2.36228,
+            0.43753,
+            2.93301
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.72492,
+            0.65475,
+            0.15683
+          ],
+          "coords": [
+            3.45743,
+            3.58408,
+            0.56288
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_S(ClO2)2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.21106547\n_cell_length_b   5.51005421\n_cell_length_c   5.01715905\n_cell_angle_alpha   93.09760629\n_cell_angle_beta   90.62827788\n_cell_angle_gamma   83.42475158\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   S(ClO2)2\n_chemical_formula_sum   'S1 Cl2 O4'\n_cell_volume   115.47809588\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  S  S0  1  0.06810877  0.10511672  0.14446100  1\n  Cl  Cl1  1  0.18223781  0.10395755  0.56452843  1\n  Cl  Cl2  1  0.05098515  0.60471211  0.04022271  1\n  O  O3  1  0.07238709  0.62455265  0.74625233  1\n  O  O4  1  0.72461635  0.16299856  0.10704193  1\n  O  O5  1  0.55032286  0.07933733  0.59370722  1\n  O  O6  1  0.72492350  0.65474660  0.15682510  1\n",
+      "poscar": "S1 Cl2 O4\n1.0\n   4.2108693399182444    0.0062103709878583   -0.0401652527892822\n   0.6200736171972240    5.4669616280582201   -0.2975511244102702\n  -0.0071621636129545    0.0006320055316966    5.0171539026522369\nS Cl O\n1 2 4\ndirect\n   0.0681087663482826    0.1051167234929468    0.1444610037220233 S\n   0.1822378141692988    0.1039575457261874    0.5645284303235241 Cl\n   0.0509851543284940    0.6047121134317999    0.0402227146382240 Cl\n   0.0723870877576982    0.6245526514821120    0.7462523299602180 O\n   0.7246163515030891    0.1629985644160384    0.1070419290941713 O\n   0.5503228586732334    0.0793373312604173    0.5937072187364888 O\n   0.7249234964656797    0.6547465973545145    0.1568251004951267 O\n",
+      "rationale": "Cut-and-splice crossover (z_cut=0.69, lattice_blend=0.34).",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.4574,
+        "min_radius_ratio": 0.9109,
+        "volume_per_atom": 16.4969,
+        "density": 2.401,
+        "formula": "S(ClO2)2",
+        "elements": [
+          "S",
+          "Cl",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.28489,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\S_ClO2_2_g1_9ed430944fcb.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\S_ClO2_2_g1_9ed430944fcb.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\S_ClO2_2_g1_9ed430944fcb.json"
+      }
+    },
+    {
+      "candidate_id": "g2_cebe2583cd9f",
+      "fingerprint": "74b6227fddf7",
+      "formula": "S(ClO2)2",
+      "full_formula": "S1 Cl2 O4",
+      "elements": [
+        "S",
+        "Cl",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 2,
+      "origin": "crossover",
+      "operation": "crossover",
+      "mutation_strength": 1.37,
+      "parent_ids": [
+        "g1_5ef6b256ff9d",
+        "g1_8990a17f7458"
+      ],
+      "fitness": 0.41573,
+      "fitness_components": {
+        "energy_score": 0.47301,
+        "force_score": 0.47551,
+        "novelty_score": 0.30235,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -4.25984,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.74338,
+      "novelty_score": 0.3024,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 106.8864,
+        "final_volume": 109.4737,
+        "volume_change_pct": 2.421,
+        "energy_delta_per_atom": -0.30481,
+        "force_reduction_pct": 72.96,
+        "max_atomic_displacement_angstrom": 0.414
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 109.474,
+      "density": 2.5326,
+      "lattice": {
+        "a": 4.1555,
+        "b": 5.359,
+        "c": 4.9279,
+        "alpha": 91.34,
+        "beta": 90.69,
+        "gamma": 86.27
+      },
+      "sites": [
+        {
+          "species": "S",
+          "frac_coords": [
+            0.07479,
+            0.10811,
+            0.14221
+          ],
+          "coords": [
+            0.34942,
+            0.57905,
+            0.68203
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.17481,
+            0.1039,
+            0.56711
+          ],
+          "coords": [
+            0.77278,
+            0.5576,
+            2.76964
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.06559,
+            0.61037,
+            -0.00736
+          ],
+          "coords": [
+            0.4734,
+            3.26479,
+            -0.11785
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.0857,
+            0.62322,
+            0.69241
+          ],
+          "coords": [
+            0.57628,
+            3.33332,
+            3.32754
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.72971,
+            0.16099,
+            0.1039
+          ],
+          "coords": [
+            3.08716,
+            0.87078,
+            0.44214
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.54646,
+            0.07859,
+            0.59648
+          ],
+          "coords": [
+            2.30927,
+            0.42733,
+            2.89237
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.73975,
+            0.6524,
+            0.12226
+          ],
+          "coords": [
+            3.29113,
+            3.49864,
+            0.46979
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_S(ClO2)2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.15552741\n_cell_length_b   5.35899886\n_cell_length_c   4.92794616\n_cell_angle_alpha   91.34347806\n_cell_angle_beta   90.68523230\n_cell_angle_gamma   86.26659884\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   S(ClO2)2\n_chemical_formula_sum   'S1 Cl2 O4'\n_cell_volume   109.47374943\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  S  S0  1  0.07478760  0.10811308  0.14220522  1\n  Cl  Cl1  1  0.17480917  0.10389689  0.56710509  1\n  Cl  Cl2  1  0.06558828  0.61037193  -0.00735529  1\n  O  O3  1  0.08569850  0.62322018  0.69241099  1\n  O  O4  1  0.72970654  0.16099290  0.10390299  1\n  O  O5  1  0.54645978  0.07859068  0.59648187  1\n  O  O6  1  0.73974679  0.65239967  0.12225807  1\n",
+      "poscar": "S1 Cl2 O4\n1.0\n   4.1549505065538082    0.0136432176436691   -0.0678838259441181\n   0.3293706411674382    5.3473736879922473   -0.1264056821322657\n   0.0215715282041987   -0.0006305550824262    4.9278989023082298\nS Cl O\n1 2 4\ndirect\n   0.0747875953465791    0.1081130801826822    0.1422052205386119 S\n   0.1748091732691236    0.1038968893690855    0.5671050930343301 Cl\n   0.0655882821611701    0.6103719255333470   -0.0073552902356640 Cl\n   0.0856985048500822    0.6232201848164126    0.6924109873052017 O\n   0.7297065381169622    0.1609929043821531    0.1039029907516051 O\n   0.5464597849489035    0.0785906795589902    0.5964818715621939 O\n   0.7397467893620272    0.6523996727866231    0.1222580689006313 O\n",
+      "rationale": "Cut-and-splice crossover (z_cut=0.67, lattice_blend=0.45).",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.4544,
+        "min_radius_ratio": 0.909,
+        "volume_per_atom": 15.6391,
+        "density": 2.5326,
+        "formula": "S(ClO2)2",
+        "elements": [
+          "S",
+          "Cl",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.25984,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\S_ClO2_2_g2_cebe2583cd9f.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\S_ClO2_2_g2_cebe2583cd9f.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\S_ClO2_2_g2_cebe2583cd9f.json"
+      }
+    },
+    {
+      "candidate_id": "g3_a3e0e866d2c7",
+      "fingerprint": "ecf4f8035181",
+      "formula": "S(ClO2)2",
+      "full_formula": "S1 Cl2 O4",
+      "elements": [
+        "S",
+        "Cl",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 3,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.6123,
+      "parent_ids": [
+        "g3_fd2db664d079"
+      ],
+      "fitness": 0.41332,
+      "fitness_components": {
+        "energy_score": 0.47799,
+        "force_score": 0.69023,
+        "novelty_score": 0.06187,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -4.30427,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.37073,
+      "novelty_score": 0.0619,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 133.0308,
+        "final_volume": 133.7525,
+        "volume_change_pct": 0.543,
+        "energy_delta_per_atom": -0.02151,
+        "force_reduction_pct": 83.13,
+        "max_atomic_displacement_angstrom": 0.0736
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 133.752,
+      "density": 2.0729,
+      "lattice": {
+        "a": 4.3772,
+        "b": 5.6425,
+        "c": 5.4192,
+        "alpha": 90.02,
+        "beta": 91.99,
+        "gamma": 89.2
+      },
+      "sites": [
+        {
+          "species": "S",
+          "frac_coords": [
+            0.21457,
+            0.09717,
+            0.05135
+          ],
+          "coords": [
+            0.94664,
+            0.54797,
+            0.24466
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.21131,
+            0.11836,
+            0.65905
+          ],
+          "coords": [
+            0.93699,
+            0.66785,
+            3.53838
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.069,
+            0.59136,
+            0.30717
+          ],
+          "coords": [
+            0.35072,
+            3.3365,
+            1.65247
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.07212,
+            0.62185,
+            0.57905
+          ],
+          "coords": [
+            0.36814,
+            3.50868,
+            3.12531
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.53756,
+            0.12021,
+            0.12494
+          ],
+          "coords": [
+            2.36174,
+            0.67753,
+            0.59318
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55984,
+            0.15091,
+            0.61067
+          ],
+          "coords": [
+            2.46401,
+            0.85097,
+            3.22186
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.77316,
+            0.61984,
+            0.1678
+          ],
+          "coords": [
+            3.43264,
+            3.4961,
+            0.7876
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_S(ClO2)2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.37719541\n_cell_length_b   5.64253771\n_cell_length_c   5.41919019\n_cell_angle_alpha   90.01777891\n_cell_angle_beta   91.98639012\n_cell_angle_gamma   89.20383453\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   S(ClO2)2\n_chemical_formula_sum   'S1 Cl2 O4'\n_cell_volume   133.75246991\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  S  S0  1  0.21456636  0.09717234  0.05134877  1\n  Cl  Cl1  1  0.21130743  0.11836409  0.65905346  1\n  Cl  Cl2  1  0.06899713  0.59136125  0.30716866  1\n  O  O3  1  0.07212328  0.62185391  0.57905305  1\n  O  O4  1  0.53755681  0.12021137  0.12494464  1\n  O  O5  1  0.55984215  0.15091403  0.61066686  1\n  O  O6  1  0.77315936  0.61983897  0.16780220  1\n",
+      "poscar": "S1 Cl2 O4\n1.0\n   4.3744293619366603   -0.0014187716100048   -0.1555807696836055\n   0.0802000711549502    5.6419672263346143   -0.0023595409945263\n   0.0047794752061514    0.0005166846943033    5.4191880598299056\nS Cl O\n1 2 4\ndirect\n   0.2145663595963880    0.0971723404748465    0.0513487656122646 S\n   0.2113074302131087    0.1183640872911224    0.6590534562290686 Cl\n   0.0689971298767642    0.5913612461653952    0.3071686582757681 Cl\n   0.0721232840758643    0.6218539136236441    0.5790530538663063 O\n   0.5375568080818852    0.1202113696840341    0.1249446399060485 O\n   0.5598421456321691    0.1509140319442815    0.6106668622475934 O\n   0.7731593576338432    0.6198389662716426    0.1678021998738671 O\n",
+      "rationale": "Applied a slight uniform volume expansion to the parent S(ClO2)2 crystal structure to relieve potential steric crowding among the Cl and O atoms while preserving the exact stoichiometry and atomic coordinates.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.4631,
+        "min_radius_ratio": 0.9145,
+        "volume_per_atom": 19.1075,
+        "density": 2.0729,
+        "formula": "S(ClO2)2",
+        "elements": [
+          "S",
+          "Cl",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.30427,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\S_ClO2_2_g3_a3e0e866d2c7.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\S_ClO2_2_g3_a3e0e866d2c7.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\S_ClO2_2_g3_a3e0e866d2c7.json"
+      }
+    },
+    {
+      "candidate_id": "g2_108dd699ed19",
+      "fingerprint": "2d8ba7d5509b",
+      "formula": "S(ClO2)2",
+      "full_formula": "S1 Cl2 O4",
+      "elements": [
+        "S",
+        "Cl",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 2,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.37,
+      "parent_ids": [
+        "g1_5ef6b256ff9d"
+      ],
+      "fitness": 0.40616,
+      "fitness_components": {
+        "energy_score": 0.47714,
+        "force_score": 0.62203,
+        "novelty_score": 0.09664,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -4.29663,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.47476,
+      "novelty_score": 0.0966,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 121.38,
+        "final_volume": 122.2687,
+        "volume_change_pct": 0.732,
+        "energy_delta_per_atom": -0.02339,
+        "force_reduction_pct": 82.36,
+        "max_atomic_displacement_angstrom": 0.0535
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 122.269,
+      "density": 2.2676,
+      "lattice": {
+        "a": 4.2441,
+        "b": 5.6392,
+        "c": 5.1088,
+        "alpha": 90.05,
+        "beta": 90.27,
+        "gamma": 89.82
+      },
+      "sites": [
+        {
+          "species": "S",
+          "frac_coords": [
+            0.0699,
+            0.10664,
+            0.1522
+          ],
+          "coords": [
+            0.29573,
+            0.60145,
+            0.77658
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.17712,
+            0.10712,
+            0.56081
+          ],
+          "coords": [
+            0.74587,
+            0.60395,
+            2.86302
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.05082,
+            0.6072,
+            0.04164
+          ],
+          "coords": [
+            0.22046,
+            3.42438,
+            0.21064
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.084,
+            0.62035,
+            0.75189
+          ],
+          "coords": [
+            0.35284,
+            3.49708,
+            3.83882
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.7365,
+            0.16032,
+            0.1049
+          ],
+          "coords": [
+            3.12586,
+            0.90867,
+            0.52812
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.54108,
+            0.08002,
+            0.58966
+          ],
+          "coords": [
+            2.28995,
+            0.45342,
+            3.00684
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.73117,
+            0.65378,
+            0.15194
+          ],
+          "coords": [
+            3.10696,
+            3.69131,
+            0.7672
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_S(ClO2)2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.24405354\n_cell_length_b   5.63923970\n_cell_length_c   5.10882406\n_cell_angle_alpha   90.05243075\n_cell_angle_beta   90.27096096\n_cell_angle_gamma   89.82245210\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   S(ClO2)2\n_chemical_formula_sum   'S1 Cl2 O4'\n_cell_volume   122.26868394\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  S  S0  1  0.06989606  0.10663597  0.15219818  1\n  Cl  Cl1  1  0.17711820  0.10712307  0.56081070  1\n  Cl  Cl2  1  0.05081962  0.60719961  0.04163543  1\n  O  O3  1  0.08400100  0.62034680  0.75188771  1\n  O  O4  1  0.73649888  0.16031590  0.10490404  1\n  O  O5  1  0.54107991  0.08001629  0.58966406  1\n  O  O6  1  0.73116786  0.65378388  0.15193860  1\n",
+      "poscar": "S1 Cl2 O4\n1.0\n   4.2440364992709876    0.0066003151858699   -0.0100541887730837\n   0.0086987085612984    5.6392324096393072   -0.0025593007901070\n  -0.0120539733828729   -0.0023378667344470    5.1088093024146595\nS Cl O\n1 2 4\ndirect\n   0.0698960605038772    0.1066359724648141    0.1521981809661453 S\n   0.1771182004543080    0.1071230740239872    0.5608107019167394 Cl\n   0.0508196165381274    0.6071996077458420    0.0416354324931222 Cl\n   0.0840010028769116    0.6203468022208586    0.7518877093442824 O\n   0.7364988789724161    0.1603158975465990    0.1049040408312208 O\n   0.5410799079674460    0.0800162869756553    0.5896640623774835 O\n   0.7311678621577048    0.6537838840777707    0.1519385972334603 O\n",
+      "rationale": "Applied a slight isotropic volume scaling and orthogonalized the lattice vectors slightly to relieve internal stress while preserving the S(ClO2)2 molecular packing framework.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.465,
+        "min_radius_ratio": 0.9157,
+        "volume_per_atom": 17.467,
+        "density": 2.2676,
+        "formula": "S(ClO2)2",
+        "elements": [
+          "S",
+          "Cl",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.29663,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\S_ClO2_2_g2_108dd699ed19.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\S_ClO2_2_g2_108dd699ed19.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\S_ClO2_2_g2_108dd699ed19.json"
+      }
+    },
+    {
+      "candidate_id": "g2_4812b0eecc16",
+      "fingerprint": "faee48d9cd01",
+      "formula": "S(ClO2)2",
+      "full_formula": "S1 Cl2 O4",
+      "elements": [
+        "S",
+        "Cl",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 2,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.37,
+      "parent_ids": [
+        "g1_5ef6b256ff9d"
+      ],
+      "fitness": 0.40465,
+      "fitness_components": {
+        "energy_score": 0.47695,
+        "force_score": 0.61498,
+        "novelty_score": 0.09664,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -4.29498,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.48617,
+      "novelty_score": 0.0966,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 120.2962,
+        "final_volume": 121.4963,
+        "volume_change_pct": 0.998,
+        "energy_delta_per_atom": -0.02434,
+        "force_reduction_pct": 81.58,
+        "max_atomic_displacement_angstrom": 0.0547
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 121.496,
+      "density": 2.282,
+      "lattice": {
+        "a": 4.2452,
+        "b": 5.5988,
+        "c": 5.1118,
+        "alpha": 90.05,
+        "beta": 90.27,
+        "gamma": 89.8
+      },
+      "sites": [
+        {
+          "species": "S",
+          "frac_coords": [
+            0.07062,
+            0.10811,
+            0.15209
+          ],
+          "coords": [
+            0.29902,
+            0.60543,
+            0.77648
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.17728,
+            0.1072,
+            0.56095
+          ],
+          "coords": [
+            0.74688,
+            0.60018,
+            2.86542
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.05122,
+            0.60688,
+            0.04182
+          ],
+          "coords": [
+            0.22295,
+            3.39809,
+            0.21166
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.08321,
+            0.62037,
+            0.75207
+          ],
+          "coords": [
+            0.35035,
+            3.47216,
+            3.84199
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.73651,
+            0.15959,
+            0.10498
+          ],
+          "coords": [
+            3.12695,
+            0.89886,
+            0.52882
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.54085,
+            0.08005,
+            0.58972
+          ],
+          "coords": [
+            2.28968,
+            0.45091,
+            3.00887
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.7309,
+            0.65323,
+            0.15141
+          ],
+          "coords": [
+            3.10747,
+            3.66251,
+            0.76491
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_S(ClO2)2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.24519603\n_cell_length_b   5.59882804\n_cell_length_c   5.11182456\n_cell_angle_alpha   90.05407476\n_cell_angle_beta   90.27085589\n_cell_angle_gamma   89.79540005\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   S(ClO2)2\n_chemical_formula_sum   'S1 Cl2 O4'\n_cell_volume   121.49628814\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  S  S0  1  0.07061543  0.10810560  0.15209330  1\n  Cl  Cl1  1  0.17727815  0.10719818  0.56095255  1\n  Cl  Cl2  1  0.05121630  0.60687766  0.04181764  1\n  O  O3  1  0.08321034  0.62036976  0.75207143  1\n  O  O4  1  0.73651287  0.15958743  0.10498016  1\n  O  O5  1  0.54084761  0.08005445  0.58971577  1\n  O  O6  1  0.73090084  0.65322843  0.15140788  1\n",
+      "poscar": "S1 Cl2 O4\n1.0\n   4.2451772932903831    0.0076143536294554   -0.0100549128817350\n   0.0099446296321919    5.5988185912585555   -0.0026180626877919\n  -0.0120533804976759   -0.0024127168455701    5.1118097799674027\nS Cl O\n1 2 4\ndirect\n   0.0706154297866509    0.1081056011553798    0.1520932987820895 S\n   0.1772781467209199    0.1071981818637988    0.5609525450516546 Cl\n   0.0512162983902054    0.6068776647643009    0.0418176420067502 Cl\n   0.0832103403552263    0.6203697587671113    0.7520714272404583 O\n   0.7365128672906771    0.1595874315392233    0.1049801612422551 O\n   0.5408476099117652    0.0800544525008137    0.5897157712950080 O\n   0.7309008376530355    0.6532284340999134    0.1514078774699818 O\n",
+      "rationale": "Applied a slight uniform volume expansion to the parent S(ClO2)2 structure to relax close atomic contacts while preserving the exact composition and atom connectivity.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.4652,
+        "min_radius_ratio": 0.9157,
+        "volume_per_atom": 17.3566,
+        "density": 2.282,
+        "formula": "S(ClO2)2",
+        "elements": [
+          "S",
+          "Cl",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.29498,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\S_ClO2_2_g2_4812b0eecc16.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\S_ClO2_2_g2_4812b0eecc16.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\S_ClO2_2_g2_4812b0eecc16.json"
+      }
+    },
+    {
+      "candidate_id": "g2_e786380495c8",
+      "fingerprint": "18706df7fd28",
+      "formula": "S(ClO2)2",
+      "full_formula": "S1 Cl2 O4",
+      "elements": [
+        "S",
+        "Cl",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 2,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.37,
+      "parent_ids": [
+        "g2_ba173828f377"
+      ],
+      "fitness": 0.37403,
+      "fitness_components": {
+        "energy_score": 0.47866,
+        "force_score": 0.52412,
+        "novelty_score": 0.0297,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -4.31017,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.64603,
+      "novelty_score": 0.0297,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 118.9772,
+        "final_volume": 125.7658,
+        "volume_change_pct": 5.706,
+        "energy_delta_per_atom": -0.02124,
+        "force_reduction_pct": 28.34,
+        "max_atomic_displacement_angstrom": 0.1439
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 125.766,
+      "density": 2.2046,
+      "lattice": {
+        "a": 4.2649,
+        "b": 5.7603,
+        "c": 5.1657,
+        "alpha": 93.09,
+        "beta": 91.3,
+        "gamma": 83.02
+      },
+      "sites": [
+        {
+          "species": "S",
+          "frac_coords": [
+            0.08598,
+            0.09884,
+            0.15375
+          ],
+          "coords": [
+            0.42784,
+            0.56681,
+            0.75746
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.15868,
+            0.10215,
+            0.56526
+          ],
+          "coords": [
+            0.72782,
+            0.58786,
+            2.87689
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.048,
+            0.61699,
+            0.04249
+          ],
+          "coords": [
+            0.61406,
+            3.52624,
+            0.02552
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.07612,
+            0.61737,
+            0.757
+          ],
+          "coords": [
+            0.71292,
+            3.53,
+            3.71425
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.75435,
+            0.16484,
+            0.09516
+          ],
+          "coords": [
+            3.32358,
+            0.95823,
+            0.38603
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.52659,
+            0.08192,
+            0.58723
+          ],
+          "coords": [
+            2.28252,
+            0.48027,
+            2.96999
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.72386,
+            0.65332,
+            0.15216
+          ],
+          "coords": [
+            3.51698,
+            3.74857,
+            0.53189
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_S(ClO2)2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.26488679\n_cell_length_b   5.76032021\n_cell_length_c   5.16567760\n_cell_angle_alpha   93.09425523\n_cell_angle_beta   91.30286009\n_cell_angle_gamma   83.02353868\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   S(ClO2)2\n_chemical_formula_sum   'S1 Cl2 O4'\n_cell_volume   125.76578461\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  S  S0  1  0.08597799  0.09884244  0.15374741  1\n  Cl  Cl1  1  0.15868395  0.10214761  0.56526171  1\n  Cl  Cl2  1  0.04800300  0.61699326  0.04248559  1\n  O  O3  1  0.07611687  0.61736511  0.75699787  1\n  O  O4  1  0.75435027  0.16483522  0.09515509  1\n  O  O5  1  0.52658719  0.08191723  0.58723292  1\n  O  O6  1  0.72386226  0.65332064  0.15215813  1\n",
+      "poscar": "S1 Cl2 O4\n1.0\n   4.2642171687325874    0.0216400384601936   -0.0724086555745563\n   0.6655310126179987    5.7134103970003043   -0.3087054138850475\n  -0.0297645626540348    0.0014470583360547    5.1655916459881404\nS Cl O\n1 2 4\ndirect\n   0.0859779881851365    0.0988424445875905    0.1537474108498057 S\n   0.1586839474705214    0.1021476114935781    0.5652617063661397 Cl\n   0.0480030049424902    0.6169932624784508    0.0424855929342624 Cl\n   0.0761168722077556    0.6173651098475599    0.7569978735779214 O\n   0.7543502660685393    0.1648352225674340    0.0951550935587060 O\n   0.5265871939528917    0.0819172323726561    0.5872329187276960 O\n   0.7238622648376004    0.6533206430768833    0.1521581310034551 O\n",
+      "rationale": "Applied a 1.01-fold uniform volume scale to parent_0 to explore relaxed atomic packing for the SO4Cl2 composition.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.4487,
+        "min_radius_ratio": 0.9055,
+        "volume_per_atom": 17.9665,
+        "density": 2.2046,
+        "formula": "S(ClO2)2",
+        "elements": [
+          "S",
+          "Cl",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.31017,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\S_ClO2_2_g2_e786380495c8.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\S_ClO2_2_g2_e786380495c8.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\S_ClO2_2_g2_e786380495c8.json"
+      }
+    },
+    {
+      "candidate_id": "g1_8990a17f7458",
+      "fingerprint": "372562de99d0",
+      "formula": "S(ClO2)2",
+      "full_formula": "S1 Cl2 O4",
+      "elements": [
+        "S",
+        "Cl",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 1,
+      "origin": "crossover",
+      "operation": "crossover",
+      "mutation_strength": 1.1507,
+      "parent_ids": [
+        "g0_543664320657",
+        "g0_d680d0063b91"
+      ],
+      "fitness": 0.3617,
+      "fitness_components": {
+        "energy_score": 0.46323,
+        "force_score": 0.24716,
+        "novelty_score": 0.28743,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -4.17258,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1.39772,
+      "novelty_score": 0.2874,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 94.6542,
+        "final_volume": 99.869,
+        "volume_change_pct": 5.509,
+        "energy_delta_per_atom": -0.47242,
+        "force_reduction_pct": 57.89,
+        "max_atomic_displacement_angstrom": 0.4687
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 99.869,
+      "density": 2.7762,
+      "lattice": {
+        "a": 4.0268,
+        "b": 5.0724,
+        "c": 4.892,
+        "alpha": 90.0,
+        "beta": 91.7,
+        "gamma": 89.2
+      },
+      "sites": [
+        {
+          "species": "S",
+          "frac_coords": [
+            0.19908,
+            0.09847,
+            0.07351
+          ],
+          "coords": [
+            0.80561,
+            0.49867,
+            0.34332
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.19417,
+            0.10676,
+            0.6282
+          ],
+          "coords": [
+            0.76311,
+            0.53748,
+            3.05727
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.07011,
+            0.5982,
+            0.29896
+          ],
+          "coords": [
+            0.31341,
+            3.0321,
+            1.4606
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.112,
+            0.62717,
+            0.61194
+          ],
+          "coords": [
+            0.47105,
+            3.17713,
+            2.98829
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.55501,
+            0.12331,
+            0.12135
+          ],
+          "coords": [
+            2.23837,
+            0.6238,
+            0.54719
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56706,
+            0.14343,
+            0.61101
+          ],
+          "coords": [
+            2.26777,
+            0.72297,
+            2.94165
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.74011,
+            0.62238,
+            0.15507
+          ],
+          "coords": [
+            3.01864,
+            3.15446,
+            0.69979
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_S(ClO2)2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.02683956\n_cell_length_b   5.07236537\n_cell_length_c   4.89204665\n_cell_angle_alpha   89.99812330\n_cell_angle_beta   91.70407978\n_cell_angle_gamma   89.19942785\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   S(ClO2)2\n_chemical_formula_sum   'S1 Cl2 O4'\n_cell_volume   99.86904424\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  S  S0  1  0.19908374  0.09847077  0.07350923  1\n  Cl  Cl1  1  0.19416694  0.10675911  0.62820158  1\n  Cl  Cl2  1  0.07010650  0.59819707  0.29896151  1\n  O  O3  1  0.11200365  0.62716585  0.61194191  1\n  O  O4  1  0.55501340  0.12331367  0.12134794  1\n  O  O5  1  0.56706402  0.14343393  0.61100776  1\n  O  O6  1  0.74011426  0.62237557  0.15506770  1\n",
+      "poscar": "S1 Cl2 O4\n1.0\n   4.0259385200645079   -0.0016497031197548   -0.0851652594592947\n   0.0731107564712411    5.0718338384967412    0.0068397597842068\n  -0.0420286474913023   -0.0058309557142945    4.8918626306856332\nS Cl O\n1 2 4\ndirect\n   0.1990837389984728    0.0984707714373456    0.0735092295598191 S\n   0.1941669434130505    0.1067591066851290    0.6282015805012290 Cl\n   0.0701064975879617    0.5981970743025967    0.2989615121889671 Cl\n   0.1120036490760792    0.6271658471332386    0.6119419104693913 O\n   0.5550133986992100    0.1233136668497589    0.1213479406557503 O\n   0.5670640245010299    0.1434339299882461    0.6110077566501352 O\n   0.7401142604970833    0.6223755652013486    0.1550677014231379 O\n",
+      "rationale": "Cut-and-splice crossover (z_cut=0.48, lattice_blend=0.61).",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.4526,
+        "min_radius_ratio": 0.9079,
+        "volume_per_atom": 14.267,
+        "density": 2.7762,
+        "formula": "S(ClO2)2",
+        "elements": [
+          "S",
+          "Cl",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.17258,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\S_ClO2_2_g1_8990a17f7458.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\S_ClO2_2_g1_8990a17f7458.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\S_ClO2_2_g1_8990a17f7458.json"
+      }
+    },
+    {
+      "candidate_id": "g3_a45a96845a64",
+      "fingerprint": "2b384fd3e299",
+      "formula": "S(ClO2)2",
+      "full_formula": "S1 Cl2 O4",
+      "elements": [
+        "S",
+        "Cl",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 3,
+      "origin": "mutation:gemini",
+      "operation": "atomic_displacement",
+      "mutation_strength": 1.6123,
+      "parent_ids": [
+        "g2_372562de99d0"
+      ],
+      "fitness": 0.34707,
+      "fitness_components": {
+        "energy_score": 0.47892,
+        "force_score": 0.32224,
+        "novelty_score": 0.09608,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -4.31252,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1.13247,
+      "novelty_score": 0.0961,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 125.3186,
+        "final_volume": 136.5927,
+        "volume_change_pct": 8.996,
+        "energy_delta_per_atom": -0.02893,
+        "force_reduction_pct": 52.61,
+        "max_atomic_displacement_angstrom": 0.1536
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 136.593,
+      "density": 2.0298,
+      "lattice": {
+        "a": 4.2839,
+        "b": 5.7403,
+        "c": 5.5574,
+        "alpha": 90.02,
+        "beta": 91.65,
+        "gamma": 89.33
+      },
+      "sites": [
+        {
+          "species": "S",
+          "frac_coords": [
+            0.22495,
+            0.0966,
+            0.03611
+          ],
+          "coords": [
+            0.96912,
+            0.55312,
+            0.18028
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.20256,
+            0.12172,
+            0.65177
+          ],
+          "coords": [
+            0.85081,
+            0.69259,
+            3.60393
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.06995,
+            0.58872,
+            0.31016
+          ],
+          "coords": [
+            0.33083,
+            3.37637,
+            1.72092
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.06532,
+            0.63201,
+            0.57349
+          ],
+          "coords": [
+            0.3038,
+            3.6228,
+            3.18502
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.54468,
+            0.11555,
+            0.1404
+          ],
+          "coords": [
+            2.33575,
+            0.65953,
+            0.73013
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56576,
+            0.14671,
+            0.62301
+          ],
+          "coords": [
+            2.40933,
+            0.83451,
+            3.41036
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.77434,
+            0.61842,
+            0.16512
+          ],
+          "coords": [
+            3.3555,
+            3.54462,
+            0.84939
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_S(ClO2)2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.28385427\n_cell_length_b   5.74026540\n_cell_length_c   5.55740150\n_cell_angle_alpha   90.02079656\n_cell_angle_beta   91.65494836\n_cell_angle_gamma   89.32787131\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   S(ClO2)2\n_chemical_formula_sum   'S1 Cl2 O4'\n_cell_volume   136.59265915\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  S  S0  1  0.22494761  0.09660052  0.03610526  1\n  Cl  Cl1  1  0.20255963  0.12171972  0.65176725  1\n  Cl  Cl2  1  0.06995218  0.58871977  0.31015648  1\n  O  O3  1  0.06531878  0.63200710  0.57348517  1\n  O  O4  1  0.54467582  0.11554603  0.14039504  1\n  O  O5  1  0.56576292  0.14670588  0.62300538  1\n  O  O6  1  0.77433557  0.61841693  0.16512305  1\n",
+      "poscar": "S1 Cl2 O4\n1.0\n   4.2828349589275296   -0.0047390981044418   -0.0933257236512710\n   0.0738458678452185    5.7397866879202999    0.0065110888930976\n  -0.0394499890213615   -0.0078138112983239    5.5572559819762866\nS Cl O\n1 2 4\ndirect\n   0.2249476131227611    0.0966005155754308    0.0361052602509041 S\n   0.2025596251664618    0.1217197244766877    0.6517672512777291 Cl\n   0.0699521807055218    0.5887197748446539    0.3101564802645081 Cl\n   0.0653187800581081    0.6320070966967510    0.5734851685765338 O\n   0.5446758222678773    0.1155460347890327    0.1403950412984448 O\n   0.5657629247889375    0.1467058825893592    0.6230053831270590 O\n   0.7743355674642233    0.6184169274145153    0.1651230473841339 O\n",
+      "rationale": "Applied a minor atomic displacement to the central sulfur atom coordinate along the a-axis to explore local potential energy surface variations while strictly preserving the SO4Cl2 composition and lattice parameters.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.4769,
+        "min_radius_ratio": 0.9231,
+        "volume_per_atom": 19.5132,
+        "density": 2.0298,
+        "formula": "S(ClO2)2",
+        "elements": [
+          "S",
+          "Cl",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.31252,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\S_ClO2_2_g3_a45a96845a64.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\S_ClO2_2_g3_a45a96845a64.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\S_ClO2_2_g3_a45a96845a64.json"
+      }
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "population_size": 6,
+      "valid_count": 6,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.26719,
+      "mean_fitness": 0.24339,
+      "min_energy_per_atom": -4.18868,
+      "mean_energy_per_atom": -3.78805,
+      "diversity_score": 0.1936,
+      "mutation_rate": 0.53,
+      "mutation_strength": 1.1507,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 6,
+      "evaluated_total": 6
+    },
+    {
+      "generation": 1,
+      "population_size": 6,
+      "valid_count": 6,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.42328,
+      "mean_fitness": 0.35319,
+      "min_energy_per_atom": -4.30076,
+      "mean_energy_per_atom": -4.24174,
+      "diversity_score": 0.1175,
+      "mutation_rate": 0.61,
+      "mutation_strength": 1.37,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 12,
+      "evaluated_total": 12
+    },
+    {
+      "generation": 2,
+      "population_size": 6,
+      "valid_count": 6,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.43797,
+      "mean_fitness": 0.402,
+      "min_energy_per_atom": -4.31125,
+      "mean_energy_per_atom": -4.30265,
+      "diversity_score": 0.0919,
+      "mutation_rate": 0.69,
+      "mutation_strength": 1.6123,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 18,
+      "evaluated_total": 18
+    },
+    {
+      "generation": 3,
+      "population_size": 6,
+      "valid_count": 6,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.45504,
+      "mean_fitness": 0.4399,
+      "min_energy_per_atom": -4.31358,
+      "mean_energy_per_atom": -4.30872,
+      "diversity_score": 0.0933,
+      "mutation_rate": 0.77,
+      "mutation_strength": 1.8533,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 24,
+      "evaluated_total": 24
+    }
+  ],
+  "metrics": {
+    "total_candidates": 24,
+    "valid_rate": 1.0,
+    "relaxation_success_rate": 0.0,
+    "unique_structure_count": 24,
+    "uniqueness_rate": 1.0,
+    "mean_novelty": 0.0867,
+    "diversity": 0.1898,
+    "best_fitness": 0.45504,
+    "mean_fitness": 0.35915,
+    "min_energy_per_atom": -4.31358,
+    "mean_energy_per_atom": -4.16267,
+    "min_e_above_hull": null,
+    "e_hull_available_count": 0,
+    "mean_max_force": 1.84096
+  },
+  "job_id": "job_aeee9637fa"
+}

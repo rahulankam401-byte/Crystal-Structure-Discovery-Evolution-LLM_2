@@ -1,0 +1,1085 @@
+{
+  "run_id": "run_1796477682_42",
+  "elements_query": "Fe",
+  "parsed_elements": [
+    "Fe"
+  ],
+  "target_formula": "Fe",
+  "requested_formula": "",
+  "dataset_name": "auto",
+  "adaptive_mutation": true,
+  "initial_mutation_strength": 1.0,
+  "population_size": 3,
+  "generations": 1,
+  "max_candidates": 6,
+  "total_candidates_evaluated": 6,
+  "unique_candidates_count": 6,
+  "cache_hits": 6,
+  "stopped_early": false,
+  "runtime_seconds": 10.499,
+  "backend_used": "chgnet",
+  "llm_provider_used": "gemini",
+  "llm_metadata": {
+    "paper_reference_model": "meta-llama/Llama-3.1-70B-Instruct",
+    "local_70b_feasible": false,
+    "local_70b_reason": "Llama 3.1 70B requires ~140 GB VRAM in FP16 (~35-42 GB VRAM in 4-bit), exceeding local 6 GB RTX 3050 VRAM and 15.69 GB system RAM.",
+    "configured_provider": "gemini",
+    "active_model": "gemini-3.5-flash-lite",
+    "mode": "api_substitute_pretrained",
+    "is_substitute_for_paper_model": true,
+    "pretrained_only": true,
+    "temperature": 0.95,
+    "active_provider": "gemini",
+    "calls_total": 3,
+    "json_parse_success": 1,
+    "json_parse_failed": 0,
+    "total_proposals": 3,
+    "proposal_count": 3,
+    "successful_proposals": 1,
+    "rejected_proposals": 2,
+    "successful_proposal_rate": 0.3333,
+    "rule_fallback_count": 2,
+    "last_error": null,
+    "fallback_used": true,
+    "fallback_label": "Rule-based crystallographic fallback (not Gemini API)"
+  },
+  "chgnet_metadata": {
+    "torch_installed": true,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "ase_installed": true,
+    "ase_version": "3.30.0",
+    "chgnet_installed": true,
+    "chgnet_version": "0.4.2",
+    "device_used": "cpu",
+    "checkpoint": "official_pretrained:0.3.0",
+    "pretrained_only": true,
+    "num_parameters": 412525,
+    "active_backend": "chgnet",
+    "screening_count": 6,
+    "incompatible_count": 0,
+    "unsupported_elements": [],
+    "evaluation_notice": null,
+    "cache_hits": 6,
+    "cache_misses": 12,
+    "relaxation_count": 6,
+    "relaxation_converged_count": 1,
+    "relaxation_success_rate": 0.1667
+  },
+  "reference_ids": [
+    "mp-19306"
+  ],
+  "selected_reference": {
+    "crystal_id": "matbench_mp_gap__all__mp-19306",
+    "material_id": "mp-19306",
+    "formula": "Fe2O5",
+    "atom_count": 56,
+    "dataset_name": "matbench_mp_gap",
+    "selection_mode": "user_selected",
+    "match_mode": "subset_match",
+    "missing_elements": [],
+    "notice": "All requested elements (Fe) exist individually across datasets (1 subset match(es)), though no single entry contains the full combination; compatible templates & stoichiometry-aware prototype synthesis will be used."
+  },
+  "request_parameters": {
+    "elements_query": "Fe",
+    "parsed_elements": [
+      "Fe"
+    ],
+    "target_formula": null,
+    "dataset_name": "auto",
+    "reference_crystal_id": "matbench_mp_gap__all__mp-19306",
+    "population_size": 3,
+    "generations": 1,
+    "initial_mutation_strength": 1.0,
+    "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+    "adaptive_mutation": true,
+    "seed": 42,
+    "llm_provider": "gemini"
+  },
+  "compatibility_report": {
+    "reference_match_mode": "subset_match",
+    "missing_from_datasets": [],
+    "reference_notice": "All requested elements (Fe) exist individually across datasets (1 subset match(es)), though no single entry contains the full combination; compatible templates & stoichiometry-aware prototype synthesis will be used.",
+    "chgnet_supported": true,
+    "chgnet_unsupported_elements": [],
+    "chgnet_notice": null,
+    "gemini_error": null,
+    "fallback_used": true
+  },
+  "processing_report": {
+    "input_elements": [
+      "Fe"
+    ],
+    "parsed_formula": null,
+    "reference_search_result": {
+      "datasets_searched": [
+        "mp20",
+        "perov_5",
+        "carbon_24",
+        "matbench_mp_gap"
+      ],
+      "references_found": 1,
+      "match_mode": "subset_match",
+      "missing_elements": [],
+      "selected_reference": {
+        "crystal_id": "matbench_mp_gap__all__mp-19306",
+        "material_id": "mp-19306",
+        "formula": "Fe2O5",
+        "atom_count": 56,
+        "dataset_name": "matbench_mp_gap",
+        "selection_mode": "user_selected",
+        "match_mode": "subset_match",
+        "missing_elements": [],
+        "notice": "All requested elements (Fe) exist individually across datasets (1 subset match(es)), though no single entry contains the full combination; compatible templates & stoichiometry-aware prototype synthesis will be used."
+      },
+      "notice": "All requested elements (Fe) exist individually across datasets (1 subset match(es)), though no single entry contains the full combination; compatible templates & stoichiometry-aware prototype synthesis will be used."
+    },
+    "reference_compatibility": "subset_match",
+    "generation_method_used": "subset_template_substitution_and_prototype_synthesis",
+    "pymatgen_validation": {
+      "valid_count": 6,
+      "invalid_count": 0,
+      "valid_rate": 1.0,
+      "sample_rejection_reasons": []
+    },
+    "chgnet_compatibility": {
+      "supported": true,
+      "max_atomic_number": 94,
+      "unsupported_elements": [],
+      "compatible_candidates": 6,
+      "incompatible_candidates": 0,
+      "notice": null
+    },
+    "energy_evaluation_status": "evaluated",
+    "energy_backend": "chgnet",
+    "relaxation_status": {
+      "status_counts": {
+        "max_steps_reached": 5,
+        "converged": 1
+      },
+      "relaxation_count": 6,
+      "converged_count": 1,
+      "converged_rate": 0.1667
+    },
+    "generated_candidates_count": 6,
+    "failure_reasons": []
+  },
+  "energy_distribution": [
+    {
+      "candidate_id": "g0_af0bdc30a0f1",
+      "formula": "Fe",
+      "energy_per_atom": -7.68199,
+      "fitness": 0.77406,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_156562966264",
+      "formula": "Fe",
+      "energy_per_atom": -8.3464,
+      "fitness": 0.69397,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_0b55f3b3f7b3",
+      "formula": "Fe",
+      "energy_per_atom": -8.35322,
+      "fitness": 0.68012,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_223c74558bb0",
+      "formula": "Fe",
+      "energy_per_atom": -8.33729,
+      "fitness": 0.63771,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g0_e93566519d18",
+      "formula": "Fe",
+      "energy_per_atom": -7.68241,
+      "fitness": 0.6356,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_d1ae92ab8701",
+      "formula": "Fe",
+      "energy_per_atom": -7.90955,
+      "fitness": 0.59149,
+      "generation": 0
+    }
+  ],
+  "best_candidate": {
+    "candidate_id": "g0_af0bdc30a0f1",
+    "fingerprint": "de4f7c7ec59c",
+    "formula": "Fe",
+    "full_formula": "Fe2",
+    "elements": [
+      "Fe"
+    ],
+    "atom_count": 2,
+    "num_sites": 2,
+    "generation": 0,
+    "origin": "seed_template",
+    "operation": "init",
+    "mutation_strength": 1.0,
+    "parent_ids": [],
+    "fitness": 0.77406,
+    "fitness_components": {
+      "energy_score": 0.8072,
+      "force_score": 0.71571,
+      "novelty_score": 0.88023,
+      "symmetry_score": 0.21834
+    },
+    "energy_per_atom": -7.68199,
+    "e_above_hull": null,
+    "e_hull_status": "unavailable",
+    "max_force": 0.33448,
+    "novelty_score": 0.8802,
+    "is_valid": true,
+    "relaxation_status": "max_steps_reached",
+    "relaxation_comparison": {
+      "initial_volume": 71.2226,
+      "final_volume": 27.3123,
+      "volume_change_pct": -61.652,
+      "energy_delta_per_atom": -2.13176,
+      "force_reduction_pct": -207.91,
+      "max_atomic_displacement_angstrom": 0.0658
+    },
+    "backend_used": "chgnet",
+    "chgnet_compatible": true,
+    "compatibility_reasons": [],
+    "validation_reasons": [],
+    "spacegroup_symbol": "Pmma",
+    "spacegroup_number": 51,
+    "volume": 27.312,
+    "density": 6.7906,
+    "lattice": {
+      "a": 2.3961,
+      "b": 2.3973,
+      "c": 4.7548,
+      "alpha": 89.79,
+      "beta": 90.12,
+      "gamma": 90.15
+    },
+    "sites": [
+      {
+        "species": "Fe",
+        "frac_coords": [
+          0.18577,
+          0.20612,
+          0.12758
+        ],
+        "coords": [
+          0.44414,
+          0.49437,
+          0.6071
+        ]
+      },
+      {
+        "species": "Fe",
+        "frac_coords": [
+          0.19759,
+          0.13194,
+          0.62808
+        ],
+        "coords": [
+          0.47134,
+          0.31978,
+          2.98644
+        ]
+      }
+    ],
+    "cif": "# generated using pymatgen\ndata_Fe\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   2.39614447\n_cell_length_b   2.39725994\n_cell_length_c   4.75482811\n_cell_angle_alpha   89.79094662\n_cell_angle_beta   90.11730604\n_cell_angle_gamma   90.15214870\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Fe\n_chemical_formula_sum   Fe2\n_cell_volume   27.31225919\n_cell_formula_units_Z   2\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Fe  Fe0  1  0.18577316  0.20612095  0.12758386  1\n  Fe  Fe1  1  0.19758798  0.13193517  0.62808283  1\n",
+    "poscar": "Fe2\n1.0\n   2.3961397505418649   -0.0031722237895137   -0.0035448417668063\n  -0.0031841804681194    2.3972516586981079    0.0054362844064241\n  -0.0026919778845073    0.0065626590300341    4.7548228194224187\nFe\n2\ndirect\n   0.1857731617971561    0.2061209456494667    0.1275838640791852 Fe\n   0.1975879758813549    0.1319351717052010    0.6280828327345295 Fe\n",
+    "rationale": "Initial reference/prototype crystal",
+    "validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "min_distance": 2.3826,
+      "min_radius_ratio": 0.8509,
+      "volume_per_atom": 13.6561,
+      "density": 6.7906,
+      "formula": "Fe",
+      "elements": [
+        "Fe"
+      ],
+      "spacegroup_symbol": "Pmma",
+      "spacegroup_number": 51,
+      "composition_match": true,
+      "element_compatible": true,
+      "charge_balanced_heuristic": true
+    },
+    "stability": {
+      "predicted_energy_per_atom": -7.68199,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "stability_label": "hull_unavailable",
+      "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+      "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+    },
+    "export_paths": {
+      "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Fe_g0_af0bdc30a0f1.cif",
+      "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Fe_g0_af0bdc30a0f1.vasp",
+      "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Fe_g0_af0bdc30a0f1.json"
+    }
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "g0_af0bdc30a0f1",
+      "fingerprint": "de4f7c7ec59c",
+      "formula": "Fe",
+      "full_formula": "Fe2",
+      "elements": [
+        "Fe"
+      ],
+      "atom_count": 2,
+      "num_sites": 2,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.77406,
+      "fitness_components": {
+        "energy_score": 0.8072,
+        "force_score": 0.71571,
+        "novelty_score": 0.88023,
+        "symmetry_score": 0.21834
+      },
+      "energy_per_atom": -7.68199,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.33448,
+      "novelty_score": 0.8802,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 71.2226,
+        "final_volume": 27.3123,
+        "volume_change_pct": -61.652,
+        "energy_delta_per_atom": -2.13176,
+        "force_reduction_pct": -207.91,
+        "max_atomic_displacement_angstrom": 0.0658
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pmma",
+      "spacegroup_number": 51,
+      "volume": 27.312,
+      "density": 6.7906,
+      "lattice": {
+        "a": 2.3961,
+        "b": 2.3973,
+        "c": 4.7548,
+        "alpha": 89.79,
+        "beta": 90.12,
+        "gamma": 90.15
+      },
+      "sites": [
+        {
+          "species": "Fe",
+          "frac_coords": [
+            0.18577,
+            0.20612,
+            0.12758
+          ],
+          "coords": [
+            0.44414,
+            0.49437,
+            0.6071
+          ]
+        },
+        {
+          "species": "Fe",
+          "frac_coords": [
+            0.19759,
+            0.13194,
+            0.62808
+          ],
+          "coords": [
+            0.47134,
+            0.31978,
+            2.98644
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Fe\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   2.39614447\n_cell_length_b   2.39725994\n_cell_length_c   4.75482811\n_cell_angle_alpha   89.79094662\n_cell_angle_beta   90.11730604\n_cell_angle_gamma   90.15214870\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Fe\n_chemical_formula_sum   Fe2\n_cell_volume   27.31225919\n_cell_formula_units_Z   2\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Fe  Fe0  1  0.18577316  0.20612095  0.12758386  1\n  Fe  Fe1  1  0.19758798  0.13193517  0.62808283  1\n",
+      "poscar": "Fe2\n1.0\n   2.3961397505418649   -0.0031722237895137   -0.0035448417668063\n  -0.0031841804681194    2.3972516586981079    0.0054362844064241\n  -0.0026919778845073    0.0065626590300341    4.7548228194224187\nFe\n2\ndirect\n   0.1857731617971561    0.2061209456494667    0.1275838640791852 Fe\n   0.1975879758813549    0.1319351717052010    0.6280828327345295 Fe\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.3826,
+        "min_radius_ratio": 0.8509,
+        "volume_per_atom": 13.6561,
+        "density": 6.7906,
+        "formula": "Fe",
+        "elements": [
+          "Fe"
+        ],
+        "spacegroup_symbol": "Pmma",
+        "spacegroup_number": 51,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -7.68199,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Fe_g0_af0bdc30a0f1.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Fe_g0_af0bdc30a0f1.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Fe_g0_af0bdc30a0f1.json"
+      }
+    },
+    {
+      "candidate_id": "g1_156562966264",
+      "fingerprint": "c85dc4fbad7a",
+      "formula": "Fe",
+      "full_formula": "Fe2",
+      "elements": [
+        "Fe"
+      ],
+      "atom_count": 2,
+      "num_sites": 2,
+      "generation": 1,
+      "origin": "mutation:rule_based",
+      "operation": "shear_deformation",
+      "mutation_strength": 1.25,
+      "parent_ids": [
+        "g0_af0bdc30a0f1"
+      ],
+      "fitness": 0.69397,
+      "fitness_components": {
+        "energy_score": 0.84953,
+        "force_score": 0.94163,
+        "novelty_score": 0.04139,
+        "symmetry_score": 0.60262
+      },
+      "energy_per_atom": -8.3464,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.06015,
+      "novelty_score": 0.0414,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 27.2856,
+        "final_volume": 21.853,
+        "volume_change_pct": -19.91,
+        "energy_delta_per_atom": -0.65354,
+        "force_reduction_pct": 82.0,
+        "max_atomic_displacement_angstrom": 0.5231
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "I4/mmm",
+      "spacegroup_number": 139,
+      "volume": 21.853,
+      "density": 8.487,
+      "lattice": {
+        "a": 2.4414,
+        "b": 2.4378,
+        "c": 4.4384,
+        "alpha": 87.26,
+        "beta": 123.94,
+        "gamma": 94.33
+      },
+      "sites": [
+        {
+          "species": "Fe",
+          "frac_coords": [
+            0.1871,
+            0.42085,
+            0.12679
+          ],
+          "coords": [
+            0.23342,
+            1.01853,
+            0.42836
+          ]
+        },
+        {
+          "species": "Fe",
+          "frac_coords": [
+            0.19626,
+            -0.08279,
+            0.62888
+          ],
+          "coords": [
+            -0.3642,
+            -0.17095,
+            2.52323
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Fe\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   2.44141445\n_cell_length_b   2.43777214\n_cell_length_c   4.43838424\n_cell_angle_alpha   87.25619998\n_cell_angle_beta   123.93539350\n_cell_angle_gamma   94.33053970\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Fe\n_chemical_formula_sum   Fe2\n_cell_volume   21.85302711\n_cell_formula_units_Z   2\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Fe  Fe0  1  0.18710061  0.42084935  0.12678910  1\n  Fe  Fe1  1  0.19626053  -0.08279324  0.62887759  1\n",
+      "poscar": "Fe2\n1.0\n   2.3380113438030428   -0.0861742886063651   -0.6976972549166934\n  -0.0870468567797514    2.4356710885285939    0.0515966829103641\n  -1.3202301236923040    0.0757146051958103    4.2368047394020012\nFe\n2\ndirect\n   0.1871006085907270    0.4208493465867573    0.1267891047952182 Fe\n   0.1962605297300157   -0.0827932449103879    0.6288775945299613 Fe\n",
+      "rationale": "Low diversity; apply bounded lattice shear to explore new basin.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.4378,
+        "min_radius_ratio": 0.8706,
+        "volume_per_atom": 10.9265,
+        "density": 8.487,
+        "formula": "Fe",
+        "elements": [
+          "Fe"
+        ],
+        "spacegroup_symbol": "I4/mmm",
+        "spacegroup_number": 139,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -8.3464,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Fe_g1_156562966264.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Fe_g1_156562966264.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Fe_g1_156562966264.json"
+      }
+    },
+    {
+      "candidate_id": "g1_0b55f3b3f7b3",
+      "fingerprint": "0f15366aff64",
+      "formula": "Fe",
+      "full_formula": "Fe2",
+      "elements": [
+        "Fe"
+      ],
+      "atom_count": 2,
+      "num_sites": 2,
+      "generation": 1,
+      "origin": "mutation:rule_based",
+      "operation": "shear_deformation",
+      "mutation_strength": 1.25,
+      "parent_ids": [
+        "g0_af0bdc30a0f1"
+      ],
+      "fitness": 0.68012,
+      "fitness_components": {
+        "energy_score": 0.84992,
+        "force_score": 0.95424,
+        "novelty_score": 0.04139,
+        "symmetry_score": 0.27074
+      },
+      "energy_per_atom": -8.35322,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.04684,
+      "novelty_score": 0.0414,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 27.2856,
+        "final_volume": 22.5977,
+        "volume_change_pct": -17.181,
+        "energy_delta_per_atom": -0.6624,
+        "force_reduction_pct": 85.78,
+        "max_atomic_displacement_angstrom": 0.58
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Cmcm",
+      "spacegroup_number": 63,
+      "volume": 22.598,
+      "density": 8.2073,
+      "lattice": {
+        "a": 2.4593,
+        "b": 2.6431,
+        "c": 4.1357,
+        "alpha": 89.86,
+        "beta": 91.82,
+        "gamma": 57.27
+      },
+      "sites": [
+        {
+          "species": "Fe",
+          "frac_coords": [
+            0.16567,
+            0.43509,
+            0.12734
+          ],
+          "coords": [
+            0.6984,
+            1.2241,
+            0.52515
+          ]
+        },
+        {
+          "species": "Fe",
+          "frac_coords": [
+            0.21769,
+            -0.09704,
+            0.62832
+          ],
+          "coords": [
+            0.39535,
+            -0.08411,
+            2.58872
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Fe\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   2.45933219\n_cell_length_b   2.64314070\n_cell_length_c   4.13570447\n_cell_angle_alpha   89.85788868\n_cell_angle_beta   91.81877973\n_cell_angle_gamma   57.27034992\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Fe\n_chemical_formula_sum   Fe2\n_cell_volume   22.59773580\n_cell_formula_units_Z   2\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Fe  Fe0  1  0.16567084  0.43509329  0.12734260  1\n  Fe  Fe1  1  0.21769030  -0.09703713  0.62832410  1\n",
+      "poscar": "Fe2\n1.0\n   2.3552541776865676    0.7068471051743584   -0.0382064743555391\n   0.7300344118060396    2.5402981864263370    0.0112975079016156\n  -0.0740545190222221    0.0135652572323959    4.1350191473127644\nFe\n2\ndirect\n   0.1656708363609860    0.4350932866803289    0.1273425996703000 Fe\n   0.2176903023647039   -0.0970371292739447    0.6283240985070986 Fe\n",
+      "rationale": "Low diversity; apply bounded lattice shear to explore new basin.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.4454,
+        "min_radius_ratio": 0.8734,
+        "volume_per_atom": 11.2989,
+        "density": 8.2073,
+        "formula": "Fe",
+        "elements": [
+          "Fe"
+        ],
+        "spacegroup_symbol": "Cmcm",
+        "spacegroup_number": 63,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -8.35322,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Fe_g1_0b55f3b3f7b3.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Fe_g1_0b55f3b3f7b3.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Fe_g1_0b55f3b3f7b3.json"
+      }
+    },
+    {
+      "candidate_id": "g1_223c74558bb0",
+      "fingerprint": "0fff51e842af",
+      "formula": "Fe",
+      "full_formula": "Fe2",
+      "elements": [
+        "Fe"
+      ],
+      "atom_count": 2,
+      "num_sites": 2,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.25,
+      "parent_ids": [
+        "g0_af0bdc30a0f1"
+      ],
+      "fitness": 0.63771,
+      "fitness_components": {
+        "energy_score": 0.849,
+        "force_score": 0.76085,
+        "novelty_score": 0.08202,
+        "symmetry_score": 0.04367
+      },
+      "energy_per_atom": -8.33729,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.27332,
+      "novelty_score": 0.082,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 29.1121,
+        "final_volume": 21.7542,
+        "volume_change_pct": -25.275,
+        "energy_delta_per_atom": -0.69114,
+        "force_reduction_pct": -11.95,
+        "max_atomic_displacement_angstrom": 0.9362
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P2_1/m",
+      "spacegroup_number": 11,
+      "volume": 21.754,
+      "density": 8.5255,
+      "lattice": {
+        "a": 2.437,
+        "b": 2.4266,
+        "c": 3.7239,
+        "alpha": 90.01,
+        "beta": 90.0,
+        "gamma": 98.94
+      },
+      "sites": [
+        {
+          "species": "Fe",
+          "frac_coords": [
+            -0.07427,
+            0.45239,
+            0.12779
+          ],
+          "coords": [
+            -0.26389,
+            1.10894,
+            0.47585
+          ]
+        },
+        {
+          "species": "Fe",
+          "frac_coords": [
+            0.45763,
+            -0.11434,
+            0.62788
+          ],
+          "coords": [
+            1.1328,
+            -0.36631,
+            2.33815
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Fe\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   2.43703421\n_cell_length_b   2.42655946\n_cell_length_c   3.72394955\n_cell_angle_alpha   90.01477623\n_cell_angle_beta   90.00118576\n_cell_angle_gamma   98.94491483\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Fe\n_chemical_formula_sum   Fe2\n_cell_volume   21.75415353\n_cell_formula_units_Z   2\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Fe  Fe0  1  -0.07427244  0.45239359  0.12778858  1\n  Fe  Fe1  1  0.45763356  -0.11433749  0.62787812  1\n",
+      "poscar": "Fe2\n1.0\n   2.4292370250080983   -0.1947901641035170   -0.0001025925064746\n  -0.1844918871194684    2.4195358088139445   -0.0000879073116807\n   0.0000136551407682   -0.0008268306398146    3.7239494595940026\nFe\n2\ndirect\n  -0.0742724367291540    0.4523935931440369    0.1277885754061160 Fe\n   0.4576335574417758   -0.1143374911761600    0.6278781192254685 Fe\n",
+      "rationale": "Applied an isotropic volume scale operation to expand the unit cell slightly, exploring the local potential energy surface around the reference Fe crystal structure.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.4143,
+        "min_radius_ratio": 0.8622,
+        "volume_per_atom": 10.8771,
+        "density": 8.5255,
+        "formula": "Fe",
+        "elements": [
+          "Fe"
+        ],
+        "spacegroup_symbol": "P2_1/m",
+        "spacegroup_number": 11,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -8.33729,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Fe_g1_223c74558bb0.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Fe_g1_223c74558bb0.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Fe_g1_223c74558bb0.json"
+      }
+    },
+    {
+      "candidate_id": "g0_e93566519d18",
+      "fingerprint": "0b6b0fe87970",
+      "formula": "Fe",
+      "full_formula": "Fe2",
+      "elements": [
+        "Fe"
+      ],
+      "atom_count": 2,
+      "num_sites": 2,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.6356,
+      "fitness_components": {
+        "energy_score": 0.80723,
+        "force_score": 0.79397,
+        "novelty_score": 0.09645,
+        "symmetry_score": 0.27074
+      },
+      "energy_per_atom": -7.68241,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.23071,
+      "novelty_score": 0.0964,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 70.8898,
+        "final_volume": 27.2357,
+        "volume_change_pct": -61.58,
+        "energy_delta_per_atom": -1.97747,
+        "force_reduction_pct": -6.09,
+        "max_atomic_displacement_angstrom": 0.0858
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Cmcm",
+      "spacegroup_number": 63,
+      "volume": 27.236,
+      "density": 6.8096,
+      "lattice": {
+        "a": 2.3804,
+        "b": 2.3819,
+        "c": 4.8101,
+        "alpha": 92.47,
+        "beta": 88.36,
+        "gamma": 90.29
+      },
+      "sites": [
+        {
+          "species": "Fe",
+          "frac_coords": [
+            0.14377,
+            0.1377,
+            0.12163
+          ],
+          "coords": [
+            0.3459,
+            0.32033,
+            0.58177
+          ]
+        },
+        {
+          "species": "Fe",
+          "frac_coords": [
+            0.17491,
+            0.09244,
+            0.62009
+          ],
+          "coords": [
+            0.43858,
+            0.18485,
+            2.98415
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Fe\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   2.38043265\n_cell_length_b   2.38187001\n_cell_length_c   4.81005600\n_cell_angle_alpha   92.47210775\n_cell_angle_beta   88.36255497\n_cell_angle_gamma   90.29116900\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Fe\n_chemical_formula_sum   Fe2\n_cell_volume   27.23573587\n_cell_formula_units_Z   2\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Fe  Fe0  1  0.14376774  0.13769675  0.12162955  1\n  Fe  Fe1  1  0.17491149  0.09243795  0.62009453  1\n",
+      "poscar": "Fe2\n1.0\n   2.3799062801330981   -0.0052558717887424    0.0497804339309685\n  -0.0052737480268865    2.3806727216215857   -0.0753281660936201\n   0.0367529779155577   -0.0553121311908185    4.8095975438852410\nFe\n2\ndirect\n   0.1437677405110211    0.1376967517821966    0.1216295480812355 Fe\n   0.1749114866558381    0.0924379523644213    0.6200945270876616 Fe\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.3804,
+        "min_radius_ratio": 0.8502,
+        "volume_per_atom": 13.6179,
+        "density": 6.8096,
+        "formula": "Fe",
+        "elements": [
+          "Fe"
+        ],
+        "spacegroup_symbol": "Cmcm",
+        "spacegroup_number": 63,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -7.68241,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Fe_g0_e93566519d18.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Fe_g0_e93566519d18.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Fe_g0_e93566519d18.json"
+      }
+    },
+    {
+      "candidate_id": "g0_d1ae92ab8701",
+      "fingerprint": "4b4cceda9aae",
+      "formula": "Fe",
+      "full_formula": "Fe2",
+      "elements": [
+        "Fe"
+      ],
+      "atom_count": 2,
+      "num_sites": 2,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.59149,
+      "fitness_components": {
+        "energy_score": 0.82263,
+        "force_score": 0.59765,
+        "novelty_score": 0.09645,
+        "symmetry_score": 0.00437
+      },
+      "energy_per_atom": -7.90955,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.51475,
+      "novelty_score": 0.0964,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 74.4903,
+        "final_volume": 27.4873,
+        "volume_change_pct": -63.099,
+        "energy_delta_per_atom": -2.23538,
+        "force_reduction_pct": 2.34,
+        "max_atomic_displacement_angstrom": 0.1473
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P-1",
+      "spacegroup_number": 2,
+      "volume": 27.487,
+      "density": 6.7473,
+      "lattice": {
+        "a": 2.4693,
+        "b": 2.4305,
+        "c": 4.819,
+        "alpha": 74.57,
+        "beta": 87.36,
+        "gamma": 98.2
+      },
+      "sites": [
+        {
+          "species": "Fe",
+          "frac_coords": [
+            0.08332,
+            0.14677,
+            0.11153
+          ],
+          "coords": [
+            0.1859,
+            0.36929,
+            0.61545
+          ]
+        },
+        {
+          "species": "Fe",
+          "frac_coords": [
+            0.23574,
+            0.08974,
+            0.60731
+          ],
+          "coords": [
+            0.60683,
+            0.36795,
+            2.98474
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Fe\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   2.46929777\n_cell_length_b   2.43047109\n_cell_length_c   4.81901643\n_cell_angle_alpha   74.57446768\n_cell_angle_beta   87.35609624\n_cell_angle_gamma   98.20153183\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Fe\n_chemical_formula_sum   Fe2\n_cell_volume   27.48727862\n_cell_formula_units_Z   2\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Fe  Fe0  1  0.08331773  0.14676640  0.11153468  1\n  Fe  Fe1  1  0.23574465  0.08974481  0.60731449  1\n",
+      "poscar": "Fe2\n1.0\n   2.4604474470532938   -0.1882496763529213    0.0905091411828397\n  -0.1843348968401709    2.3736766021586146    0.4887430273335969\n   0.0713622580269331    0.3281713846916096    4.8072996938733725\nFe\n2\ndirect\n   0.0833177336461557    0.1467663974437907    0.1115346825006299 Fe\n   0.2357446533270183    0.0897448080918011    0.6073144900312132 Fe\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.4064,
+        "min_radius_ratio": 0.8594,
+        "volume_per_atom": 13.7436,
+        "density": 6.7473,
+        "formula": "Fe",
+        "elements": [
+          "Fe"
+        ],
+        "spacegroup_symbol": "P-1",
+        "spacegroup_number": 2,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -7.90955,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Fe_g0_d1ae92ab8701.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Fe_g0_d1ae92ab8701.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Fe_g0_d1ae92ab8701.json"
+      }
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.77406,
+      "mean_fitness": 0.66705,
+      "min_energy_per_atom": -7.90955,
+      "mean_energy_per_atom": -7.75798,
+      "diversity_score": 0.0718,
+      "mutation_rate": 0.53,
+      "mutation_strength": 1.25,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 3,
+      "evaluated_total": 3
+    },
+    {
+      "generation": 1,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.77406,
+      "mean_fitness": 0.70121,
+      "min_energy_per_atom": -8.3464,
+      "mean_energy_per_atom": -7.9036,
+      "diversity_score": 0.1669,
+      "mutation_rate": 0.61,
+      "mutation_strength": 1.4248,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 6,
+      "evaluated_total": 6
+    }
+  ],
+  "metrics": {
+    "total_candidates": 6,
+    "valid_rate": 1.0,
+    "relaxation_success_rate": 0.1667,
+    "unique_structure_count": 6,
+    "uniqueness_rate": 1.0,
+    "mean_novelty": 0.2063,
+    "diversity": 0.1952,
+    "best_fitness": 0.77406,
+    "mean_fitness": 0.66882,
+    "min_energy_per_atom": -8.35322,
+    "mean_energy_per_atom": -8.05181,
+    "min_e_above_hull": null,
+    "e_hull_available_count": 0,
+    "mean_max_force": 0.24338
+  },
+  "job_id": "job_d20b455a19"
+}

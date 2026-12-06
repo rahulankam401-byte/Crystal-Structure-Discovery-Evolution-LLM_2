@@ -1,0 +1,1214 @@
+{
+  "run_id": "run_1796478836_42",
+  "elements_query": "WSe2",
+  "parsed_elements": [
+    "W",
+    "Se"
+  ],
+  "target_formula": "W Se",
+  "requested_formula": "",
+  "dataset_name": "auto",
+  "adaptive_mutation": true,
+  "initial_mutation_strength": 1.0,
+  "population_size": 3,
+  "generations": 1,
+  "max_candidates": 6,
+  "total_candidates_evaluated": 6,
+  "unique_candidates_count": 6,
+  "cache_hits": 6,
+  "stopped_early": false,
+  "runtime_seconds": 12.81,
+  "backend_used": "chgnet",
+  "llm_provider_used": "gemini",
+  "llm_metadata": {
+    "paper_reference_model": "meta-llama/Llama-3.1-70B-Instruct",
+    "local_70b_feasible": false,
+    "local_70b_reason": "Llama 3.1 70B requires ~140 GB VRAM in FP16 (~35-42 GB VRAM in 4-bit), exceeding local 6 GB RTX 3050 VRAM and 15.69 GB system RAM.",
+    "configured_provider": "gemini",
+    "active_model": "gemini-3.5-flash-lite",
+    "mode": "api_substitute_pretrained",
+    "is_substitute_for_paper_model": true,
+    "pretrained_only": true,
+    "temperature": 0.95,
+    "active_provider": "gemini",
+    "calls_total": 3,
+    "json_parse_success": 2,
+    "json_parse_failed": 0,
+    "total_proposals": 3,
+    "proposal_count": 3,
+    "successful_proposals": 2,
+    "rejected_proposals": 1,
+    "successful_proposal_rate": 0.6667,
+    "rule_fallback_count": 1,
+    "last_error": null,
+    "fallback_used": true,
+    "fallback_label": "Rule-based crystallographic fallback (not Gemini API)"
+  },
+  "chgnet_metadata": {
+    "torch_installed": true,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "ase_installed": true,
+    "ase_version": "3.30.0",
+    "chgnet_installed": true,
+    "chgnet_version": "0.4.2",
+    "device_used": "cpu",
+    "checkpoint": "official_pretrained:0.3.0",
+    "pretrained_only": true,
+    "num_parameters": 412525,
+    "active_backend": "chgnet",
+    "screening_count": 6,
+    "incompatible_count": 0,
+    "unsupported_elements": [],
+    "evaluation_notice": null,
+    "cache_hits": 6,
+    "cache_misses": 12,
+    "relaxation_count": 6,
+    "relaxation_converged_count": 0,
+    "relaxation_success_rate": 0.0
+  },
+  "reference_ids": [],
+  "selected_reference": {
+    "crystal_id": null,
+    "material_id": null,
+    "formula": null,
+    "atom_count": 0,
+    "dataset_name": "auto",
+    "selection_mode": "prototype_synthesis",
+    "match_mode": "no_compatible_reference",
+    "missing_elements": [
+      "Se",
+      "W"
+    ],
+    "notice": "No compatible reference crystal was found across MP-20, Perov-5, Carbon-24, or MatBench MP Gap (missing element(s): Se, W). Unrelated crystals are not selected; Discovery will use composition-constrained de novo prototype synthesis."
+  },
+  "request_parameters": {
+    "elements_query": "WSe2",
+    "input_type": "chemical_formula",
+    "parsed_elements": [
+      "W",
+      "Se"
+    ],
+    "target_formula": "WSe2",
+    "dataset_name": "auto",
+    "reference_crystal_id": null,
+    "population_size": 3,
+    "generations": 1,
+    "initial_mutation_strength": 1.0,
+    "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+    "adaptive_mutation": true,
+    "seed": 42,
+    "llm_provider": "gemini"
+  },
+  "compatibility_report": {
+    "reference_match_mode": "no_compatible_reference",
+    "missing_from_datasets": [
+      "Se",
+      "W"
+    ],
+    "reference_notice": "No compatible reference crystal was found across MP-20, Perov-5, Carbon-24, or MatBench MP Gap (missing element(s): Se, W). Unrelated crystals are not selected; Discovery will use composition-constrained de novo prototype synthesis.",
+    "chgnet_supported": true,
+    "chgnet_unsupported_elements": [],
+    "chgnet_notice": null,
+    "gemini_error": null,
+    "fallback_used": true
+  },
+  "processing_report": {
+    "input_elements": [
+      "W",
+      "Se"
+    ],
+    "parsed_formula": {
+      "input": "WSe2",
+      "reduced_formula": "WSe2",
+      "integer_formula": "WSe2",
+      "supercell_atom_count": 3,
+      "stoichiometric_ratios": {
+        "W": 1.0,
+        "Se": 2.0
+      }
+    },
+    "reference_search_result": {
+      "datasets_searched": [
+        "mp20",
+        "perov_5",
+        "carbon_24",
+        "matbench_mp_gap"
+      ],
+      "references_found": 0,
+      "match_mode": "no_compatible_reference",
+      "missing_elements": [
+        "Se",
+        "W"
+      ],
+      "selected_reference": {
+        "crystal_id": null,
+        "material_id": null,
+        "formula": null,
+        "atom_count": 0,
+        "dataset_name": "auto",
+        "selection_mode": "prototype_synthesis",
+        "match_mode": "no_compatible_reference",
+        "missing_elements": [
+          "Se",
+          "W"
+        ],
+        "notice": "No compatible reference crystal was found across MP-20, Perov-5, Carbon-24, or MatBench MP Gap (missing element(s): Se, W). Unrelated crystals are not selected; Discovery will use composition-constrained de novo prototype synthesis."
+      },
+      "notice": "No compatible reference crystal was found across MP-20, Perov-5, Carbon-24, or MatBench MP Gap (missing element(s): Se, W). Unrelated crystals are not selected; Discovery will use composition-constrained de novo prototype synthesis."
+    },
+    "reference_compatibility": "none_found",
+    "generation_method_used": "de_novo_composition_constrained_prototype_synthesis",
+    "pymatgen_validation": {
+      "valid_count": 6,
+      "invalid_count": 0,
+      "valid_rate": 1.0,
+      "sample_rejection_reasons": []
+    },
+    "chgnet_compatibility": {
+      "supported": true,
+      "max_atomic_number": 94,
+      "unsupported_elements": [],
+      "compatible_candidates": 6,
+      "incompatible_candidates": 0,
+      "notice": null
+    },
+    "energy_evaluation_status": "evaluated",
+    "energy_backend": "chgnet",
+    "relaxation_status": {
+      "status_counts": {
+        "max_steps_reached": 6
+      },
+      "relaxation_count": 6,
+      "converged_count": 0,
+      "converged_rate": 0.0
+    },
+    "generated_candidates_count": 6,
+    "failure_reasons": []
+  },
+  "energy_distribution": [
+    {
+      "candidate_id": "g1_61beb554e543",
+      "formula": "WSe2",
+      "energy_per_atom": -6.47324,
+      "fitness": 0.60788,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g0_81c648425122",
+      "formula": "WSe2",
+      "energy_per_atom": -6.4592,
+      "fitness": 0.57802,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_51131ee72342",
+      "formula": "WSe2",
+      "energy_per_atom": -6.48758,
+      "fitness": 0.5725,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g0_febc6f135b50",
+      "formula": "WSe2",
+      "energy_per_atom": -6.45908,
+      "fitness": 0.56124,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_e83a82f78fa9",
+      "formula": "WSe2",
+      "energy_per_atom": -6.95378,
+      "fitness": 0.53539,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g0_f2e3ec22e19e",
+      "formula": "WSe2",
+      "energy_per_atom": -6.56744,
+      "fitness": 0.52144,
+      "generation": 0
+    }
+  ],
+  "best_candidate": {
+    "candidate_id": "g1_61beb554e543",
+    "fingerprint": "34d354ba7df1",
+    "formula": "WSe2",
+    "full_formula": "W1 Se2",
+    "elements": [
+      "W",
+      "Se"
+    ],
+    "atom_count": 3,
+    "num_sites": 3,
+    "generation": 1,
+    "origin": "mutation:gemini",
+    "operation": "volume_scale",
+    "mutation_strength": 1.0,
+    "parent_ids": [
+      "g0_81c648425122"
+    ],
+    "fitness": 0.60788,
+    "fitness_components": {
+      "energy_score": 0.70847,
+      "force_score": 0.80585,
+      "novelty_score": 0.16084,
+      "symmetry_score": 0.49782
+    },
+    "energy_per_atom": -6.47324,
+    "e_above_hull": null,
+    "e_hull_status": "unavailable",
+    "max_force": 0.21586,
+    "novelty_score": 0.1608,
+    "is_valid": true,
+    "relaxation_status": "max_steps_reached",
+    "relaxation_comparison": {
+      "initial_volume": 108.3747,
+      "final_volume": 90.7213,
+      "volume_change_pct": -16.289,
+      "energy_delta_per_atom": -0.14837,
+      "force_reduction_pct": 4.29,
+      "max_atomic_displacement_angstrom": 0.0856
+    },
+    "backend_used": "chgnet",
+    "chgnet_compatible": true,
+    "compatibility_reasons": [],
+    "validation_reasons": [],
+    "spacegroup_symbol": "P-4m2",
+    "spacegroup_number": 115,
+    "volume": 90.721,
+    "density": 6.2555,
+    "lattice": {
+      "a": 3.8242,
+      "b": 4.8621,
+      "c": 4.8793,
+      "alpha": 89.54,
+      "beta": 90.01,
+      "gamma": 90.02
+    },
+    "sites": [
+      {
+        "species": "W",
+        "frac_coords": [
+          0.15995,
+          0.12474,
+          0.12075
+        ],
+        "coords": [
+          0.61156,
+          0.60882,
+          0.59148
+        ]
+      },
+      {
+        "species": "Se",
+        "frac_coords": [
+          0.18573,
+          0.11513,
+          0.62045
+        ],
+        "coords": [
+          0.7101,
+          0.57214,
+          3.02946
+        ]
+      },
+      {
+        "species": "Se",
+        "frac_coords": [
+          0.12492,
+          0.62303,
+          0.12528
+        ],
+        "coords": [
+          0.47718,
+          3.03168,
+          0.62301
+        ]
+      }
+    ],
+    "cif": "# generated using pymatgen\ndata_WSe2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.82415971\n_cell_length_b   4.86212870\n_cell_length_c   4.87933430\n_cell_angle_alpha   89.54063420\n_cell_angle_beta   90.00587570\n_cell_angle_gamma   90.01828184\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   WSe2\n_chemical_formula_sum   'W1 Se2'\n_cell_volume   90.72125808\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  W  W0  1  0.15994939  0.12473604  0.12074834  1\n  Se  Se1  1  0.18573072  0.11512546  0.62044635  1\n  Se  Se2  1  0.12491672  0.62302956  0.12527738  1\n",
+    "poscar": "W1 Se2\n1.0\n   3.8241596567864349   -0.0005845176415005   -0.0003009638529017\n  -0.0008067473780437    4.8620918494424767    0.0189138638219965\n  -0.0001132958561961    0.0201388802704173    4.8792927361872893\nW Se\n1 2\ndirect\n   0.1599493938230772    0.1247360400550274    0.1207483383312820 W\n   0.1857307195104554    0.1151254616154459    0.6204463469906466 Se\n   0.1249167207072822    0.6230295604418463    0.1252773757340165 Se\n",
+    "rationale": "Applied a uniform volume expansion of approximately 5% to the parent WSe2 lattice parameters to explore larger interatomic distances and potential lower-density polymorphs.",
+    "validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "min_distance": 2.4268,
+      "min_radius_ratio": 0.9707,
+      "volume_per_atom": 30.2404,
+      "density": 6.2555,
+      "formula": "WSe2",
+      "elements": [
+        "W",
+        "Se"
+      ],
+      "spacegroup_symbol": "P-4m2",
+      "spacegroup_number": 115,
+      "composition_match": true,
+      "element_compatible": true,
+      "charge_balanced_heuristic": true
+    },
+    "stability": {
+      "predicted_energy_per_atom": -6.47324,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "stability_label": "hull_unavailable",
+      "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+      "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+    },
+    "export_paths": {
+      "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\WSe2_g1_61beb554e543.cif",
+      "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\WSe2_g1_61beb554e543.vasp",
+      "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\WSe2_g1_61beb554e543.json"
+    }
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "g1_61beb554e543",
+      "fingerprint": "34d354ba7df1",
+      "formula": "WSe2",
+      "full_formula": "W1 Se2",
+      "elements": [
+        "W",
+        "Se"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.0,
+      "parent_ids": [
+        "g0_81c648425122"
+      ],
+      "fitness": 0.60788,
+      "fitness_components": {
+        "energy_score": 0.70847,
+        "force_score": 0.80585,
+        "novelty_score": 0.16084,
+        "symmetry_score": 0.49782
+      },
+      "energy_per_atom": -6.47324,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.21586,
+      "novelty_score": 0.1608,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 108.3747,
+        "final_volume": 90.7213,
+        "volume_change_pct": -16.289,
+        "energy_delta_per_atom": -0.14837,
+        "force_reduction_pct": 4.29,
+        "max_atomic_displacement_angstrom": 0.0856
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P-4m2",
+      "spacegroup_number": 115,
+      "volume": 90.721,
+      "density": 6.2555,
+      "lattice": {
+        "a": 3.8242,
+        "b": 4.8621,
+        "c": 4.8793,
+        "alpha": 89.54,
+        "beta": 90.01,
+        "gamma": 90.02
+      },
+      "sites": [
+        {
+          "species": "W",
+          "frac_coords": [
+            0.15995,
+            0.12474,
+            0.12075
+          ],
+          "coords": [
+            0.61156,
+            0.60882,
+            0.59148
+          ]
+        },
+        {
+          "species": "Se",
+          "frac_coords": [
+            0.18573,
+            0.11513,
+            0.62045
+          ],
+          "coords": [
+            0.7101,
+            0.57214,
+            3.02946
+          ]
+        },
+        {
+          "species": "Se",
+          "frac_coords": [
+            0.12492,
+            0.62303,
+            0.12528
+          ],
+          "coords": [
+            0.47718,
+            3.03168,
+            0.62301
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_WSe2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.82415971\n_cell_length_b   4.86212870\n_cell_length_c   4.87933430\n_cell_angle_alpha   89.54063420\n_cell_angle_beta   90.00587570\n_cell_angle_gamma   90.01828184\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   WSe2\n_chemical_formula_sum   'W1 Se2'\n_cell_volume   90.72125808\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  W  W0  1  0.15994939  0.12473604  0.12074834  1\n  Se  Se1  1  0.18573072  0.11512546  0.62044635  1\n  Se  Se2  1  0.12491672  0.62302956  0.12527738  1\n",
+      "poscar": "W1 Se2\n1.0\n   3.8241596567864349   -0.0005845176415005   -0.0003009638529017\n  -0.0008067473780437    4.8620918494424767    0.0189138638219965\n  -0.0001132958561961    0.0201388802704173    4.8792927361872893\nW Se\n1 2\ndirect\n   0.1599493938230772    0.1247360400550274    0.1207483383312820 W\n   0.1857307195104554    0.1151254616154459    0.6204463469906466 Se\n   0.1249167207072822    0.6230295604418463    0.1252773757340165 Se\n",
+      "rationale": "Applied a uniform volume expansion of approximately 5% to the parent WSe2 lattice parameters to explore larger interatomic distances and potential lower-density polymorphs.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.4268,
+        "min_radius_ratio": 0.9707,
+        "volume_per_atom": 30.2404,
+        "density": 6.2555,
+        "formula": "WSe2",
+        "elements": [
+          "W",
+          "Se"
+        ],
+        "spacegroup_symbol": "P-4m2",
+        "spacegroup_number": 115,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.47324,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\WSe2_g1_61beb554e543.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\WSe2_g1_61beb554e543.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\WSe2_g1_61beb554e543.json"
+      }
+    },
+    {
+      "candidate_id": "g0_81c648425122",
+      "fingerprint": "1e3a441c6d40",
+      "formula": "WSe2",
+      "full_formula": "W1 Se2",
+      "elements": [
+        "W",
+        "Se"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.57802,
+      "fitness_components": {
+        "energy_score": 0.70716,
+        "force_score": 0.88067,
+        "novelty_score": 0.05929,
+        "symmetry_score": 0.02183
+      },
+      "energy_per_atom": -6.4592,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.12707,
+      "novelty_score": 0.0593,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 69.792,
+        "final_volume": 93.3754,
+        "volume_change_pct": 33.791,
+        "energy_delta_per_atom": -2.58677,
+        "force_reduction_pct": 98.53,
+        "max_atomic_displacement_angstrom": 0.0849
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm",
+      "spacegroup_number": 6,
+      "volume": 93.375,
+      "density": 6.0777,
+      "lattice": {
+        "a": 3.8961,
+        "b": 4.8949,
+        "c": 4.8962,
+        "alpha": 89.9,
+        "beta": 89.99,
+        "gamma": 89.99
+      },
+      "sites": [
+        {
+          "species": "W",
+          "frac_coords": [
+            0.1551,
+            0.12924,
+            0.12054
+          ],
+          "coords": [
+            0.60441,
+            0.63325,
+            0.5907
+          ]
+        },
+        {
+          "species": "Se",
+          "frac_coords": [
+            0.16824,
+            0.10954,
+            0.62045
+          ],
+          "coords": [
+            0.6559,
+            0.53922,
+            3.03827
+          ]
+        },
+        {
+          "species": "Se",
+          "frac_coords": [
+            0.14725,
+            0.62411,
+            0.12548
+          ],
+          "coords": [
+            0.57398,
+            3.05565,
+            0.6167
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_WSe2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.89610026\n_cell_length_b   4.89494132\n_cell_length_c   4.89616112\n_cell_angle_alpha   89.90046893\n_cell_angle_beta   89.98932492\n_cell_angle_gamma   89.99181699\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   WSe2\n_chemical_formula_sum   'W1 Se2'\n_cell_volume   93.37543716\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  W  W0  1  0.15510247  0.12924017  0.12054168  1\n  Se  Se1  1  0.16824132  0.10953646  0.62045125  1\n  Se  Se2  1  0.14725305  0.62411444  0.12547913  1\n",
+      "poscar": "W1 Se2\n1.0\n   3.8961002387290167    0.0003069009826122    0.0002387322701726\n   0.0003132910029145    4.8949399263344304    0.0036815510509419\n   0.0006118393675019    0.0048228329199331    4.8961587113507195\nW Se\n1 2\ndirect\n   0.1551024675939173    0.1292401678543835    0.1205416777861483 W\n   0.1682413170737443    0.1095364551378267    0.6204512541926972 Se\n   0.1472530484689629    0.6241144390556606    0.1254791289686566 Se\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.4227,
+        "min_radius_ratio": 0.9691,
+        "volume_per_atom": 31.1251,
+        "density": 6.0777,
+        "formula": "WSe2",
+        "elements": [
+          "W",
+          "Se"
+        ],
+        "spacegroup_symbol": "Pm",
+        "spacegroup_number": 6,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.4592,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\WSe2_g0_81c648425122.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\WSe2_g0_81c648425122.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\WSe2_g0_81c648425122.json"
+      }
+    },
+    {
+      "candidate_id": "g1_51131ee72342",
+      "fingerprint": "f2dd06ab09ac",
+      "formula": "WSe2",
+      "full_formula": "W1 Se2",
+      "elements": [
+        "W",
+        "Se"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.0,
+      "parent_ids": [
+        "g0_81c648425122"
+      ],
+      "fitness": 0.5725,
+      "fitness_components": {
+        "energy_score": 0.7098,
+        "force_score": 0.79656,
+        "novelty_score": 0.10852,
+        "symmetry_score": 0.02183
+      },
+      "energy_per_atom": -6.48758,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.22745,
+      "novelty_score": 0.1085,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 99.0858,
+        "final_volume": 87.9949,
+        "volume_change_pct": -11.193,
+        "energy_delta_per_atom": -0.05436,
+        "force_reduction_pct": -99.96,
+        "max_atomic_displacement_angstrom": 0.0956
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm",
+      "spacegroup_number": 6,
+      "volume": 87.995,
+      "density": 6.4493,
+      "lattice": {
+        "a": 3.7039,
+        "b": 4.8726,
+        "c": 4.8758,
+        "alpha": 89.64,
+        "beta": 90.0,
+        "gamma": 90.04
+      },
+      "sites": [
+        {
+          "species": "W",
+          "frac_coords": [
+            0.16278,
+            0.12634,
+            0.12071
+          ],
+          "coords": [
+            0.6027,
+            0.61724,
+            0.59043
+          ]
+        },
+        {
+          "species": "Se",
+          "frac_coords": [
+            0.18617,
+            0.11422,
+            0.62187
+          ],
+          "coords": [
+            0.68926,
+            0.56576,
+            3.03381
+          ]
+        },
+        {
+          "species": "Se",
+          "frac_coords": [
+            0.12165,
+            0.62233,
+            0.12389
+          ],
+          "coords": [
+            0.44954,
+            3.03407,
+            0.6135
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_WSe2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.70392717\n_cell_length_b   4.87258935\n_cell_length_c   4.87577853\n_cell_angle_alpha   89.64304044\n_cell_angle_beta   90.00428838\n_cell_angle_gamma   90.03812623\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   WSe2\n_chemical_formula_sum   'W1 Se2'\n_cell_volume   87.99493903\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  W  W0  1  0.16278090  0.12634142  0.12070584  1\n  Se  Se1  1  0.18617091  0.11421951  0.62187352  1\n  Se  Se2  1  0.12164502  0.62233014  0.12389270  1\n",
+      "poscar": "W1 Se2\n1.0\n   3.7039269577132168   -0.0012439749480873   -0.0001302903110414\n  -0.0016053592983967    4.8725654483248224    0.0151770104296536\n  -0.0001883216836846    0.0151896288968831    4.8757548630705649\nW Se\n1 2\ndirect\n   0.1627809035342996    0.1263414162052866    0.1207058424757556 W\n   0.1861709136098691    0.1142195063555917    0.6218735178044007 Se\n   0.1216450182534458    0.6223301393941517    0.1238927017543196 Se\n",
+      "rationale": "Applied a uniform volume scale of approximately 2% expansion to explore the potential energy surface and lattice dynamics of the WSe2 parent structure.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.4218,
+        "min_radius_ratio": 0.9687,
+        "volume_per_atom": 29.3316,
+        "density": 6.4493,
+        "formula": "WSe2",
+        "elements": [
+          "W",
+          "Se"
+        ],
+        "spacegroup_symbol": "Pm",
+        "spacegroup_number": 6,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.48758,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\WSe2_g1_51131ee72342.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\WSe2_g1_51131ee72342.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\WSe2_g1_51131ee72342.json"
+      }
+    },
+    {
+      "candidate_id": "g0_febc6f135b50",
+      "fingerprint": "bc39b5eea8d5",
+      "formula": "WSe2",
+      "full_formula": "W1 Se2",
+      "elements": [
+        "W",
+        "Se"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.56124,
+      "fitness_components": {
+        "energy_score": 0.70715,
+        "force_score": 0.79787,
+        "novelty_score": 0.05929,
+        "symmetry_score": 0.01747
+      },
+      "energy_per_atom": -6.45908,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.2258,
+      "novelty_score": 0.0593,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 70.1196,
+        "final_volume": 95.8348,
+        "volume_change_pct": 36.673,
+        "energy_delta_per_atom": -2.77267,
+        "force_reduction_pct": 96.2,
+        "max_atomic_displacement_angstrom": 0.0903
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "C2",
+      "spacegroup_number": 5,
+      "volume": 95.835,
+      "density": 5.9217,
+      "lattice": {
+        "a": 4.0587,
+        "b": 4.8634,
+        "c": 4.8551,
+        "alpha": 89.73,
+        "beta": 89.94,
+        "gamma": 89.97
+      },
+      "sites": [
+        {
+          "species": "W",
+          "frac_coords": [
+            0.20194,
+            0.17318,
+            0.12144
+          ],
+          "coords": [
+            0.82006,
+            0.8439,
+            0.59202
+          ]
+        },
+        {
+          "species": "Se",
+          "frac_coords": [
+            0.25104,
+            0.15557,
+            0.62708
+          ],
+          "coords": [
+            1.02052,
+            0.76413,
+            3.04685
+          ]
+        },
+        {
+          "species": "Se",
+          "frac_coords": [
+            0.17242,
+            0.66808,
+            0.1422
+          ],
+          "coords": [
+            0.70081,
+            3.251,
+            0.69843
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_WSe2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.05870159\n_cell_length_b   4.86338999\n_cell_length_c   4.85514585\n_cell_angle_alpha   89.72837838\n_cell_angle_beta   89.94332837\n_cell_angle_gamma   89.97018968\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   WSe2\n_chemical_formula_sum   'W1 Se2'\n_cell_volume   95.83482380\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  W  W0  1  0.20193736  0.17318060  0.12144150  1\n  Se  Se1  1  0.25104126  0.15556961  0.62707655  1\n  Se  Se2  1  0.17242117  0.66808423  0.14219521  1\n",
+      "poscar": "W1 Se2\n1.0\n   4.0587008695544915    0.0012662079866356    0.0020560864949297\n   0.0010072839627252    4.8633762459870313    0.0115195615527659\n   0.0023391153980982    0.0115162102764581    4.8551316292248563\nW Se\n1 2\ndirect\n   0.2019373599116203    0.1731805999930849    0.1214415006098207 W\n   0.2510412565278773    0.1555696112747051    0.6270765534207992 Se\n   0.1724211676540512    0.6680842338407607    0.1421952100256996 Se\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.4102,
+        "min_radius_ratio": 0.9641,
+        "volume_per_atom": 31.9449,
+        "density": 5.9217,
+        "formula": "WSe2",
+        "elements": [
+          "W",
+          "Se"
+        ],
+        "spacegroup_symbol": "C2",
+        "spacegroup_number": 5,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.45908,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\WSe2_g0_febc6f135b50.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\WSe2_g0_febc6f135b50.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\WSe2_g0_febc6f135b50.json"
+      }
+    },
+    {
+      "candidate_id": "g1_e83a82f78fa9",
+      "fingerprint": "66cc53c6f225",
+      "formula": "WSe2",
+      "full_formula": "W1 Se2",
+      "elements": [
+        "W",
+        "Se"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 1,
+      "origin": "mutation:rule_based",
+      "operation": "shear_deformation",
+      "mutation_strength": 1.0,
+      "parent_ids": [
+        "g0_81c648425122"
+      ],
+      "fitness": 0.53539,
+      "fitness_components": {
+        "energy_score": 0.75105,
+        "force_score": 0.49758,
+        "novelty_score": 0.10852,
+        "symmetry_score": 0.02183
+      },
+      "energy_per_atom": -6.95378,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.69801,
+      "novelty_score": 0.1085,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 93.3171,
+        "final_volume": 64.6192,
+        "volume_change_pct": -30.753,
+        "energy_delta_per_atom": -0.49449,
+        "force_reduction_pct": -434.02,
+        "max_atomic_displacement_angstrom": 0.6877
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm",
+      "spacegroup_number": 6,
+      "volume": 64.619,
+      "density": 8.7823,
+      "lattice": {
+        "a": 2.7953,
+        "b": 4.8248,
+        "c": 4.851,
+        "alpha": 90.04,
+        "beta": 81.04,
+        "gamma": 90.72
+      },
+      "sites": [
+        {
+          "species": "W",
+          "frac_coords": [
+            0.17168,
+            0.12435,
+            0.1346
+          ],
+          "coords": [
+            0.50964,
+            0.59596,
+            0.70113
+          ]
+        },
+        {
+          "species": "Se",
+          "frac_coords": [
+            0.39706,
+            0.11852,
+            0.60858
+          ],
+          "coords": [
+            1.25945,
+            0.56231,
+            3.06184
+          ]
+        },
+        {
+          "species": "Se",
+          "frac_coords": [
+            -0.09815,
+            0.62002,
+            0.12329
+          ],
+          "coords": [
+            -0.25405,
+            2.99357,
+            0.56812
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_WSe2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   2.79529977\n_cell_length_b   4.82478377\n_cell_length_c   4.85096520\n_cell_angle_alpha   90.03965197\n_cell_angle_beta   81.03517017\n_cell_angle_gamma   90.72096388\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   WSe2\n_chemical_formula_sum   'W1 Se2'\n_cell_volume   64.61922241\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  W  W0  1  0.17168159  0.12435458  0.13459925  1\n  Se  Se1  1  0.39706431  0.11852006  0.60857930  1\n  Se  Se2  1  -0.09814907  0.62001640  0.12329352  1\n",
+      "poscar": "W1 Se2\n1.0\n   2.7804104326952062   -0.0228515370345968    0.2872219677384417\n  -0.0212278672758876    4.8247368461653455   -0.0014854543816856\n   0.2595624747946224   -0.0007237662904752    4.8440159106524376\nW Se\n1 2\ndirect\n   0.1716815926176750    0.1243545762330314    0.1345992451543516 W\n   0.3970643056613571    0.1185200647142479    0.6085793028284940 Se\n  -0.0981490702803560    0.6200164013978711    0.1232935204807449 Se\n",
+      "rationale": "Low diversity; apply bounded lattice shear to explore new basin.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.4772,
+        "min_radius_ratio": 0.9909,
+        "volume_per_atom": 21.5397,
+        "density": 8.7823,
+        "formula": "WSe2",
+        "elements": [
+          "W",
+          "Se"
+        ],
+        "spacegroup_symbol": "Pm",
+        "spacegroup_number": 6,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.95378,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\WSe2_g1_e83a82f78fa9.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\WSe2_g1_e83a82f78fa9.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\WSe2_g1_e83a82f78fa9.json"
+      }
+    },
+    {
+      "candidate_id": "g0_f2e3ec22e19e",
+      "fingerprint": "f1bb78130a20",
+      "formula": "WSe2",
+      "full_formula": "W1 Se2",
+      "elements": [
+        "W",
+        "Se"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.52144,
+      "fitness_components": {
+        "energy_score": 0.71715,
+        "force_score": 0.57004,
+        "novelty_score": 0.05954,
+        "symmetry_score": 0.02183
+      },
+      "energy_per_atom": -6.56744,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.56205,
+      "novelty_score": 0.0595,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 67.9845,
+        "final_volume": 78.5177,
+        "volume_change_pct": 15.494,
+        "energy_delta_per_atom": -2.40337,
+        "force_reduction_pct": 94.28,
+        "max_atomic_displacement_angstrom": 0.1304
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm",
+      "spacegroup_number": 6,
+      "volume": 78.518,
+      "density": 7.2277,
+      "lattice": {
+        "a": 3.3351,
+        "b": 4.8686,
+        "c": 4.8408,
+        "alpha": 90.62,
+        "beta": 90.1,
+        "gamma": 87.42
+      },
+      "sites": [
+        {
+          "species": "W",
+          "frac_coords": [
+            0.20917,
+            0.12625,
+            0.12688
+          ],
+          "coords": [
+            0.70676,
+            0.63174,
+            0.6099
+          ]
+        },
+        {
+          "species": "Se",
+          "frac_coords": [
+            0.14155,
+            0.12229,
+            0.62353
+          ],
+          "coords": [
+            0.47981,
+            0.59349,
+            3.01443
+          ]
+        },
+        {
+          "species": "Se",
+          "frac_coords": [
+            0.11527,
+            0.63076,
+            0.11992
+          ],
+          "coords": [
+            0.43282,
+            3.07873,
+            0.5625
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_WSe2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.33508451\n_cell_length_b   4.86863667\n_cell_length_c   4.84083384\n_cell_angle_alpha   90.62414073\n_cell_angle_beta   90.10015911\n_cell_angle_gamma   87.41869146\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   WSe2\n_chemical_formula_sum   'W1 Se2'\n_cell_volume   78.51766511\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  W  W0  1  0.20916613  0.12625045  0.12687733  1\n  Se  Se1  1  0.14154660  0.12228638  0.62352872  1\n  Se  Se2  1  0.11526796  0.63076387  0.11992435  1\n",
+      "poscar": "W1 Se2\n1.0\n   3.3336666380810134    0.0971708026518580   -0.0036387594980955\n   0.0774397082776809    4.8679406976575619   -0.0279197821989953\n  -0.0024552478670318   -0.0249362041782920    4.8407689875406339\nW Se\n1 2\ndirect\n   0.2091661303543456    0.1262504478269635    0.1268773268059883 W\n   0.1415466043665184    0.1222863760372562    0.6235287171993740 Se\n   0.1152679556137915    0.6307638697117613    0.1199243541966464 Se\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.4155,
+        "min_radius_ratio": 0.9662,
+        "volume_per_atom": 26.1726,
+        "density": 7.2277,
+        "formula": "WSe2",
+        "elements": [
+          "W",
+          "Se"
+        ],
+        "spacegroup_symbol": "Pm",
+        "spacegroup_number": 6,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.56744,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\WSe2_g0_f2e3ec22e19e.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\WSe2_g0_f2e3ec22e19e.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\WSe2_g0_f2e3ec22e19e.json"
+      }
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.57802,
+      "mean_fitness": 0.55357,
+      "min_energy_per_atom": -6.56744,
+      "mean_energy_per_atom": -6.49524,
+      "diversity_score": 0.2834,
+      "mutation_rate": 0.45,
+      "mutation_strength": 1.0,
+      "adaptive_regime": "steady",
+      "unique_candidates_total": 3,
+      "evaluated_total": 3
+    },
+    {
+      "generation": 1,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.60788,
+      "mean_fitness": 0.57376,
+      "min_energy_per_atom": -6.95378,
+      "mean_energy_per_atom": -6.62874,
+      "diversity_score": 0.3937,
+      "mutation_rate": 0.45,
+      "mutation_strength": 1.0,
+      "adaptive_regime": "steady",
+      "unique_candidates_total": 6,
+      "evaluated_total": 6
+    }
+  ],
+  "metrics": {
+    "total_candidates": 6,
+    "valid_rate": 1.0,
+    "relaxation_success_rate": 0.0,
+    "unique_structure_count": 6,
+    "uniqueness_rate": 1.0,
+    "mean_novelty": 0.0927,
+    "diversity": 0.2998,
+    "best_fitness": 0.60788,
+    "mean_fitness": 0.56274,
+    "min_energy_per_atom": -6.95378,
+    "mean_energy_per_atom": -6.56672,
+    "min_e_above_hull": null,
+    "e_hull_available_count": 0,
+    "mean_max_force": 0.34271
+  },
+  "job_id": "job_a1082b15c9"
+}

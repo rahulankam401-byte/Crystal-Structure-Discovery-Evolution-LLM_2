@@ -1,0 +1,1413 @@
+{
+  "run_id": "run_1796475783_42",
+  "elements_query": "La Sr Mn O",
+  "parsed_elements": [
+    "La",
+    "Sr",
+    "Mn",
+    "O"
+  ],
+  "target_formula": "La Sr Mn O",
+  "requested_formula": "",
+  "dataset_name": "auto",
+  "adaptive_mutation": true,
+  "initial_mutation_strength": 1.0,
+  "population_size": 3,
+  "generations": 1,
+  "max_candidates": 6,
+  "total_candidates_evaluated": 6,
+  "unique_candidates_count": 6,
+  "cache_hits": 6,
+  "stopped_early": false,
+  "runtime_seconds": 22.782,
+  "backend_used": "chgnet",
+  "llm_provider_used": "gemini",
+  "llm_metadata": {
+    "paper_reference_model": "meta-llama/Llama-3.1-70B-Instruct",
+    "local_70b_feasible": false,
+    "local_70b_reason": "Llama 3.1 70B requires ~140 GB VRAM in FP16 (~35-42 GB VRAM in 4-bit), exceeding local 6 GB RTX 3050 VRAM and 15.69 GB system RAM.",
+    "configured_provider": "gemini",
+    "active_model": "gemini-3.5-flash-lite",
+    "mode": "api_substitute_pretrained",
+    "is_substitute_for_paper_model": true,
+    "pretrained_only": true,
+    "temperature": 0.95,
+    "active_provider": "gemini",
+    "calls_total": 3,
+    "json_parse_success": 3,
+    "json_parse_failed": 0,
+    "total_proposals": 3,
+    "proposal_count": 3,
+    "successful_proposals": 3,
+    "rejected_proposals": 0,
+    "successful_proposal_rate": 1.0,
+    "rule_fallback_count": 0,
+    "last_error": null,
+    "fallback_used": false,
+    "fallback_label": null
+  },
+  "chgnet_metadata": {
+    "torch_installed": true,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "ase_installed": true,
+    "ase_version": "3.30.0",
+    "chgnet_installed": true,
+    "chgnet_version": "0.4.2",
+    "device_used": "cpu",
+    "checkpoint": "official_pretrained:0.3.0",
+    "pretrained_only": true,
+    "num_parameters": 412525,
+    "active_backend": "chgnet",
+    "screening_count": 6,
+    "incompatible_count": 0,
+    "unsupported_elements": [],
+    "evaluation_notice": null,
+    "cache_hits": 6,
+    "cache_misses": 12,
+    "relaxation_count": 6,
+    "relaxation_converged_count": 1,
+    "relaxation_success_rate": 0.1667
+  },
+  "reference_ids": [
+    "mp-5229",
+    "perov_07",
+    "perov_06"
+  ],
+  "selected_reference": {
+    "crystal_id": "mp20__train__mp-5229",
+    "material_id": "mp-5229",
+    "formula": "SrTiO3",
+    "atom_count": 5,
+    "dataset_name": "mp20",
+    "selection_mode": "user_selected",
+    "match_mode": "subset_match",
+    "missing_elements": [
+      "Mn"
+    ],
+    "notice": "No exact match found; element(s) Mn are absent from all four datasets. Showing 14 related subset template(s); full requested system will also use prototype synthesis."
+  },
+  "request_parameters": {
+    "elements_query": "La Sr Mn O",
+    "parsed_elements": [
+      "La",
+      "Sr",
+      "Mn",
+      "O"
+    ],
+    "target_formula": null,
+    "dataset_name": "auto",
+    "reference_crystal_id": "mp20__train__mp-5229",
+    "population_size": 3,
+    "generations": 1,
+    "initial_mutation_strength": 1.0,
+    "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+    "adaptive_mutation": true,
+    "seed": 42,
+    "llm_provider": "gemini"
+  },
+  "compatibility_report": {
+    "reference_match_mode": "subset_match",
+    "missing_from_datasets": [
+      "Mn"
+    ],
+    "reference_notice": "No exact match found; element(s) Mn are absent from all four datasets. Showing 14 related subset template(s); full requested system will also use prototype synthesis.",
+    "chgnet_supported": true,
+    "chgnet_unsupported_elements": [],
+    "chgnet_notice": null,
+    "gemini_error": null,
+    "fallback_used": false
+  },
+  "energy_distribution": [
+    {
+      "candidate_id": "g0_08485f40f27b",
+      "formula": "SrLaMn3",
+      "energy_per_atom": -5.60888,
+      "fitness": 0.63468,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_9ecec9a543f7",
+      "formula": "SrLaMnO4",
+      "energy_per_atom": -6.56705,
+      "fitness": 0.62118,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g0_1f3d74208ca8",
+      "formula": "SrLaMnO3",
+      "energy_per_atom": -6.38385,
+      "fitness": 0.57778,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_b05dd8b84c05",
+      "formula": "SrLaMnO3",
+      "energy_per_atom": -6.88325,
+      "fitness": 0.52443,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g0_434572966bc6",
+      "formula": "SrLaMn3",
+      "energy_per_atom": -6.00081,
+      "fitness": 0.52431,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_b4694dd9e0b8",
+      "formula": "SrLaMnO3",
+      "energy_per_atom": -6.74068,
+      "fitness": 0.48068,
+      "generation": 1
+    }
+  ],
+  "best_candidate": {
+    "candidate_id": "g0_08485f40f27b",
+    "fingerprint": "a6ef64d67064",
+    "formula": "SrLaMn3",
+    "full_formula": "Sr1 La1 Mn3",
+    "elements": [
+      "Sr",
+      "La",
+      "Mn"
+    ],
+    "atom_count": 5,
+    "num_sites": 5,
+    "generation": 0,
+    "origin": "seed_template",
+    "operation": "init",
+    "mutation_strength": 1.0,
+    "parent_ids": [],
+    "fitness": 0.63468,
+    "fitness_components": {
+      "energy_score": 0.62222,
+      "force_score": 0.99999,
+      "novelty_score": 0.22211,
+      "symmetry_score": 0.9607
+    },
+    "energy_per_atom": -5.60888,
+    "e_above_hull": null,
+    "e_hull_status": "unavailable",
+    "max_force": 1e-05,
+    "novelty_score": 0.2221,
+    "is_valid": true,
+    "relaxation_status": "converged",
+    "relaxation_comparison": {
+      "initial_volume": 83.0013,
+      "final_volume": 134.9583,
+      "volume_change_pct": 62.598,
+      "energy_delta_per_atom": -0.80048,
+      "force_reduction_pct": -460.66,
+      "max_atomic_displacement_angstrom": 0.0
+    },
+    "backend_used": "chgnet",
+    "chgnet_compatible": true,
+    "compatibility_reasons": [],
+    "validation_reasons": [],
+    "spacegroup_symbol": "Pm-3m",
+    "spacegroup_number": 221,
+    "volume": 134.958,
+    "density": 4.8151,
+    "lattice": {
+      "a": 5.1294,
+      "b": 5.1294,
+      "c": 5.1294,
+      "alpha": 90.0,
+      "beta": 90.0,
+      "gamma": 90.0
+    },
+    "sites": [
+      {
+        "species": "Sr",
+        "frac_coords": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "coords": [
+          -0.0,
+          0.0,
+          -0.0
+        ]
+      },
+      {
+        "species": "La",
+        "frac_coords": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "coords": [
+          2.5647,
+          2.5647,
+          2.5647
+        ]
+      },
+      {
+        "species": "Mn",
+        "frac_coords": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "coords": [
+          2.5647,
+          2.5647,
+          0.0
+        ]
+      },
+      {
+        "species": "Mn",
+        "frac_coords": [
+          0.5,
+          -0.0,
+          0.5
+        ],
+        "coords": [
+          2.5647,
+          -0.0,
+          2.5647
+        ]
+      },
+      {
+        "species": "Mn",
+        "frac_coords": [
+          0.0,
+          0.5,
+          0.5
+        ],
+        "coords": [
+          0.0,
+          2.5647,
+          2.5647
+        ]
+      }
+    ],
+    "cif": "# generated using pymatgen\ndata_SrLaMn3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   5.12939954\n_cell_length_b   5.12940006\n_cell_length_c   5.12939995\n_cell_angle_alpha   89.99999903\n_cell_angle_beta   89.99999855\n_cell_angle_gamma   89.99999888\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   SrLaMn3\n_chemical_formula_sum   'Sr1 La1 Mn3'\n_cell_volume   134.95832019\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Sr  Sr0  1  -0.00000001  0.00000000  -0.00000002  1\n  La  La1  1  0.50000002  0.49999992  0.50000006  1\n  Mn  Mn2  1  0.49999996  0.50000007  0.00000013  1\n  Mn  Mn3  1  0.49999998  -0.00000017  0.49999993  1\n  Mn  Mn4  1  0.00000005  0.50000017  0.49999991  1\n",
+    "poscar": "Sr1 La1 Mn3\n1.0\n   5.1293995403656583    0.0000000502127049    0.0000000651114363\n   0.0000000502126957    5.1294000560443775    0.0000000436226216\n   0.0000000651114278    0.0000000436226127    5.1293999501580663\nSr La Mn\n1 1 3\ndirect\n  -0.0000000087582117    0.0000000034838815   -0.0000000217388985 Sr\n   0.5000000200446926    0.4999999151841382    0.5000000562512252 La\n   0.4999999581577058    0.5000000738426534    0.0000001345270910 Mn\n   0.4999999757263384   -0.0000001670868087    0.4999999263619925 Mn\n   0.0000000505272161    0.5000001717160274    0.4999999077935484 Mn\n",
+    "rationale": "Initial reference/prototype crystal",
+    "validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "min_distance": 2.5647,
+      "min_radius_ratio": 0.7656,
+      "volume_per_atom": 26.9917,
+      "density": 4.8151,
+      "formula": "SrLaMn3",
+      "elements": [
+        "Sr",
+        "La",
+        "Mn"
+      ],
+      "spacegroup_symbol": "Pm-3m",
+      "spacegroup_number": 221,
+      "composition_match": true,
+      "element_compatible": true,
+      "charge_balanced_heuristic": false
+    },
+    "stability": {
+      "predicted_energy_per_atom": -5.60888,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "stability_label": "hull_unavailable",
+      "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+      "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+    },
+    "export_paths": {
+      "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\SrLaMn3_g0_08485f40f27b.cif",
+      "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\SrLaMn3_g0_08485f40f27b.vasp",
+      "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\SrLaMn3_g0_08485f40f27b.json"
+    }
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "g0_08485f40f27b",
+      "fingerprint": "a6ef64d67064",
+      "formula": "SrLaMn3",
+      "full_formula": "Sr1 La1 Mn3",
+      "elements": [
+        "Sr",
+        "La",
+        "Mn"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.63468,
+      "fitness_components": {
+        "energy_score": 0.62222,
+        "force_score": 0.99999,
+        "novelty_score": 0.22211,
+        "symmetry_score": 0.9607
+      },
+      "energy_per_atom": -5.60888,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1e-05,
+      "novelty_score": 0.2221,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 83.0013,
+        "final_volume": 134.9583,
+        "volume_change_pct": 62.598,
+        "energy_delta_per_atom": -0.80048,
+        "force_reduction_pct": -460.66,
+        "max_atomic_displacement_angstrom": 0.0
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm-3m",
+      "spacegroup_number": 221,
+      "volume": 134.958,
+      "density": 4.8151,
+      "lattice": {
+        "a": 5.1294,
+        "b": 5.1294,
+        "c": 5.1294,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Sr",
+          "frac_coords": [
+            -0.0,
+            0.0,
+            -0.0
+          ],
+          "coords": [
+            -0.0,
+            0.0,
+            -0.0
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            2.5647,
+            2.5647,
+            2.5647
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "coords": [
+            2.5647,
+            2.5647,
+            0.0
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.5,
+            -0.0,
+            0.5
+          ],
+          "coords": [
+            2.5647,
+            -0.0,
+            2.5647
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.0,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            0.0,
+            2.5647,
+            2.5647
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_SrLaMn3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   5.12939954\n_cell_length_b   5.12940006\n_cell_length_c   5.12939995\n_cell_angle_alpha   89.99999903\n_cell_angle_beta   89.99999855\n_cell_angle_gamma   89.99999888\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   SrLaMn3\n_chemical_formula_sum   'Sr1 La1 Mn3'\n_cell_volume   134.95832019\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Sr  Sr0  1  -0.00000001  0.00000000  -0.00000002  1\n  La  La1  1  0.50000002  0.49999992  0.50000006  1\n  Mn  Mn2  1  0.49999996  0.50000007  0.00000013  1\n  Mn  Mn3  1  0.49999998  -0.00000017  0.49999993  1\n  Mn  Mn4  1  0.00000005  0.50000017  0.49999991  1\n",
+      "poscar": "Sr1 La1 Mn3\n1.0\n   5.1293995403656583    0.0000000502127049    0.0000000651114363\n   0.0000000502126957    5.1294000560443775    0.0000000436226216\n   0.0000000651114278    0.0000000436226127    5.1293999501580663\nSr La Mn\n1 1 3\ndirect\n  -0.0000000087582117    0.0000000034838815   -0.0000000217388985 Sr\n   0.5000000200446926    0.4999999151841382    0.5000000562512252 La\n   0.4999999581577058    0.5000000738426534    0.0000001345270910 Mn\n   0.4999999757263384   -0.0000001670868087    0.4999999263619925 Mn\n   0.0000000505272161    0.5000001717160274    0.4999999077935484 Mn\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.5647,
+        "min_radius_ratio": 0.7656,
+        "volume_per_atom": 26.9917,
+        "density": 4.8151,
+        "formula": "SrLaMn3",
+        "elements": [
+          "Sr",
+          "La",
+          "Mn"
+        ],
+        "spacegroup_symbol": "Pm-3m",
+        "spacegroup_number": 221,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -5.60888,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\SrLaMn3_g0_08485f40f27b.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\SrLaMn3_g0_08485f40f27b.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\SrLaMn3_g0_08485f40f27b.json"
+      }
+    },
+    {
+      "candidate_id": "g1_9ecec9a543f7",
+      "fingerprint": "e803a8887b5b",
+      "formula": "SrLaMnO4",
+      "full_formula": "Sr1 La1 Mn1 O4",
+      "elements": [
+        "La",
+        "Sr",
+        "Mn",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "element_substitution",
+      "mutation_strength": 1.0,
+      "parent_ids": [
+        "g0_08485f40f27b"
+      ],
+      "fitness": 0.62118,
+      "fitness_components": {
+        "energy_score": 0.71711,
+        "force_score": 0.36579,
+        "novelty_score": 0.74188,
+        "symmetry_score": 0.1048
+      },
+      "energy_per_atom": -6.56705,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1.00569,
+      "novelty_score": 0.7419,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 188.1218,
+        "final_volume": 165.9591,
+        "volume_change_pct": -11.781,
+        "energy_delta_per_atom": -1.04359,
+        "force_reduction_pct": 73.08,
+        "max_atomic_displacement_angstrom": 1.4103
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pmm2",
+      "spacegroup_number": 25,
+      "volume": 165.959,
+      "density": 3.4566,
+      "lattice": {
+        "a": 4.0216,
+        "b": 3.5648,
+        "c": 11.5762,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "La",
+          "frac_coords": [
+            -0.0,
+            0.0,
+            -0.04768
+          ],
+          "coords": [
+            -1e-05,
+            0.0,
+            -0.55192
+          ]
+        },
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.49973
+          ],
+          "coords": [
+            2.01082,
+            1.78239,
+            5.78499
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            -0.0,
+            0.5,
+            0.24095
+          ],
+          "coords": [
+            -1e-05,
+            1.7824,
+            2.78922
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.0,
+            0.5,
+            0.75783
+          ],
+          "coords": [
+            0.0,
+            1.78239,
+            8.77274
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            -0.0,
+            0.37182
+          ],
+          "coords": [
+            2.01083,
+            -0.0,
+            4.3043
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.0,
+            0.0,
+            0.15759
+          ],
+          "coords": [
+            0.0,
+            -0.0,
+            1.82427
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.0,
+            -0.0,
+            0.76976
+          ],
+          "coords": [
+            1e-05,
+            -0.0,
+            8.91086
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_SrLaMnO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.02163285\n_cell_length_b   3.56478956\n_cell_length_c   11.57616842\n_cell_angle_alpha   90.00002190\n_cell_angle_beta   89.99997972\n_cell_angle_gamma   90.00000364\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   SrLaMnO4\n_chemical_formula_sum   'Sr1 La1 Mn1 O4'\n_cell_volume   165.95913171\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  La  La0  1  -0.00000366  0.00000041  -0.04767765  1\n  Sr  Sr1  1  0.49999975  0.49999948  0.49973253  1\n  Mn  Mn2  1  -0.00000226  0.50000039  0.24094518  1\n  O  O3  1  -0.00000014  0.50000002  0.75782781  1\n  O  O4  1  0.50000290  -0.00000031  0.37182462  1\n  O  O5  1  0.00000104  0.00000009  0.15758811  1\n  O  O6  1  0.00000237  -0.00000008  0.76975941  1\n",
+      "poscar": "Sr1 La1 Mn1 O4\n1.0\n   4.0216328466973135   -0.0000001160878104    0.0000006466135532\n  -0.0000001236380010    3.5647895645492622   -0.0000006983781404\n   0.0000022370420682   -0.0000021573977541   11.5761684242554761\nLa Sr Mn O\n1 1 1 4\ndirect\n  -0.0000036640427750    0.0000004124918799   -0.0476776453530656 La\n   0.4999997485298598    0.4999994758527727    0.4997325293945568 Sr\n  -0.0000022567201694    0.5000003868743046    0.2409451771020686 Mn\n  -0.0000001429381993    0.5000000239878820    0.7578278067459733 O\n   0.5000029017452606   -0.0000003055016542    0.3718246231938832 O\n   0.0000010383922171    0.0000000886641563    0.1575881126412618 O\n   0.0000023729603065   -0.0000000776419415    0.7697594055083432 O\n",
+      "rationale": "Constructed a Ruddlesden-Popper type LaSrMnO4 structure inspired by the cubic perovskite parent_0 by adding oxygen atoms and expanding the c-axis lattice parameter to explore layered manganese oxide phases.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.7877,
+        "min_radius_ratio": 0.8288,
+        "volume_per_atom": 23.7084,
+        "density": 3.4566,
+        "formula": "SrLaMnO4",
+        "elements": [
+          "La",
+          "Sr",
+          "Mn",
+          "O"
+        ],
+        "spacegroup_symbol": "Pmm2",
+        "spacegroup_number": 25,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.56705,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\SrLaMnO4_g1_9ecec9a543f7.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\SrLaMnO4_g1_9ecec9a543f7.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\SrLaMnO4_g1_9ecec9a543f7.json"
+      }
+    },
+    {
+      "candidate_id": "g0_1f3d74208ca8",
+      "fingerprint": "00ec94822f5a",
+      "formula": "SrLaMnO3",
+      "full_formula": "Sr1 La1 Mn1 O3",
+      "elements": [
+        "La",
+        "Sr",
+        "Mn",
+        "O"
+      ],
+      "atom_count": 6,
+      "num_sites": 6,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.57778,
+      "fitness_components": {
+        "energy_score": 0.70009,
+        "force_score": 0.3174,
+        "novelty_score": 0.64626,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -6.38385,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1.14759,
+      "novelty_score": 0.6463,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 131.1552,
+        "final_volume": 139.1281,
+        "volume_change_pct": 6.079,
+        "energy_delta_per_atom": -0.83589,
+        "force_reduction_pct": 60.22,
+        "max_atomic_displacement_angstrom": 0.7292
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 139.128,
+      "density": 3.9322,
+      "lattice": {
+        "a": 4.2161,
+        "b": 5.4128,
+        "c": 6.0965,
+        "alpha": 89.98,
+        "beta": 90.14,
+        "gamma": 89.96
+      },
+      "sites": [
+        {
+          "species": "La",
+          "frac_coords": [
+            0.16297,
+            0.1209,
+            0.13447
+          ],
+          "coords": [
+            0.6865,
+            0.6548,
+            0.81894
+          ]
+        },
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.14304,
+            0.14213,
+            0.63178
+          ],
+          "coords": [
+            0.59948,
+            0.77018,
+            3.85099
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.13507,
+            0.63084,
+            0.03478
+          ],
+          "coords": [
+            0.57036,
+            3.41487,
+            0.21179
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.14984,
+            0.61894,
+            0.75261
+          ],
+          "coords": [
+            0.62828,
+            3.35125,
+            4.58799
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.66185,
+            0.17223,
+            0.11394
+          ],
+          "coords": [
+            2.79002,
+            0.93339,
+            0.69093
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.64313,
+            0.12599,
+            0.57819
+          ],
+          "coords": [
+            2.7082,
+            0.68353,
+            3.52131
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_SrLaMnO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.21605731\n_cell_length_b   5.41284655\n_cell_length_c   6.09654987\n_cell_angle_alpha   89.98096123\n_cell_angle_beta   90.13643889\n_cell_angle_gamma   89.96030499\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   SrLaMnO3\n_chemical_formula_sum   'Sr1 La1 Mn1 O3'\n_cell_volume   139.12814402\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  La  La0  1  0.16297245  0.12089936  0.13446709  1\n  Sr  Sr1  1  0.14303884  0.14212531  0.63178350  1\n  Mn  Mn2  1  0.13506530  0.63083685  0.03477768  1\n  O  O3  1  0.14984071  0.61894214  0.75261006  1\n  O  O4  1  0.66185164  0.17223088  0.11394141  1\n  O  O5  1  0.64313330  0.12598740  0.57818861  1\n",
+      "poscar": "Sr1 La1 Mn1 O3\n1.0\n   4.2160529809018703    0.0015268488241848   -0.0058431595408833\n   0.0017910204338512    5.4128461870952078    0.0008794803236786\n  -0.0060687442082446    0.0010372580307452    6.0965467563414375\nLa Sr Mn O\n1 1 1 3\ndirect\n   0.1629724545565394    0.1208993580588227    0.1344670943310479 La\n   0.1430388439253603    0.1421253060720895    0.6317835048243902 Sr\n   0.1350652988310540    0.6308368520358674    0.0347776838940860 Mn\n   0.1498407083625431    0.6189421383718343    0.7526100565489969 O\n   0.6618516403011528    0.1722308778556929    0.1139414069427606 O\n   0.6431333028821131    0.1259873987966675    0.5781886062331928 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.7227,
+        "min_radius_ratio": 0.7685,
+        "volume_per_atom": 23.188,
+        "density": 3.9322,
+        "formula": "SrLaMnO3",
+        "elements": [
+          "La",
+          "Sr",
+          "Mn",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.38385,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\SrLaMnO3_g0_1f3d74208ca8.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\SrLaMnO3_g0_1f3d74208ca8.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\SrLaMnO3_g0_1f3d74208ca8.json"
+      }
+    },
+    {
+      "candidate_id": "g1_b05dd8b84c05",
+      "fingerprint": "61f3b24f3d2d",
+      "formula": "SrLaMnO3",
+      "full_formula": "Sr1 La1 Mn1 O3",
+      "elements": [
+        "La",
+        "Sr",
+        "Mn",
+        "O"
+      ],
+      "atom_count": 6,
+      "num_sites": 6,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "element_substitution",
+      "mutation_strength": 1.0,
+      "parent_ids": [
+        "g0_08485f40f27b"
+      ],
+      "fitness": 0.52443,
+      "fitness_components": {
+        "energy_score": 0.74506,
+        "force_score": 0.32469,
+        "novelty_score": 0.24636,
+        "symmetry_score": 0.00873
+      },
+      "energy_per_atom": -6.88325,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1.12489,
+      "novelty_score": 0.2464,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 235.95,
+        "final_volume": 223.9578,
+        "volume_change_pct": -5.083,
+        "energy_delta_per_atom": -0.97578,
+        "force_reduction_pct": 73.85,
+        "max_atomic_displacement_angstrom": 0.686
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P2",
+      "spacegroup_number": 3,
+      "volume": 223.958,
+      "density": 2.4428,
+      "lattice": {
+        "a": 5.7756,
+        "b": 5.4711,
+        "c": 7.2623,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 102.59
+      },
+      "sites": [
+        {
+          "species": "La",
+          "frac_coords": [
+            -0.0,
+            -0.0,
+            0.09446
+          ],
+          "coords": [
+            -0.0,
+            -0.0,
+            0.68599
+          ]
+        },
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.4367
+          ],
+          "coords": [
+            2.56428,
+            2.4087,
+            3.17149
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.5,
+            0.0,
+            0.248
+          ],
+          "coords": [
+            2.87114,
+            -0.30958,
+            1.80106
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.28984,
+            0.20086,
+            0.24803
+          ],
+          "coords": [
+            1.54105,
+            0.91255,
+            1.80129
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.71016,
+            0.79914,
+            0.24803
+          ],
+          "coords": [
+            3.58751,
+            3.90485,
+            1.80129
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.0,
+            0.5,
+            0.22477
+          ],
+          "coords": [
+            -0.30686,
+            2.71828,
+            1.63238
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_SrLaMnO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   5.77556226\n_cell_length_b   5.47109751\n_cell_length_c   7.26233138\n_cell_angle_alpha   89.99999394\n_cell_angle_beta   89.99998594\n_cell_angle_gamma   102.59493411\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   SrLaMnO3\n_chemical_formula_sum   'Sr1 La1 Mn1 O3'\n_cell_volume   223.95777554\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  La  La0  1  -0.00000057  -0.00000045  0.09445808  1\n  Sr  Sr1  1  0.50000020  0.50000016  0.43670339  1\n  Mn  Mn2  1  0.49999990  0.00000011  0.24799971  1\n  O  O3  1  0.28983706  0.20086295  0.24803256  1\n  O  O4  1  0.71016389  0.79913720  0.24803212  1\n  O  O5  1  -0.00000047  0.50000003  0.22477414  1\n",
+      "poscar": "Sr1 La1 Mn1 O3\n1.0\n   5.7422777032551950   -0.6191657141012574    0.0000007037922475\n  -0.6137239123012509    5.4365660931772855    0.0000003310307550\n   0.0000009493035648    0.0000004380757221    7.2623313798480407\nLa Sr Mn O\n1 1 1 3\ndirect\n  -0.0000005684916673   -0.0000004463814219    0.0944580805020329 La\n   0.5000001974075934    0.5000001553796145    0.4367033891193771 Sr\n   0.4999998961500595    0.0000001132349009    0.2479997082553798 Mn\n   0.2898370603934908    0.2008629522535430    0.2480325641141015 O\n   0.7101638885620720    0.7991372038024346    0.2480321208681172 O\n  -0.0000004661087080    0.5000000265685547    0.2247741373638321 O\n",
+      "rationale": "Starting from parent_0, performed an element substitution and compositional adjustment to form a standard perovskite stoichiometry LaSrMnO3 with expanded lattice parameters to accommodate the balanced stoichiometry.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.8063,
+        "min_radius_ratio": 0.8274,
+        "volume_per_atom": 37.3263,
+        "density": 2.4428,
+        "formula": "SrLaMnO3",
+        "elements": [
+          "La",
+          "Sr",
+          "Mn",
+          "O"
+        ],
+        "spacegroup_symbol": "P2",
+        "spacegroup_number": 3,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.88325,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\SrLaMnO3_g1_b05dd8b84c05.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\SrLaMnO3_g1_b05dd8b84c05.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\SrLaMnO3_g1_b05dd8b84c05.json"
+      }
+    },
+    {
+      "candidate_id": "g0_434572966bc6",
+      "fingerprint": "faac9a730cf6",
+      "formula": "SrLaMn3",
+      "full_formula": "Sr1 La1 Mn3",
+      "elements": [
+        "Sr",
+        "La",
+        "Mn"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.52431,
+      "fitness_components": {
+        "energy_score": 0.6627,
+        "force_score": 0.57699,
+        "novelty_score": 0.22211,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -6.00081,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.54993,
+      "novelty_score": 0.2221,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 90.8454,
+        "final_volume": 150.4976,
+        "volume_change_pct": 65.663,
+        "energy_delta_per_atom": -0.87761,
+        "force_reduction_pct": 87.64,
+        "max_atomic_displacement_angstrom": 0.9718
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 150.498,
+      "density": 4.3179,
+      "lattice": {
+        "a": 5.5395,
+        "b": 5.3229,
+        "c": 5.1125,
+        "alpha": 90.33,
+        "beta": 89.87,
+        "gamma": 93.3
+      },
+      "sites": [
+        {
+          "species": "Sr",
+          "frac_coords": [
+            -0.02963,
+            0.02062,
+            0.00044
+          ],
+          "coords": [
+            -0.16736,
+            0.1142,
+            0.00169
+          ]
+        },
+        {
+          "species": "La",
+          "frac_coords": [
+            0.66392,
+            0.406,
+            0.517
+          ],
+          "coords": [
+            3.61296,
+            2.05121,
+            2.64286
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.35478,
+            0.60941,
+            0.00607
+          ],
+          "coords": [
+            1.86701,
+            3.18828,
+            0.02503
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.37544,
+            0.89371,
+            0.48986
+          ],
+          "coords": [
+            1.93736,
+            4.69035,
+            2.49442
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.18008,
+            0.58077,
+            0.50195
+          ],
+          "coords": [
+            0.90571,
+            3.05487,
+            2.55919
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_SrLaMn3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   5.53950430\n_cell_length_b   5.32291793\n_cell_length_c   5.11253782\n_cell_angle_alpha   90.33238054\n_cell_angle_beta   89.87306828\n_cell_angle_gamma   93.29732665\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   SrLaMn3\n_chemical_formula_sum   'Sr1 La1 Mn3'\n_cell_volume   150.49759475\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Sr  Sr0  1  -0.02962788  0.02061780  0.00044081  1\n  La  La1  1  0.66392421  0.40600433  0.51700189  1\n  Mn  Mn2  1  0.35477863  0.60940576  0.00606516  1\n  Mn  Mn3  1  0.37544193  0.89371133  0.48986270  1\n  Mn  Mn4  1  0.18008238  0.58076870  0.50195392  1\n",
+      "poscar": "Sr1 La1 Mn3\n1.0\n   5.5374086291394766   -0.1521181308457070    0.0085799741179445\n  -0.1600944237770769    5.3204892414838865   -0.0148099542920648\n   0.0029871484434351   -0.0153509690291107    5.1125139022431316\nSr La Mn\n1 1 3\ndirect\n  -0.0296278849806364    0.0206178005827979    0.0004408065765854 Sr\n   0.6639242090702118    0.4060043263083579    0.5170018852540524 La\n   0.3547786318408597    0.6094057551692915    0.0060651612288643 Mn\n   0.3754419306938249    0.8937113253900774    0.4898627002191066 Mn\n   0.1800823804357041    0.5807686998135541    0.5019539219740795 Mn\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.9348,
+        "min_radius_ratio": 0.691,
+        "volume_per_atom": 30.0995,
+        "density": 4.3179,
+        "formula": "SrLaMn3",
+        "elements": [
+          "Sr",
+          "La",
+          "Mn"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.00081,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\SrLaMn3_g0_434572966bc6.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\SrLaMn3_g0_434572966bc6.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\SrLaMn3_g0_434572966bc6.json"
+      }
+    },
+    {
+      "candidate_id": "g1_b4694dd9e0b8",
+      "fingerprint": "e0b9f2303668",
+      "formula": "SrLaMnO3",
+      "full_formula": "Sr1 La1 Mn1 O3",
+      "elements": [
+        "La",
+        "Sr",
+        "Mn",
+        "O"
+      ],
+      "atom_count": 6,
+      "num_sites": 6,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "element_substitution",
+      "mutation_strength": 1.0,
+      "parent_ids": [
+        "g0_08485f40f27b"
+      ],
+      "fitness": 0.48068,
+      "fitness_components": {
+        "energy_score": 0.73269,
+        "force_score": 0.13996,
+        "novelty_score": 0.24636,
+        "symmetry_score": 0.00873
+      },
+      "energy_per_atom": -6.74068,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1.9664,
+      "novelty_score": 0.2464,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 235.95,
+        "final_volume": 217.9555,
+        "volume_change_pct": -7.626,
+        "energy_delta_per_atom": -0.93017,
+        "force_reduction_pct": 52.25,
+        "max_atomic_displacement_angstrom": 0.7498
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P2",
+      "spacegroup_number": 3,
+      "volume": 217.956,
+      "density": 2.5101,
+      "lattice": {
+        "a": 5.6744,
+        "b": 5.1847,
+        "c": 7.4318,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 85.45
+      },
+      "sites": [
+        {
+          "species": "La",
+          "frac_coords": [
+            0.0,
+            0.0,
+            0.04994
+          ],
+          "coords": [
+            0.0,
+            0.0,
+            0.37113
+          ]
+        },
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.48737
+          ],
+          "coords": [
+            2.9451,
+            2.6949,
+            3.62201
+          ]
+        },
+        {
+          "species": "Mn",
+          "frac_coords": [
+            0.5,
+            -0.0,
+            0.25073
+          ],
+          "coords": [
+            2.83526,
+            0.10488,
+            1.86335
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.17453,
+            0.1481,
+            0.25011
+          ],
+          "coords": [
+            1.02221,
+            0.80378,
+            1.85874
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.82547,
+            0.8519,
+            0.2501
+          ],
+          "coords": [
+            4.86802,
+            4.58605,
+            1.85872
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.21176
+          ],
+          "coords": [
+            2.94512,
+            2.69492,
+            1.57372
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_SrLaMnO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   5.67440218\n_cell_length_b   5.18470086\n_cell_length_c   7.43178840\n_cell_angle_alpha   90.00011380\n_cell_angle_beta   90.00009836\n_cell_angle_gamma   85.45261220\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   SrLaMnO3\n_chemical_formula_sum   'Sr1 La1 Mn1 O3'\n_cell_volume   217.95552497\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  La  La0  1  0.00000035  0.00000062  0.04993860  1\n  Sr  Sr1  1  0.49999767  0.49999807  0.48736734  1\n  Mn  Mn2  1  0.50000050  -0.00000103  0.25072723  1\n  O  O3  1  0.17452938  0.14810036  0.25010624  1\n  O  O4  1  0.82547177  0.85190056  0.25010454  1\n  O  O5  1  0.50000034  0.50000142  0.21175605  1\n",
+      "poscar": "Sr1 La1 Mn1 O3\n1.0\n   5.6705230770865356    0.2097812330018219   -0.0000046184516073\n   0.2197069840815781    5.1800436141832442   -0.0000051475863148\n  -0.0000064505259085   -0.0000071155314865    7.4317883994584486\nLa Sr Mn O\n1 1 1 3\ndirect\n   0.0000003481790875    0.0000006217334164    0.0499386002976255 La\n   0.4999976695315888    0.4999980656246149    0.4873673397329734 Sr\n   0.5000004996688393   -0.0000010324181102    0.2507272281932296 Mn\n   0.1745293805485466    0.1481003609147198    0.2501062400046292 O\n   0.8254717658323597    0.8519005595368725    0.2501045358658113 O\n   0.5000003364090456    0.5000014198810242    0.2117560507984957 O\n",
+      "rationale": "Constructed a standard perovskite stoichiometry LaSrMnO3 by substituting excess manganese sites with oxygen atoms and adjusting lattice parameters to form a balanced ternary oxide structure.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.9431,
+        "min_radius_ratio": 0.7748,
+        "volume_per_atom": 36.3259,
+        "density": 2.5101,
+        "formula": "SrLaMnO3",
+        "elements": [
+          "La",
+          "Sr",
+          "Mn",
+          "O"
+        ],
+        "spacegroup_symbol": "P2",
+        "spacegroup_number": 3,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.74068,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\SrLaMnO3_g1_b4694dd9e0b8.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\SrLaMnO3_g1_b4694dd9e0b8.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\SrLaMnO3_g1_b4694dd9e0b8.json"
+      }
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.3333,
+      "best_fitness": 0.63468,
+      "mean_fitness": 0.57892,
+      "min_energy_per_atom": -6.38385,
+      "mean_energy_per_atom": -5.99785,
+      "diversity_score": 0.385,
+      "mutation_rate": 0.45,
+      "mutation_strength": 1.0,
+      "adaptive_regime": "steady",
+      "unique_candidates_total": 3,
+      "evaluated_total": 3
+    },
+    {
+      "generation": 1,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.3333,
+      "best_fitness": 0.63468,
+      "mean_fitness": 0.59339,
+      "min_energy_per_atom": -6.56705,
+      "mean_energy_per_atom": -6.05891,
+      "diversity_score": 0.546,
+      "mutation_rate": 0.432,
+      "mutation_strength": 0.92,
+      "adaptive_regime": "good_exploit_refine",
+      "unique_candidates_total": 6,
+      "evaluated_total": 6
+    }
+  ],
+  "metrics": {
+    "total_candidates": 6,
+    "valid_rate": 1.0,
+    "relaxation_success_rate": 0.1667,
+    "unique_structure_count": 6,
+    "uniqueness_rate": 1.0,
+    "mean_novelty": 0.3875,
+    "diversity": 0.4659,
+    "best_fitness": 0.63468,
+    "mean_fitness": 0.56051,
+    "min_energy_per_atom": -6.88325,
+    "mean_energy_per_atom": -6.36409,
+    "min_e_above_hull": null,
+    "e_hull_available_count": 0,
+    "mean_max_force": 0.96575
+  },
+  "job_id": "job_e75d3c2824"
+}

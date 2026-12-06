@@ -1,0 +1,2506 @@
+{
+  "run_id": "run_1796478901_42",
+  "elements_query": "Al2(SO4)3",
+  "parsed_elements": [
+    "Al",
+    "S",
+    "O"
+  ],
+  "target_formula": "Al S O",
+  "requested_formula": "",
+  "dataset_name": "auto",
+  "adaptive_mutation": true,
+  "initial_mutation_strength": 1.0,
+  "population_size": 3,
+  "generations": 1,
+  "max_candidates": 6,
+  "total_candidates_evaluated": 6,
+  "unique_candidates_count": 6,
+  "cache_hits": 6,
+  "stopped_early": false,
+  "runtime_seconds": 47.033,
+  "backend_used": "chgnet",
+  "llm_provider_used": "gemini",
+  "llm_metadata": {
+    "paper_reference_model": "meta-llama/Llama-3.1-70B-Instruct",
+    "local_70b_feasible": false,
+    "local_70b_reason": "Llama 3.1 70B requires ~140 GB VRAM in FP16 (~35-42 GB VRAM in 4-bit), exceeding local 6 GB RTX 3050 VRAM and 15.69 GB system RAM.",
+    "configured_provider": "gemini",
+    "active_model": "gemini-3.5-flash-lite",
+    "mode": "api_substitute_pretrained",
+    "is_substitute_for_paper_model": true,
+    "pretrained_only": true,
+    "temperature": 0.95,
+    "active_provider": "gemini",
+    "calls_total": 3,
+    "json_parse_success": 3,
+    "json_parse_failed": 0,
+    "total_proposals": 3,
+    "proposal_count": 3,
+    "successful_proposals": 3,
+    "rejected_proposals": 0,
+    "successful_proposal_rate": 1.0,
+    "rule_fallback_count": 0,
+    "last_error": null,
+    "fallback_used": false,
+    "fallback_label": null
+  },
+  "chgnet_metadata": {
+    "torch_installed": true,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "ase_installed": true,
+    "ase_version": "3.30.0",
+    "chgnet_installed": true,
+    "chgnet_version": "0.4.2",
+    "device_used": "cpu",
+    "checkpoint": "official_pretrained:0.3.0",
+    "pretrained_only": true,
+    "num_parameters": 412525,
+    "active_backend": "chgnet",
+    "screening_count": 6,
+    "incompatible_count": 0,
+    "unsupported_elements": [],
+    "evaluation_notice": null,
+    "cache_hits": 6,
+    "cache_misses": 12,
+    "relaxation_count": 6,
+    "relaxation_converged_count": 0,
+    "relaxation_success_rate": 0.0
+  },
+  "reference_ids": [
+    "perov_07",
+    "mp-2998",
+    "mp-5229"
+  ],
+  "selected_reference": {
+    "crystal_id": "perov_5__train__perov_07",
+    "material_id": "perov_07",
+    "formula": "LaAlO3",
+    "atom_count": 5,
+    "dataset_name": "perov_5",
+    "selection_mode": "user_selected",
+    "match_mode": "subset_match",
+    "missing_elements": [
+      "S"
+    ],
+    "notice": "No exact match found; element(s) S are absent from all four datasets. Showing 15 related subset template(s); full requested system will also use prototype synthesis."
+  },
+  "request_parameters": {
+    "elements_query": "Al2(SO4)3",
+    "input_type": "chemical_formula",
+    "parsed_elements": [
+      "Al",
+      "S",
+      "O"
+    ],
+    "target_formula": "Al2(SO4)3",
+    "dataset_name": "auto",
+    "reference_crystal_id": "perov_5__train__perov_07",
+    "population_size": 3,
+    "generations": 1,
+    "initial_mutation_strength": 1.0,
+    "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+    "adaptive_mutation": true,
+    "seed": 42,
+    "llm_provider": "gemini"
+  },
+  "compatibility_report": {
+    "reference_match_mode": "subset_match",
+    "missing_from_datasets": [
+      "S"
+    ],
+    "reference_notice": "No exact match found; element(s) S are absent from all four datasets. Showing 15 related subset template(s); full requested system will also use prototype synthesis.",
+    "chgnet_supported": true,
+    "chgnet_unsupported_elements": [],
+    "chgnet_notice": null,
+    "gemini_error": null,
+    "fallback_used": false
+  },
+  "processing_report": {
+    "input_elements": [
+      "Al",
+      "S",
+      "O"
+    ],
+    "parsed_formula": {
+      "input": "Al2(SO4)3",
+      "reduced_formula": "Al2(SO4)3",
+      "integer_formula": "Al2(SO4)3",
+      "supercell_atom_count": 17,
+      "stoichiometric_ratios": {
+        "Al": 2.0,
+        "S": 3.0,
+        "O": 12.0
+      }
+    },
+    "reference_search_result": {
+      "datasets_searched": [
+        "mp20",
+        "perov_5",
+        "carbon_24",
+        "matbench_mp_gap"
+      ],
+      "references_found": 3,
+      "match_mode": "subset_match",
+      "missing_elements": [
+        "S"
+      ],
+      "selected_reference": {
+        "crystal_id": "perov_5__train__perov_07",
+        "material_id": "perov_07",
+        "formula": "LaAlO3",
+        "atom_count": 5,
+        "dataset_name": "perov_5",
+        "selection_mode": "user_selected",
+        "match_mode": "subset_match",
+        "missing_elements": [
+          "S"
+        ],
+        "notice": "No exact match found; element(s) S are absent from all four datasets. Showing 15 related subset template(s); full requested system will also use prototype synthesis."
+      },
+      "notice": "No exact match found; element(s) S are absent from all four datasets. Showing 15 related subset template(s); full requested system will also use prototype synthesis."
+    },
+    "reference_compatibility": "subset_match",
+    "generation_method_used": "subset_template_substitution_and_prototype_synthesis",
+    "pymatgen_validation": {
+      "valid_count": 6,
+      "invalid_count": 0,
+      "valid_rate": 1.0,
+      "sample_rejection_reasons": []
+    },
+    "chgnet_compatibility": {
+      "supported": true,
+      "max_atomic_number": 94,
+      "unsupported_elements": [],
+      "compatible_candidates": 6,
+      "incompatible_candidates": 0,
+      "notice": null
+    },
+    "energy_evaluation_status": "evaluated",
+    "energy_backend": "chgnet",
+    "relaxation_status": {
+      "status_counts": {
+        "max_steps_reached": 6
+      },
+      "relaxation_count": 6,
+      "converged_count": 0,
+      "converged_rate": 0.0
+    },
+    "generated_candidates_count": 6,
+    "failure_reasons": []
+  },
+  "energy_distribution": [
+    {
+      "candidate_id": "g1_c3c3f805877f",
+      "formula": "Al2(SO4)3",
+      "energy_per_atom": -5.56582,
+      "fitness": 0.36764,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_233f84513c7e",
+      "formula": "Al2(SO4)3",
+      "energy_per_atom": -5.58112,
+      "fitness": 0.36656,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_f04695dfdb27",
+      "formula": "Al2(SO4)3",
+      "energy_per_atom": -5.58004,
+      "fitness": 0.36655,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g0_903ddc7ec539",
+      "formula": "Al2(SO4)3",
+      "energy_per_atom": -3.83642,
+      "fitness": 0.25611,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_5ed3745dd86f",
+      "formula": "Al2(SO4)3",
+      "energy_per_atom": -3.58869,
+      "fitness": 0.25158,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_10985badfc42",
+      "formula": "Al2(SO4)3",
+      "energy_per_atom": -3.59488,
+      "fitness": 0.24115,
+      "generation": 0
+    }
+  ],
+  "best_candidate": {
+    "candidate_id": "g1_c3c3f805877f",
+    "fingerprint": "9b0a24f142a5",
+    "formula": "Al2(SO4)3",
+    "full_formula": "Al2 S3 O12",
+    "elements": [
+      "Al",
+      "S",
+      "O"
+    ],
+    "atom_count": 17,
+    "num_sites": 17,
+    "generation": 1,
+    "origin": "mutation:gemini",
+    "operation": "volume_scale",
+    "mutation_strength": 1.2439,
+    "parent_ids": [
+      "g0_903ddc7ec539"
+    ],
+    "fitness": 0.36764,
+    "fitness_components": {
+      "energy_score": 0.61766,
+      "force_score": 0.11276,
+      "novelty_score": 0.02687,
+      "symmetry_score": 0.0
+    },
+    "energy_per_atom": -5.56582,
+    "e_above_hull": null,
+    "e_hull_status": "unavailable",
+    "max_force": 2.18246,
+    "novelty_score": 0.0269,
+    "is_valid": true,
+    "relaxation_status": "max_steps_reached",
+    "relaxation_comparison": {
+      "initial_volume": 121.5283,
+      "final_volume": 156.1618,
+      "volume_change_pct": 28.498,
+      "energy_delta_per_atom": -1.56117,
+      "force_reduction_pct": 50.75,
+      "max_atomic_displacement_angstrom": 1.0851
+    },
+    "backend_used": "chgnet",
+    "chgnet_compatible": true,
+    "compatibility_reasons": [],
+    "validation_reasons": [],
+    "spacegroup_symbol": "P1",
+    "spacegroup_number": 1,
+    "volume": 156.162,
+    "density": 3.6382,
+    "lattice": {
+      "a": 4.8511,
+      "b": 5.3399,
+      "c": 6.0287,
+      "alpha": 89.75,
+      "beta": 89.65,
+      "gamma": 89.6
+    },
+    "sites": [
+      {
+        "species": "Al",
+        "frac_coords": [
+          -0.17685,
+          -0.10664,
+          0.19598
+        ],
+        "coords": [
+          -0.85638,
+          -0.57001,
+          1.17757
+        ]
+      },
+      {
+        "species": "Al",
+        "frac_coords": [
+          0.41077,
+          0.03366,
+          0.4954
+        ],
+        "coords": [
+          2.00206,
+          0.1932,
+          2.99322
+        ]
+      },
+      {
+        "species": "S",
+        "frac_coords": [
+          -0.10495,
+          0.10416,
+          0.83101
+        ],
+        "coords": [
+          -0.49246,
+          0.56504,
+          5.00949
+        ]
+      },
+      {
+        "species": "S",
+        "frac_coords": [
+          0.19304,
+          0.41604,
+          0.05042
+        ],
+        "coords": [
+          0.94499,
+          2.22562,
+          0.31166
+        ]
+      },
+      {
+        "species": "S",
+        "frac_coords": [
+          -0.05388,
+          0.45279,
+          0.43289
+        ],
+        "coords": [
+          -0.2454,
+          2.42246,
+          2.61415
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          -0.08648,
+          0.42922,
+          0.68567
+        ],
+        "coords": [
+          -0.39949,
+          2.29928,
+          4.13727
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.03288,
+          0.6577,
+          0.02364
+        ],
+        "coords": [
+          0.17201,
+          3.51293,
+          0.15056
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          -0.01624,
+          0.74091,
+          0.40701
+        ],
+        "coords": [
+          -0.05797,
+          3.96128,
+          2.462
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.11895,
+          0.95872,
+          0.71885
+        ],
+        "coords": [
+          0.60741,
+          5.13072,
+          4.34648
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.36886,
+          0.03476,
+          0.12458
+        ],
+        "coords": [
+          1.7922,
+          0.19361,
+          0.757
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.75015,
+          0.18653,
+          0.34782
+        ],
+        "coords": [
+          3.64862,
+          1.01353,
+          2.11036
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.64422,
+          0.00151,
+          0.71346
+        ],
+        "coords": [
+          3.13782,
+          0.02838,
+          4.31094
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.488,
+          0.44211,
+          0.09221
+        ],
+        "coords": [
+          2.37706,
+          2.37046,
+          0.56834
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.39164,
+          0.4945,
+          0.49759
+        ],
+        "coords": [
+          1.91777,
+          2.65375,
+          3.01141
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.41846,
+          0.49189,
+          0.71456
+        ],
+        "coords": [
+          2.05166,
+          2.64306,
+          4.31979
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.51295,
+          0.84154,
+          0.03957
+        ],
+        "coords": [
+          2.5045,
+          4.5031,
+          0.25595
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.50097,
+          0.73476,
+          0.38583
+        ],
+        "coords": [
+          2.45056,
+          3.93715,
+          2.34202
+        ]
+      }
+    ],
+    "cif": "# generated using pymatgen\ndata_Al2(SO4)3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.85110202\n_cell_length_b   5.33990534\n_cell_length_c   6.02869742\n_cell_angle_alpha   89.75423484\n_cell_angle_beta   89.65233603\n_cell_angle_gamma   89.59779129\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Al2(SO4)3\n_chemical_formula_sum   'Al2 S3 O12'\n_cell_volume   156.16181250\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Al  Al0  1  -0.17684801  -0.10664196  0.19597596  1\n  Al  Al1  1  0.41076752  0.03365631  0.49540425  1\n  S  S2  1  -0.10495213  0.10415937  0.83101112  1\n  S  S3  1  0.19304231  0.41604487  0.05041991  1\n  S  S4  1  -0.05388462  0.45279025  0.43289354  1\n  O  O5  1  -0.08648411  0.42922065  0.68566717  1\n  O  O6  1  0.03288333  0.65770471  0.02363836  1\n  O  O7  1  -0.01624278  0.74090654  0.40701257  1\n  O  O8  1  0.11895427  0.95872006  0.71884548  1\n  O  O9  1  0.36885882  0.03475925  0.12457641  1\n  O  O10  1  0.75015169  0.18653168  0.34781795  1\n  O  O11  1  0.64421726  0.00150634  0.71345583  1\n  O  O12  1  0.48799996  0.44211114  0.09220802  1\n  O  O13  1  0.39164055  0.49450225  0.49759174  1\n  O  O14  1  0.41845636  0.49189072  0.71455709  1\n  O  O15  1  0.51295163  0.84153797  0.03956593  1\n  O  O16  1  0.50097013  0.73475834  0.38582582  1\n",
+    "poscar": "Al2 S3 O12\n1.0\n   4.8510474476101901    0.0173494411881765    0.0151152915670011\n   0.0183521031349091    5.3398614543431133    0.0114833223892451\n   0.0177511193015269    0.0128341162816697    6.0286576283291993\nAl S O\n2 3 12\ndirect\n  -0.1768480080116274   -0.1066419582388193    0.1959759620543609 Al\n   0.4107675171258872    0.0336563120139511    0.4954042534859177 Al\n  -0.1049521265138807    0.1041593745759939    0.8310111230226205 S\n   0.1930423059692223    0.4160448686123506    0.0504199116070095 S\n  -0.0538846206452780    0.4527902524015512    0.4328935377174600 S\n  -0.0864841118660216    0.4292206522635988    0.6856671700343985 O\n   0.0328833300957388    0.6577047149492570    0.0236383571366005 O\n  -0.0162427822804241    0.7409065390757802    0.4070125731168717 O\n   0.1189542723472264    0.9587200641426389    0.7188454761618589 O\n   0.3688588154088709    0.0347592543788507    0.1245764066205471 O\n   0.7501516929502702    0.1865316792895529    0.3478179476457828 O\n   0.6442172603415167    0.0015063405655294    0.7134558265070288 O\n   0.4879999631088317    0.4421111386184751    0.0922080218442488 O\n   0.3916405546917635    0.4945022488709876    0.4975917374274779 O\n   0.4184563597978020    0.4918907178478808    0.7145570923807167 O\n   0.5129516284670133    0.8415379749350955    0.0395659337537085 O\n   0.5009701347716202    0.7347583360883321    0.3858258151017562 O\n",
+    "rationale": "Applied a slight uniform volume expansion to parent_0 to explore relaxed lattice volume parameters for Al2(SO4)3.",
+    "validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "min_distance": 1.3153,
+      "min_radius_ratio": 0.9138,
+      "volume_per_atom": 9.186,
+      "density": 3.6382,
+      "formula": "Al2(SO4)3",
+      "elements": [
+        "Al",
+        "S",
+        "O"
+      ],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "composition_match": true,
+      "element_compatible": true,
+      "charge_balanced_heuristic": true
+    },
+    "stability": {
+      "predicted_energy_per_atom": -5.56582,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "stability_label": "hull_unavailable",
+      "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+      "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+    },
+    "export_paths": {
+      "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Al2_SO4_3_g1_c3c3f805877f.cif",
+      "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Al2_SO4_3_g1_c3c3f805877f.vasp",
+      "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Al2_SO4_3_g1_c3c3f805877f.json"
+    }
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "g1_c3c3f805877f",
+      "fingerprint": "9b0a24f142a5",
+      "formula": "Al2(SO4)3",
+      "full_formula": "Al2 S3 O12",
+      "elements": [
+        "Al",
+        "S",
+        "O"
+      ],
+      "atom_count": 17,
+      "num_sites": 17,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.2439,
+      "parent_ids": [
+        "g0_903ddc7ec539"
+      ],
+      "fitness": 0.36764,
+      "fitness_components": {
+        "energy_score": 0.61766,
+        "force_score": 0.11276,
+        "novelty_score": 0.02687,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -5.56582,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 2.18246,
+      "novelty_score": 0.0269,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 121.5283,
+        "final_volume": 156.1618,
+        "volume_change_pct": 28.498,
+        "energy_delta_per_atom": -1.56117,
+        "force_reduction_pct": 50.75,
+        "max_atomic_displacement_angstrom": 1.0851
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 156.162,
+      "density": 3.6382,
+      "lattice": {
+        "a": 4.8511,
+        "b": 5.3399,
+        "c": 6.0287,
+        "alpha": 89.75,
+        "beta": 89.65,
+        "gamma": 89.6
+      },
+      "sites": [
+        {
+          "species": "Al",
+          "frac_coords": [
+            -0.17685,
+            -0.10664,
+            0.19598
+          ],
+          "coords": [
+            -0.85638,
+            -0.57001,
+            1.17757
+          ]
+        },
+        {
+          "species": "Al",
+          "frac_coords": [
+            0.41077,
+            0.03366,
+            0.4954
+          ],
+          "coords": [
+            2.00206,
+            0.1932,
+            2.99322
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            -0.10495,
+            0.10416,
+            0.83101
+          ],
+          "coords": [
+            -0.49246,
+            0.56504,
+            5.00949
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.19304,
+            0.41604,
+            0.05042
+          ],
+          "coords": [
+            0.94499,
+            2.22562,
+            0.31166
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            -0.05388,
+            0.45279,
+            0.43289
+          ],
+          "coords": [
+            -0.2454,
+            2.42246,
+            2.61415
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.08648,
+            0.42922,
+            0.68567
+          ],
+          "coords": [
+            -0.39949,
+            2.29928,
+            4.13727
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.03288,
+            0.6577,
+            0.02364
+          ],
+          "coords": [
+            0.17201,
+            3.51293,
+            0.15056
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.01624,
+            0.74091,
+            0.40701
+          ],
+          "coords": [
+            -0.05797,
+            3.96128,
+            2.462
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.11895,
+            0.95872,
+            0.71885
+          ],
+          "coords": [
+            0.60741,
+            5.13072,
+            4.34648
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.36886,
+            0.03476,
+            0.12458
+          ],
+          "coords": [
+            1.7922,
+            0.19361,
+            0.757
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.75015,
+            0.18653,
+            0.34782
+          ],
+          "coords": [
+            3.64862,
+            1.01353,
+            2.11036
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.64422,
+            0.00151,
+            0.71346
+          ],
+          "coords": [
+            3.13782,
+            0.02838,
+            4.31094
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.488,
+            0.44211,
+            0.09221
+          ],
+          "coords": [
+            2.37706,
+            2.37046,
+            0.56834
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.39164,
+            0.4945,
+            0.49759
+          ],
+          "coords": [
+            1.91777,
+            2.65375,
+            3.01141
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.41846,
+            0.49189,
+            0.71456
+          ],
+          "coords": [
+            2.05166,
+            2.64306,
+            4.31979
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.51295,
+            0.84154,
+            0.03957
+          ],
+          "coords": [
+            2.5045,
+            4.5031,
+            0.25595
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.50097,
+            0.73476,
+            0.38583
+          ],
+          "coords": [
+            2.45056,
+            3.93715,
+            2.34202
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Al2(SO4)3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.85110202\n_cell_length_b   5.33990534\n_cell_length_c   6.02869742\n_cell_angle_alpha   89.75423484\n_cell_angle_beta   89.65233603\n_cell_angle_gamma   89.59779129\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Al2(SO4)3\n_chemical_formula_sum   'Al2 S3 O12'\n_cell_volume   156.16181250\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Al  Al0  1  -0.17684801  -0.10664196  0.19597596  1\n  Al  Al1  1  0.41076752  0.03365631  0.49540425  1\n  S  S2  1  -0.10495213  0.10415937  0.83101112  1\n  S  S3  1  0.19304231  0.41604487  0.05041991  1\n  S  S4  1  -0.05388462  0.45279025  0.43289354  1\n  O  O5  1  -0.08648411  0.42922065  0.68566717  1\n  O  O6  1  0.03288333  0.65770471  0.02363836  1\n  O  O7  1  -0.01624278  0.74090654  0.40701257  1\n  O  O8  1  0.11895427  0.95872006  0.71884548  1\n  O  O9  1  0.36885882  0.03475925  0.12457641  1\n  O  O10  1  0.75015169  0.18653168  0.34781795  1\n  O  O11  1  0.64421726  0.00150634  0.71345583  1\n  O  O12  1  0.48799996  0.44211114  0.09220802  1\n  O  O13  1  0.39164055  0.49450225  0.49759174  1\n  O  O14  1  0.41845636  0.49189072  0.71455709  1\n  O  O15  1  0.51295163  0.84153797  0.03956593  1\n  O  O16  1  0.50097013  0.73475834  0.38582582  1\n",
+      "poscar": "Al2 S3 O12\n1.0\n   4.8510474476101901    0.0173494411881765    0.0151152915670011\n   0.0183521031349091    5.3398614543431133    0.0114833223892451\n   0.0177511193015269    0.0128341162816697    6.0286576283291993\nAl S O\n2 3 12\ndirect\n  -0.1768480080116274   -0.1066419582388193    0.1959759620543609 Al\n   0.4107675171258872    0.0336563120139511    0.4954042534859177 Al\n  -0.1049521265138807    0.1041593745759939    0.8310111230226205 S\n   0.1930423059692223    0.4160448686123506    0.0504199116070095 S\n  -0.0538846206452780    0.4527902524015512    0.4328935377174600 S\n  -0.0864841118660216    0.4292206522635988    0.6856671700343985 O\n   0.0328833300957388    0.6577047149492570    0.0236383571366005 O\n  -0.0162427822804241    0.7409065390757802    0.4070125731168717 O\n   0.1189542723472264    0.9587200641426389    0.7188454761618589 O\n   0.3688588154088709    0.0347592543788507    0.1245764066205471 O\n   0.7501516929502702    0.1865316792895529    0.3478179476457828 O\n   0.6442172603415167    0.0015063405655294    0.7134558265070288 O\n   0.4879999631088317    0.4421111386184751    0.0922080218442488 O\n   0.3916405546917635    0.4945022488709876    0.4975917374274779 O\n   0.4184563597978020    0.4918907178478808    0.7145570923807167 O\n   0.5129516284670133    0.8415379749350955    0.0395659337537085 O\n   0.5009701347716202    0.7347583360883321    0.3858258151017562 O\n",
+      "rationale": "Applied a slight uniform volume expansion to parent_0 to explore relaxed lattice volume parameters for Al2(SO4)3.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.3153,
+        "min_radius_ratio": 0.9138,
+        "volume_per_atom": 9.186,
+        "density": 3.6382,
+        "formula": "Al2(SO4)3",
+        "elements": [
+          "Al",
+          "S",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -5.56582,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Al2_SO4_3_g1_c3c3f805877f.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Al2_SO4_3_g1_c3c3f805877f.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Al2_SO4_3_g1_c3c3f805877f.json"
+      }
+    },
+    {
+      "candidate_id": "g1_233f84513c7e",
+      "fingerprint": "b35090f07d90",
+      "formula": "Al2(SO4)3",
+      "full_formula": "Al2 S3 O12",
+      "elements": [
+        "Al",
+        "S",
+        "O"
+      ],
+      "atom_count": 17,
+      "num_sites": 17,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.2439,
+      "parent_ids": [
+        "g0_903ddc7ec539"
+      ],
+      "fitness": 0.36656,
+      "fitness_components": {
+        "energy_score": 0.61928,
+        "force_score": 0.12899,
+        "novelty_score": 0.00077,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -5.58112,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 2.04802,
+      "novelty_score": 0.0008,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 124.6061,
+        "final_volume": 158.5551,
+        "volume_change_pct": 27.245,
+        "energy_delta_per_atom": -1.4678,
+        "force_reduction_pct": 47.54,
+        "max_atomic_displacement_angstrom": 1.1288
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 158.555,
+      "density": 3.5833,
+      "lattice": {
+        "a": 4.876,
+        "b": 5.3655,
+        "c": 6.0608,
+        "alpha": 89.72,
+        "beta": 89.64,
+        "gamma": 89.59
+      },
+      "sites": [
+        {
+          "species": "Al",
+          "frac_coords": [
+            -0.18542,
+            -0.1086,
+            0.20003
+          ],
+          "coords": [
+            -0.90251,
+            -0.5831,
+            1.20802
+          ]
+        },
+        {
+          "species": "Al",
+          "frac_coords": [
+            0.41894,
+            0.03645,
+            0.50206
+          ],
+          "coords": [
+            2.05256,
+            0.2103,
+            3.04982
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            -0.10614,
+            0.10446,
+            0.831
+          ],
+          "coords": [
+            -0.50042,
+            0.57065,
+            5.03615
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.19174,
+            0.41605,
+            0.05249
+          ],
+          "coords": [
+            0.94367,
+            2.23645,
+            0.32651
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            -0.05358,
+            0.45281,
+            0.43619
+          ],
+          "coords": [
+            -0.2448,
+            2.4349,
+            2.64867
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.08927,
+            0.42847,
+            0.68602
+          ],
+          "coords": [
+            -0.41476,
+            2.30728,
+            4.16195
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.03249,
+            0.65564,
+            0.02396
+          ],
+          "coords": [
+            0.17112,
+            3.5187,
+            0.15425
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.01865,
+            0.73956,
+            0.40594
+          ],
+          "coords": [
+            -0.06966,
+            3.97362,
+            2.46958
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.1199,
+            0.9644,
+            0.71727
+          ],
+          "coords": [
+            0.61578,
+            5.18699,
+            4.36156
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.37711,
+            0.0421,
+            0.11937
+          ],
+          "coords": [
+            1.84175,
+            0.2343,
+            0.72986
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.74439,
+            0.18352,
+            0.34755
+          ],
+          "coords": [
+            3.63941,
+            1.00291,
+            2.12033
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.65084,
+            -0.00349,
+            0.71467
+          ],
+          "coords": [
+            3.18644,
+            0.00318,
+            4.34143
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.48904,
+            0.44173,
+            0.08999
+          ],
+          "coords": [
+            2.39449,
+            2.38005,
+            0.5587
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.39571,
+            0.49246,
+            0.4954
+          ],
+          "coords": [
+            1.94775,
+            2.65644,
+            3.01497
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.41662,
+            0.48902,
+            0.71181
+          ],
+          "coords": [
+            2.05359,
+            2.64151,
+            4.32685
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.51136,
+            0.84064,
+            0.03792
+          ],
+          "coords": [
+            2.50984,
+            4.52001,
+            0.24865
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.4974,
+            0.73896,
+            0.3848
+          ],
+          "coords": [
+            2.44618,
+            3.97924,
+            2.34948
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Al2(SO4)3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.87604446\n_cell_length_b   5.36550291\n_cell_length_c   6.06075177\n_cell_angle_alpha   89.72384477\n_cell_angle_beta   89.64495396\n_cell_angle_gamma   89.59106807\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Al2(SO4)3\n_chemical_formula_sum   'Al2 S3 O12'\n_cell_volume   158.55510720\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Al  Al0  1  -0.18542279  -0.10860451  0.20002718  1\n  Al  Al1  1  0.41893645  0.03645334  0.50206162  1\n  S  S2  1  -0.10613756  0.10446184  0.83099908  1\n  S  S3  1  0.19173763  0.41604796  0.05249217  1\n  S  S4  1  -0.05357635  0.45280916  0.43619196  1\n  O  O5  1  -0.08927266  0.42846610  0.68602180  1\n  O  O6  1  0.03248514  0.65563532  0.02396379  1\n  O  O7  1  -0.01864683  0.73955842  0.40593866  1\n  O  O8  1  0.11990032  0.96440366  0.71727473  1\n  O  O9  1  0.37710968  0.04209875  0.11936914  1\n  O  O10  1  0.74438969  0.18352158  0.34755063  1\n  O  O11  1  0.65083840  -0.00348969  0.71466576  1\n  O  O12  1  0.48904349  0.44172872  0.08998723  1\n  O  O13  1  0.39571218  0.49245515  0.49539548  1\n  O  O14  1  0.41662409  0.48901832  0.71180637  1\n  O  O15  1  0.51136225  0.84063641  0.03791851  1\n  O  O16  1  0.49739988  0.73895746  0.38480389  1\n",
+      "poscar": "Al2 S3 O12\n1.0\n   4.8759875557133103    0.0177301615105690    0.0155106593168700\n   0.0187436061989447    5.3654544919080935    0.0129701127962181\n   0.0182249918298302    0.0144974316546322    6.0607070258134081\nAl S O\n2 3 12\ndirect\n  -0.1854227883459366   -0.1086045082763392    0.2000271841674735 Al\n   0.4189364536896507    0.0364533443869145    0.5020616247161293 Al\n  -0.1061375630872510    0.1044618405144174    0.8309990778697744 S\n   0.1917376261759748    0.4160479582154443    0.0524921678408988 S\n  -0.0535763524534313    0.4528091584956483    0.4361919553137468 S\n  -0.0892726616418346    0.4284660979903300    0.6860218017135330 O\n   0.0324851397883110    0.6556353178705676    0.0239637879079224 O\n  -0.0186468319578590    0.7395584176769544    0.4059386625317706 O\n   0.1199003160677920    0.9644036603264761    0.7172747255374774 O\n   0.3771096770957920    0.0420987495450548    0.1193691379938081 O\n   0.7443896941127247    0.1835215818962778    0.3475506284749852 O\n   0.6508383992169873   -0.0034896938822283    0.7146657605813301 O\n   0.4890434864346858    0.4417287172016455    0.0899872305189755 O\n   0.3957121758481598    0.4924551504541627    0.4953954821673719 O\n   0.4166240944674849    0.4890183249466473    0.7118063723184546 O\n   0.5113622483984200    0.8406364085840421    0.0379185123545855 O\n   0.4973998832698873    0.7389574584692179    0.3848038903127551 O\n",
+      "rationale": "Applied a uniform volumetric expansion of approximately 2% to the lattice vectors of the parent Al2(SO4)3 structure to explore local atomic relaxation pathways.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.3162,
+        "min_radius_ratio": 0.9167,
+        "volume_per_atom": 9.3268,
+        "density": 3.5833,
+        "formula": "Al2(SO4)3",
+        "elements": [
+          "Al",
+          "S",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -5.58112,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Al2_SO4_3_g1_233f84513c7e.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Al2_SO4_3_g1_233f84513c7e.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Al2_SO4_3_g1_233f84513c7e.json"
+      }
+    },
+    {
+      "candidate_id": "g1_f04695dfdb27",
+      "fingerprint": "33a8a4330abf",
+      "formula": "Al2(SO4)3",
+      "full_formula": "Al2 S3 O12",
+      "elements": [
+        "Al",
+        "S",
+        "O"
+      ],
+      "atom_count": 17,
+      "num_sites": 17,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.2439,
+      "parent_ids": [
+        "g0_903ddc7ec539"
+      ],
+      "fitness": 0.36655,
+      "fitness_components": {
+        "energy_score": 0.61917,
+        "force_score": 0.12925,
+        "novelty_score": 0.00077,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -5.58004,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 2.04601,
+      "novelty_score": 0.0008,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 124.6001,
+        "final_volume": 158.5454,
+        "volume_change_pct": 27.243,
+        "energy_delta_per_atom": -1.46734,
+        "force_reduction_pct": 47.62,
+        "max_atomic_displacement_angstrom": 1.1294
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 158.545,
+      "density": 3.5835,
+      "lattice": {
+        "a": 4.8762,
+        "b": 5.3648,
+        "c": 6.0608,
+        "alpha": 89.77,
+        "beta": 89.66,
+        "gamma": 89.67
+      },
+      "sites": [
+        {
+          "species": "Al",
+          "frac_coords": [
+            -0.1852,
+            -0.1087,
+            0.20028
+          ],
+          "coords": [
+            -0.90121,
+            -0.58344,
+            1.20994
+          ]
+        },
+        {
+          "species": "Al",
+          "frac_coords": [
+            0.41822,
+            0.03648,
+            0.50224
+          ],
+          "coords": [
+            2.04874,
+            0.20768,
+            3.05061
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            -0.1062,
+            0.10355,
+            0.83157
+          ],
+          "coords": [
+            -0.5016,
+            0.56389,
+            5.03948
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.19183,
+            0.41582,
+            0.05203
+          ],
+          "coords": [
+            0.94279,
+            2.23415,
+            0.32265
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            -0.05368,
+            0.45302,
+            0.43649
+          ],
+          "coords": [
+            -0.247,
+            2.43476,
+            2.64948
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.08949,
+            0.42886,
+            0.68604
+          ],
+          "coords": [
+            -0.41764,
+            2.30761,
+            4.1612
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.03308,
+            0.65543,
+            0.02414
+          ],
+          "coords": [
+            0.1719,
+            3.51703,
+            0.15379
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.0191,
+            0.73931,
+            0.40563
+          ],
+          "coords": [
+            -0.07452,
+            3.9708,
+            2.46605
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.11963,
+            0.9639,
+            0.71726
+          ],
+          "coords": [
+            0.61096,
+            5.18139,
+            4.35922
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.37719,
+            0.0423,
+            0.11938
+          ],
+          "coords": [
+            1.842,
+            0.23375,
+            0.72963
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.74492,
+            0.18386,
+            0.34759
+          ],
+          "coords": [
+            3.64134,
+            1.00117,
+            2.11975
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.65082,
+            -0.00279,
+            0.71455
+          ],
+          "coords": [
+            3.18608,
+            0.00287,
+            4.34043
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.48937,
+            0.4417,
+            0.0901
+          ],
+          "coords": [
+            2.39471,
+            2.37769,
+            0.55808
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.39603,
+            0.49231,
+            0.49524
+          ],
+          "coords": [
+            1.94749,
+            2.65269,
+            3.01269
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.41643,
+            0.48909,
+            0.71167
+          ],
+          "coords": [
+            2.0507,
+            2.63828,
+            4.32473
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.51123,
+            0.84055,
+            0.03757
+          ],
+          "coords": [
+            2.50654,
+            4.51715,
+            0.2443
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.49739,
+            0.73947,
+            0.38468
+          ],
+          "coords": [
+            2.44364,
+            3.97883,
+            2.34674
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Al2(SO4)3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.87620910\n_cell_length_b   5.36483622\n_cell_length_c   6.06084590\n_cell_angle_alpha   89.77351782\n_cell_angle_beta   89.65768946\n_cell_angle_gamma   89.66552560\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Al2(SO4)3\n_chemical_formula_sum   'Al2 S3 O12'\n_cell_volume   158.54536392\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Al  Al0  1  -0.18519752  -0.10870261  0.20028072  1\n  Al  Al1  1  0.41822287  0.03648289  0.50224067  1\n  S  S2  1  -0.10620272  0.10355132  0.83156540  1\n  S  S3  1  0.19183372  0.41581786  0.05203257  1\n  S  S4  1  -0.05367513  0.45301607  0.43648709  1\n  O  O5  1  -0.08949392  0.42885754  0.68604269  1\n  O  O6  1  0.03307893  0.65543381  0.02414206  1\n  O  O7  1  -0.01910313  0.73931061  0.40563447  1\n  O  O8  1  0.11963228  0.96390251  0.71726111  1\n  O  O9  1  0.37718922  0.04230000  0.11938115  1\n  O  O10  1  0.74492092  0.18385898  0.34759076  1\n  O  O11  1  0.65082392  -0.00278501  0.71454930  1\n  O  O12  1  0.48937330  0.44169611  0.09010014  1\n  O  O13  1  0.39603179  0.49230737  0.49523847  1\n  O  O14  1  0.41642657  0.48908690  0.71167224  1\n  O  O15  1  0.51122637  0.84054955  0.03757286  1\n  O  O16  1  0.49739478  0.73947464  0.38467545  1\n",
+      "poscar": "Al2 S3 O12\n1.0\n   4.8761652324707647    0.0143231674418756    0.0149229821154487\n   0.0155272488702712    5.3648032009065041    0.0106408698821451\n   0.0176269381313853    0.0118853726932015    6.0608086184076422\nAl S O\n2 3 12\ndirect\n  -0.1851975239273299   -0.1087026065510457    0.2002807247703623 Al\n   0.4182228710523985    0.0364828914313465    0.5022406703890619 Al\n  -0.1062027162015707    0.1035513210151452    0.8315654010645230 S\n   0.1918337231027999    0.4158178575319702    0.0520325660905171 S\n  -0.0536751311680641    0.4530160703437484    0.4364870874436997 S\n  -0.0894939196228998    0.4288575389436170    0.6860426900989937 O\n   0.0330789306950202    0.6554338115404363    0.0241420556008692 O\n  -0.0191031312942307    0.7393106133419578    0.4056344654831158 O\n   0.1196322831333986    0.9639025104059206    0.7172611061378117 O\n   0.3771892237101021    0.0422999965054780    0.1193811544612897 O\n   0.7449209179994056    0.1838589775549820    0.3475907635952366 O\n   0.6508239222774554   -0.0027850087212113    0.7145493036551320 O\n   0.4893733036940448    0.4416961125832627    0.0901001413119274 O\n   0.3960317869634026    0.4923073651778810    0.4952384722755278 O\n   0.4164265681571643    0.4890869019079879    0.7116722359076240 O\n   0.5112263743040204    0.8405495482697704    0.0375728642227917 O\n   0.4973947835304267    0.7394746366765839    0.3846754470804203 O\n",
+      "rationale": "Applied a moderate isotropic volume expansion (approx 2% increase in lattice parameters) to alleviate potential short-range steric overlap of oxygen atoms in the baseline Al2(SO4)3 structure while preserving fractional coordinates and stoichiometry.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.3162,
+        "min_radius_ratio": 0.9151,
+        "volume_per_atom": 9.3262,
+        "density": 3.5835,
+        "formula": "Al2(SO4)3",
+        "elements": [
+          "Al",
+          "S",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -5.58004,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Al2_SO4_3_g1_f04695dfdb27.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Al2_SO4_3_g1_f04695dfdb27.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Al2_SO4_3_g1_f04695dfdb27.json"
+      }
+    },
+    {
+      "candidate_id": "g0_903ddc7ec539",
+      "fingerprint": "3d6753d10bf8",
+      "formula": "Al2(SO4)3",
+      "full_formula": "Al2 S3 O12",
+      "elements": [
+        "Al",
+        "S",
+        "O"
+      ],
+      "atom_count": 17,
+      "num_sites": 17,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.25611,
+      "fitness_components": {
+        "energy_score": 0.4259,
+        "force_score": 0.00571,
+        "novelty_score": 0.10361,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -3.83642,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 5.16476,
+      "novelty_score": 0.1036,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 91.5552,
+        "final_volume": 117.4144,
+        "volume_change_pct": 28.244,
+        "energy_delta_per_atom": -5.09383,
+        "force_reduction_pct": 72.8,
+        "max_atomic_displacement_angstrom": 0.8439
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 117.414,
+      "density": 4.8389,
+      "lattice": {
+        "a": 4.5007,
+        "b": 4.8467,
+        "c": 5.3827,
+        "alpha": 89.95,
+        "beta": 89.99,
+        "gamma": 89.92
+      },
+      "sites": [
+        {
+          "species": "Al",
+          "frac_coords": [
+            -0.08432,
+            0.04418,
+            0.10078
+          ],
+          "coords": [
+            -0.37932,
+            0.21413,
+            0.54253
+          ]
+        },
+        {
+          "species": "Al",
+          "frac_coords": [
+            0.24028,
+            0.04728,
+            0.44664
+          ],
+          "coords": [
+            1.08171,
+            0.23107,
+            2.40432
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            -0.05412,
+            0.03612,
+            0.72709
+          ],
+          "coords": [
+            -0.24323,
+            0.17675,
+            3.91375
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.17151,
+            0.47428,
+            0.05192
+          ],
+          "coords": [
+            0.77341,
+            2.29939,
+            0.2806
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            -0.04573,
+            0.46742,
+            0.44775
+          ],
+          "coords": [
+            -0.20421,
+            2.26645,
+            2.4111
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.06658,
+            0.41374,
+            0.74975
+          ],
+          "coords": [
+            -0.29811,
+            2.00698,
+            4.03658
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.06511,
+            0.69124,
+            0.05395
+          ],
+          "coords": [
+            -0.2909,
+            3.35016,
+            0.2919
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.05954,
+            0.78671,
+            0.43746
+          ],
+          "coords": [
+            -0.26538,
+            3.81386,
+            2.35642
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.20444,
+            0.81563,
+            0.75393
+          ],
+          "coords": [
+            0.9229,
+            3.95566,
+            4.06006
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.52915,
+            0.07123,
+            0.07869
+          ],
+          "coords": [
+            2.38179,
+            0.3471,
+            0.42391
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.59723,
+            0.07449,
+            0.41911
+          ],
+          "coords": [
+            2.68831,
+            0.36402,
+            2.25628
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.52106,
+            0.10389,
+            0.75215
+          ],
+          "coords": [
+            2.34572,
+            0.50709,
+            4.04899
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.54454,
+            0.45725,
+            0.05823
+          ],
+          "coords": [
+            2.45223,
+            2.21803,
+            0.31465
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.47973,
+            0.46207,
+            0.44927
+          ],
+          "coords": [
+            2.1607,
+            2.24217,
+            2.41948
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.48883,
+            0.44382,
+            0.72976
+          ],
+          "coords": [
+            2.2017,
+            2.15448,
+            3.92921
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.50431,
+            0.76727,
+            0.05981
+          ],
+          "coords": [
+            2.27213,
+            3.72048,
+            0.32384
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.48678,
+            0.75753,
+            0.44017
+          ],
+          "coords": [
+            2.19331,
+            3.67419,
+            2.37116
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Al2(SO4)3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.50069213\n_cell_length_b   4.84668425\n_cell_length_c   5.38267411\n_cell_angle_alpha   89.94656463\n_cell_angle_beta   89.99210962\n_cell_angle_gamma   89.92279698\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Al2(SO4)3\n_chemical_formula_sum   'Al2 S3 O12'\n_cell_volume   117.41444600\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Al  Al0  1  -0.08431872  0.04418345  0.10077946  1\n  Al  Al1  1  0.24027877  0.04728164  0.44664301  1\n  S  S2  1  -0.05412026  0.03612161  0.72708987  1\n  S  S3  1  0.17151391  0.47428410  0.05192287  1\n  S  S4  1  -0.04572702  0.46742396  0.44774659  1\n  O  O5  1  -0.06657515  0.41374309  0.74975338  1\n  O  O6  1  -0.06511200  0.69124225  0.05394735  1\n  O  O7  1  -0.05953508  0.78670963  0.43745691  1\n  O  O8  1  0.20444240  0.81562708  0.75393302  1\n  O  O9  1  0.52915103  0.07122540  0.07869062  1\n  O  O10  1  0.59722930  0.07449218  0.41910501  1\n  O  O11  1  0.52106477  0.10388637  0.75214986  1\n  O  O12  1  0.54453883  0.45724866  0.05823176  1\n  O  O13  1  0.47973285  0.46206774  0.44927169  1\n  O  O14  1  0.48883385  0.44382110  0.72975871  1\n  O  O15  1  0.50430961  0.76726935  0.05981361  1\n  O  O16  1  0.48677519  0.75753091  0.44017343  1\n",
+      "poscar": "Al2 S3 O12\n1.0\n   4.5006909835612809    0.0031989727186454    0.0003415639031518\n   0.0030855855762180    4.8466827548469311    0.0022262743966226\n   0.0003309551746809    0.0025473205485399    5.3826735007470088\nAl S O\n2 3 12\ndirect\n  -0.0843187167000810    0.0441834539679481    0.1007794567962315 Al\n   0.2402787706485348    0.0472816387783313    0.4466430050083394 Al\n  -0.0541202630062574    0.0361216098319386    0.7270898720873784 S\n   0.1715139133580194    0.4742841035004941    0.0519228715820440 S\n  -0.0457270246490120    0.4674239592607179    0.4477465881166272 S\n  -0.0665751497168984    0.4137430896432692    0.7497533773559196 O\n  -0.0651120006818787    0.6912422452998521    0.0539473458952250 O\n  -0.0595350815079537    0.7867096334842759    0.4374569053438311 O\n   0.2044423979321868    0.8156270816412774    0.7539330208928956 O\n   0.5291510280994127    0.0712254038442186    0.0786906171388525 O\n   0.5972293037917468    0.0744921775488062    0.4191050130688840 O\n   0.5210647671737479    0.1038863720660814    0.7521498597730241 O\n   0.5445388290614982    0.4572486593462925    0.0582317571582985 O\n   0.4797328452155338    0.4620677418424284    0.4492716883727140 O\n   0.4888338537911023    0.4438211015652503    0.7297587101791637 O\n   0.5043096103431266    0.7672693471569449    0.0598136050264800 O\n   0.4867751925677917    0.7575309078597544    0.4401734257550050 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.4332,
+        "min_radius_ratio": 0.8751,
+        "volume_per_atom": 6.9067,
+        "density": 4.8389,
+        "formula": "Al2(SO4)3",
+        "elements": [
+          "Al",
+          "S",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.83642,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Al2_SO4_3_g0_903ddc7ec539.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Al2_SO4_3_g0_903ddc7ec539.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Al2_SO4_3_g0_903ddc7ec539.json"
+      }
+    },
+    {
+      "candidate_id": "g0_5ed3745dd86f",
+      "fingerprint": "a68f81e7a697",
+      "formula": "Al2(SO4)3",
+      "full_formula": "Al2 S3 O12",
+      "elements": [
+        "Al",
+        "S",
+        "O"
+      ],
+      "atom_count": 17,
+      "num_sites": 17,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.25158,
+      "fitness_components": {
+        "energy_score": 0.39889,
+        "force_score": 0.00547,
+        "novelty_score": 0.15549,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -3.58869,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 5.20794,
+      "novelty_score": 0.1555,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 88.9902,
+        "final_volume": 113.188,
+        "volume_change_pct": 27.192,
+        "energy_delta_per_atom": -5.31487,
+        "force_reduction_pct": 83.73,
+        "max_atomic_displacement_angstrom": 0.8558
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 113.188,
+      "density": 5.0196,
+      "lattice": {
+        "a": 4.4478,
+        "b": 4.6254,
+        "c": 5.5255,
+        "alpha": 85.68,
+        "beta": 92.03,
+        "gamma": 87.83
+      },
+      "sites": [
+        {
+          "species": "Al",
+          "frac_coords": [
+            0.27146,
+            0.05705,
+            -0.01118
+          ],
+          "coords": [
+            1.2128,
+            0.28598,
+            -0.07491
+          ]
+        },
+        {
+          "species": "Al",
+          "frac_coords": [
+            0.12319,
+            0.0123,
+            0.33994
+          ],
+          "coords": [
+            0.51722,
+            0.13758,
+            1.8684
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.18553,
+            0.02163,
+            0.66372
+          ],
+          "coords": [
+            0.76511,
+            0.25261,
+            3.65228
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            -0.04408,
+            0.46675,
+            0.07945
+          ],
+          "coords": [
+            -0.16387,
+            2.16921,
+            0.52598
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            -0.04496,
+            0.47135,
+            0.47416
+          ],
+          "coords": [
+            -0.20403,
+            2.27116,
+            2.70608
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.03642,
+            0.31841,
+            0.77149
+          ],
+          "coords": [
+            -0.2066,
+            1.62602,
+            4.31953
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.01865,
+            0.80046,
+            0.14113
+          ],
+          "coords": [
+            0.1375,
+            3.72963,
+            0.92084
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.12226,
+            0.76662,
+            0.5061
+          ],
+          "coords": [
+            -0.52572,
+            3.63519,
+            2.94193
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.00328,
+            0.84858,
+            0.82189
+          ],
+          "coords": [
+            0.01009,
+            4.08994,
+            4.68927
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.62515,
+            0.07913,
+            0.10863
+          ],
+          "coords": [
+            2.77603,
+            0.4446,
+            0.56002
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56197,
+            0.12527,
+            0.41321
+          ],
+          "coords": [
+            2.47079,
+            0.71444,
+            2.2553
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.49075,
+            0.02443,
+            0.74958
+          ],
+          "coords": [
+            2.11441,
+            0.31078,
+            4.10048
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.48255,
+            0.45982,
+            0.03174
+          ],
+          "coords": [
+            2.18136,
+            2.17518,
+            0.21597
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.43711,
+            0.43977,
+            0.44669
+          ],
+          "coords": [
+            1.93913,
+            2.16332,
+            2.50725
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.50396,
+            0.48606,
+            0.79372
+          ],
+          "coords": [
+            2.20805,
+            2.45432,
+            4.4257
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.51974,
+            0.76389,
+            0.09146
+          ],
+          "coords": [
+            2.36689,
+            3.59592,
+            0.59691
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.42782,
+            0.74537,
+            0.44467
+          ],
+          "coords": [
+            1.92388,
+            3.57429,
+            2.55157
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Al2(SO4)3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.44777897\n_cell_length_b   4.62542641\n_cell_length_c   5.52553913\n_cell_angle_alpha   85.67758758\n_cell_angle_beta   92.02796537\n_cell_angle_gamma   87.82843788\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Al2(SO4)3\n_chemical_formula_sum   'Al2 S3 O12'\n_cell_volume   113.18803558\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Al  Al0  1  0.27146479  0.05705372  -0.01118116  1\n  Al  Al1  1  0.12319459  0.01229882  0.33994308  1\n  S  S2  1  0.18552820  0.02162741  0.66372351  1\n  S  S3  1  -0.04407696  0.46675071  0.07944667  1\n  S  S4  1  -0.04496095  0.47134998  0.47416060  1\n  O  O5  1  -0.03642395  0.31840966  0.77149290  1\n  O  O6  1  0.01864862  0.80045601  0.14112594  1\n  O  O7  1  -0.12226352  0.76662014  0.50609870  1\n  O  O8  1  0.00328232  0.84857720  0.82189248  1\n  O  O9  1  0.62514755  0.07913109  0.10862712  1\n  O  O10  1  0.56197197  0.12527480  0.41320708  1\n  O  O11  1  0.49075197  0.02442553  0.74957720  1\n  O  O12  1  0.48254991  0.45982333  0.03173951  1\n  O  O13  1  0.43710833  0.43977012  0.44669426  1\n  O  O14  1  0.50395533  0.48606042  0.79372240  1\n  O  O15  1  0.51974139  0.76389004  0.09145985  1\n  O  O16  1  0.42782183  0.74536988  0.44466976  1\n",
+      "poscar": "Al2 S3 O12\n1.0\n   4.4460197021789920    0.0906722561232185   -0.0861689787693559\n   0.0845601350862797    4.6211873720099161    0.1790150075441679\n  -0.0927823651332306    0.2046623795683523    5.5209679818500152\nAl S O\n2 3 12\ndirect\n   0.2714647872227391    0.0570537197690610   -0.0111811608146198 Al\n   0.1231945855302424    0.0122988204288918    0.3399430751078754 Al\n   0.1855282034954861    0.0216274143426006    0.6637235124719897 S\n  -0.0440769583606428    0.4667507052831157    0.0794466718115278 S\n  -0.0449609491518206    0.4713499849154037    0.4741605999777818 S\n  -0.0364239516958941    0.3184096631418988    0.7714928968986215 O\n   0.0186486173611445    0.8004560103286015    0.1411259412174691 O\n  -0.1222635240122665    0.7666201369951618    0.5060986959545538 O\n   0.0032823235291798    0.8485772005051840    0.8218924848058329 O\n   0.6251475507962549    0.0791310941714362    0.1086271172630502 O\n   0.5619719666137546    0.1252748040605455    0.4132070762193460 O\n   0.4907519700122965    0.0244255315532489    0.7495771992716005 O\n   0.4825499149114897    0.4598233342409965    0.0317395138898110 O\n   0.4371083332809053    0.4397701203097808    0.4466942649080540 O\n   0.5039553324326789    0.4860604198448591    0.7937223952330441 O\n   0.5197413907592668    0.7638900367665478    0.0914598494263642 O\n   0.4278218262463003    0.7453698841273146    0.4446697598828374 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.3188,
+        "min_radius_ratio": 0.8021,
+        "volume_per_atom": 6.6581,
+        "density": 5.0196,
+        "formula": "Al2(SO4)3",
+        "elements": [
+          "Al",
+          "S",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.58869,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Al2_SO4_3_g0_5ed3745dd86f.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Al2_SO4_3_g0_5ed3745dd86f.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Al2_SO4_3_g0_5ed3745dd86f.json"
+      }
+    },
+    {
+      "candidate_id": "g0_10985badfc42",
+      "fingerprint": "75b8443e10b6",
+      "formula": "Al2(SO4)3",
+      "full_formula": "Al2 S3 O12",
+      "elements": [
+        "Al",
+        "S",
+        "O"
+      ],
+      "atom_count": 17,
+      "num_sites": 17,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.24115,
+      "fitness_components": {
+        "energy_score": 0.39956,
+        "force_score": 0.00336,
+        "novelty_score": 0.10361,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -3.59488,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 5.69723,
+      "novelty_score": 0.1036,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 91.985,
+        "final_volume": 117.5371,
+        "volume_change_pct": 27.779,
+        "energy_delta_per_atom": -5.05659,
+        "force_reduction_pct": 72.47,
+        "max_atomic_displacement_angstrom": 1.0297
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 117.537,
+      "density": 4.8338,
+      "lattice": {
+        "a": 4.6517,
+        "b": 4.9807,
+        "c": 5.0731,
+        "alpha": 90.07,
+        "beta": 90.0,
+        "gamma": 89.9
+      },
+      "sites": [
+        {
+          "species": "Al",
+          "frac_coords": [
+            0.05396,
+            0.15405,
+            0.0696
+          ],
+          "coords": [
+            0.2516,
+            0.76727,
+            0.3526
+          ]
+        },
+        {
+          "species": "Al",
+          "frac_coords": [
+            0.26171,
+            -0.00889,
+            0.47484
+          ],
+          "coords": [
+            1.21739,
+            -0.04469,
+            2.40895
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            -0.07641,
+            0.03669,
+            0.7197
+          ],
+          "coords": [
+            -0.35526,
+            0.18016,
+            3.65096
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.20594,
+            0.5597,
+            0.02717
+          ],
+          "coords": [
+            0.96018,
+            2.78843,
+            0.13608
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            -0.02767,
+            0.43571,
+            0.42864
+          ],
+          "coords": [
+            -0.12699,
+            2.16865,
+            2.17313
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.03499,
+            0.43236,
+            0.77589
+          ],
+          "coords": [
+            -0.16102,
+            2.15083,
+            3.93476
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.00497,
+            0.79612,
+            0.06506
+          ],
+          "coords": [
+            -0.01998,
+            3.96497,
+            0.3275
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.02474,
+            0.73399,
+            0.43802
+          ],
+          "coords": [
+            -0.11216,
+            3.65426,
+            2.21977
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.21193,
+            0.82334,
+            0.73883
+          ],
+          "coords": [
+            0.9891,
+            4.09932,
+            3.74552
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.54141,
+            0.09156,
+            0.06433
+          ],
+          "coords": [
+            2.51887,
+            0.45807,
+            0.32612
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.58763,
+            0.10525,
+            0.42079
+          ],
+          "coords": [
+            2.73394,
+            0.5253,
+            2.13439
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.52944,
+            0.09126,
+            0.75425
+          ],
+          "coords": [
+            2.46323,
+            0.45433,
+            3.82614
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.59269,
+            0.46026,
+            0.0586
+          ],
+          "coords": [
+            2.75887,
+            2.29466,
+            0.29585
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.51139,
+            0.47216,
+            0.45237
+          ],
+          "coords": [
+            2.38075,
+            2.35235,
+            2.29342
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.53111,
+            0.46927,
+            0.73732
+          ],
+          "coords": [
+            2.47249,
+            2.33714,
+            3.73905
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.57387,
+            0.77828,
+            0.08166
+          ],
+          "coords": [
+            2.67257,
+            3.87848,
+            0.4118
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.54857,
+            0.7771,
+            0.42933
+          ],
+          "coords": [
+            2.55489,
+            3.87139,
+            2.1756
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Al2(SO4)3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.65174810\n_cell_length_b   4.98066507\n_cell_length_c   5.07308897\n_cell_angle_alpha   90.07253897\n_cell_angle_beta   89.99866741\n_cell_angle_gamma   89.90353516\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Al2(SO4)3\n_chemical_formula_sum   'Al2 S3 O12'\n_cell_volume   117.53711934\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Al  Al0  1  0.05395504  0.15404915  0.06960116  1\n  Al  Al1  1  0.26170913  -0.00888793  0.47483862  1\n  S  S2  1  -0.07640949  0.03669366  0.71969710  1\n  S  S3  1  0.20593790  0.55969704  0.02717327  1\n  S  S4  1  -0.02767197  0.43571033  0.42863821  1\n  O  O5  1  -0.03498797  0.43235974  0.77588681  1\n  O  O6  1  -0.00497023  0.79611913  0.06505675  1\n  O  O7  1  -0.02473678  0.73398996  0.43802067  1\n  O  O8  1  0.21192648  0.82334149  0.73882640  1\n  O  O9  1  0.54141024  0.09156045  0.06433412  1\n  O  O10  1  0.58763010  0.10524647  0.42078668  1\n  O  O11  1  0.52944361  0.09125793  0.75425334  1\n  O  O12  1  0.59269145  0.46025787  0.05859817  1\n  O  O13  1  0.51139369  0.47215838  0.45236613  1\n  O  O14  1  0.53111438  0.46926975  0.73732412  1\n  O  O15  1  0.57386920  0.77828221  0.08165501  1\n  O  O16  1  0.54857062  0.77709956  0.42933294  1\n",
+      "poscar": "Al2 S3 O12\n1.0\n   4.6517462538647498    0.0041492018880965    0.0000732450887488\n   0.0039430579557959    4.9806624818398602   -0.0031922496681526\n   0.0000409399737288   -0.0031712989853537    5.0730879822813053\nAl S O\n2 3 12\ndirect\n   0.0539550423815635    0.1540491524313484    0.0696011586453264 Al\n   0.2617091281131212   -0.0088879341760722    0.4748386188609189 Al\n  -0.0764094864042367    0.0366936629945794    0.7196970994273261 S\n   0.2059378957257013    0.5596970427292225    0.0271732717648334 S\n  -0.0276719735385911    0.4357103295616540    0.4286382063032919 S\n  -0.0349879722860853    0.4323597405901172    0.7758868147243455 O\n  -0.0049702298344690    0.7961191255968195    0.0650567528698253 O\n  -0.0247367767154221    0.7339899615746979    0.4380206695614777 O\n   0.2119264817052987    0.8233414895962419    0.7388264014093587 O\n   0.5414102358321869    0.0915604495921579    0.0643341173938380 O\n   0.5876301018286267    0.1052464726170688    0.4207866794056053 O\n   0.5294436101859203    0.0912579332429029    0.7542533360277354 O\n   0.5926914493151548    0.4602578726634092    0.0585981675633477 O\n   0.5113936898343824    0.4721583797577495    0.4523661310579871 O\n   0.5311143763096275    0.4692697537555193    0.7373241201754478 O\n   0.5738692049629994    0.7782822098838761    0.0816550108977589 O\n   0.5485706226914301    0.7770995558856076    0.4293329414646928 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.4486,
+        "min_radius_ratio": 0.863,
+        "volume_per_atom": 6.9139,
+        "density": 4.8338,
+        "formula": "Al2(SO4)3",
+        "elements": [
+          "Al",
+          "S",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.59488,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Al2_SO4_3_g0_10985badfc42.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Al2_SO4_3_g0_10985badfc42.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Al2_SO4_3_g0_10985badfc42.json"
+      }
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.25611,
+      "mean_fitness": 0.24961,
+      "min_energy_per_atom": -3.83642,
+      "mean_energy_per_atom": -3.67333,
+      "diversity_score": 0.0901,
+      "mutation_rate": 0.53,
+      "mutation_strength": 1.2439,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 3,
+      "evaluated_total": 3
+    },
+    {
+      "generation": 1,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.36764,
+      "mean_fitness": 0.32859,
+      "min_energy_per_atom": -5.58112,
+      "mean_energy_per_atom": -4.91188,
+      "diversity_score": 0.176,
+      "mutation_rate": 0.61,
+      "mutation_strength": 1.4105,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 6,
+      "evaluated_total": 6
+    }
+  ],
+  "metrics": {
+    "total_candidates": 6,
+    "valid_rate": 1.0,
+    "relaxation_success_rate": 0.0,
+    "unique_structure_count": 6,
+    "uniqueness_rate": 1.0,
+    "mean_novelty": 0.0652,
+    "diversity": 0.1743,
+    "best_fitness": 0.36764,
+    "mean_fitness": 0.30826,
+    "min_energy_per_atom": -5.58112,
+    "mean_energy_per_atom": -4.62449,
+    "min_e_above_hull": null,
+    "e_hull_available_count": 0,
+    "mean_max_force": 3.7244
+  },
+  "job_id": "job_2ef6af9575"
+}

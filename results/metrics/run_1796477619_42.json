@@ -1,0 +1,1229 @@
+{
+  "run_id": "run_1796477619_42",
+  "elements_query": "Ca Ti O",
+  "parsed_elements": [
+    "Ca",
+    "Ti",
+    "O"
+  ],
+  "target_formula": "Ca Ti O",
+  "requested_formula": "",
+  "dataset_name": "auto",
+  "adaptive_mutation": true,
+  "initial_mutation_strength": 1.0,
+  "population_size": 3,
+  "generations": 1,
+  "max_candidates": 6,
+  "total_candidates_evaluated": 6,
+  "unique_candidates_count": 5,
+  "cache_hits": 7,
+  "stopped_early": false,
+  "runtime_seconds": 29.402,
+  "backend_used": "chgnet",
+  "llm_provider_used": "gemini",
+  "llm_metadata": {
+    "paper_reference_model": "meta-llama/Llama-3.1-70B-Instruct",
+    "local_70b_feasible": false,
+    "local_70b_reason": "Llama 3.1 70B requires ~140 GB VRAM in FP16 (~35-42 GB VRAM in 4-bit), exceeding local 6 GB RTX 3050 VRAM and 15.69 GB system RAM.",
+    "configured_provider": "gemini",
+    "active_model": "gemini-3.5-flash-lite",
+    "mode": "api_substitute_pretrained",
+    "is_substitute_for_paper_model": true,
+    "pretrained_only": true,
+    "temperature": 0.95,
+    "active_provider": "gemini",
+    "calls_total": 9,
+    "json_parse_success": 9,
+    "json_parse_failed": 0,
+    "total_proposals": 9,
+    "proposal_count": 9,
+    "successful_proposals": 9,
+    "rejected_proposals": 0,
+    "successful_proposal_rate": 1.0,
+    "rule_fallback_count": 0,
+    "last_error": null,
+    "fallback_used": false,
+    "fallback_label": null
+  },
+  "chgnet_metadata": {
+    "torch_installed": true,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "ase_installed": true,
+    "ase_version": "3.30.0",
+    "chgnet_installed": true,
+    "chgnet_version": "0.4.2",
+    "device_used": "cpu",
+    "checkpoint": "official_pretrained:0.3.0",
+    "pretrained_only": true,
+    "num_parameters": 412525,
+    "active_backend": "chgnet",
+    "screening_count": 5,
+    "incompatible_count": 0,
+    "unsupported_elements": [],
+    "evaluation_notice": null,
+    "cache_hits": 7,
+    "cache_misses": 9,
+    "relaxation_count": 5,
+    "relaxation_converged_count": 5,
+    "relaxation_success_rate": 1.0
+  },
+  "reference_ids": [
+    "mp-4019",
+    "mp-2998",
+    "mp-5229"
+  ],
+  "selected_reference": {
+    "crystal_id": "mp20__train__mp-4019",
+    "material_id": "mp-4019",
+    "formula": "CaTiO3",
+    "atom_count": 5,
+    "dataset_name": "mp20",
+    "selection_mode": "user_selected",
+    "match_mode": "exact_elements",
+    "missing_elements": [],
+    "notice": "Found 1 exact element-system match(es) for Ca, O, Ti."
+  },
+  "request_parameters": {
+    "elements_query": "Ca Ti O",
+    "parsed_elements": [
+      "Ca",
+      "Ti",
+      "O"
+    ],
+    "target_formula": null,
+    "dataset_name": "auto",
+    "reference_crystal_id": "mp20__train__mp-4019",
+    "population_size": 3,
+    "generations": 1,
+    "initial_mutation_strength": 1.0,
+    "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+    "adaptive_mutation": true,
+    "seed": 42,
+    "llm_provider": "gemini"
+  },
+  "compatibility_report": {
+    "reference_match_mode": "exact_elements",
+    "missing_from_datasets": [],
+    "reference_notice": "Found 1 exact element-system match(es) for Ca, O, Ti.",
+    "chgnet_supported": true,
+    "chgnet_unsupported_elements": [],
+    "chgnet_notice": null,
+    "gemini_error": null,
+    "fallback_used": false
+  },
+  "processing_report": {
+    "input_elements": [
+      "Ca",
+      "Ti",
+      "O"
+    ],
+    "parsed_formula": null,
+    "reference_search_result": {
+      "datasets_searched": [
+        "mp20",
+        "perov_5",
+        "carbon_24",
+        "matbench_mp_gap"
+      ],
+      "references_found": 3,
+      "match_mode": "exact_elements",
+      "missing_elements": [],
+      "selected_reference": {
+        "crystal_id": "mp20__train__mp-4019",
+        "material_id": "mp-4019",
+        "formula": "CaTiO3",
+        "atom_count": 5,
+        "dataset_name": "mp20",
+        "selection_mode": "user_selected",
+        "match_mode": "exact_elements",
+        "missing_elements": [],
+        "notice": "Found 1 exact element-system match(es) for Ca, O, Ti."
+      },
+      "notice": "Found 1 exact element-system match(es) for Ca, O, Ti."
+    },
+    "reference_compatibility": "exact_elements",
+    "generation_method_used": "reference_seed_adaptation_and_evolution",
+    "pymatgen_validation": {
+      "valid_count": 5,
+      "invalid_count": 0,
+      "valid_rate": 1.0,
+      "sample_rejection_reasons": []
+    },
+    "chgnet_compatibility": {
+      "supported": true,
+      "max_atomic_number": 94,
+      "unsupported_elements": [],
+      "compatible_candidates": 5,
+      "incompatible_candidates": 0,
+      "notice": null
+    },
+    "energy_evaluation_status": "evaluated",
+    "energy_backend": "chgnet",
+    "relaxation_status": {
+      "status_counts": {
+        "converged": 5
+      },
+      "relaxation_count": 5,
+      "converged_count": 5,
+      "converged_rate": 1.0
+    },
+    "generated_candidates_count": 5,
+    "failure_reasons": []
+  },
+  "energy_distribution": [
+    {
+      "candidate_id": "g1_932411632b0b",
+      "formula": "CaTiO3",
+      "energy_per_atom": -8.4229,
+      "fitness": 0.75228,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g0_cb1c6b42c1fc",
+      "formula": "CaTiO3",
+      "energy_per_atom": -8.4229,
+      "fitness": 0.72295,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_64f02b0a82b0",
+      "formula": "CaTiO3",
+      "energy_per_atom": -8.4229,
+      "fitness": 0.72295,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_54424b975a7a",
+      "formula": "CaTiO3",
+      "energy_per_atom": -8.42291,
+      "fitness": 0.71766,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_9a49490731b9",
+      "formula": "CaTiO3",
+      "energy_per_atom": -8.42288,
+      "fitness": 0.71766,
+      "generation": 1
+    }
+  ],
+  "best_candidate": {
+    "candidate_id": "g1_932411632b0b",
+    "fingerprint": "932411632b0b",
+    "formula": "CaTiO3",
+    "full_formula": "Ca1 Ti1 O3",
+    "elements": [
+      "Ca",
+      "Ti",
+      "O"
+    ],
+    "atom_count": 5,
+    "num_sites": 5,
+    "generation": 1,
+    "origin": "crossover",
+    "operation": "crossover",
+    "mutation_strength": 1.25,
+    "parent_ids": [
+      "g0_cb1c6b42c1fc",
+      "g0_cb1c6b42c1fc"
+    ],
+    "fitness": 0.75228,
+    "fitness_components": {
+      "energy_score": 0.85387,
+      "force_score": 0.99999,
+      "novelty_score": 0.17307,
+      "symmetry_score": 0.9607
+    },
+    "energy_per_atom": -8.4229,
+    "e_above_hull": null,
+    "e_hull_status": "unavailable",
+    "max_force": 1e-05,
+    "novelty_score": 0.1731,
+    "is_valid": true,
+    "relaxation_status": "converged",
+    "relaxation_comparison": {
+      "initial_volume": 58.9107,
+      "final_volume": 58.9107,
+      "volume_change_pct": 0.0,
+      "energy_delta_per_atom": 0.0,
+      "force_reduction_pct": 0.0,
+      "max_atomic_displacement_angstrom": 0.0
+    },
+    "backend_used": "chgnet",
+    "chgnet_compatible": true,
+    "compatibility_reasons": [],
+    "validation_reasons": [],
+    "spacegroup_symbol": "Pm-3m",
+    "spacegroup_number": 221,
+    "volume": 58.911,
+    "density": 3.8319,
+    "lattice": {
+      "a": 3.8895,
+      "b": 3.8895,
+      "c": 3.8942,
+      "alpha": 90.0,
+      "beta": 90.0,
+      "gamma": 90.0
+    },
+    "sites": [
+      {
+        "species": "Ca",
+        "frac_coords": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "coords": [
+          3.88946,
+          3.88945,
+          0.0
+        ]
+      },
+      {
+        "species": "Ti",
+        "frac_coords": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "coords": [
+          1.94473,
+          1.94473,
+          1.94709
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.5,
+          0.5,
+          1.0
+        ],
+        "coords": [
+          1.94473,
+          1.94473,
+          3.89419
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.5,
+          1.0,
+          0.5
+        ],
+        "coords": [
+          1.94473,
+          3.88945,
+          1.94709
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          1.0,
+          0.5,
+          0.5
+        ],
+        "coords": [
+          3.88946,
+          1.94473,
+          1.94709
+        ]
+      }
+    ],
+    "cif": "# generated using pymatgen\ndata_CaTiO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.88945518\n_cell_length_b   3.88945502\n_cell_length_c   3.89418858\n_cell_angle_alpha   90.00000054\n_cell_angle_beta   89.99999971\n_cell_angle_gamma   90.00000082\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CaTiO3\n_chemical_formula_sum   'Ca1 Ti1 O3'\n_cell_volume   58.91074348\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Ca  Ca0  1  0.99999998  0.99999998  0.00000001  1\n  Ti  Ti1  1  0.49999998  0.49999999  0.50000000  1\n  O  O2  1  0.50000001  0.49999997  0.99999998  1\n  O  O3  1  0.50000002  0.99999997  0.50000001  1\n  O  O4  1  1.00000000  0.50000007  0.50000002  1\n",
+    "poscar": "Ca1 Ti1 O3\n1.0\n   3.8894551831048032    0.0000000000000000    0.0000000199828388\n  -0.0000000556821273    3.8894550236015477   -0.0000000364756041\n   0.0000000000000000    0.0000000000000000    3.8941885756110768\nCa Ti O\n1 1 3\ndirect\n   0.9999999766163042    0.9999999829673114    0.0000000052002490 Ca\n   0.4999999821877015    0.4999999915189653    0.4999999964211983 Ti\n   0.5000000145703654    0.4999999739829694    0.9999999763982836 O\n   0.5000000227001001    0.9999999714467227    0.5000000072452518 O\n   0.9999999985332350    0.5000000735128486    0.5000000164884228 O\n",
+    "rationale": "Cut-and-splice crossover (z_cut=0.48, lattice_blend=0.61).",
+    "validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "min_distance": 1.9447,
+      "min_radius_ratio": 0.9724,
+      "volume_per_atom": 11.7821,
+      "density": 3.8319,
+      "formula": "CaTiO3",
+      "elements": [
+        "Ca",
+        "Ti",
+        "O"
+      ],
+      "spacegroup_symbol": "Pm-3m",
+      "spacegroup_number": 221,
+      "composition_match": true,
+      "element_compatible": true,
+      "charge_balanced_heuristic": true
+    },
+    "stability": {
+      "predicted_energy_per_atom": -8.4229,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "stability_label": "hull_unavailable",
+      "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+      "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+    },
+    "export_paths": {
+      "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CaTiO3_g1_932411632b0b.cif",
+      "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CaTiO3_g1_932411632b0b.vasp",
+      "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CaTiO3_g1_932411632b0b.json"
+    }
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "g1_932411632b0b",
+      "fingerprint": "932411632b0b",
+      "formula": "CaTiO3",
+      "full_formula": "Ca1 Ti1 O3",
+      "elements": [
+        "Ca",
+        "Ti",
+        "O"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 1,
+      "origin": "crossover",
+      "operation": "crossover",
+      "mutation_strength": 1.25,
+      "parent_ids": [
+        "g0_cb1c6b42c1fc",
+        "g0_cb1c6b42c1fc"
+      ],
+      "fitness": 0.75228,
+      "fitness_components": {
+        "energy_score": 0.85387,
+        "force_score": 0.99999,
+        "novelty_score": 0.17307,
+        "symmetry_score": 0.9607
+      },
+      "energy_per_atom": -8.4229,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1e-05,
+      "novelty_score": 0.1731,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 58.9107,
+        "final_volume": 58.9107,
+        "volume_change_pct": 0.0,
+        "energy_delta_per_atom": 0.0,
+        "force_reduction_pct": 0.0,
+        "max_atomic_displacement_angstrom": 0.0
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm-3m",
+      "spacegroup_number": 221,
+      "volume": 58.911,
+      "density": 3.8319,
+      "lattice": {
+        "a": 3.8895,
+        "b": 3.8895,
+        "c": 3.8942,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Ca",
+          "frac_coords": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "coords": [
+            3.88946,
+            3.88945,
+            0.0
+          ]
+        },
+        {
+          "species": "Ti",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            1.94473,
+            1.94473,
+            1.94709
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.5,
+            1.0
+          ],
+          "coords": [
+            1.94473,
+            1.94473,
+            3.89419
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            1.0,
+            0.5
+          ],
+          "coords": [
+            1.94473,
+            3.88945,
+            1.94709
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            1.0,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            3.88946,
+            1.94473,
+            1.94709
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_CaTiO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.88945518\n_cell_length_b   3.88945502\n_cell_length_c   3.89418858\n_cell_angle_alpha   90.00000054\n_cell_angle_beta   89.99999971\n_cell_angle_gamma   90.00000082\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CaTiO3\n_chemical_formula_sum   'Ca1 Ti1 O3'\n_cell_volume   58.91074348\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Ca  Ca0  1  0.99999998  0.99999998  0.00000001  1\n  Ti  Ti1  1  0.49999998  0.49999999  0.50000000  1\n  O  O2  1  0.50000001  0.49999997  0.99999998  1\n  O  O3  1  0.50000002  0.99999997  0.50000001  1\n  O  O4  1  1.00000000  0.50000007  0.50000002  1\n",
+      "poscar": "Ca1 Ti1 O3\n1.0\n   3.8894551831048032    0.0000000000000000    0.0000000199828388\n  -0.0000000556821273    3.8894550236015477   -0.0000000364756041\n   0.0000000000000000    0.0000000000000000    3.8941885756110768\nCa Ti O\n1 1 3\ndirect\n   0.9999999766163042    0.9999999829673114    0.0000000052002490 Ca\n   0.4999999821877015    0.4999999915189653    0.4999999964211983 Ti\n   0.5000000145703654    0.4999999739829694    0.9999999763982836 O\n   0.5000000227001001    0.9999999714467227    0.5000000072452518 O\n   0.9999999985332350    0.5000000735128486    0.5000000164884228 O\n",
+      "rationale": "Cut-and-splice crossover (z_cut=0.48, lattice_blend=0.61).",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.9447,
+        "min_radius_ratio": 0.9724,
+        "volume_per_atom": 11.7821,
+        "density": 3.8319,
+        "formula": "CaTiO3",
+        "elements": [
+          "Ca",
+          "Ti",
+          "O"
+        ],
+        "spacegroup_symbol": "Pm-3m",
+        "spacegroup_number": 221,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -8.4229,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CaTiO3_g1_932411632b0b.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CaTiO3_g1_932411632b0b.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CaTiO3_g1_932411632b0b.json"
+      }
+    },
+    {
+      "candidate_id": "g0_cb1c6b42c1fc",
+      "fingerprint": "bfeddacf7d47",
+      "formula": "CaTiO3",
+      "full_formula": "Ca1 Ti1 O3",
+      "elements": [
+        "Ca",
+        "Ti",
+        "O"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.72295,
+      "fitness_components": {
+        "energy_score": 0.85387,
+        "force_score": 0.99999,
+        "novelty_score": 0.02643,
+        "symmetry_score": 0.9607
+      },
+      "energy_per_atom": -8.4229,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1e-05,
+      "novelty_score": 0.0264,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 49.7508,
+        "final_volume": 58.9107,
+        "volume_change_pct": 18.412,
+        "energy_delta_per_atom": -0.20368,
+        "force_reduction_pct": -502.04,
+        "max_atomic_displacement_angstrom": 0.0
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm-3m",
+      "spacegroup_number": 221,
+      "volume": 58.911,
+      "density": 3.8319,
+      "lattice": {
+        "a": 3.8895,
+        "b": 3.8895,
+        "c": 3.8942,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Ca",
+          "frac_coords": [
+            -0.0,
+            -0.0,
+            0.0
+          ],
+          "coords": [
+            -0.0,
+            -0.0,
+            0.0
+          ]
+        },
+        {
+          "species": "Ti",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            1.94473,
+            1.94473,
+            1.94709
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.5,
+            -0.0
+          ],
+          "coords": [
+            1.94473,
+            1.94473,
+            -0.0
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            -0.0,
+            0.5
+          ],
+          "coords": [
+            1.94473,
+            -0.0,
+            1.94709
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.0,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            -0.0,
+            1.94473,
+            1.94709
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_CaTiO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.88945518\n_cell_length_b   3.88945502\n_cell_length_c   3.89418858\n_cell_angle_alpha   90.00000054\n_cell_angle_beta   89.99999971\n_cell_angle_gamma   90.00000082\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CaTiO3\n_chemical_formula_sum   'Ca1 Ti1 O3'\n_cell_volume   58.91074348\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Ca  Ca0  1  -0.00000002  -0.00000002  0.00000001  1\n  Ti  Ti1  1  0.49999998  0.49999999  0.50000000  1\n  O  O2  1  0.50000001  0.49999997  -0.00000002  1\n  O  O3  1  0.50000002  -0.00000003  0.50000001  1\n  O  O4  1  -0.00000000  0.50000007  0.50000002  1\n",
+      "poscar": "Ca1 Ti1 O3\n1.0\n   3.8894551831048032   -0.0000000278410656    0.0000000099449237\n  -0.0000000278410634    3.8894550236015482   -0.0000000181840530\n   0.0000000100501305   -0.0000000183138119    3.8941885756110768\nCa Ti O\n1 1 3\ndirect\n  -0.0000000233836957   -0.0000000170326887    0.0000000052002490 Ca\n   0.4999999821877015    0.4999999915189653    0.4999999964211983 Ti\n   0.5000000145703654    0.4999999739829694   -0.0000000236017163 O\n   0.5000000227001001   -0.0000000285532774    0.5000000072452520 O\n  -0.0000000014667650    0.5000000735128486    0.5000000164884228 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.9447,
+        "min_radius_ratio": 0.9724,
+        "volume_per_atom": 11.7821,
+        "density": 3.8319,
+        "formula": "CaTiO3",
+        "elements": [
+          "Ca",
+          "Ti",
+          "O"
+        ],
+        "spacegroup_symbol": "Pm-3m",
+        "spacegroup_number": 221,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -8.4229,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CaTiO3_g0_cb1c6b42c1fc.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CaTiO3_g0_cb1c6b42c1fc.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CaTiO3_g0_cb1c6b42c1fc.json"
+      }
+    },
+    {
+      "candidate_id": "g0_64f02b0a82b0",
+      "fingerprint": "0abcf140f619",
+      "formula": "CaTiO3",
+      "full_formula": "Ca1 Ti1 O3",
+      "elements": [
+        "Ca",
+        "Ti",
+        "O"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.72295,
+      "fitness_components": {
+        "energy_score": 0.85387,
+        "force_score": 0.99998,
+        "novelty_score": 0.02643,
+        "symmetry_score": 0.9607
+      },
+      "energy_per_atom": -8.4229,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 2e-05,
+      "novelty_score": 0.0264,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 51.2509,
+        "final_volume": 58.9302,
+        "volume_change_pct": 14.984,
+        "energy_delta_per_atom": -0.13458,
+        "force_reduction_pct": -619.16,
+        "max_atomic_displacement_angstrom": 0.0
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm-3m",
+      "spacegroup_number": 221,
+      "volume": 58.93,
+      "density": 3.8306,
+      "lattice": {
+        "a": 3.8915,
+        "b": 3.8915,
+        "c": 3.8915,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Ca",
+          "frac_coords": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "coords": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "species": "Ti",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            1.94573,
+            1.94573,
+            1.94573
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.5,
+            -0.0
+          ],
+          "coords": [
+            1.94573,
+            1.94573,
+            -0.0
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            -0.0,
+            0.5
+          ],
+          "coords": [
+            1.94573,
+            -0.0,
+            1.94573
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.0,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            0.0,
+            1.94573,
+            1.94573
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_CaTiO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.89146121\n_cell_length_b   3.89146134\n_cell_length_c   3.89146129\n_cell_angle_alpha   89.99999896\n_cell_angle_beta   89.99999887\n_cell_angle_gamma   90.00000023\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CaTiO3\n_chemical_formula_sum   'Ca1 Ti1 O3'\n_cell_volume   58.93023064\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Ca  Ca0  1  0.00000000  0.00000001  0.00000000  1\n  Ti  Ti1  1  0.50000002  0.50000000  0.50000001  1\n  O  O2  1  0.49999995  0.49999998  -0.00000002  1\n  O  O3  1  0.49999995  -0.00000001  0.49999999  1\n  O  O4  1  0.00000008  0.50000000  0.50000002  1\n",
+      "poscar": "Ca1 Ti1 O3\n1.0\n   3.8914612064316256   -0.0000000077966469    0.0000000382295235\n  -0.0000000077966452    3.8914613426020481    0.0000000354461714\n   0.0000000382295228    0.0000000354461701    3.8914612915415261\nCa Ti O\n1 1 3\ndirect\n   0.0000000041824207    0.0000000142195070    0.0000000011781149 Ca\n   0.5000000152473951    0.5000000038959556    0.5000000073744970 Ti\n   0.4999999492742704    0.4999999790674618   -0.0000000175941187 O\n   0.4999999495675261   -0.0000000053216098    0.4999999860163684 O\n   0.0000000807930628    0.5000000026208190    0.5000000245636851 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.9457,
+        "min_radius_ratio": 0.9729,
+        "volume_per_atom": 11.786,
+        "density": 3.8306,
+        "formula": "CaTiO3",
+        "elements": [
+          "Ca",
+          "Ti",
+          "O"
+        ],
+        "spacegroup_symbol": "Pm-3m",
+        "spacegroup_number": 221,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -8.4229,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CaTiO3_g0_64f02b0a82b0.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CaTiO3_g0_64f02b0a82b0.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CaTiO3_g0_64f02b0a82b0.json"
+      }
+    },
+    {
+      "candidate_id": "g0_54424b975a7a",
+      "fingerprint": "6bdb037e1de2",
+      "formula": "CaTiO3",
+      "full_formula": "Ca1 Ti1 O3",
+      "elements": [
+        "Ca",
+        "Ti",
+        "O"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.71766,
+      "fitness_components": {
+        "energy_score": 0.85387,
+        "force_score": 0.99999,
+        "novelty_score": 0.0,
+        "symmetry_score": 0.9607
+      },
+      "energy_per_atom": -8.42291,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1e-05,
+      "novelty_score": 0.0,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 56.6231,
+        "final_volume": 58.9067,
+        "volume_change_pct": 4.033,
+        "energy_delta_per_atom": -0.01024,
+        "force_reduction_pct": -17.46,
+        "max_atomic_displacement_angstrom": 0.0
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm-3m",
+      "spacegroup_number": 221,
+      "volume": 58.907,
+      "density": 3.8321,
+      "lattice": {
+        "a": 3.8909,
+        "b": 3.8909,
+        "c": 3.8909,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Ca",
+          "frac_coords": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "coords": [
+            -0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "species": "Ti",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            1.94547,
+            1.94547,
+            1.94547
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.5,
+            -0.0
+          ],
+          "coords": [
+            1.94547,
+            1.94547,
+            -0.0
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.0,
+            0.5
+          ],
+          "coords": [
+            1.94547,
+            0.0,
+            1.94547
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.0,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            -0.0,
+            1.94547,
+            1.94547
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_CaTiO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.89094321\n_cell_length_b   3.89094315\n_cell_length_c   3.89094318\n_cell_angle_alpha   90.00000043\n_cell_angle_beta   90.00000095\n_cell_angle_gamma   90.00000180\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CaTiO3\n_chemical_formula_sum   'Ca1 Ti1 O3'\n_cell_volume   58.90669619\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Ca  Ca0  1  -0.00000000  0.00000000  0.00000001  1\n  Ti  Ti1  1  0.50000002  0.50000000  0.50000000  1\n  O  O2  1  0.49999999  0.49999995  -0.00000002  1\n  O  O3  1  0.50000002  0.00000007  0.50000000  1\n  O  O4  1  -0.00000003  0.49999999  0.50000000  1\n",
+      "poscar": "Ca1 Ti1 O3\n1.0\n   3.8909432051659572   -0.0000000609942193   -0.0000000322500707\n  -0.0000000609942178    3.8909431486058708   -0.0000000145900063\n  -0.0000000322500706   -0.0000000145900059    3.8909431811290260\nCa Ti O\n1 1 3\ndirect\n  -0.0000000044676271    0.0000000013821886    0.0000000135979819 Ca\n   0.5000000180855485    0.4999999978434632    0.5000000032509286 Ti\n   0.4999999946670388    0.4999999510102990   -0.0000000227786255 O\n   0.5000000245425699    0.0000000657581670    0.5000000038555240 O\n  -0.0000000325288286    0.4999999879557546    0.5000000021663182 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.9455,
+        "min_radius_ratio": 0.9727,
+        "volume_per_atom": 11.7813,
+        "density": 3.8321,
+        "formula": "CaTiO3",
+        "elements": [
+          "Ca",
+          "Ti",
+          "O"
+        ],
+        "spacegroup_symbol": "Pm-3m",
+        "spacegroup_number": 221,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -8.42291,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CaTiO3_g0_54424b975a7a.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CaTiO3_g0_54424b975a7a.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CaTiO3_g0_54424b975a7a.json"
+      }
+    },
+    {
+      "candidate_id": "g1_9a49490731b9",
+      "fingerprint": "717fe1c0a56d",
+      "formula": "CaTiO3",
+      "full_formula": "Ca1 Ti1 O3",
+      "elements": [
+        "Ca",
+        "Ti",
+        "O"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.25,
+      "parent_ids": [
+        "g0_cb1c6b42c1fc"
+      ],
+      "fitness": 0.71766,
+      "fitness_components": {
+        "energy_score": 0.85387,
+        "force_score": 0.99999,
+        "novelty_score": 0.0,
+        "symmetry_score": 0.9607
+      },
+      "energy_per_atom": -8.42288,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1e-05,
+      "novelty_score": 0.0,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 64.0,
+        "final_volume": 58.6817,
+        "volume_change_pct": -8.31,
+        "energy_delta_per_atom": -0.04426,
+        "force_reduction_pct": 4.16,
+        "max_atomic_displacement_angstrom": 0.0
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm-3m",
+      "spacegroup_number": 221,
+      "volume": 58.682,
+      "density": 3.8468,
+      "lattice": {
+        "a": 3.886,
+        "b": 3.886,
+        "c": 3.886,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Ca",
+          "frac_coords": [
+            -0.0,
+            -0.0,
+            0.0
+          ],
+          "coords": [
+            -0.0,
+            -0.0,
+            0.0
+          ]
+        },
+        {
+          "species": "Ti",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            1.94299,
+            1.94299,
+            1.94299
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.5,
+            -0.0
+          ],
+          "coords": [
+            1.94299,
+            1.94299,
+            -0.0
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.0,
+            0.5
+          ],
+          "coords": [
+            1.94299,
+            0.0,
+            1.94299
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.0,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            0.0,
+            1.94299,
+            1.94299
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_CaTiO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.88598331\n_cell_length_b   3.88598359\n_cell_length_c   3.88598368\n_cell_angle_alpha   89.99999356\n_cell_angle_beta   90.00000364\n_cell_angle_gamma   90.00000320\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CaTiO3\n_chemical_formula_sum   'Ca1 Ti1 O3'\n_cell_volume   58.68172417\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Ca  Ca0  1  -0.00000012  -0.00000006  0.00000021  1\n  Ti  Ti1  1  0.49999999  0.50000002  0.49999999  1\n  O  O2  1  0.50000004  0.50000001  -0.00000002  1\n  O  O3  1  0.50000004  0.00000001  0.49999989  1\n  O  O4  1  0.00000005  0.50000001  0.49999993  1\n",
+      "poscar": "Ca1 Ti1 O3\n1.0\n   3.8859833101590837   -0.0000001086622014   -0.0000001233313667\n  -0.0000001086621920    3.8859835888973380    0.0000002184179600\n  -0.0000001233313513    0.0000002184179472    3.8859836808547357\nCa Ti O\n1 1 3\ndirect\n  -0.0000001190267932   -0.0000000609651719    0.0000002074149399 Ca\n   0.4999999937010226    0.5000000221200803    0.4999999935834090 Ti\n   0.5000000439004516    0.5000000125175037   -0.0000000211145156 O\n   0.5000000372620759    0.0000000129485439    0.4999998914591062 O\n   0.0000000461462840    0.5000000112401201    0.4999999336552320 O\n",
+      "rationale": "Applied a slight volume expansion via lattice scaling to explore an expanded unit cell volume for the CaTiO3 perovskite structure.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.943,
+        "min_radius_ratio": 0.9715,
+        "volume_per_atom": 11.7363,
+        "density": 3.8468,
+        "formula": "CaTiO3",
+        "elements": [
+          "Ca",
+          "Ti",
+          "O"
+        ],
+        "spacegroup_symbol": "Pm-3m",
+        "spacegroup_number": 221,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -8.42288,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CaTiO3_g1_9a49490731b9.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CaTiO3_g1_9a49490731b9.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CaTiO3_g1_9a49490731b9.json"
+      }
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 1.0,
+      "best_fitness": 0.72295,
+      "mean_fitness": 0.72119,
+      "min_energy_per_atom": -8.42291,
+      "mean_energy_per_atom": -8.4229,
+      "diversity_score": 0.0004,
+      "mutation_rate": 0.53,
+      "mutation_strength": 1.25,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 3,
+      "evaluated_total": 3
+    },
+    {
+      "generation": 1,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 1.0,
+      "best_fitness": 0.75228,
+      "mean_fitness": 0.73272,
+      "min_energy_per_atom": -8.4229,
+      "mean_energy_per_atom": -8.4229,
+      "diversity_score": 0.0003,
+      "mutation_rate": 0.61,
+      "mutation_strength": 1.5,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 5,
+      "evaluated_total": 6
+    }
+  ],
+  "metrics": {
+    "total_candidates": 5,
+    "valid_rate": 1.0,
+    "relaxation_success_rate": 1.0,
+    "unique_structure_count": 5,
+    "uniqueness_rate": 1.0,
+    "mean_novelty": 0.0452,
+    "diversity": 0.229,
+    "best_fitness": 0.75228,
+    "mean_fitness": 0.7267,
+    "min_energy_per_atom": -8.42291,
+    "mean_energy_per_atom": -8.4229,
+    "min_e_above_hull": null,
+    "e_hull_available_count": 0,
+    "mean_max_force": 1e-05
+  },
+  "job_id": "job_ae19dff68b"
+}

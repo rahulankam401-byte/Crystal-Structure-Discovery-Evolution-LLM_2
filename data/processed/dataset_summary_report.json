@@ -1,0 +1,661 @@
+{
+  "datasets_dir": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\datasets",
+  "total_datasets": 4,
+  "total_records": 66,
+  "total_parsed": 66,
+  "overall_parse_success_rate": 1.0,
+  "splits": [
+    {
+      "dataset_name": "mp20",
+      "split": "train",
+      "source_file": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\datasets\\mp20\\train.csv",
+      "total_rows": 12,
+      "parsed_count": 12,
+      "failed_count": 0,
+      "parse_success_rate": 1.0,
+      "duplicate_structures": 0,
+      "duplicate_compositions": 0,
+      "unique_formulas": 12,
+      "detected_columns": {
+        "structure": "cif",
+        "material_id": "material_id",
+        "formula": "pretty_formula",
+        "formation_energy_per_atom": "formation_energy_per_atom",
+        "e_above_hull": "e_above_hull",
+        "band_gap": "band_gap",
+        "energy_per_atom": null,
+        "total_energy": null,
+        "spacegroup_number": "spacegroup_number"
+      },
+      "raw_columns": [
+        "material_id",
+        "pretty_formula",
+        "elements",
+        "spacegroup_number",
+        "num_sites",
+        "formation_energy_per_atom",
+        "e_above_hull",
+        "band_gap",
+        "cif"
+      ],
+      "missing_values": {
+        "material_id": 0,
+        "pretty_formula": 0,
+        "elements": 0,
+        "spacegroup_number": 0,
+        "num_sites": 0,
+        "formation_energy_per_atom": 0,
+        "e_above_hull": 0,
+        "band_gap": 0,
+        "cif": 0
+      },
+      "atom_count_range": [
+        4,
+        8
+      ],
+      "elements_covered": [
+        "As",
+        "Ba",
+        "C",
+        "Ca",
+        "Cl",
+        "Ga",
+        "Mg",
+        "N",
+        "Na",
+        "O",
+        "Si",
+        "Sn",
+        "Sr",
+        "Ti",
+        "Zn"
+      ],
+      "available_properties": [
+        "formation_energy_per_atom",
+        "e_above_hull",
+        "band_gap",
+        "spacegroup_number"
+      ],
+      "structure_format": "CIF (CSV)"
+    },
+    {
+      "dataset_name": "mp20",
+      "split": "val",
+      "source_file": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\datasets\\mp20\\val.csv",
+      "total_rows": 3,
+      "parsed_count": 3,
+      "failed_count": 0,
+      "parse_success_rate": 1.0,
+      "duplicate_structures": 0,
+      "duplicate_compositions": 0,
+      "unique_formulas": 3,
+      "detected_columns": {
+        "structure": "cif",
+        "material_id": "material_id",
+        "formula": "pretty_formula",
+        "formation_energy_per_atom": "formation_energy_per_atom",
+        "e_above_hull": "e_above_hull",
+        "band_gap": "band_gap",
+        "energy_per_atom": null,
+        "total_energy": null,
+        "spacegroup_number": "spacegroup_number"
+      },
+      "raw_columns": [
+        "material_id",
+        "pretty_formula",
+        "elements",
+        "spacegroup_number",
+        "num_sites",
+        "formation_energy_per_atom",
+        "e_above_hull",
+        "band_gap",
+        "cif"
+      ],
+      "missing_values": {
+        "material_id": 0,
+        "pretty_formula": 0,
+        "elements": 0,
+        "spacegroup_number": 0,
+        "num_sites": 0,
+        "formation_energy_per_atom": 0,
+        "e_above_hull": 0,
+        "band_gap": 0,
+        "cif": 0
+      },
+      "atom_count_range": [
+        4,
+        56
+      ],
+      "elements_covered": [
+        "Al",
+        "F",
+        "Fe",
+        "Li",
+        "N",
+        "O"
+      ],
+      "available_properties": [
+        "formation_energy_per_atom",
+        "e_above_hull",
+        "band_gap",
+        "spacegroup_number"
+      ],
+      "structure_format": "CIF (CSV)"
+    },
+    {
+      "dataset_name": "mp20",
+      "split": "test",
+      "source_file": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\datasets\\mp20\\test.csv",
+      "total_rows": 3,
+      "parsed_count": 3,
+      "failed_count": 0,
+      "parse_success_rate": 1.0,
+      "duplicate_structures": 0,
+      "duplicate_compositions": 0,
+      "unique_formulas": 3,
+      "detected_columns": {
+        "structure": "cif",
+        "material_id": "material_id",
+        "formula": "pretty_formula",
+        "formation_energy_per_atom": "formation_energy_per_atom",
+        "e_above_hull": "e_above_hull",
+        "band_gap": "band_gap",
+        "energy_per_atom": null,
+        "total_energy": null,
+        "spacegroup_number": "spacegroup_number"
+      },
+      "raw_columns": [
+        "material_id",
+        "pretty_formula",
+        "elements",
+        "spacegroup_number",
+        "num_sites",
+        "formation_energy_per_atom",
+        "e_above_hull",
+        "band_gap",
+        "cif"
+      ],
+      "missing_values": {
+        "material_id": 0,
+        "pretty_formula": 0,
+        "elements": 0,
+        "spacegroup_number": 0,
+        "num_sites": 0,
+        "formation_energy_per_atom": 0,
+        "e_above_hull": 0,
+        "band_gap": 0,
+        "cif": 0
+      },
+      "atom_count_range": [
+        8,
+        8
+      ],
+      "elements_covered": [
+        "Br",
+        "Cd",
+        "In",
+        "K",
+        "P",
+        "Te"
+      ],
+      "available_properties": [
+        "formation_energy_per_atom",
+        "e_above_hull",
+        "band_gap",
+        "spacegroup_number"
+      ],
+      "structure_format": "CIF (CSV)"
+    },
+    {
+      "dataset_name": "perov_5",
+      "split": "train",
+      "source_file": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\datasets\\perov_5\\train.csv",
+      "total_rows": 9,
+      "parsed_count": 9,
+      "failed_count": 0,
+      "parse_success_rate": 1.0,
+      "duplicate_structures": 0,
+      "duplicate_compositions": 0,
+      "unique_formulas": 9,
+      "detected_columns": {
+        "structure": "cif",
+        "material_id": "material_id",
+        "formula": "pretty_formula",
+        "formation_energy_per_atom": "formation_energy_per_atom",
+        "e_above_hull": "e_above_hull",
+        "band_gap": "band_gap",
+        "energy_per_atom": null,
+        "total_energy": null,
+        "spacegroup_number": "spacegroup_number"
+      },
+      "raw_columns": [
+        "material_id",
+        "pretty_formula",
+        "elements",
+        "spacegroup_number",
+        "num_sites",
+        "formation_energy_per_atom",
+        "e_above_hull",
+        "band_gap",
+        "cif"
+      ],
+      "missing_values": {
+        "material_id": 0,
+        "pretty_formula": 0,
+        "elements": 0,
+        "spacegroup_number": 0,
+        "num_sites": 0,
+        "formation_energy_per_atom": 0,
+        "e_above_hull": 0,
+        "band_gap": 0,
+        "cif": 0
+      },
+      "atom_count_range": [
+        5,
+        5
+      ],
+      "elements_covered": [
+        "Al",
+        "Ba",
+        "Ca",
+        "K",
+        "La",
+        "Na",
+        "Nb",
+        "O",
+        "Pb",
+        "Sr",
+        "Ti",
+        "Zr"
+      ],
+      "available_properties": [
+        "formation_energy_per_atom",
+        "e_above_hull",
+        "band_gap",
+        "spacegroup_number"
+      ],
+      "structure_format": "CIF (CSV)"
+    },
+    {
+      "dataset_name": "perov_5",
+      "split": "val",
+      "source_file": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\datasets\\perov_5\\val.csv",
+      "total_rows": 3,
+      "parsed_count": 3,
+      "failed_count": 0,
+      "parse_success_rate": 1.0,
+      "duplicate_structures": 0,
+      "duplicate_compositions": 0,
+      "unique_formulas": 3,
+      "detected_columns": {
+        "structure": "cif",
+        "material_id": "material_id",
+        "formula": "pretty_formula",
+        "formation_energy_per_atom": "formation_energy_per_atom",
+        "e_above_hull": "e_above_hull",
+        "band_gap": "band_gap",
+        "energy_per_atom": null,
+        "total_energy": null,
+        "spacegroup_number": "spacegroup_number"
+      },
+      "raw_columns": [
+        "material_id",
+        "pretty_formula",
+        "elements",
+        "spacegroup_number",
+        "num_sites",
+        "formation_energy_per_atom",
+        "e_above_hull",
+        "band_gap",
+        "cif"
+      ],
+      "missing_values": {
+        "material_id": 0,
+        "pretty_formula": 0,
+        "elements": 0,
+        "spacegroup_number": 0,
+        "num_sites": 0,
+        "formation_energy_per_atom": 0,
+        "e_above_hull": 0,
+        "band_gap": 0,
+        "cif": 0
+      },
+      "atom_count_range": [
+        5,
+        5
+      ],
+      "elements_covered": [
+        "Br",
+        "Cs",
+        "I",
+        "Pb",
+        "Sn"
+      ],
+      "available_properties": [
+        "formation_energy_per_atom",
+        "e_above_hull",
+        "band_gap",
+        "spacegroup_number"
+      ],
+      "structure_format": "CIF (CSV)"
+    },
+    {
+      "dataset_name": "perov_5",
+      "split": "test",
+      "source_file": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\datasets\\perov_5\\test.csv",
+      "total_rows": 3,
+      "parsed_count": 3,
+      "failed_count": 0,
+      "parse_success_rate": 1.0,
+      "duplicate_structures": 0,
+      "duplicate_compositions": 0,
+      "unique_formulas": 3,
+      "detected_columns": {
+        "structure": "cif",
+        "material_id": "material_id",
+        "formula": "pretty_formula",
+        "formation_energy_per_atom": "formation_energy_per_atom",
+        "e_above_hull": "e_above_hull",
+        "band_gap": "band_gap",
+        "energy_per_atom": null,
+        "total_energy": null,
+        "spacegroup_number": "spacegroup_number"
+      },
+      "raw_columns": [
+        "material_id",
+        "pretty_formula",
+        "elements",
+        "spacegroup_number",
+        "num_sites",
+        "formation_energy_per_atom",
+        "e_above_hull",
+        "band_gap",
+        "cif"
+      ],
+      "missing_values": {
+        "material_id": 0,
+        "pretty_formula": 0,
+        "elements": 0,
+        "spacegroup_number": 0,
+        "num_sites": 0,
+        "formation_energy_per_atom": 0,
+        "e_above_hull": 0,
+        "band_gap": 0,
+        "cif": 0
+      },
+      "atom_count_range": [
+        5,
+        5
+      ],
+      "elements_covered": [
+        "Bi",
+        "Fe",
+        "La",
+        "Mn",
+        "O",
+        "Sr"
+      ],
+      "available_properties": [
+        "formation_energy_per_atom",
+        "e_above_hull",
+        "band_gap",
+        "spacegroup_number"
+      ],
+      "structure_format": "CIF (CSV)"
+    },
+    {
+      "dataset_name": "carbon_24",
+      "split": "train",
+      "source_file": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\datasets\\carbon_24\\train.csv",
+      "total_rows": 9,
+      "parsed_count": 9,
+      "failed_count": 0,
+      "parse_success_rate": 1.0,
+      "duplicate_structures": 0,
+      "duplicate_compositions": 8,
+      "unique_formulas": 1,
+      "detected_columns": {
+        "structure": "cif",
+        "material_id": "material_id",
+        "formula": "pretty_formula",
+        "formation_energy_per_atom": "formation_energy_per_atom",
+        "e_above_hull": "e_above_hull",
+        "band_gap": "band_gap",
+        "energy_per_atom": null,
+        "total_energy": null,
+        "spacegroup_number": "spacegroup_number"
+      },
+      "raw_columns": [
+        "material_id",
+        "pretty_formula",
+        "elements",
+        "spacegroup_number",
+        "num_sites",
+        "formation_energy_per_atom",
+        "e_above_hull",
+        "band_gap",
+        "cif"
+      ],
+      "missing_values": {
+        "material_id": 0,
+        "pretty_formula": 0,
+        "elements": 0,
+        "spacegroup_number": 0,
+        "num_sites": 0,
+        "formation_energy_per_atom": 0,
+        "e_above_hull": 0,
+        "band_gap": 0,
+        "cif": 0
+      },
+      "atom_count_range": [
+        4,
+        8
+      ],
+      "elements_covered": [
+        "C"
+      ],
+      "available_properties": [
+        "formation_energy_per_atom",
+        "e_above_hull",
+        "band_gap",
+        "spacegroup_number"
+      ],
+      "structure_format": "CIF (CSV)"
+    },
+    {
+      "dataset_name": "carbon_24",
+      "split": "val",
+      "source_file": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\datasets\\carbon_24\\val.csv",
+      "total_rows": 3,
+      "parsed_count": 3,
+      "failed_count": 0,
+      "parse_success_rate": 1.0,
+      "duplicate_structures": 0,
+      "duplicate_compositions": 2,
+      "unique_formulas": 1,
+      "detected_columns": {
+        "structure": "cif",
+        "material_id": "material_id",
+        "formula": "pretty_formula",
+        "formation_energy_per_atom": "formation_energy_per_atom",
+        "e_above_hull": "e_above_hull",
+        "band_gap": "band_gap",
+        "energy_per_atom": null,
+        "total_energy": null,
+        "spacegroup_number": "spacegroup_number"
+      },
+      "raw_columns": [
+        "material_id",
+        "pretty_formula",
+        "elements",
+        "spacegroup_number",
+        "num_sites",
+        "formation_energy_per_atom",
+        "e_above_hull",
+        "band_gap",
+        "cif"
+      ],
+      "missing_values": {
+        "material_id": 0,
+        "pretty_formula": 0,
+        "elements": 0,
+        "spacegroup_number": 0,
+        "num_sites": 0,
+        "formation_energy_per_atom": 0,
+        "e_above_hull": 0,
+        "band_gap": 0,
+        "cif": 0
+      },
+      "atom_count_range": [
+        4,
+        4
+      ],
+      "elements_covered": [
+        "C"
+      ],
+      "available_properties": [
+        "formation_energy_per_atom",
+        "e_above_hull",
+        "band_gap",
+        "spacegroup_number"
+      ],
+      "structure_format": "CIF (CSV)"
+    },
+    {
+      "dataset_name": "carbon_24",
+      "split": "test",
+      "source_file": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\datasets\\carbon_24\\test.csv",
+      "total_rows": 3,
+      "parsed_count": 3,
+      "failed_count": 0,
+      "parse_success_rate": 1.0,
+      "duplicate_structures": 0,
+      "duplicate_compositions": 2,
+      "unique_formulas": 1,
+      "detected_columns": {
+        "structure": "cif",
+        "material_id": "material_id",
+        "formula": "pretty_formula",
+        "formation_energy_per_atom": "formation_energy_per_atom",
+        "e_above_hull": "e_above_hull",
+        "band_gap": "band_gap",
+        "energy_per_atom": null,
+        "total_energy": null,
+        "spacegroup_number": "spacegroup_number"
+      },
+      "raw_columns": [
+        "material_id",
+        "pretty_formula",
+        "elements",
+        "spacegroup_number",
+        "num_sites",
+        "formation_energy_per_atom",
+        "e_above_hull",
+        "band_gap",
+        "cif"
+      ],
+      "missing_values": {
+        "material_id": 0,
+        "pretty_formula": 0,
+        "elements": 0,
+        "spacegroup_number": 0,
+        "num_sites": 0,
+        "formation_energy_per_atom": 0,
+        "e_above_hull": 0,
+        "band_gap": 0,
+        "cif": 0
+      },
+      "atom_count_range": [
+        4,
+        4
+      ],
+      "elements_covered": [
+        "C"
+      ],
+      "available_properties": [
+        "formation_energy_per_atom",
+        "e_above_hull",
+        "band_gap",
+        "spacegroup_number"
+      ],
+      "structure_format": "CIF (CSV)"
+    },
+    {
+      "dataset_name": "matbench_mp_gap",
+      "split": "all",
+      "source_file": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\datasets\\matbench_mp_gap\\mp_gap.json",
+      "total_rows": 18,
+      "parsed_count": 18,
+      "failed_count": 0,
+      "parse_success_rate": 1.0,
+      "duplicate_structures": 0,
+      "duplicate_compositions": 0,
+      "unique_formulas": 18,
+      "detected_columns": {
+        "structure": "structure",
+        "material_id": "material_id",
+        "formula": "formula",
+        "formation_energy_per_atom": "formation_energy_per_atom",
+        "e_above_hull": "e_above_hull",
+        "band_gap": "gap_pbe",
+        "energy_per_atom": null,
+        "total_energy": null,
+        "spacegroup_number": null
+      },
+      "raw_columns": [
+        "e_above_hull",
+        "formation_energy_per_atom",
+        "formula",
+        "gap_pbe",
+        "material_id",
+        "structure"
+      ],
+      "missing_values": {
+        "e_above_hull": 0,
+        "formation_energy_per_atom": 0,
+        "formula": 0,
+        "gap_pbe": 0,
+        "material_id": 0,
+        "structure": 0
+      },
+      "atom_count_range": [
+        4,
+        56
+      ],
+      "elements_covered": [
+        "Al",
+        "As",
+        "Ba",
+        "Br",
+        "C",
+        "Ca",
+        "Cd",
+        "Cl",
+        "F",
+        "Fe",
+        "Ga",
+        "In",
+        "K",
+        "Li",
+        "Mg",
+        "N",
+        "Na",
+        "O",
+        "P",
+        "Si",
+        "Sn",
+        "Sr",
+        "Te",
+        "Ti",
+        "Zn"
+      ],
+      "available_properties": [
+        "formation_energy_per_atom",
+        "e_above_hull",
+        "band_gap",
+        "spacegroup_number"
+      ],
+      "structure_format": "Pymatgen JSON"
+    }
+  ]
+}

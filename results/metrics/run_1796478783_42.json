@@ -1,0 +1,1595 @@
+{
+  "run_id": "run_1796478783_42",
+  "elements_query": "Na2SO4",
+  "parsed_elements": [
+    "Na",
+    "S",
+    "O"
+  ],
+  "target_formula": "Na S O",
+  "requested_formula": "",
+  "dataset_name": "auto",
+  "adaptive_mutation": true,
+  "initial_mutation_strength": 1.0,
+  "population_size": 3,
+  "generations": 1,
+  "max_candidates": 6,
+  "total_candidates_evaluated": 6,
+  "unique_candidates_count": 6,
+  "cache_hits": 6,
+  "stopped_early": false,
+  "runtime_seconds": 28.332,
+  "backend_used": "chgnet",
+  "llm_provider_used": "gemini",
+  "llm_metadata": {
+    "paper_reference_model": "meta-llama/Llama-3.1-70B-Instruct",
+    "local_70b_feasible": false,
+    "local_70b_reason": "Llama 3.1 70B requires ~140 GB VRAM in FP16 (~35-42 GB VRAM in 4-bit), exceeding local 6 GB RTX 3050 VRAM and 15.69 GB system RAM.",
+    "configured_provider": "gemini",
+    "active_model": "gemini-3.5-flash-lite",
+    "mode": "api_substitute_pretrained",
+    "is_substitute_for_paper_model": true,
+    "pretrained_only": true,
+    "temperature": 0.95,
+    "active_provider": "gemini",
+    "calls_total": 5,
+    "json_parse_success": 5,
+    "json_parse_failed": 0,
+    "total_proposals": 5,
+    "proposal_count": 5,
+    "successful_proposals": 5,
+    "rejected_proposals": 0,
+    "successful_proposal_rate": 1.0,
+    "rule_fallback_count": 0,
+    "last_error": null,
+    "fallback_used": false,
+    "fallback_label": null
+  },
+  "chgnet_metadata": {
+    "torch_installed": true,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "ase_installed": true,
+    "ase_version": "3.30.0",
+    "chgnet_installed": true,
+    "chgnet_version": "0.4.2",
+    "device_used": "cpu",
+    "checkpoint": "official_pretrained:0.3.0",
+    "pretrained_only": true,
+    "num_parameters": 412525,
+    "active_backend": "chgnet",
+    "screening_count": 6,
+    "incompatible_count": 0,
+    "unsupported_elements": [],
+    "evaluation_notice": null,
+    "cache_hits": 6,
+    "cache_misses": 12,
+    "relaxation_count": 6,
+    "relaxation_converged_count": 0,
+    "relaxation_success_rate": 0.0
+  },
+  "reference_ids": [
+    "perov_09",
+    "mp-2998",
+    "mp-5229"
+  ],
+  "selected_reference": {
+    "crystal_id": "perov_5__train__perov_09",
+    "material_id": "perov_09",
+    "formula": "NaNbO3",
+    "atom_count": 5,
+    "dataset_name": "perov_5",
+    "selection_mode": "user_selected",
+    "match_mode": "subset_match",
+    "missing_elements": [
+      "S"
+    ],
+    "notice": "No exact match found; element(s) S are absent from all four datasets. Showing 15 related subset template(s); full requested system will also use prototype synthesis."
+  },
+  "request_parameters": {
+    "elements_query": "Na2SO4",
+    "input_type": "chemical_formula",
+    "parsed_elements": [
+      "Na",
+      "S",
+      "O"
+    ],
+    "target_formula": "Na2SO4",
+    "dataset_name": "auto",
+    "reference_crystal_id": "perov_5__train__perov_09",
+    "population_size": 3,
+    "generations": 1,
+    "initial_mutation_strength": 1.0,
+    "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+    "adaptive_mutation": true,
+    "seed": 42,
+    "llm_provider": "gemini"
+  },
+  "compatibility_report": {
+    "reference_match_mode": "subset_match",
+    "missing_from_datasets": [
+      "S"
+    ],
+    "reference_notice": "No exact match found; element(s) S are absent from all four datasets. Showing 15 related subset template(s); full requested system will also use prototype synthesis.",
+    "chgnet_supported": true,
+    "chgnet_unsupported_elements": [],
+    "chgnet_notice": null,
+    "gemini_error": null,
+    "fallback_used": false
+  },
+  "processing_report": {
+    "input_elements": [
+      "Na",
+      "S",
+      "O"
+    ],
+    "parsed_formula": {
+      "input": "Na2SO4",
+      "reduced_formula": "Na2SO4",
+      "integer_formula": "Na2SO4",
+      "supercell_atom_count": 7,
+      "stoichiometric_ratios": {
+        "Na": 2.0,
+        "S": 1.0,
+        "O": 4.0
+      }
+    },
+    "reference_search_result": {
+      "datasets_searched": [
+        "mp20",
+        "perov_5",
+        "carbon_24",
+        "matbench_mp_gap"
+      ],
+      "references_found": 3,
+      "match_mode": "subset_match",
+      "missing_elements": [
+        "S"
+      ],
+      "selected_reference": {
+        "crystal_id": "perov_5__train__perov_09",
+        "material_id": "perov_09",
+        "formula": "NaNbO3",
+        "atom_count": 5,
+        "dataset_name": "perov_5",
+        "selection_mode": "user_selected",
+        "match_mode": "subset_match",
+        "missing_elements": [
+          "S"
+        ],
+        "notice": "No exact match found; element(s) S are absent from all four datasets. Showing 15 related subset template(s); full requested system will also use prototype synthesis."
+      },
+      "notice": "No exact match found; element(s) S are absent from all four datasets. Showing 15 related subset template(s); full requested system will also use prototype synthesis."
+    },
+    "reference_compatibility": "subset_match",
+    "generation_method_used": "subset_template_substitution_and_prototype_synthesis",
+    "pymatgen_validation": {
+      "valid_count": 6,
+      "invalid_count": 0,
+      "valid_rate": 1.0,
+      "sample_rejection_reasons": []
+    },
+    "chgnet_compatibility": {
+      "supported": true,
+      "max_atomic_number": 94,
+      "unsupported_elements": [],
+      "compatible_candidates": 6,
+      "incompatible_candidates": 0,
+      "notice": null
+    },
+    "energy_evaluation_status": "evaluated",
+    "energy_backend": "chgnet",
+    "relaxation_status": {
+      "status_counts": {
+        "max_steps_reached": 6
+      },
+      "relaxation_count": 6,
+      "converged_count": 0,
+      "converged_rate": 0.0
+    },
+    "generated_candidates_count": 6,
+    "failure_reasons": []
+  },
+  "energy_distribution": [
+    {
+      "candidate_id": "g0_b3ab8d9ecb3e",
+      "formula": "Na2SO4",
+      "energy_per_atom": -4.28718,
+      "fitness": 0.39911,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_8afaa1397e1a",
+      "formula": "Na2SO4",
+      "energy_per_atom": -4.46021,
+      "fitness": 0.36834,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_0b2ef2d68891",
+      "formula": "Na2SO4",
+      "energy_per_atom": -5.28573,
+      "fitness": 0.36094,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_00f6bf2ffc9d",
+      "formula": "Na2SO4",
+      "energy_per_atom": -5.20308,
+      "fitness": 0.347,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g0_e8e55ffa9fd2",
+      "formula": "Na2SO4",
+      "energy_per_atom": -4.43615,
+      "fitness": 0.3401,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_e92ef292656e",
+      "formula": "Na2SO4",
+      "energy_per_atom": -5.17397,
+      "fitness": 0.33456,
+      "generation": 1
+    }
+  ],
+  "best_candidate": {
+    "candidate_id": "g0_b3ab8d9ecb3e",
+    "fingerprint": "d04f46bbdde1",
+    "formula": "Na2SO4",
+    "full_formula": "Na2 S1 O4",
+    "elements": [
+      "Na",
+      "S",
+      "O"
+    ],
+    "atom_count": 7,
+    "num_sites": 7,
+    "generation": 0,
+    "origin": "seed_template",
+    "operation": "init",
+    "mutation_strength": 1.0,
+    "parent_ids": [],
+    "fitness": 0.39911,
+    "fitness_components": {
+      "energy_score": 0.47608,
+      "force_score": 0.14296,
+      "novelty_score": 0.54335,
+      "symmetry_score": 0.0
+    },
+    "energy_per_atom": -4.28718,
+    "e_above_hull": null,
+    "e_hull_status": "unavailable",
+    "max_force": 1.94518,
+    "novelty_score": 0.5434,
+    "is_valid": true,
+    "relaxation_status": "max_steps_reached",
+    "relaxation_comparison": {
+      "initial_volume": 55.7903,
+      "final_volume": 73.5109,
+      "volume_change_pct": 31.763,
+      "energy_delta_per_atom": -1.60644,
+      "force_reduction_pct": 46.6,
+      "max_atomic_displacement_angstrom": 0.494
+    },
+    "backend_used": "chgnet",
+    "chgnet_compatible": true,
+    "compatibility_reasons": [],
+    "validation_reasons": [],
+    "spacegroup_symbol": "P1",
+    "spacegroup_number": 1,
+    "volume": 73.511,
+    "density": 3.2086,
+    "lattice": {
+      "a": 4.0797,
+      "b": 4.5053,
+      "c": 3.9994,
+      "alpha": 89.92,
+      "beta": 89.92,
+      "gamma": 89.95
+    },
+    "sites": [
+      {
+        "species": "Na",
+        "frac_coords": [
+          0.05838,
+          0.13332,
+          0.10892
+        ],
+        "coords": [
+          0.23875,
+          0.60108,
+          0.43618
+        ]
+      },
+      {
+        "species": "Na",
+        "frac_coords": [
+          0.15331,
+          0.11778,
+          0.62981
+        ],
+        "coords": [
+          0.62755,
+          0.53282,
+          2.51964
+        ]
+      },
+      {
+        "species": "S",
+        "frac_coords": [
+          0.23083,
+          0.63115,
+          0.2047
+        ],
+        "coords": [
+          0.94348,
+          2.84454,
+          0.82115
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.13183,
+          0.62246,
+          0.55747
+        ],
+        "coords": [
+          0.54061,
+          2.8063,
+          2.23171
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.57614,
+          0.11246,
+          0.14016
+        ],
+        "coords": [
+          2.35112,
+          0.50804,
+          0.56257
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.6453,
+          0.11531,
+          0.62491
+        ],
+        "coords": [
+          2.63475,
+          0.52248,
+          2.5015
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.58228,
+          0.61063,
+          0.12652
+        ],
+        "coords": [
+          2.37702,
+          2.75243,
+          0.50944
+        ]
+      }
+    ],
+    "cif": "# generated using pymatgen\ndata_Na2SO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.07973710\n_cell_length_b   4.50530257\n_cell_length_c   3.99941397\n_cell_angle_alpha   89.92038893\n_cell_angle_beta   89.91558023\n_cell_angle_gamma   89.95382151\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Na2SO4\n_chemical_formula_sum   'Na2 S1 O4'\n_cell_volume   73.51085404\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Na  Na0  1  0.05838332  0.13332017  0.10892294  1\n  Na  Na1  1  0.15330677  0.11778361  0.62980715  1\n  S  S2  1  0.23083268  0.63115169  0.20470129  1\n  O  O3  1  0.13182883  0.62246210  0.55747186  1\n  O  O4  1  0.57614085  0.11245838  0.14015706  1\n  O  O5  1  0.64530335  0.11530941  0.62490739  1\n  O  O6  1  0.58228037  0.61063094  0.12651660  1\n",
+    "poscar": "Na2 S1 O4\n1.0\n   4.0797356858481555    0.0016630122689747    0.0029550608982169\n   0.0017925909875712    4.5053013205466987    0.0028291690826803\n   0.0029946272940468    0.0030444064942231    3.9994116926251122\nNa S O\n2 1 4\ndirect\n   0.0583833194860091    0.1333201701534640    0.1089229445312900 Na\n   0.1533067708704506    0.1177836068563354    0.6298071464278461 Na\n   0.2308326801785988    0.6311516878729416    0.2047012885968049 S\n   0.1318288314913353    0.6224621018159429    0.5574718565517789 O\n   0.5761408543191602    0.1124583820042045    0.1401570618121785 O\n   0.6453033525189937    0.1153094076453282    0.6249073864529076 O\n   0.5822803685146732    0.6106309351975425    0.1265165981481856 O\n",
+    "rationale": "Initial reference/prototype crystal",
+    "validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "min_distance": 1.4675,
+      "min_radius_ratio": 0.5433,
+      "volume_per_atom": 10.5016,
+      "density": 3.2086,
+      "formula": "Na2SO4",
+      "elements": [
+        "Na",
+        "S",
+        "O"
+      ],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "composition_match": true,
+      "element_compatible": true,
+      "charge_balanced_heuristic": true
+    },
+    "stability": {
+      "predicted_energy_per_atom": -4.28718,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "stability_label": "hull_unavailable",
+      "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+      "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+    },
+    "export_paths": {
+      "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Na2SO4_g0_b3ab8d9ecb3e.cif",
+      "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Na2SO4_g0_b3ab8d9ecb3e.vasp",
+      "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Na2SO4_g0_b3ab8d9ecb3e.json"
+    }
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "g0_b3ab8d9ecb3e",
+      "fingerprint": "d04f46bbdde1",
+      "formula": "Na2SO4",
+      "full_formula": "Na2 S1 O4",
+      "elements": [
+        "Na",
+        "S",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.39911,
+      "fitness_components": {
+        "energy_score": 0.47608,
+        "force_score": 0.14296,
+        "novelty_score": 0.54335,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -4.28718,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1.94518,
+      "novelty_score": 0.5434,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 55.7903,
+        "final_volume": 73.5109,
+        "volume_change_pct": 31.763,
+        "energy_delta_per_atom": -1.60644,
+        "force_reduction_pct": 46.6,
+        "max_atomic_displacement_angstrom": 0.494
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 73.511,
+      "density": 3.2086,
+      "lattice": {
+        "a": 4.0797,
+        "b": 4.5053,
+        "c": 3.9994,
+        "alpha": 89.92,
+        "beta": 89.92,
+        "gamma": 89.95
+      },
+      "sites": [
+        {
+          "species": "Na",
+          "frac_coords": [
+            0.05838,
+            0.13332,
+            0.10892
+          ],
+          "coords": [
+            0.23875,
+            0.60108,
+            0.43618
+          ]
+        },
+        {
+          "species": "Na",
+          "frac_coords": [
+            0.15331,
+            0.11778,
+            0.62981
+          ],
+          "coords": [
+            0.62755,
+            0.53282,
+            2.51964
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.23083,
+            0.63115,
+            0.2047
+          ],
+          "coords": [
+            0.94348,
+            2.84454,
+            0.82115
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.13183,
+            0.62246,
+            0.55747
+          ],
+          "coords": [
+            0.54061,
+            2.8063,
+            2.23171
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.57614,
+            0.11246,
+            0.14016
+          ],
+          "coords": [
+            2.35112,
+            0.50804,
+            0.56257
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.6453,
+            0.11531,
+            0.62491
+          ],
+          "coords": [
+            2.63475,
+            0.52248,
+            2.5015
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.58228,
+            0.61063,
+            0.12652
+          ],
+          "coords": [
+            2.37702,
+            2.75243,
+            0.50944
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Na2SO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.07973710\n_cell_length_b   4.50530257\n_cell_length_c   3.99941397\n_cell_angle_alpha   89.92038893\n_cell_angle_beta   89.91558023\n_cell_angle_gamma   89.95382151\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Na2SO4\n_chemical_formula_sum   'Na2 S1 O4'\n_cell_volume   73.51085404\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Na  Na0  1  0.05838332  0.13332017  0.10892294  1\n  Na  Na1  1  0.15330677  0.11778361  0.62980715  1\n  S  S2  1  0.23083268  0.63115169  0.20470129  1\n  O  O3  1  0.13182883  0.62246210  0.55747186  1\n  O  O4  1  0.57614085  0.11245838  0.14015706  1\n  O  O5  1  0.64530335  0.11530941  0.62490739  1\n  O  O6  1  0.58228037  0.61063094  0.12651660  1\n",
+      "poscar": "Na2 S1 O4\n1.0\n   4.0797356858481555    0.0016630122689747    0.0029550608982169\n   0.0017925909875712    4.5053013205466987    0.0028291690826803\n   0.0029946272940468    0.0030444064942231    3.9994116926251122\nNa S O\n2 1 4\ndirect\n   0.0583833194860091    0.1333201701534640    0.1089229445312900 Na\n   0.1533067708704506    0.1177836068563354    0.6298071464278461 Na\n   0.2308326801785988    0.6311516878729416    0.2047012885968049 S\n   0.1318288314913353    0.6224621018159429    0.5574718565517789 O\n   0.5761408543191602    0.1124583820042045    0.1401570618121785 O\n   0.6453033525189937    0.1153094076453282    0.6249073864529076 O\n   0.5822803685146732    0.6106309351975425    0.1265165981481856 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.4675,
+        "min_radius_ratio": 0.5433,
+        "volume_per_atom": 10.5016,
+        "density": 3.2086,
+        "formula": "Na2SO4",
+        "elements": [
+          "Na",
+          "S",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.28718,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Na2SO4_g0_b3ab8d9ecb3e.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Na2SO4_g0_b3ab8d9ecb3e.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Na2SO4_g0_b3ab8d9ecb3e.json"
+      }
+    },
+    {
+      "candidate_id": "g0_8afaa1397e1a",
+      "fingerprint": "646b43656654",
+      "formula": "Na2SO4",
+      "full_formula": "Na2 S1 O4",
+      "elements": [
+        "Na",
+        "S",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.36834,
+      "fitness_components": {
+        "energy_score": 0.49552,
+        "force_score": 0.20686,
+        "novelty_score": 0.26669,
+        "symmetry_score": 0.02183
+      },
+      "energy_per_atom": -4.46021,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1.5757,
+      "novelty_score": 0.2667,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 90.4207,
+        "final_volume": 94.8078,
+        "volume_change_pct": 4.852,
+        "energy_delta_per_atom": -1.01246,
+        "force_reduction_pct": 58.0,
+        "max_atomic_displacement_angstrom": 0.5626
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm",
+      "spacegroup_number": 6,
+      "volume": 94.808,
+      "density": 2.4878,
+      "lattice": {
+        "a": 4.2391,
+        "b": 4.6255,
+        "c": 4.8354,
+        "alpha": 89.9,
+        "beta": 90.55,
+        "gamma": 90.01
+      },
+      "sites": [
+        {
+          "species": "Na",
+          "frac_coords": [
+            0.15811,
+            0.13281,
+            0.17417
+          ],
+          "coords": [
+            0.66621,
+            0.61507,
+            0.83945
+          ]
+        },
+        {
+          "species": "Na",
+          "frac_coords": [
+            0.14985,
+            0.13942,
+            0.64116
+          ],
+          "coords": [
+            0.62055,
+            0.64773,
+            3.09768
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.21693,
+            0.63395,
+            0.01073
+          ],
+          "coords": [
+            0.91919,
+            2.93231,
+            0.0499
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.14972,
+            0.63535,
+            0.71059
+          ],
+          "coords": [
+            0.61826,
+            2.94197,
+            3.43532
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.66245,
+            0.13173,
+            0.12454
+          ],
+          "coords": [
+            2.8053,
+            0.60972,
+            0.5892
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.64995,
+            0.13267,
+            0.62544
+          ],
+          "coords": [
+            2.74088,
+            0.61634,
+            3.01149
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5597,
+            0.63213,
+            0.10178
+          ],
+          "coords": [
+            2.37014,
+            2.92421,
+            0.48315
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Na2SO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.23912825\n_cell_length_b   4.62548078\n_cell_length_c   4.83538326\n_cell_angle_alpha   89.89929673\n_cell_angle_beta   90.54609329\n_cell_angle_gamma   90.00653440\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Na2SO4\n_chemical_formula_sum   'Na2 S1 O4'\n_cell_volume   94.80777164\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Na  Na0  1  0.15810675  0.13281296  0.17416887  1\n  Na  Na1  1  0.14985089  0.13941864  0.64115533  1\n  S  S2  1  0.21693343  0.63394780  0.01073300  1\n  O  O3  1  0.14971549  0.63535318  0.71059048  1\n  O  O4  1  0.66244997  0.13172972  0.12454021  1\n  O  O5  1  0.64995195  0.13267281  0.62544446  1\n  O  O6  1  0.55970488  0.63212533  0.10177823  1\n",
+      "poscar": "Na2 S1 O4\n1.0\n   4.2390792693378643   -0.0002276099188653   -0.0203759447673419\n  -0.0002607747290351    4.6254791888814806    0.0038271322010721\n  -0.0228443155168658    0.0044966370714535    4.8353272022738274\nNa S O\n2 1 4\ndirect\n   0.1581067451259938    0.1328129647213455    0.1741688700267810 Na\n   0.1498508904202653    0.1394186372111894    0.6411553293576053 Na\n   0.2169334327241458    0.6339478035006501    0.0107330036909689 S\n   0.1497154898869779    0.6353531787223269    0.7105904849810796 O\n   0.6624499702132730    0.1317297169752567    0.1245402130604677 O\n   0.6499519528035023    0.1326728125705379    0.6254444599374254 O\n   0.5597048784774975    0.6321253276926798    0.1017782250778855 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.4763,
+        "min_radius_ratio": 0.6275,
+        "volume_per_atom": 13.544,
+        "density": 2.4878,
+        "formula": "Na2SO4",
+        "elements": [
+          "Na",
+          "S",
+          "O"
+        ],
+        "spacegroup_symbol": "Pm",
+        "spacegroup_number": 6,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.46021,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Na2SO4_g0_8afaa1397e1a.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Na2SO4_g0_8afaa1397e1a.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Na2SO4_g0_8afaa1397e1a.json"
+      }
+    },
+    {
+      "candidate_id": "g1_0b2ef2d68891",
+      "fingerprint": "5879b177ecfd",
+      "formula": "Na2SO4",
+      "full_formula": "Na2 S1 O4",
+      "elements": [
+        "Na",
+        "S",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 1,
+      "origin": "crossover",
+      "operation": "crossover",
+      "mutation_strength": 1.1568,
+      "parent_ids": [
+        "g0_b3ab8d9ecb3e",
+        "g0_b3ab8d9ecb3e"
+      ],
+      "fitness": 0.36094,
+      "fitness_components": {
+        "energy_score": 0.58749,
+        "force_score": 0.14251,
+        "novelty_score": 0.04663,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -5.28573,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1.94836,
+      "novelty_score": 0.0466,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 73.5109,
+        "final_volume": 99.0672,
+        "volume_change_pct": 34.765,
+        "energy_delta_per_atom": -0.99855,
+        "force_reduction_pct": -0.16,
+        "max_atomic_displacement_angstrom": 1.1928
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 99.067,
+      "density": 2.3809,
+      "lattice": {
+        "a": 4.4342,
+        "b": 5.0896,
+        "c": 4.391,
+        "alpha": 89.12,
+        "beta": 90.34,
+        "gamma": 91.02
+      },
+      "sites": [
+        {
+          "species": "Na",
+          "frac_coords": [
+            -0.1718,
+            0.18144,
+            0.09429
+          ],
+          "coords": [
+            -0.77079,
+            0.93381,
+            0.42309
+          ]
+        },
+        {
+          "species": "Na",
+          "frac_coords": [
+            0.24353,
+            0.13836,
+            0.65174
+          ],
+          "coords": [
+            1.06356,
+            0.71449,
+            2.86495
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.34387,
+            0.69625,
+            0.20463
+          ],
+          "coords": [
+            1.49262,
+            3.53513,
+            0.92361
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.22542,
+            0.62195,
+            0.51638
+          ],
+          "coords": [
+            0.96544,
+            3.17204,
+            2.29058
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.34859,
+            -0.01458,
+            0.16374
+          ],
+          "coords": [
+            1.54359,
+            -0.08399,
+            0.71497
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.73661,
+            0.11675,
+            0.61594
+          ],
+          "coords": [
+            3.25128,
+            0.58211,
+            2.70212
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.65186,
+            0.60294,
+            0.14576
+          ],
+          "coords": [
+            2.86305,
+            3.04511,
+            0.65831
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Na2SO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.43416713\n_cell_length_b   5.08958743\n_cell_length_c   4.39098836\n_cell_angle_alpha   89.12172853\n_cell_angle_beta   90.34052043\n_cell_angle_gamma   91.02271033\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Na2SO4\n_chemical_formula_sum   'Na2 S1 O4'\n_cell_volume   99.06716271\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Na  Na0  1  -0.17180297  0.18144153  0.09428913  1\n  Na  Na1  1  0.24353448  0.13836235  0.65173517  1\n  S  S2  1  0.34386942  0.69625135  0.20463360  1\n  O  O3  1  0.22541775  0.62194894  0.51638389  1\n  O  O4  1  0.34859026  -0.01458102  0.16373942  1\n  O  O5  1  0.73660540  0.11674902  0.61594179  1\n  O  O6  1  0.65186184  0.60294412  0.14576129  1\n",
+      "poscar": "Na2 S1 O4\n1.0\n   4.4339472970852887   -0.0430725370655612   -0.0097080039225811\n  -0.0413192917583965    5.0892558003907880    0.0408448423206161\n  -0.0161737817098587    0.0319391202466599    4.3908424124918195\nNa S O\n2 1 4\ndirect\n  -0.1718029694877338    0.1814415304265217    0.0942891265420118 Na\n   0.2435344834263596    0.1383623535996287    0.6517351739837672 Na\n   0.3438694195250703    0.6962513503052186    0.2046336001866471 S\n   0.2254177470028172    0.6219489373862725    0.5163838936979182 O\n   0.3485902615482823   -0.0145810214371698    0.1637394209065613 O\n   0.7366053995165724    0.1167490191266104    0.6159417882042489 O\n   0.6518618362622782    0.6029441172430190    0.1457612890118130 O\n",
+      "rationale": "Cut-and-splice crossover (z_cut=0.48, lattice_blend=0.61).",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.4794,
+        "min_radius_ratio": 0.7498,
+        "volume_per_atom": 14.1525,
+        "density": 2.3809,
+        "formula": "Na2SO4",
+        "elements": [
+          "Na",
+          "S",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -5.28573,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Na2SO4_g1_0b2ef2d68891.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Na2SO4_g1_0b2ef2d68891.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Na2SO4_g1_0b2ef2d68891.json"
+      }
+    },
+    {
+      "candidate_id": "g1_00f6bf2ffc9d",
+      "fingerprint": "c81fcf178ab7",
+      "formula": "Na2SO4",
+      "full_formula": "Na2 S1 O4",
+      "elements": [
+        "Na",
+        "S",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.1568,
+      "parent_ids": [
+        "g0_b3ab8d9ecb3e"
+      ],
+      "fitness": 0.347,
+      "fitness_components": {
+        "energy_score": 0.57844,
+        "force_score": 0.13499,
+        "novelty_score": 0.00927,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -5.20308,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 2.00259,
+      "novelty_score": 0.0093,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 78.0103,
+        "final_volume": 98.6978,
+        "volume_change_pct": 26.519,
+        "energy_delta_per_atom": -0.8374,
+        "force_reduction_pct": 3.44,
+        "max_atomic_displacement_angstrom": 0.958
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 98.698,
+      "density": 2.3898,
+      "lattice": {
+        "a": 4.3903,
+        "b": 5.1029,
+        "c": 4.4081,
+        "alpha": 89.61,
+        "beta": 91.38,
+        "gamma": 91.35
+      },
+      "sites": [
+        {
+          "species": "Na",
+          "frac_coords": [
+            -0.1437,
+            0.18713,
+            0.0769
+          ],
+          "coords": [
+            -0.64543,
+            0.96384,
+            0.34965
+          ]
+        },
+        {
+          "species": "Na",
+          "frac_coords": [
+            0.20549,
+            0.14182,
+            0.6571
+          ],
+          "coords": [
+            0.8598,
+            0.72288,
+            2.88762
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.33675,
+            0.6977,
+            0.2056
+          ],
+          "coords": [
+            1.42777,
+            3.54508,
+            0.89941
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.22575,
+            0.61673,
+            0.51541
+          ],
+          "coords": [
+            0.92903,
+            3.14281,
+            2.26962
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.4025,
+            0.01241,
+            0.20656
+          ],
+          "coords": [
+            1.75538,
+            0.04475,
+            0.88915
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.70841,
+            0.09776,
+            0.58341
+          ],
+          "coords": [
+            3.07374,
+            0.46965,
+            2.53524
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.64287,
+            0.58957,
+            0.1475
+          ],
+          "coords": [
+            2.78072,
+            2.97581,
+            0.62521
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Na2SO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.39028741\n_cell_length_b   5.10290296\n_cell_length_c   4.40809835\n_cell_angle_alpha   89.60758074\n_cell_angle_beta   91.37581294\n_cell_angle_gamma   91.34882856\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Na2SO4\n_chemical_formula_sum   'Na2 S1 O4'\n_cell_volume   98.69777927\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Na  Na0  1  -0.14369561  0.18713008  0.07690386  1\n  Na  Na1  1  0.20549473  0.14181775  0.65709838  1\n  S  S2  1  0.33674894  0.69770400  0.20560250  1\n  O  O3  1  0.22574925  0.61673027  0.51541425  1\n  O  O4  1  0.40250104  0.01240509  0.20655732  1\n  O  O5  1  0.70840707  0.09775913  0.58341025  1\n  O  O6  1  0.64287076  0.58956997  0.14749772  1\n",
+      "poscar": "Na2 S1 O4\n1.0\n   4.3896277265451689   -0.0541881136215473   -0.0534382614689692\n  -0.0569532930533263    5.1025600655882455    0.0159922845586097\n  -0.0520009875398910    0.0157978002863392    4.4077633135797161\nNa S O\n2 1 4\ndirect\n  -0.1436956104221099    0.1871300789655943    0.0769038583498536 Na\n   0.2054947278802332    0.1418177502896099    0.6570983776064301 Na\n   0.3367489420981347    0.6977039980612568    0.2056024958233696 S\n   0.2257492545169431    0.6167302695655815    0.5154142520667805 O\n   0.4025010409987729    0.0124050883487158    0.2065573230766722 O\n   0.7084070679423637    0.0977591332632871    0.5834102541708974 O\n   0.6428707642076290    0.5895699744767363    0.1474977229813710 O\n",
+      "rationale": "Applied a uniform isotropic volume expansion of ~2% to the parent Na2SO4 structure to evaluate structural response to minor lattice dilation.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.4932,
+        "min_radius_ratio": 0.6797,
+        "volume_per_atom": 14.0997,
+        "density": 2.3898,
+        "formula": "Na2SO4",
+        "elements": [
+          "Na",
+          "S",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -5.20308,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Na2SO4_g1_00f6bf2ffc9d.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Na2SO4_g1_00f6bf2ffc9d.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Na2SO4_g1_00f6bf2ffc9d.json"
+      }
+    },
+    {
+      "candidate_id": "g0_e8e55ffa9fd2",
+      "fingerprint": "a3fb1af757ce",
+      "formula": "Na2SO4",
+      "full_formula": "Na2 S1 O4",
+      "elements": [
+        "Na",
+        "S",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.3401,
+      "fitness_components": {
+        "energy_score": 0.49282,
+        "force_score": 0.07857,
+        "novelty_score": 0.26669,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -4.43615,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 2.54373,
+      "novelty_score": 0.2667,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 90.8451,
+        "final_volume": 92.2534,
+        "volume_change_pct": 1.55,
+        "energy_delta_per_atom": -0.89483,
+        "force_reduction_pct": -12.06,
+        "max_atomic_displacement_angstrom": 0.5518
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 92.253,
+      "density": 2.5567,
+      "lattice": {
+        "a": 4.3941,
+        "b": 4.7316,
+        "c": 4.4373,
+        "alpha": 89.88,
+        "beta": 89.64,
+        "gamma": 90.01
+      },
+      "sites": [
+        {
+          "species": "Na",
+          "frac_coords": [
+            0.24026,
+            0.15561,
+            0.13209
+          ],
+          "coords": [
+            1.05747,
+            0.7368,
+            0.59026
+          ]
+        },
+        {
+          "species": "Na",
+          "frac_coords": [
+            0.1887,
+            0.18465,
+            0.62599
+          ],
+          "coords": [
+            0.83781,
+            0.8767,
+            2.78125
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.10617,
+            0.66106,
+            0.0318
+          ],
+          "coords": [
+            0.46666,
+            3.12796,
+            0.14582
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.19656,
+            0.67692,
+            0.71842
+          ],
+          "coords": [
+            0.87337,
+            3.20639,
+            3.19387
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.71884,
+            0.14969,
+            0.11856
+          ],
+          "coords": [
+            3.16018,
+            0.70848,
+            0.53695
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.69082,
+            0.15649,
+            0.5967
+          ],
+          "coords": [
+            3.04374,
+            0.74304,
+            2.65824
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.78267,
+            0.65738,
+            0.10767
+          ],
+          "coords": [
+            3.44024,
+            3.1106,
+            0.49199
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Na2SO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.39405141\n_cell_length_b   4.73160390\n_cell_length_c   4.43729624\n_cell_angle_alpha   89.87704737\n_cell_angle_beta   89.63595252\n_cell_angle_gamma   90.01259045\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Na2SO4\n_chemical_formula_sum   'Na2 S1 O4'\n_cell_volume   92.25335306\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Na  Na0  1  0.24025871  0.15560672  0.13208913  1\n  Na  Na1  1  0.18870421  0.18464698  0.62599225  1\n  S  S2  1  0.10617435  0.66105779  0.03180490  1\n  O  O3  1  0.19655762  0.67691698  0.71842129  1\n  O  O4  1  0.71883808  0.14968996  0.11856113  1\n  O  O5  1  0.69082379  0.15648598  0.59670336  1\n  O  O6  1  0.78266649  0.65738375  0.10767210  1\n",
+      "poscar": "Na2 S1 O4\n1.0\n   4.3940287119827826   -0.0005327984749004    0.0141120408246825\n  -0.0004815164703076    4.7316014146485079    0.0048251261256350\n   0.0139434540575542    0.0049985572157921    4.4372715190607384\nNa S O\n2 1 4\ndirect\n   0.2402587093293039    0.1556067239818588    0.1320891337709666 Na\n   0.1887042133648830    0.1846469794663466    0.6259922500319847 Na\n   0.1061743548960011    0.6610577869525803    0.0318049012080676 S\n   0.1965576196724420    0.6769169824585743    0.7184212907905168 O\n   0.7188380798245151    0.1496899617913565    0.1185611323070323 O\n   0.6908237911829251    0.1564859824950487    0.5967033580207656 O\n   0.7826664896592945    0.6573837482597684    0.1076721012200771 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.4455,
+        "min_radius_ratio": 0.6129,
+        "volume_per_atom": 13.1791,
+        "density": 2.5567,
+        "formula": "Na2SO4",
+        "elements": [
+          "Na",
+          "S",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.43615,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Na2SO4_g0_e8e55ffa9fd2.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Na2SO4_g0_e8e55ffa9fd2.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Na2SO4_g0_e8e55ffa9fd2.json"
+      }
+    },
+    {
+      "candidate_id": "g1_e92ef292656e",
+      "fingerprint": "997be707a43a",
+      "formula": "Na2SO4",
+      "full_formula": "Na2 S1 O4",
+      "elements": [
+        "Na",
+        "S",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.1568,
+      "parent_ids": [
+        "g0_b3ab8d9ecb3e"
+      ],
+      "fitness": 0.33456,
+      "fitness_components": {
+        "energy_score": 0.57525,
+        "force_score": 0.08161,
+        "novelty_score": 0.00927,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -5.17397,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 2.50574,
+      "novelty_score": 0.0093,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 78.9093,
+        "final_volume": 98.8515,
+        "volume_change_pct": 25.272,
+        "energy_delta_per_atom": -0.79906,
+        "force_reduction_pct": -18.04,
+        "max_atomic_displacement_angstrom": 0.9318
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 98.852,
+      "density": 2.3861,
+      "lattice": {
+        "a": 4.3869,
+        "b": 5.1047,
+        "c": 4.4169,
+        "alpha": 89.66,
+        "beta": 91.43,
+        "gamma": 91.37
+      },
+      "sites": [
+        {
+          "species": "Na",
+          "frac_coords": [
+            -0.14177,
+            0.18622,
+            0.07705
+          ],
+          "coords": [
+            -0.63669,
+            0.95937,
+            0.35076
+          ]
+        },
+        {
+          "species": "Na",
+          "frac_coords": [
+            0.20418,
+            0.14251,
+            0.65654
+          ],
+          "coords": [
+            0.85182,
+            0.72523,
+            2.89024
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.33493,
+            0.69541,
+            0.20512
+          ],
+          "coords": [
+            1.41794,
+            3.53408,
+            0.8968
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.22477,
+            0.61615,
+            0.51667
+          ],
+          "coords": [
+            0.92246,
+            3.13979,
+            2.27783
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.41183,
+            0.01794,
+            0.21401
+          ],
+          "coords": [
+            1.79375,
+            0.07186,
+            0.92244
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.70123,
+            0.09571,
+            0.57552
+          ],
+          "coords": [
+            3.03906,
+            0.4579,
+            2.50401
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.6429,
+            0.58918,
+            0.14758
+          ],
+          "coords": [
+            2.77795,
+            2.97411,
+            0.624
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Na2SO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.38685786\n_cell_length_b   5.10473177\n_cell_length_c   4.41694715\n_cell_angle_alpha   89.66034013\n_cell_angle_beta   91.43320403\n_cell_angle_gamma   91.36523441\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Na2SO4\n_chemical_formula_sum   'Na2 S1 O4'\n_cell_volume   98.85151411\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Na  Na0  1  -0.14176595  0.18621730  0.07704923  1\n  Na  Na1  1  0.20417841  0.14251307  0.65654084  1\n  S  S2  1  0.33492989  0.69541417  0.20512440  1\n  O  O3  1  0.22477047  0.61614727  0.51666993  1\n  O  O4  1  0.41183361  0.01793596  0.21400561  1\n  O  O5  1  0.70123417  0.09570808  0.57551736  1\n  O  O6  1  0.64289555  0.58918043  0.14757690  1\n",
+      "poscar": "Na2 S1 O4\n1.0\n   4.3861589616021099   -0.0549341281799745   -0.0558003926585572\n  -0.0575385273538369    5.1043890548233097    0.0137167275968499\n  -0.0541329035127914    0.0137074142113633    4.4165941449572950\nNa S O\n2 1 4\ndirect\n  -0.1417659457246689    0.1862172988585899    0.0770492344665384 Na\n   0.2041784088249880    0.1425130658867729    0.6565408391447196 Na\n   0.3349298876697243    0.6954141691348026    0.2051243977948941 S\n   0.2247704741665662    0.6161472738464460    0.5166699321842793 O\n   0.4118336145541219    0.0179359602822287    0.2140056101200169 O\n   0.7012341678430574    0.0957080779617436    0.5755173625113890 O\n   0.6428955498958714    0.5891804319587352    0.1475768979667752 O\n",
+      "rationale": "Applied a slight uniform volume expansion to the parent lattice parameters to generate a strained candidate configuration for structural relaxation exploration.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.4959,
+        "min_radius_ratio": 0.6784,
+        "volume_per_atom": 14.1216,
+        "density": 2.3861,
+        "formula": "Na2SO4",
+        "elements": [
+          "Na",
+          "S",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -5.17397,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Na2SO4_g1_e92ef292656e.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Na2SO4_g1_e92ef292656e.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Na2SO4_g1_e92ef292656e.json"
+      }
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.39911,
+      "mean_fitness": 0.36918,
+      "min_energy_per_atom": -4.46021,
+      "mean_energy_per_atom": -4.39451,
+      "diversity_score": 0.1869,
+      "mutation_rate": 0.53,
+      "mutation_strength": 1.1568,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 3,
+      "evaluated_total": 3
+    },
+    {
+      "generation": 1,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.39911,
+      "mean_fitness": 0.37148,
+      "min_energy_per_atom": -5.20308,
+      "mean_energy_per_atom": -4.65016,
+      "diversity_score": 0.2246,
+      "mutation_rate": 0.61,
+      "mutation_strength": 1.2797,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 6,
+      "evaluated_total": 6
+    }
+  ],
+  "metrics": {
+    "total_candidates": 6,
+    "valid_rate": 1.0,
+    "relaxation_success_rate": 0.0,
+    "unique_structure_count": 6,
+    "uniqueness_rate": 1.0,
+    "mean_novelty": 0.1903,
+    "diversity": 0.1727,
+    "best_fitness": 0.39911,
+    "mean_fitness": 0.35834,
+    "min_energy_per_atom": -5.28573,
+    "mean_energy_per_atom": -4.80772,
+    "min_e_above_hull": null,
+    "e_hull_available_count": 0,
+    "mean_max_force": 2.08688
+  },
+  "job_id": "job_fcd5bc22b5"
+}

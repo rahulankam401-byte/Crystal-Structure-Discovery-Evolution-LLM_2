@@ -1,0 +1,1164 @@
+{
+  "run_id": "run_1796475735_42",
+  "elements_query": "Si O",
+  "parsed_elements": [
+    "Si",
+    "O"
+  ],
+  "target_formula": "Si O",
+  "requested_formula": "",
+  "dataset_name": "auto",
+  "adaptive_mutation": true,
+  "initial_mutation_strength": 1.0,
+  "population_size": 3,
+  "generations": 1,
+  "max_candidates": 6,
+  "total_candidates_evaluated": 6,
+  "unique_candidates_count": 6,
+  "cache_hits": 6,
+  "stopped_early": false,
+  "runtime_seconds": 23.255,
+  "backend_used": "chgnet",
+  "llm_provider_used": "gemini",
+  "llm_metadata": {
+    "paper_reference_model": "meta-llama/Llama-3.1-70B-Instruct",
+    "local_70b_feasible": false,
+    "local_70b_reason": "Llama 3.1 70B requires ~140 GB VRAM in FP16 (~35-42 GB VRAM in 4-bit), exceeding local 6 GB RTX 3050 VRAM and 15.69 GB system RAM.",
+    "configured_provider": "gemini",
+    "active_model": "gemini-3.5-flash-lite",
+    "mode": "api_substitute_pretrained",
+    "is_substitute_for_paper_model": true,
+    "pretrained_only": true,
+    "temperature": 0.95,
+    "active_provider": "gemini",
+    "calls_total": 3,
+    "json_parse_success": 3,
+    "json_parse_failed": 0,
+    "total_proposals": 3,
+    "proposal_count": 3,
+    "successful_proposals": 3,
+    "rejected_proposals": 0,
+    "successful_proposal_rate": 1.0,
+    "rule_fallback_count": 0,
+    "last_error": null,
+    "fallback_used": false,
+    "fallback_label": null
+  },
+  "chgnet_metadata": {
+    "torch_installed": true,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "ase_installed": true,
+    "ase_version": "3.30.0",
+    "chgnet_installed": true,
+    "chgnet_version": "0.4.2",
+    "device_used": "cpu",
+    "checkpoint": "official_pretrained:0.3.0",
+    "pretrained_only": true,
+    "num_parameters": 412525,
+    "active_backend": "chgnet",
+    "screening_count": 6,
+    "incompatible_count": 0,
+    "unsupported_elements": [],
+    "evaluation_notice": null,
+    "cache_hits": 6,
+    "cache_misses": 12,
+    "relaxation_count": 6,
+    "relaxation_converged_count": 0,
+    "relaxation_success_rate": 0.0
+  },
+  "reference_ids": [
+    "mp-1265",
+    "mp-2133",
+    "mp-2657"
+  ],
+  "selected_reference": {
+    "crystal_id": "mp20__train__mp-1265",
+    "material_id": "mp-1265",
+    "formula": "MgO",
+    "atom_count": 8,
+    "dataset_name": "mp20",
+    "selection_mode": "user_selected",
+    "match_mode": "subset_match",
+    "missing_elements": [],
+    "notice": "All requested elements (O, Si) exist individually across datasets (15 subset match(es)), though no single entry contains the full combination; compatible templates & stoichiometry-aware prototype synthesis will be used."
+  },
+  "request_parameters": {
+    "elements_query": "Si O",
+    "parsed_elements": [
+      "Si",
+      "O"
+    ],
+    "target_formula": null,
+    "dataset_name": "auto",
+    "reference_crystal_id": "mp20__train__mp-1265",
+    "population_size": 3,
+    "generations": 1,
+    "initial_mutation_strength": 1.0,
+    "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+    "adaptive_mutation": true,
+    "seed": 42,
+    "llm_provider": "gemini"
+  },
+  "compatibility_report": {
+    "reference_match_mode": "subset_match",
+    "missing_from_datasets": [],
+    "reference_notice": "All requested elements (O, Si) exist individually across datasets (15 subset match(es)), though no single entry contains the full combination; compatible templates & stoichiometry-aware prototype synthesis will be used.",
+    "chgnet_supported": true,
+    "chgnet_unsupported_elements": [],
+    "chgnet_notice": null,
+    "gemini_error": null,
+    "fallback_used": false
+  },
+  "energy_distribution": [
+    {
+      "candidate_id": "g1_f671ffecf06d",
+      "formula": "SiO2",
+      "energy_per_atom": -8.09933,
+      "fitness": 0.67807,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_8499434e6343",
+      "formula": "SiO2",
+      "energy_per_atom": -8.11246,
+      "fitness": 0.67592,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_8da22d1f6ca2",
+      "formula": "SiO2",
+      "energy_per_atom": -8.12259,
+      "fitness": 0.67576,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g0_95ed7fe3513d",
+      "formula": "SiO2",
+      "energy_per_atom": -7.55363,
+      "fitness": 0.55997,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_61b1119ebf0d",
+      "formula": "SiO",
+      "energy_per_atom": -6.3542,
+      "fitness": 0.53401,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_5817e0229a75",
+      "formula": "SiO",
+      "energy_per_atom": -6.18605,
+      "fitness": 0.50443,
+      "generation": 0
+    }
+  ],
+  "best_candidate": {
+    "candidate_id": "g1_f671ffecf06d",
+    "fingerprint": "b8428b5bf7c7",
+    "formula": "SiO2",
+    "full_formula": "Si1 O2",
+    "elements": [
+      "Si",
+      "O"
+    ],
+    "atom_count": 3,
+    "num_sites": 3,
+    "generation": 1,
+    "origin": "mutation:gemini",
+    "operation": "atomic_displacement",
+    "mutation_strength": 1.0,
+    "parent_ids": [
+      "g0_95ed7fe3513d"
+    ],
+    "fitness": 0.67807,
+    "fitness_components": {
+      "energy_score": 0.83475,
+      "force_score": 0.83429,
+      "novelty_score": 0.13604,
+      "symmetry_score": 0.49782
+    },
+    "energy_per_atom": -8.09933,
+    "e_above_hull": null,
+    "e_hull_status": "unavailable",
+    "max_force": 0.18118,
+    "novelty_score": 0.136,
+    "is_valid": true,
+    "relaxation_status": "max_steps_reached",
+    "relaxation_comparison": {
+      "initial_volume": 39.266,
+      "final_volume": 32.6406,
+      "volume_change_pct": -16.873,
+      "energy_delta_per_atom": -0.4987,
+      "force_reduction_pct": 90.58,
+      "max_atomic_displacement_angstrom": 0.3808
+    },
+    "backend_used": "chgnet",
+    "chgnet_compatible": true,
+    "compatibility_reasons": [],
+    "validation_reasons": [],
+    "spacegroup_symbol": "P-4m2",
+    "spacegroup_number": 115,
+    "volume": 32.641,
+    "density": 3.0567,
+    "lattice": {
+      "a": 3.9487,
+      "b": 2.8743,
+      "c": 2.876,
+      "alpha": 90.02,
+      "beta": 89.62,
+      "gamma": 90.05
+    },
+    "sites": [
+      {
+        "species": "Si",
+        "frac_coords": [
+          0.15688,
+          0.12131,
+          0.12478
+        ],
+        "coords": [
+          0.62062,
+          0.34833,
+          0.36066
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.36387,
+          0.1206,
+          0.62206
+        ],
+        "coords": [
+          1.44321,
+          0.34566,
+          1.79324
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          -0.05015,
+          0.62098,
+          0.11963
+        ],
+        "coords": [
+          -0.19758,
+          1.7849,
+          0.34322
+        ]
+      }
+    ],
+    "cif": "# generated using pymatgen\ndata_SiO2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.94869212\n_cell_length_b   2.87429483\n_cell_length_c   2.87596505\n_cell_angle_alpha   90.01901694\n_cell_angle_beta   89.61981325\n_cell_angle_gamma   90.05056976\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   SiO2\n_chemical_formula_sum   'Si1 O2'\n_cell_volume   32.64062288\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Si  Si0  1  0.15687781  0.12130714  0.12478165  1\n  O  O1  1  0.36387107  0.12060186  0.62206347  1\n  O  O2  1  -0.05015204  0.62098201  0.11962695  1\n",
+    "poscar": "Si1 O2\n1.0\n   3.9486743545770593   -0.0017031875707716    0.0117233156358549\n  -0.0012960226317356    2.8742945119283934   -0.0003680313942405\n   0.0105447263892338   -0.0005815591793458    2.8759456609465786\nSi O\n1 2\ndirect\n   0.1568778069867870    0.1213071396544392    0.1247816492959376 Si\n   0.3638710660947393    0.1206018596622977    0.6220634687231714 O\n  -0.0501520402228613    0.6209820146931938    0.1196269502804568 O\n",
+    "rationale": "Applied small targeted atomic displacements to oxygen positions to explore local minima near the baseline SiO2 structure.",
+    "validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "min_distance": 1.652,
+      "min_radius_ratio": 0.9717,
+      "volume_per_atom": 10.8802,
+      "density": 3.0567,
+      "formula": "SiO2",
+      "elements": [
+        "Si",
+        "O"
+      ],
+      "spacegroup_symbol": "P-4m2",
+      "spacegroup_number": 115,
+      "composition_match": true,
+      "element_compatible": true,
+      "charge_balanced_heuristic": true
+    },
+    "stability": {
+      "predicted_energy_per_atom": -8.09933,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "stability_label": "hull_unavailable",
+      "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+      "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+    },
+    "export_paths": {
+      "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\SiO2_g1_f671ffecf06d.cif",
+      "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\SiO2_g1_f671ffecf06d.vasp",
+      "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\SiO2_g1_f671ffecf06d.json"
+    }
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "g1_f671ffecf06d",
+      "fingerprint": "b8428b5bf7c7",
+      "formula": "SiO2",
+      "full_formula": "Si1 O2",
+      "elements": [
+        "Si",
+        "O"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "atomic_displacement",
+      "mutation_strength": 1.0,
+      "parent_ids": [
+        "g0_95ed7fe3513d"
+      ],
+      "fitness": 0.67807,
+      "fitness_components": {
+        "energy_score": 0.83475,
+        "force_score": 0.83429,
+        "novelty_score": 0.13604,
+        "symmetry_score": 0.49782
+      },
+      "energy_per_atom": -8.09933,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.18118,
+      "novelty_score": 0.136,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 39.266,
+        "final_volume": 32.6406,
+        "volume_change_pct": -16.873,
+        "energy_delta_per_atom": -0.4987,
+        "force_reduction_pct": 90.58,
+        "max_atomic_displacement_angstrom": 0.3808
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P-4m2",
+      "spacegroup_number": 115,
+      "volume": 32.641,
+      "density": 3.0567,
+      "lattice": {
+        "a": 3.9487,
+        "b": 2.8743,
+        "c": 2.876,
+        "alpha": 90.02,
+        "beta": 89.62,
+        "gamma": 90.05
+      },
+      "sites": [
+        {
+          "species": "Si",
+          "frac_coords": [
+            0.15688,
+            0.12131,
+            0.12478
+          ],
+          "coords": [
+            0.62062,
+            0.34833,
+            0.36066
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.36387,
+            0.1206,
+            0.62206
+          ],
+          "coords": [
+            1.44321,
+            0.34566,
+            1.79324
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.05015,
+            0.62098,
+            0.11963
+          ],
+          "coords": [
+            -0.19758,
+            1.7849,
+            0.34322
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_SiO2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.94869212\n_cell_length_b   2.87429483\n_cell_length_c   2.87596505\n_cell_angle_alpha   90.01901694\n_cell_angle_beta   89.61981325\n_cell_angle_gamma   90.05056976\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   SiO2\n_chemical_formula_sum   'Si1 O2'\n_cell_volume   32.64062288\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Si  Si0  1  0.15687781  0.12130714  0.12478165  1\n  O  O1  1  0.36387107  0.12060186  0.62206347  1\n  O  O2  1  -0.05015204  0.62098201  0.11962695  1\n",
+      "poscar": "Si1 O2\n1.0\n   3.9486743545770593   -0.0017031875707716    0.0117233156358549\n  -0.0012960226317356    2.8742945119283934   -0.0003680313942405\n   0.0105447263892338   -0.0005815591793458    2.8759456609465786\nSi O\n1 2\ndirect\n   0.1568778069867870    0.1213071396544392    0.1247816492959376 Si\n   0.3638710660947393    0.1206018596622977    0.6220634687231714 O\n  -0.0501520402228613    0.6209820146931938    0.1196269502804568 O\n",
+      "rationale": "Applied small targeted atomic displacements to oxygen positions to explore local minima near the baseline SiO2 structure.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.652,
+        "min_radius_ratio": 0.9717,
+        "volume_per_atom": 10.8802,
+        "density": 3.0567,
+        "formula": "SiO2",
+        "elements": [
+          "Si",
+          "O"
+        ],
+        "spacegroup_symbol": "P-4m2",
+        "spacegroup_number": 115,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -8.09933,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\SiO2_g1_f671ffecf06d.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\SiO2_g1_f671ffecf06d.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\SiO2_g1_f671ffecf06d.json"
+      }
+    },
+    {
+      "candidate_id": "g1_8499434e6343",
+      "fingerprint": "26ce74686923",
+      "formula": "SiO2",
+      "full_formula": "Si1 O2",
+      "elements": [
+        "Si",
+        "O"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.0,
+      "parent_ids": [
+        "g0_95ed7fe3513d"
+      ],
+      "fitness": 0.67592,
+      "fitness_components": {
+        "energy_score": 0.83557,
+        "force_score": 0.85611,
+        "novelty_score": 0.1012,
+        "symmetry_score": 0.49782
+      },
+      "energy_per_atom": -8.11246,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.15535,
+      "novelty_score": 0.1012,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 46.6294,
+        "final_volume": 33.0029,
+        "volume_change_pct": -29.223,
+        "energy_delta_per_atom": -0.77678,
+        "force_reduction_pct": 81.53,
+        "max_atomic_displacement_angstrom": 0.4384
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P-4m2",
+      "spacegroup_number": 115,
+      "volume": 33.003,
+      "density": 3.0231,
+      "lattice": {
+        "a": 4.1444,
+        "b": 2.8214,
+        "c": 2.8225,
+        "alpha": 90.03,
+        "beta": 89.65,
+        "gamma": 90.05
+      },
+      "sites": [
+        {
+          "species": "Si",
+          "frac_coords": [
+            0.1569,
+            0.12141,
+            0.125
+          ],
+          "coords": [
+            0.65131,
+            0.34217,
+            0.35453
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.36335,
+            0.12049,
+            0.62221
+          ],
+          "coords": [
+            1.51159,
+            0.33885,
+            1.76027
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.04966,
+            0.621,
+            0.11926
+          ],
+          "coords": [
+            -0.20535,
+            1.75206,
+            0.33572
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_SiO2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.14440750\n_cell_length_b   2.82136784\n_cell_length_c   2.82252886\n_cell_angle_alpha   90.02527032\n_cell_angle_beta   89.65185923\n_cell_angle_gamma   90.04686312\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   SiO2\n_chemical_formula_sum   'Si1 O2'\n_cell_volume   33.00291882\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Si  Si0  1  0.15690252  0.12140795  0.12499969  1\n  O  O1  1  0.36335032  0.12048753  0.62221236  1\n  O  O2  1  -0.04965603  0.62099554  0.11926000  1\n",
+      "poscar": "Si1 O2\n1.0\n   4.1443915620081810   -0.0017786397884322    0.0113569704837604\n  -0.0010953785516446    2.8213675831231617   -0.0005221004580041\n   0.0094153123893168   -0.0007189092329867    2.8225130645831711\nSi O\n1 2\ndirect\n   0.1569025185432205    0.1214079503091660    0.1249996929384271 Si\n   0.3633503205448180    0.1204875268128587    0.6222123629869563 O\n  -0.0496560265093621    0.6209955397447051    0.1192599966230091 O\n",
+      "rationale": "Applied a uniform volume expansion to the parent SiO2 crystal structure to generate an expanded candidate configuration for structural searching.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.6481,
+        "min_radius_ratio": 0.9695,
+        "volume_per_atom": 11.001,
+        "density": 3.0231,
+        "formula": "SiO2",
+        "elements": [
+          "Si",
+          "O"
+        ],
+        "spacegroup_symbol": "P-4m2",
+        "spacegroup_number": 115,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -8.11246,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\SiO2_g1_8499434e6343.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\SiO2_g1_8499434e6343.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\SiO2_g1_8499434e6343.json"
+      }
+    },
+    {
+      "candidate_id": "g1_8da22d1f6ca2",
+      "fingerprint": "c8c1c52e2faf",
+      "formula": "SiO2",
+      "full_formula": "Si1 O2",
+      "elements": [
+        "Si",
+        "O"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.0,
+      "parent_ids": [
+        "g0_95ed7fe3513d"
+      ],
+      "fitness": 0.67576,
+      "fitness_components": {
+        "energy_score": 0.83619,
+        "force_score": 0.85363,
+        "novelty_score": 0.1012,
+        "symmetry_score": 0.49782
+      },
+      "energy_per_atom": -8.12259,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.15826,
+      "novelty_score": 0.1012,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 52.263,
+        "final_volume": 34.2129,
+        "volume_change_pct": -34.537,
+        "energy_delta_per_atom": -1.04033,
+        "force_reduction_pct": 73.44,
+        "max_atomic_displacement_angstrom": 0.426
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P-4m2",
+      "spacegroup_number": 115,
+      "volume": 34.213,
+      "density": 2.9162,
+      "lattice": {
+        "a": 4.3028,
+        "b": 2.8192,
+        "c": 2.8205,
+        "alpha": 90.02,
+        "beta": 89.56,
+        "gamma": 90.05
+      },
+      "sites": [
+        {
+          "species": "Si",
+          "frac_coords": [
+            0.15691,
+            0.1215,
+            0.12528
+          ],
+          "coords": [
+            0.67657,
+            0.34211,
+            0.35549
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.35659,
+            0.12035,
+            0.62181
+          ],
+          "coords": [
+            1.54205,
+            0.33812,
+            1.75876
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.0429,
+            0.62104,
+            0.11938
+          ],
+          "coords": [
+            -0.18385,
+            1.75082,
+            0.33582
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_SiO2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.30279577\n_cell_length_b   2.81915777\n_cell_length_c   2.82054907\n_cell_angle_alpha   90.02391045\n_cell_angle_beta   89.55617249\n_cell_angle_gamma   90.05307554\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   SiO2\n_chemical_formula_sum   'Si1 O2'\n_cell_volume   34.21294991\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Si  Si0  1  0.15690679  0.12149903  0.12528038  1\n  O  O1  1  0.35658959  0.12035022  0.62180974  1\n  O  O2  1  -0.04289954  0.62104175  0.11938196  1\n",
+      "poscar": "Si1 O2\n1.0\n   4.3027725171551712   -0.0020648789404378    0.0139941012552546\n  -0.0012570606144773    2.8191574511723094   -0.0004797737793734\n   0.0126749438943482   -0.0006914032781403    2.8205205067699310\nSi O\n1 2\ndirect\n   0.1569067893605279    0.1214990325529830    0.1252803770890698 Si\n   0.3565895910880632    0.1203502205262864    0.6218097368756846 O\n  -0.0428995434588782    0.6210417480971696    0.1193819580572078 O\n",
+      "rationale": "Applied a uniform volume expansion of approximately 10% to the parent SiO2 structure to explore expanded atomic coordination and interstitial space.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.6487,
+        "min_radius_ratio": 0.9698,
+        "volume_per_atom": 11.4043,
+        "density": 2.9162,
+        "formula": "SiO2",
+        "elements": [
+          "Si",
+          "O"
+        ],
+        "spacegroup_symbol": "P-4m2",
+        "spacegroup_number": 115,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -8.12259,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\SiO2_g1_8da22d1f6ca2.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\SiO2_g1_8da22d1f6ca2.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\SiO2_g1_8da22d1f6ca2.json"
+      }
+    },
+    {
+      "candidate_id": "g0_95ed7fe3513d",
+      "fingerprint": "cf5a0dc2adf9",
+      "formula": "SiO2",
+      "full_formula": "Si1 O2",
+      "elements": [
+        "Si",
+        "O"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.55997,
+      "fitness_components": {
+        "energy_score": 0.79805,
+        "force_score": 0.13947,
+        "novelty_score": 0.46027,
+        "symmetry_score": 0.02183
+      },
+      "energy_per_atom": -7.55363,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1.96989,
+      "novelty_score": 0.4603,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 46.438,
+        "final_volume": 39.266,
+        "volume_change_pct": -15.444,
+        "energy_delta_per_atom": -0.86717,
+        "force_reduction_pct": -20.63,
+        "max_atomic_displacement_angstrom": 0.3656
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm",
+      "spacegroup_number": 6,
+      "volume": 39.266,
+      "density": 2.5409,
+      "lattice": {
+        "a": 3.7337,
+        "b": 3.2468,
+        "c": 3.2391,
+        "alpha": 89.97,
+        "beta": 89.85,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Si",
+          "frac_coords": [
+            0.15694,
+            0.12022,
+            0.11284
+          ],
+          "coords": [
+            0.58655,
+            0.39042,
+            0.36623
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.25837,
+            0.12331,
+            0.61604
+          ],
+          "coords": [
+            0.9679,
+            0.4008,
+            1.99657
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.05529,
+            0.61936,
+            0.13759
+          ],
+          "coords": [
+            0.20715,
+            2.011,
+            0.44643
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_SiO2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.73374115\n_cell_length_b   3.24676366\n_cell_length_c   3.23909194\n_cell_angle_alpha   89.97276325\n_cell_angle_beta   89.84616627\n_cell_angle_gamma   89.99868497\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   SiO2\n_chemical_formula_sum   'Si1 O2'\n_cell_volume   39.26598922\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Si  Si0  1  0.15693622  0.12022119  0.11283998  1\n  O  O1  1  0.25836877  0.12331268  0.61604477  1\n  O  O2  1  0.05529184  0.61935714  0.13758732  1\n",
+      "poscar": "Si1 O2\n1.0\n   3.7337390077497727    0.0001077947363464    0.0039952729209231\n  -0.0000201694307221    3.2467635361661116    0.0008902401967680\n   0.0052306569742464    0.0006516670901584    3.2390876514898976\nSi O\n1 2\ndirect\n   0.1569362194266439    0.1202211903471771    0.1128399763940971 Si\n   0.2583687678329891    0.1233126796745879    0.6160447700646943 O\n   0.0552918425923540    0.6193571443128401    0.1375873206417965 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.6522,
+        "min_radius_ratio": 0.9719,
+        "volume_per_atom": 13.0887,
+        "density": 2.5409,
+        "formula": "SiO2",
+        "elements": [
+          "Si",
+          "O"
+        ],
+        "spacegroup_symbol": "Pm",
+        "spacegroup_number": 6,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -7.55363,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\SiO2_g0_95ed7fe3513d.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\SiO2_g0_95ed7fe3513d.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\SiO2_g0_95ed7fe3513d.json"
+      }
+    },
+    {
+      "candidate_id": "g0_61b1119ebf0d",
+      "fingerprint": "4fee68f558b0",
+      "formula": "SiO",
+      "full_formula": "Si2 O2",
+      "elements": [
+        "Si",
+        "O"
+      ],
+      "atom_count": 4,
+      "num_sites": 4,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.53401,
+      "fitness_components": {
+        "energy_score": 0.69728,
+        "force_score": 0.29227,
+        "novelty_score": 0.46027,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -6.3542,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1.23007,
+      "novelty_score": 0.4603,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 30.7597,
+        "final_volume": 57.9921,
+        "volume_change_pct": 88.533,
+        "energy_delta_per_atom": -1.46276,
+        "force_reduction_pct": -11.45,
+        "max_atomic_displacement_angstrom": 0.3857
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 57.992,
+      "density": 2.5246,
+      "lattice": {
+        "a": 3.3443,
+        "b": 3.6219,
+        "c": 5.1757,
+        "alpha": 88.03,
+        "beta": 89.86,
+        "gamma": 112.22
+      },
+      "sites": [
+        {
+          "species": "Si",
+          "frac_coords": [
+            0.73882,
+            0.28227,
+            0.50342
+          ],
+          "coords": [
+            2.03881,
+            1.10044,
+            2.62182
+          ]
+        },
+        {
+          "species": "Si",
+          "frac_coords": [
+            0.27004,
+            0.73249,
+            1.00122
+          ],
+          "coords": [
+            -0.21299,
+            2.55901,
+            5.22182
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.68378,
+            0.31945,
+            0.95142
+          ],
+          "coords": [
+            1.80007,
+            1.26342,
+            4.94202
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.31005,
+            0.69046,
+            0.32041
+          ],
+          "coords": [
+            -0.01808,
+            2.35191,
+            1.69671
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_SiO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.34425404\n_cell_length_b   3.62189359\n_cell_length_c   5.17572551\n_cell_angle_alpha   88.03273621\n_cell_angle_beta   89.86377241\n_cell_angle_gamma   112.22314969\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   SiO\n_chemical_formula_sum   'Si2 O2'\n_cell_volume   57.99210872\n_cell_formula_units_Z   2\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Si  Si0  1  0.73882041  0.28226967  0.50341552  1\n  Si  Si1  1  0.27004258  0.73248594  1.00122038  1\n  O  O2  1  0.68377923  0.31945332  0.95142463  1\n  O  O3  1  0.31005050  0.69045535  0.32041423  1\n",
+      "poscar": "Si2 O2\n1.0\n   3.3404461243368662    0.1595361858653936    0.0017185914889404\n  -1.5282469209387650    3.2832174379087800    0.0552970235163417\n   0.0043621307082063    0.1108818580065910    5.1745358018450034\nSi O\n2 2\ndirect\n   0.7388204091790941    0.2822696700057237    0.5034155205945617 Si\n   0.2700425831761464    0.7324859376440583    1.0012203846960384 Si\n   0.6837792344806405    0.3194533205664813    0.9514246283995536 O\n   0.3100504995774889    0.6904553461469708    0.3204142345590693 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.6642,
+        "min_radius_ratio": 0.9789,
+        "volume_per_atom": 14.498,
+        "density": 2.5246,
+        "formula": "SiO",
+        "elements": [
+          "Si",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.3542,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\SiO_g0_61b1119ebf0d.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\SiO_g0_61b1119ebf0d.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\SiO_g0_61b1119ebf0d.json"
+      }
+    },
+    {
+      "candidate_id": "g0_5817e0229a75",
+      "fingerprint": "d2c28517a3fe",
+      "formula": "SiO",
+      "full_formula": "Si2 O2",
+      "elements": [
+        "Si",
+        "O"
+      ],
+      "atom_count": 4,
+      "num_sites": 4,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.50443,
+      "fitness_components": {
+        "energy_score": 0.68108,
+        "force_score": 0.19764,
+        "novelty_score": 0.24956,
+        "symmetry_score": 0.80786
+      },
+      "energy_per_atom": -6.18605,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1.62128,
+      "novelty_score": 0.2496,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 31.5775,
+        "final_volume": 61.1274,
+        "volume_change_pct": 93.579,
+        "energy_delta_per_atom": -1.22538,
+        "force_reduction_pct": -362.48,
+        "max_atomic_displacement_angstrom": 0.1419
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P6_3mc",
+      "spacegroup_number": 186,
+      "volume": 61.127,
+      "density": 2.3952,
+      "lattice": {
+        "a": 3.5637,
+        "b": 3.5638,
+        "c": 5.5576,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 120.0
+      },
+      "sites": [
+        {
+          "species": "Si",
+          "frac_coords": [
+            0.66668,
+            0.33334,
+            0.5255
+          ],
+          "coords": [
+            1.78191,
+            1.02878,
+            2.92057
+          ]
+        },
+        {
+          "species": "Si",
+          "frac_coords": [
+            0.33332,
+            0.66666,
+            0.02549
+          ],
+          "coords": [
+            -4e-05,
+            2.05753,
+            0.14165
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.66669,
+            0.33334,
+            0.85655
+          ],
+          "coords": [
+            1.78193,
+            1.02879,
+            4.76039
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.33331,
+            0.66666,
+            0.35646
+          ],
+          "coords": [
+            -8e-05,
+            2.05751,
+            1.98109
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_SiO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.56374059\n_cell_length_b   3.56377785\n_cell_length_c   5.55763733\n_cell_angle_alpha   89.99996065\n_cell_angle_beta   89.99984234\n_cell_angle_gamma   120.00042885\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   SiO\n_chemical_formula_sum   'Si2 O2'\n_cell_volume   61.12736378\n_cell_formula_units_Z   2\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Si  Si0  1  0.66668086  0.33333965  0.52550462  1\n  Si  Si1  1  0.33332304  0.66666296  0.02548614  1\n  O  O2  1  0.66668643  0.33334124  0.85654783  1\n  O  O3  1  0.33330964  0.66665614  0.35646144  1\n",
+      "poscar": "Si2 O2\n1.0\n   3.5637405923487426   -0.0000240930752636    0.0000048648900766\n  -1.7818911613931028    3.0863208633299712    0.0000012138175115\n   0.0000077060167103    0.0000066704499518    5.5576373322768280\nSi O\n2 2\ndirect\n   0.6666808604560361    0.3333396463534711    0.5255046201136427 Si\n   0.3333230398042072    0.6666629556352739    0.0254861420088771 Si\n   0.6666864256607640    0.3333412431320243    0.8565478297518245 O\n   0.3333096383034523    0.6666561405269037    0.3564614361204015 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.8394,
+        "min_radius_ratio": 1.082,
+        "volume_per_atom": 15.2818,
+        "density": 2.3952,
+        "formula": "SiO",
+        "elements": [
+          "Si",
+          "O"
+        ],
+        "spacegroup_symbol": "P6_3mc",
+        "spacegroup_number": 186,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.18605,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\SiO_g0_5817e0229a75.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\SiO_g0_5817e0229a75.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\SiO_g0_5817e0229a75.json"
+      }
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.55997,
+      "mean_fitness": 0.5328,
+      "min_energy_per_atom": -7.55363,
+      "mean_energy_per_atom": -6.69796,
+      "diversity_score": 0.3989,
+      "mutation_rate": 0.45,
+      "mutation_strength": 1.0,
+      "adaptive_regime": "steady",
+      "unique_candidates_total": 3,
+      "evaluated_total": 3
+    },
+    {
+      "generation": 1,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.67807,
+      "mean_fitness": 0.62933,
+      "min_energy_per_atom": -8.11246,
+      "mean_energy_per_atom": -7.522,
+      "diversity_score": 0.2794,
+      "mutation_rate": 0.45,
+      "mutation_strength": 1.0,
+      "adaptive_regime": "steady",
+      "unique_candidates_total": 6,
+      "evaluated_total": 6
+    }
+  ],
+  "metrics": {
+    "total_candidates": 6,
+    "valid_rate": 1.0,
+    "relaxation_success_rate": 0.0,
+    "unique_structure_count": 6,
+    "uniqueness_rate": 1.0,
+    "mean_novelty": 0.2514,
+    "diversity": 0.2721,
+    "best_fitness": 0.67807,
+    "mean_fitness": 0.60469,
+    "min_energy_per_atom": -8.12259,
+    "mean_energy_per_atom": -7.40471,
+    "min_e_above_hull": null,
+    "e_hull_available_count": 0,
+    "mean_max_force": 0.88601
+  },
+  "job_id": "job_273f5d4b74"
+}

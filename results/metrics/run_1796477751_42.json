@@ -1,0 +1,1333 @@
+{
+  "run_id": "run_1796477751_42",
+  "elements_query": "Mo S",
+  "parsed_elements": [
+    "Mo",
+    "S"
+  ],
+  "target_formula": "Mo S",
+  "requested_formula": "",
+  "dataset_name": "auto",
+  "adaptive_mutation": true,
+  "initial_mutation_strength": 1.0,
+  "population_size": 3,
+  "generations": 1,
+  "max_candidates": 6,
+  "total_candidates_evaluated": 6,
+  "unique_candidates_count": 6,
+  "cache_hits": 6,
+  "stopped_early": false,
+  "runtime_seconds": 19.288,
+  "backend_used": "chgnet",
+  "llm_provider_used": "gemini",
+  "llm_metadata": {
+    "paper_reference_model": "meta-llama/Llama-3.1-70B-Instruct",
+    "local_70b_feasible": false,
+    "local_70b_reason": "Llama 3.1 70B requires ~140 GB VRAM in FP16 (~35-42 GB VRAM in 4-bit), exceeding local 6 GB RTX 3050 VRAM and 15.69 GB system RAM.",
+    "configured_provider": "gemini",
+    "active_model": "gemini-3.5-flash-lite",
+    "mode": "api_substitute_pretrained",
+    "is_substitute_for_paper_model": true,
+    "pretrained_only": true,
+    "temperature": 0.95,
+    "active_provider": "gemini",
+    "calls_total": 4,
+    "json_parse_success": 4,
+    "json_parse_failed": 0,
+    "total_proposals": 4,
+    "proposal_count": 4,
+    "successful_proposals": 4,
+    "rejected_proposals": 0,
+    "successful_proposal_rate": 1.0,
+    "rule_fallback_count": 0,
+    "last_error": null,
+    "fallback_used": false,
+    "fallback_label": null
+  },
+  "chgnet_metadata": {
+    "torch_installed": true,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "ase_installed": true,
+    "ase_version": "3.30.0",
+    "chgnet_installed": true,
+    "chgnet_version": "0.4.2",
+    "device_used": "cpu",
+    "checkpoint": "official_pretrained:0.3.0",
+    "pretrained_only": true,
+    "num_parameters": 412525,
+    "active_backend": "chgnet",
+    "screening_count": 6,
+    "incompatible_count": 0,
+    "unsupported_elements": [],
+    "evaluation_notice": null,
+    "cache_hits": 6,
+    "cache_misses": 12,
+    "relaxation_count": 6,
+    "relaxation_converged_count": 0,
+    "relaxation_success_rate": 0.0
+  },
+  "reference_ids": [],
+  "selected_reference": {
+    "crystal_id": null,
+    "material_id": null,
+    "formula": null,
+    "atom_count": 0,
+    "dataset_name": "auto",
+    "selection_mode": "prototype_synthesis",
+    "match_mode": "no_compatible_reference",
+    "missing_elements": [
+      "Mo",
+      "S"
+    ],
+    "notice": "No compatible reference crystal was found across MP-20, Perov-5, Carbon-24, or MatBench MP Gap (missing element(s): Mo, S). Unrelated crystals are not selected; Discovery will use composition-constrained de novo prototype synthesis."
+  },
+  "request_parameters": {
+    "elements_query": "Mo S",
+    "parsed_elements": [
+      "Mo",
+      "S"
+    ],
+    "target_formula": null,
+    "dataset_name": "auto",
+    "reference_crystal_id": null,
+    "population_size": 3,
+    "generations": 1,
+    "initial_mutation_strength": 1.0,
+    "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+    "adaptive_mutation": true,
+    "seed": 42,
+    "llm_provider": "gemini"
+  },
+  "compatibility_report": {
+    "reference_match_mode": "no_compatible_reference",
+    "missing_from_datasets": [
+      "Mo",
+      "S"
+    ],
+    "reference_notice": "No compatible reference crystal was found across MP-20, Perov-5, Carbon-24, or MatBench MP Gap (missing element(s): Mo, S). Unrelated crystals are not selected; Discovery will use composition-constrained de novo prototype synthesis.",
+    "chgnet_supported": true,
+    "chgnet_unsupported_elements": [],
+    "chgnet_notice": null,
+    "gemini_error": null,
+    "fallback_used": false
+  },
+  "processing_report": {
+    "input_elements": [
+      "Mo",
+      "S"
+    ],
+    "parsed_formula": null,
+    "reference_search_result": {
+      "datasets_searched": [
+        "mp20",
+        "perov_5",
+        "carbon_24",
+        "matbench_mp_gap"
+      ],
+      "references_found": 0,
+      "match_mode": "no_compatible_reference",
+      "missing_elements": [
+        "Mo",
+        "S"
+      ],
+      "selected_reference": {
+        "crystal_id": null,
+        "material_id": null,
+        "formula": null,
+        "atom_count": 0,
+        "dataset_name": "auto",
+        "selection_mode": "prototype_synthesis",
+        "match_mode": "no_compatible_reference",
+        "missing_elements": [
+          "Mo",
+          "S"
+        ],
+        "notice": "No compatible reference crystal was found across MP-20, Perov-5, Carbon-24, or MatBench MP Gap (missing element(s): Mo, S). Unrelated crystals are not selected; Discovery will use composition-constrained de novo prototype synthesis."
+      },
+      "notice": "No compatible reference crystal was found across MP-20, Perov-5, Carbon-24, or MatBench MP Gap (missing element(s): Mo, S). Unrelated crystals are not selected; Discovery will use composition-constrained de novo prototype synthesis."
+    },
+    "reference_compatibility": "none_found",
+    "generation_method_used": "de_novo_composition_constrained_prototype_synthesis",
+    "pymatgen_validation": {
+      "valid_count": 6,
+      "invalid_count": 0,
+      "valid_rate": 1.0,
+      "sample_rejection_reasons": []
+    },
+    "chgnet_compatibility": {
+      "supported": true,
+      "max_atomic_number": 94,
+      "unsupported_elements": [],
+      "compatible_candidates": 6,
+      "incompatible_candidates": 0,
+      "notice": null
+    },
+    "energy_evaluation_status": "evaluated",
+    "energy_backend": "chgnet",
+    "relaxation_status": {
+      "status_counts": {
+        "max_steps_reached": 6
+      },
+      "relaxation_count": 6,
+      "converged_count": 0,
+      "converged_rate": 0.0
+    },
+    "generated_candidates_count": 6,
+    "failure_reasons": []
+  },
+  "energy_distribution": [
+    {
+      "candidate_id": "g0_dad52e4aae05",
+      "formula": "Mo2S3",
+      "energy_per_atom": -7.2324,
+      "fitness": 0.66576,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_74c15af9abe3",
+      "formula": "Mo2S3",
+      "energy_per_atom": -7.28591,
+      "fitness": 0.57967,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_6815c1940438",
+      "formula": "Mo2S3",
+      "energy_per_atom": -7.28606,
+      "fitness": 0.57912,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g0_ce5d651be5f0",
+      "formula": "MoS2",
+      "energy_per_atom": -6.44177,
+      "fitness": 0.56575,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_5f0a8b4c54a4",
+      "formula": "MoS2",
+      "energy_per_atom": -6.49499,
+      "fitness": 0.53684,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_4533043403f2",
+      "formula": "Mo2S3",
+      "energy_per_atom": -7.54108,
+      "fitness": 0.51022,
+      "generation": 1
+    }
+  ],
+  "best_candidate": {
+    "candidate_id": "g0_dad52e4aae05",
+    "fingerprint": "1dc8b2cbd8d8",
+    "formula": "Mo2S3",
+    "full_formula": "Mo2 S3",
+    "elements": [
+      "Mo",
+      "S"
+    ],
+    "atom_count": 5,
+    "num_sites": 5,
+    "generation": 0,
+    "origin": "seed_template",
+    "operation": "init",
+    "mutation_strength": 1.0,
+    "parent_ids": [],
+    "fitness": 0.66576,
+    "fitness_components": {
+      "energy_score": 0.77374,
+      "force_score": 0.49441,
+      "novelty_score": 0.70658,
+      "symmetry_score": 0.0
+    },
+    "energy_per_atom": -7.2324,
+    "e_above_hull": null,
+    "e_hull_status": "unavailable",
+    "max_force": 0.70439,
+    "novelty_score": 0.7066,
+    "is_valid": true,
+    "relaxation_status": "max_steps_reached",
+    "relaxation_comparison": {
+      "initial_volume": 106.6153,
+      "final_volume": 104.141,
+      "volume_change_pct": -2.321,
+      "energy_delta_per_atom": -0.52253,
+      "force_reduction_pct": 27.08,
+      "max_atomic_displacement_angstrom": 0.7826
+    },
+    "backend_used": "chgnet",
+    "chgnet_compatible": true,
+    "compatibility_reasons": [],
+    "validation_reasons": [],
+    "spacegroup_symbol": "P1",
+    "spacegroup_number": 1,
+    "volume": 104.141,
+    "density": 4.5934,
+    "lattice": {
+      "a": 4.5791,
+      "b": 4.4574,
+      "c": 5.11,
+      "alpha": 92.38,
+      "beta": 88.34,
+      "gamma": 91.32
+    },
+    "sites": [
+      {
+        "species": "Mo",
+        "frac_coords": [
+          0.16636,
+          0.25808,
+          0.0565
+        ],
+        "coords": [
+          0.75244,
+          1.13574,
+          0.27515
+        ]
+      },
+      {
+        "species": "Mo",
+        "frac_coords": [
+          0.35646,
+          0.06281,
+          0.54745
+        ],
+        "coords": [
+          1.66475,
+          0.20775,
+          2.81652
+        ]
+      },
+      {
+        "species": "S",
+        "frac_coords": [
+          0.12755,
+          0.75777,
+          0.20958
+        ],
+        "coords": [
+          0.55988,
+          3.34949,
+          1.00472
+        ]
+      },
+      {
+        "species": "S",
+        "frac_coords": [
+          0.22865,
+          0.5445,
+          0.66684
+        ],
+        "coords": [
+          1.06341,
+          2.3493,
+          3.36927
+        ]
+      },
+      {
+        "species": "S",
+        "frac_coords": [
+          0.65443,
+          0.19722,
+          0.15613
+        ],
+        "coords": [
+          2.99652,
+          0.82909,
+          0.82579
+        ]
+      }
+    ],
+    "cif": "# generated using pymatgen\ndata_Mo2S3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.57906632\n_cell_length_b   4.45741407\n_cell_length_c   5.11001933\n_cell_angle_alpha   92.37698364\n_cell_angle_beta   88.33767030\n_cell_angle_gamma   91.32217042\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Mo2S3\n_chemical_formula_sum   'Mo2 S3'\n_cell_volume   104.14097548\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Mo  Mo0  1  0.16635747  0.25808167  0.05649986  1\n  Mo  Mo1  1  0.35645942  0.06280873  0.54744858  1\n  S  S2  1  0.12754836  0.75776669  0.20957979  1\n  S  S3  1  0.22865145  0.54449950  0.66683968  1\n  S  S4  1  0.65443278  0.19722433  0.15612544  1\n",
+    "poscar": "Mo2 S3\n1.0\n   4.5781798380633596   -0.0527802807895692    0.0730201299316838\n  -0.0499147354012072    4.4560275643687159   -0.0993330167058537\n   0.0656616182225226   -0.0973832606309446    5.1086693594249528\nMo S\n2 3\ndirect\n   0.1663574673600497    0.2580816728426758    0.0564998563405294 Mo\n   0.3564594195402938    0.0628087306857553    0.5474485801109751 Mo\n   0.1275483628611207    0.7577666853054742    0.2095797941053648 S\n   0.2286514496437396    0.5444994974833953    0.6668396782164341 S\n   0.6544327818558502    0.1972243270446515    0.1561254428319928 S\n",
+    "rationale": "Initial reference/prototype crystal",
+    "validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "min_distance": 2.292,
+      "min_radius_ratio": 0.9355,
+      "volume_per_atom": 20.8282,
+      "density": 4.5934,
+      "formula": "Mo2S3",
+      "elements": [
+        "Mo",
+        "S"
+      ],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "composition_match": true,
+      "element_compatible": true,
+      "charge_balanced_heuristic": true
+    },
+    "stability": {
+      "predicted_energy_per_atom": -7.2324,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "stability_label": "hull_unavailable",
+      "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+      "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+    },
+    "export_paths": {
+      "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Mo2S3_g0_dad52e4aae05.cif",
+      "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Mo2S3_g0_dad52e4aae05.vasp",
+      "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Mo2S3_g0_dad52e4aae05.json"
+    }
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "g0_dad52e4aae05",
+      "fingerprint": "1dc8b2cbd8d8",
+      "formula": "Mo2S3",
+      "full_formula": "Mo2 S3",
+      "elements": [
+        "Mo",
+        "S"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.66576,
+      "fitness_components": {
+        "energy_score": 0.77374,
+        "force_score": 0.49441,
+        "novelty_score": 0.70658,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -7.2324,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.70439,
+      "novelty_score": 0.7066,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 106.6153,
+        "final_volume": 104.141,
+        "volume_change_pct": -2.321,
+        "energy_delta_per_atom": -0.52253,
+        "force_reduction_pct": 27.08,
+        "max_atomic_displacement_angstrom": 0.7826
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 104.141,
+      "density": 4.5934,
+      "lattice": {
+        "a": 4.5791,
+        "b": 4.4574,
+        "c": 5.11,
+        "alpha": 92.38,
+        "beta": 88.34,
+        "gamma": 91.32
+      },
+      "sites": [
+        {
+          "species": "Mo",
+          "frac_coords": [
+            0.16636,
+            0.25808,
+            0.0565
+          ],
+          "coords": [
+            0.75244,
+            1.13574,
+            0.27515
+          ]
+        },
+        {
+          "species": "Mo",
+          "frac_coords": [
+            0.35646,
+            0.06281,
+            0.54745
+          ],
+          "coords": [
+            1.66475,
+            0.20775,
+            2.81652
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.12755,
+            0.75777,
+            0.20958
+          ],
+          "coords": [
+            0.55988,
+            3.34949,
+            1.00472
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.22865,
+            0.5445,
+            0.66684
+          ],
+          "coords": [
+            1.06341,
+            2.3493,
+            3.36927
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.65443,
+            0.19722,
+            0.15613
+          ],
+          "coords": [
+            2.99652,
+            0.82909,
+            0.82579
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Mo2S3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.57906632\n_cell_length_b   4.45741407\n_cell_length_c   5.11001933\n_cell_angle_alpha   92.37698364\n_cell_angle_beta   88.33767030\n_cell_angle_gamma   91.32217042\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Mo2S3\n_chemical_formula_sum   'Mo2 S3'\n_cell_volume   104.14097548\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Mo  Mo0  1  0.16635747  0.25808167  0.05649986  1\n  Mo  Mo1  1  0.35645942  0.06280873  0.54744858  1\n  S  S2  1  0.12754836  0.75776669  0.20957979  1\n  S  S3  1  0.22865145  0.54449950  0.66683968  1\n  S  S4  1  0.65443278  0.19722433  0.15612544  1\n",
+      "poscar": "Mo2 S3\n1.0\n   4.5781798380633596   -0.0527802807895692    0.0730201299316838\n  -0.0499147354012072    4.4560275643687159   -0.0993330167058537\n   0.0656616182225226   -0.0973832606309446    5.1086693594249528\nMo S\n2 3\ndirect\n   0.1663574673600497    0.2580816728426758    0.0564998563405294 Mo\n   0.3564594195402938    0.0628087306857553    0.5474485801109751 Mo\n   0.1275483628611207    0.7577666853054742    0.2095797941053648 S\n   0.2286514496437396    0.5444994974833953    0.6668396782164341 S\n   0.6544327818558502    0.1972243270446515    0.1561254428319928 S\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.292,
+        "min_radius_ratio": 0.9355,
+        "volume_per_atom": 20.8282,
+        "density": 4.5934,
+        "formula": "Mo2S3",
+        "elements": [
+          "Mo",
+          "S"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -7.2324,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Mo2S3_g0_dad52e4aae05.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Mo2S3_g0_dad52e4aae05.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Mo2S3_g0_dad52e4aae05.json"
+      }
+    },
+    {
+      "candidate_id": "g1_74c15af9abe3",
+      "fingerprint": "e6c94138d74c",
+      "formula": "Mo2S3",
+      "full_formula": "Mo2 S3",
+      "elements": [
+        "Mo",
+        "S"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.1581,
+      "parent_ids": [
+        "g0_dad52e4aae05"
+      ],
+      "fitness": 0.57967,
+      "fitness_components": {
+        "energy_score": 0.77793,
+        "force_score": 0.75586,
+        "novelty_score": 0.00319,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -7.28591,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.2799,
+      "novelty_score": 0.0032,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 110.3814,
+        "final_volume": 104.8516,
+        "volume_change_pct": -5.01,
+        "energy_delta_per_atom": -0.08461,
+        "force_reduction_pct": 77.49,
+        "max_atomic_displacement_angstrom": 0.1899
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 104.852,
+      "density": 4.5623,
+      "lattice": {
+        "a": 4.6578,
+        "b": 4.4344,
+        "c": 5.1249,
+        "alpha": 94.35,
+        "beta": 85.08,
+        "gamma": 94.73
+      },
+      "sites": [
+        {
+          "species": "Mo",
+          "frac_coords": [
+            0.17867,
+            0.26742,
+            0.0556
+          ],
+          "coords": [
+            0.79369,
+            1.1408,
+            0.27417
+          ]
+        },
+        {
+          "species": "Mo",
+          "frac_coords": [
+            0.36575,
+            0.03515,
+            0.53572
+          ],
+          "coords": [
+            1.80786,
+            -0.00899,
+            2.80882
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.0938,
+            0.77949,
+            0.21324
+          ],
+          "coords": [
+            0.33884,
+            3.39506,
+            0.97529
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.24266,
+            0.5182,
+            0.66717
+          ],
+          "coords": [
+            1.17507,
+            2.1286,
+            3.37325
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.65258,
+            0.22012,
+            0.16476
+          ],
+          "coords": [
+            3.02905,
+            0.82396,
+            0.93609
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Mo2S3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.65781331\n_cell_length_b   4.43442226\n_cell_length_c   5.12493089\n_cell_angle_alpha   94.35236694\n_cell_angle_beta   85.08011964\n_cell_angle_gamma   94.73312422\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Mo2S3\n_chemical_formula_sum   'Mo2 S3'\n_cell_volume   104.85159423\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Mo  Mo0  1  0.17867234  0.26741634  0.05560196  1\n  Mo  Mo1  1  0.36574711  0.03515277  0.53571988  1\n  S  S2  1  0.09379686  0.77948611  0.21324278  1\n  S  S3  1  0.24265624  0.51820159  0.66716865  1\n  S  S4  1  0.65257693  0.22012409  0.16476008  1\n",
+      "poscar": "Mo2 S3\n1.0\n   4.6498024280819150   -0.1850722401050620    0.2007747546724298\n  -0.1828541008018466    4.4272754527075113   -0.1729081652607712\n   0.2121202764979027   -0.1809395822166381    5.1173413463500497\nMo S\n2 3\ndirect\n   0.1786723370355097    0.2674163435224651    0.0556019632000812 Mo\n   0.3657471115347427    0.0351527727892607    0.5357198758874502 Mo\n   0.0937968587582415    0.7794861145968929    0.2132427825301861 S\n   0.2426562438636823    0.5182015931202797    0.6671686513966165 S\n   0.6525769318125640    0.2201240885623525    0.1647600829493135 S\n",
+      "rationale": "Applied a uniform volume expansion to the Mo2S3 parent lattice to explore expanded atomic coordination environments.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.2996,
+        "min_radius_ratio": 0.9386,
+        "volume_per_atom": 20.9703,
+        "density": 4.5623,
+        "formula": "Mo2S3",
+        "elements": [
+          "Mo",
+          "S"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -7.28591,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Mo2S3_g1_74c15af9abe3.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Mo2S3_g1_74c15af9abe3.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Mo2S3_g1_74c15af9abe3.json"
+      }
+    },
+    {
+      "candidate_id": "g1_6815c1940438",
+      "fingerprint": "b68c64cb1b39",
+      "formula": "Mo2S3",
+      "full_formula": "Mo2 S3",
+      "elements": [
+        "Mo",
+        "S"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.1581,
+      "parent_ids": [
+        "g0_dad52e4aae05"
+      ],
+      "fitness": 0.57912,
+      "fitness_components": {
+        "energy_score": 0.77794,
+        "force_score": 0.75304,
+        "novelty_score": 0.00319,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -7.28606,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.28363,
+      "novelty_score": 0.0032,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 110.6247,
+        "final_volume": 104.8202,
+        "volume_change_pct": -5.247,
+        "energy_delta_per_atom": -0.08755,
+        "force_reduction_pct": 77.74,
+        "max_atomic_displacement_angstrom": 0.1921
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 104.82,
+      "density": 4.5636,
+      "lattice": {
+        "a": 4.6572,
+        "b": 4.4356,
+        "c": 5.1229,
+        "alpha": 94.36,
+        "beta": 85.08,
+        "gamma": 94.76
+      },
+      "sites": [
+        {
+          "species": "Mo",
+          "frac_coords": [
+            0.1787,
+            0.26754,
+            0.05562
+          ],
+          "coords": [
+            0.7934,
+            1.14151,
+            0.27403
+          ]
+        },
+        {
+          "species": "Mo",
+          "frac_coords": [
+            0.36561,
+            0.03477,
+            0.53581
+          ],
+          "coords": [
+            1.80703,
+            -0.01087,
+            2.80819
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.09344,
+            0.77977,
+            0.21302
+          ],
+          "coords": [
+            0.33615,
+            3.39726,
+            0.97334
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.24316,
+            0.51803,
+            0.66709
+          ],
+          "coords": [
+            1.17666,
+            2.1282,
+            3.37144
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.65254,
+            0.22028,
+            0.16496
+          ],
+          "coords": [
+            3.0282,
+            0.82447,
+            0.93661
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Mo2S3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.65718211\n_cell_length_b   4.43562557\n_cell_length_c   5.12288350\n_cell_angle_alpha   94.35651020\n_cell_angle_beta   85.07976200\n_cell_angle_gamma   94.75526364\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Mo2S3\n_chemical_formula_sum   'Mo2 S3'\n_cell_volume   104.82022230\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Mo  Mo0  1  0.17870367  0.26753526  0.05561792  1\n  Mo  Mo1  1  0.36561368  0.03476663  0.53581045  1\n  S  S2  1  0.09343926  0.77977012  0.21301824  1\n  S  S3  1  0.24315727  0.51802502  0.66709058  1\n  S  S4  1  0.65253559  0.22028389  0.16495616  1\n",
+      "poscar": "Mo2 S3\n1.0\n   4.6491465956315992   -0.1857363248028981    0.2007067453817135\n  -0.1839517250425094    4.4284232363574532   -0.1732155189964931\n   0.2120860579007006   -0.1808864734890760    5.1152942145313220\nMo S\n2 3\ndirect\n   0.1787036742713484    0.2675352602492325    0.0556179232666241 Mo\n   0.3656136832335720    0.0347666277218591    0.5358104488129312 Mo\n   0.0934392583357917    0.7797701168577958    0.2130182390660172 S\n   0.2431572719953949    0.5180250195905780    0.6670905838069010 S\n   0.6525355925421467    0.2202838921855030    0.1649561618725015 S\n",
+      "rationale": "Applied a slight uniform volume expansion of approximately 2 percent to the parent Mo2S3 unit cell to explore alternative atomic packing densities.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.3001,
+        "min_radius_ratio": 0.9388,
+        "volume_per_atom": 20.964,
+        "density": 4.5636,
+        "formula": "Mo2S3",
+        "elements": [
+          "Mo",
+          "S"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -7.28606,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Mo2S3_g1_6815c1940438.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Mo2S3_g1_6815c1940438.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Mo2S3_g1_6815c1940438.json"
+      }
+    },
+    {
+      "candidate_id": "g0_ce5d651be5f0",
+      "fingerprint": "ac3f54d3aa9b",
+      "formula": "MoS2",
+      "full_formula": "Mo1 S2",
+      "elements": [
+        "Mo",
+        "S"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.56575,
+      "fitness_components": {
+        "energy_score": 0.70554,
+        "force_score": 0.83304,
+        "novelty_score": 0.05003,
+        "symmetry_score": 0.02183
+      },
+      "energy_per_atom": -6.44177,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.18267,
+      "novelty_score": 0.05,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 58.9365,
+        "final_volume": 78.2291,
+        "volume_change_pct": 32.735,
+        "energy_delta_per_atom": -2.27165,
+        "force_reduction_pct": 98.13,
+        "max_atomic_displacement_angstrom": 0.1051
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm",
+      "spacegroup_number": 6,
+      "volume": 78.229,
+      "density": 3.3977,
+      "lattice": {
+        "a": 3.6584,
+        "b": 4.6293,
+        "c": 4.6192,
+        "alpha": 89.99,
+        "beta": 90.01,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Mo",
+          "frac_coords": [
+            0.15407,
+            0.13619,
+            0.11856
+          ],
+          "coords": [
+            0.56362,
+            0.63053,
+            0.54762
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.17005,
+            0.10275,
+            0.62085
+          ],
+          "coords": [
+            0.62193,
+            0.47605,
+            2.86775
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.14647,
+            0.62395,
+            0.12706
+          ],
+          "coords": [
+            0.53583,
+            2.88856,
+            0.58702
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_MoS2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.65836224\n_cell_length_b   4.62930641\n_cell_length_c   4.61919005\n_cell_angle_alpha   89.98831868\n_cell_angle_beta   90.01317387\n_cell_angle_gamma   89.99909473\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   MoS2\n_chemical_formula_sum   'Mo1 S2'\n_cell_volume   78.22911959\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Mo  Mo0  1  0.15407294  0.13618693  0.11856466  1\n  S  S1  1  0.17005079  0.10274926  0.62084830  1\n  S  S2  1  0.14647310  0.62395488  0.12705910  1\n",
+      "poscar": "Mo1 S2\n1.0\n   3.6583621855609327    0.0000447815023048   -0.0006124614124214\n   0.0000165304112587    4.6293063955194711    0.0003225760500396\n  -0.0002887685375879    0.0006198785855016    4.6191899957426177\nMo S\n1 2\ndirect\n   0.1540729394318626    0.1361869324564407    0.1185646614072621 Mo\n   0.1700507883017102    0.1027492612366548    0.6208482986459027 S\n   0.1464731044413632    0.6239548802885672    0.1270590952903749 S\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.2585,
+        "min_radius_ratio": 0.9219,
+        "volume_per_atom": 26.0764,
+        "density": 3.3977,
+        "formula": "MoS2",
+        "elements": [
+          "Mo",
+          "S"
+        ],
+        "spacegroup_symbol": "Pm",
+        "spacegroup_number": 6,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.44177,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\MoS2_g0_ce5d651be5f0.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\MoS2_g0_ce5d651be5f0.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\MoS2_g0_ce5d651be5f0.json"
+      }
+    },
+    {
+      "candidate_id": "g0_5f0a8b4c54a4",
+      "fingerprint": "d384c51984f0",
+      "formula": "MoS2",
+      "full_formula": "Mo1 S2",
+      "elements": [
+        "Mo",
+        "S"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.53684,
+      "fitness_components": {
+        "energy_score": 0.71049,
+        "force_score": 0.68033,
+        "novelty_score": 0.05003,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -6.49499,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.38517,
+      "novelty_score": 0.05,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 57.4101,
+        "final_volume": 70.7775,
+        "volume_change_pct": 23.284,
+        "energy_delta_per_atom": -1.86503,
+        "force_reduction_pct": 95.77,
+        "max_atomic_displacement_angstrom": 0.151
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 70.778,
+      "density": 3.7555,
+      "lattice": {
+        "a": 3.4221,
+        "b": 4.5225,
+        "c": 4.5782,
+        "alpha": 88.61,
+        "beta": 90.13,
+        "gamma": 87.72
+      },
+      "sites": [
+        {
+          "species": "Mo",
+          "frac_coords": [
+            0.20312,
+            0.11978,
+            0.10914
+          ],
+          "coords": [
+            0.70277,
+            0.56494,
+            0.50474
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.13979,
+            0.13628,
+            0.61529
+          ],
+          "coords": [
+            0.48448,
+            0.66436,
+            2.82295
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.12307,
+            0.62324,
+            0.1459
+          ],
+          "coords": [
+            0.46424,
+            2.837,
+            0.69898
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_MoS2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.42208254\n_cell_length_b   4.52253615\n_cell_length_c   4.57821824\n_cell_angle_alpha   88.61379530\n_cell_angle_beta   90.12938311\n_cell_angle_gamma   87.71855817\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   MoS2\n_chemical_formula_sum   'Mo1 S2'\n_cell_volume   70.77750660\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Mo  Mo0  1  0.20312481  0.11978054  0.10913870  1\n  S  S1  1  0.13978527  0.13627583  0.61528943  1\n  S  S2  1  0.12307062  0.62324435  0.14590228  1\n",
+      "poscar": "Mo1 S2\n1.0\n   3.4210751832813804    0.0828926714904334   -0.0047226306110872\n   0.0705960908882277    4.5217000064147195    0.0507787478493875\n  -0.0054624037274497    0.0594505425973950    4.5778289629368318\nMo S\n1 2\ndirect\n   0.2031248051025207    0.1197805356046266    0.1091387006867415 Mo\n   0.1397852680848423    0.1362758349777868    0.6152894279519963 S\n   0.1230706188966395    0.6232443476581845    0.1459022777349755 S\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.27,
+        "min_radius_ratio": 0.9265,
+        "volume_per_atom": 23.5925,
+        "density": 3.7555,
+        "formula": "MoS2",
+        "elements": [
+          "Mo",
+          "S"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.49499,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\MoS2_g0_5f0a8b4c54a4.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\MoS2_g0_5f0a8b4c54a4.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\MoS2_g0_5f0a8b4c54a4.json"
+      }
+    },
+    {
+      "candidate_id": "g1_4533043403f2",
+      "fingerprint": "8a032e4abdfd",
+      "formula": "Mo2S3",
+      "full_formula": "Mo2 S3",
+      "elements": [
+        "Mo",
+        "S"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 1,
+      "origin": "crossover",
+      "operation": "crossover",
+      "mutation_strength": 1.1581,
+      "parent_ids": [
+        "g0_dad52e4aae05",
+        "g0_dad52e4aae05"
+      ],
+      "fitness": 0.51022,
+      "fitness_components": {
+        "energy_score": 0.79714,
+        "force_score": 0.28452,
+        "novelty_score": 0.07448,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -7.54108,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1.25696,
+      "novelty_score": 0.0745,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 104.141,
+        "final_volume": 93.0092,
+        "volume_change_pct": -10.689,
+        "energy_delta_per_atom": -0.30868,
+        "force_reduction_pct": -78.45,
+        "max_atomic_displacement_angstrom": 0.6881
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 93.009,
+      "density": 5.1431,
+      "lattice": {
+        "a": 4.8395,
+        "b": 4.5663,
+        "c": 4.4727,
+        "alpha": 103.5,
+        "beta": 79.66,
+        "gamma": 102.34
+      },
+      "sites": [
+        {
+          "species": "Mo",
+          "frac_coords": [
+            0.19976,
+            0.33453,
+            0.12903
+          ],
+          "coords": [
+            0.82578,
+            1.36278,
+            0.46847
+          ]
+        },
+        {
+          "species": "Mo",
+          "frac_coords": [
+            0.39948,
+            -0.00729,
+            0.52694
+          ],
+          "coords": [
+            2.10639,
+            -0.43601,
+            2.5232
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.00953,
+            0.82635,
+            0.26219
+          ],
+          "coords": [
+            -0.30255,
+            3.59597,
+            0.68699
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.27005,
+            0.49142,
+            0.64546
+          ],
+          "coords": [
+            1.26097,
+            1.80901,
+            2.70031
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.65463,
+            0.17537,
+            0.07288
+          ],
+          "coords": [
+            3.07409,
+            0.47958,
+            0.51815
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Mo2S3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.83946022\n_cell_length_b   4.56627789\n_cell_length_c   4.47269867\n_cell_angle_alpha   103.49960743\n_cell_angle_beta   79.65824313\n_cell_angle_gamma   102.34108971\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Mo2S3\n_chemical_formula_sum   'Mo2 S3'\n_cell_volume   93.00923696\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Mo  Mo0  1  0.19975556  0.33453442  0.12902782  1\n  Mo  Mo1  1  0.39948447  -0.00728958  0.52694063  1\n  S  S2  1  0.00953470  0.82634909  0.26218819  1\n  S  S3  1  0.27004661  0.49142169  0.64545706  1\n  S  S4  1  0.65462813  0.17536532  0.07287964  1\n",
+      "poscar": "Mo2 S3\n1.0\n   4.7995959603334981   -0.4227342650496754    0.4533757077805934\n  -0.5329897407004967    4.4976229743489622   -0.5815524908376606\n   0.3513426253081122   -0.4447354341363675    4.4366431170495915\nMo S\n2 3\ndirect\n   0.1997555607168236    0.3345344229724255    0.1290278235642553 Mo\n   0.3994844650094452   -0.0072895815235936    0.5269406329212221 Mo\n   0.0095347022954124    0.8263490896781673    0.2621881945056417 S\n   0.2700466071423476    0.4914216852956415    0.6454570556972203 S\n   0.6546281318959120    0.1753653159705762    0.0728796390983203 S\n",
+      "rationale": "Cut-and-splice crossover (z_cut=0.48, lattice_blend=0.61).",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.3044,
+        "min_radius_ratio": 0.9406,
+        "volume_per_atom": 18.6018,
+        "density": 5.1431,
+        "formula": "Mo2S3",
+        "elements": [
+          "Mo",
+          "S"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -7.54108,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Mo2S3_g1_4533043403f2.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Mo2S3_g1_4533043403f2.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Mo2S3_g1_4533043403f2.json"
+      }
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.66576,
+      "mean_fitness": 0.58945,
+      "min_energy_per_atom": -7.2324,
+      "mean_energy_per_atom": -6.72306,
+      "diversity_score": 0.1854,
+      "mutation_rate": 0.53,
+      "mutation_strength": 1.1581,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 3,
+      "evaluated_total": 3
+    },
+    {
+      "generation": 1,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.66576,
+      "mean_fitness": 0.59409,
+      "min_energy_per_atom": -7.28591,
+      "mean_energy_per_atom": -7.00443,
+      "diversity_score": 0.205,
+      "mutation_rate": 0.61,
+      "mutation_strength": 1.2986,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 6,
+      "evaluated_total": 6
+    }
+  ],
+  "metrics": {
+    "total_candidates": 6,
+    "valid_rate": 1.0,
+    "relaxation_success_rate": 0.0,
+    "unique_structure_count": 6,
+    "uniqueness_rate": 1.0,
+    "mean_novelty": 0.1479,
+    "diversity": 0.1883,
+    "best_fitness": 0.66576,
+    "mean_fitness": 0.57289,
+    "min_energy_per_atom": -7.54108,
+    "mean_energy_per_atom": -7.04704,
+    "min_e_above_hull": null,
+    "e_hull_available_count": 0,
+    "mean_max_force": 0.51546
+  },
+  "job_id": "job_f44c3ff389"
+}

@@ -1,0 +1,1199 @@
+{
+  "run_id": "run_1796477847_42",
+  "elements_query": "Am O",
+  "parsed_elements": [
+    "Am",
+    "O"
+  ],
+  "target_formula": "Am O",
+  "requested_formula": "",
+  "dataset_name": "auto",
+  "adaptive_mutation": true,
+  "initial_mutation_strength": 1.0,
+  "population_size": 3,
+  "generations": 1,
+  "max_candidates": 6,
+  "total_candidates_evaluated": 6,
+  "unique_candidates_count": 6,
+  "cache_hits": 0,
+  "stopped_early": false,
+  "runtime_seconds": 8.365,
+  "backend_used": "chgnet",
+  "llm_provider_used": "gemini",
+  "llm_metadata": {
+    "paper_reference_model": "meta-llama/Llama-3.1-70B-Instruct",
+    "local_70b_feasible": false,
+    "local_70b_reason": "Llama 3.1 70B requires ~140 GB VRAM in FP16 (~35-42 GB VRAM in 4-bit), exceeding local 6 GB RTX 3050 VRAM and 15.69 GB system RAM.",
+    "configured_provider": "gemini",
+    "active_model": "gemini-3.5-flash-lite",
+    "mode": "api_substitute_pretrained",
+    "is_substitute_for_paper_model": true,
+    "pretrained_only": true,
+    "temperature": 0.95,
+    "active_provider": "gemini",
+    "calls_total": 4,
+    "json_parse_success": 4,
+    "json_parse_failed": 0,
+    "total_proposals": 4,
+    "proposal_count": 4,
+    "successful_proposals": 4,
+    "rejected_proposals": 0,
+    "successful_proposal_rate": 1.0,
+    "rule_fallback_count": 0,
+    "last_error": null,
+    "fallback_used": false,
+    "fallback_label": null
+  },
+  "chgnet_metadata": {
+    "torch_installed": true,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "ase_installed": true,
+    "ase_version": "3.30.0",
+    "chgnet_installed": true,
+    "chgnet_version": "0.4.2",
+    "device_used": "cpu",
+    "checkpoint": "official_pretrained:0.3.0",
+    "pretrained_only": true,
+    "num_parameters": 412525,
+    "active_backend": "chgnet",
+    "screening_count": 0,
+    "incompatible_count": 6,
+    "unsupported_elements": [
+      "Am"
+    ],
+    "evaluation_notice": "CHGNet v0.3.0 supports atomic numbers Z=1\u201394. Species ['Am'] cannot be evaluated by CHGNet; energy prediction and relaxation were skipped for 6 candidate(s) without fabricating values.",
+    "cache_hits": 0,
+    "cache_misses": 0,
+    "relaxation_count": 0,
+    "relaxation_converged_count": 0,
+    "relaxation_success_rate": null
+  },
+  "reference_ids": [
+    "mp-1265",
+    "mp-2133",
+    "mp-2657"
+  ],
+  "selected_reference": {
+    "crystal_id": "mp20__train__mp-1265",
+    "material_id": "mp-1265",
+    "formula": "MgO",
+    "atom_count": 8,
+    "dataset_name": "mp20",
+    "selection_mode": "user_selected",
+    "match_mode": "subset_match",
+    "missing_elements": [
+      "Am"
+    ],
+    "notice": "No exact match found; element(s) Am are absent from all four datasets. Showing 14 related subset template(s); full requested system will also use prototype synthesis."
+  },
+  "request_parameters": {
+    "elements_query": "Am O",
+    "parsed_elements": [
+      "Am",
+      "O"
+    ],
+    "target_formula": null,
+    "dataset_name": "auto",
+    "reference_crystal_id": "mp20__train__mp-1265",
+    "population_size": 3,
+    "generations": 1,
+    "initial_mutation_strength": 1.0,
+    "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+    "adaptive_mutation": true,
+    "seed": 42,
+    "llm_provider": "gemini"
+  },
+  "compatibility_report": {
+    "reference_match_mode": "subset_match",
+    "missing_from_datasets": [
+      "Am"
+    ],
+    "reference_notice": "No exact match found; element(s) Am are absent from all four datasets. Showing 14 related subset template(s); full requested system will also use prototype synthesis.",
+    "chgnet_supported": false,
+    "chgnet_unsupported_elements": [
+      "Am"
+    ],
+    "chgnet_notice": "CHGNet v0.3.0 supports atomic numbers Z=1\u201394. Species ['Am'] cannot be evaluated by CHGNet; energy prediction and relaxation were skipped for 6 candidate(s) without fabricating values.",
+    "gemini_error": null,
+    "fallback_used": false
+  },
+  "processing_report": {
+    "input_elements": [
+      "Am",
+      "O"
+    ],
+    "parsed_formula": null,
+    "reference_search_result": {
+      "datasets_searched": [
+        "mp20",
+        "perov_5",
+        "carbon_24",
+        "matbench_mp_gap"
+      ],
+      "references_found": 3,
+      "match_mode": "subset_match",
+      "missing_elements": [
+        "Am"
+      ],
+      "selected_reference": {
+        "crystal_id": "mp20__train__mp-1265",
+        "material_id": "mp-1265",
+        "formula": "MgO",
+        "atom_count": 8,
+        "dataset_name": "mp20",
+        "selection_mode": "user_selected",
+        "match_mode": "subset_match",
+        "missing_elements": [
+          "Am"
+        ],
+        "notice": "No exact match found; element(s) Am are absent from all four datasets. Showing 14 related subset template(s); full requested system will also use prototype synthesis."
+      },
+      "notice": "No exact match found; element(s) Am are absent from all four datasets. Showing 14 related subset template(s); full requested system will also use prototype synthesis."
+    },
+    "reference_compatibility": "subset_match",
+    "generation_method_used": "subset_template_substitution_and_prototype_synthesis",
+    "pymatgen_validation": {
+      "valid_count": 6,
+      "invalid_count": 0,
+      "valid_rate": 1.0,
+      "sample_rejection_reasons": []
+    },
+    "chgnet_compatibility": {
+      "supported": false,
+      "max_atomic_number": 94,
+      "unsupported_elements": [
+        "Am"
+      ],
+      "compatible_candidates": 0,
+      "incompatible_candidates": 6,
+      "notice": "CHGNet v0.3.0 supports atomic numbers Z=1\u201394. Species ['Am'] cannot be evaluated by CHGNet; energy prediction and relaxation were skipped for 6 candidate(s) without fabricating values."
+    },
+    "energy_evaluation_status": "skipped_unsupported_species",
+    "energy_backend": "chgnet",
+    "relaxation_status": {
+      "status_counts": {
+        "unsupported_chgnet": 6
+      },
+      "relaxation_count": 0,
+      "converged_count": 0,
+      "converged_rate": 0.0
+    },
+    "generated_candidates_count": 6,
+    "failure_reasons": [
+      "CHGNet v0.3.0 supports atomic numbers Z=1\u201394. Species ['Am'] cannot be evaluated by CHGNet; energy prediction and relaxation were skipped for 6 candidate(s) without fabricating values."
+    ]
+  },
+  "energy_distribution": [],
+  "best_candidate": {
+    "candidate_id": "g0_a94fb6bc5ac0",
+    "fingerprint": "a94fb6bc5ac0",
+    "formula": "AmO2",
+    "full_formula": "Am1 O2",
+    "elements": [
+      "Am",
+      "O"
+    ],
+    "atom_count": 3,
+    "num_sites": 3,
+    "generation": 0,
+    "origin": "seed_template",
+    "operation": "init",
+    "mutation_strength": 1.0,
+    "parent_ids": [],
+    "fitness": 0.12842,
+    "fitness_components": {
+      "novelty_score": 0.63666,
+      "symmetry_score": 0.02183,
+      "chgnet_supported": 0.0
+    },
+    "energy_per_atom": null,
+    "e_above_hull": null,
+    "e_hull_status": "unavailable",
+    "max_force": null,
+    "novelty_score": 0.6367,
+    "is_valid": true,
+    "relaxation_status": "unsupported_chgnet",
+    "relaxation_comparison": {},
+    "backend_used": "chgnet",
+    "chgnet_compatible": false,
+    "compatibility_reasons": [
+      "Element Am (Z=95) outside supported Z=[1, 94]."
+    ],
+    "validation_reasons": [],
+    "spacegroup_symbol": "Pm",
+    "spacegroup_number": 6,
+    "volume": 46.438,
+    "density": 9.8335,
+    "lattice": {
+      "a": 3.456,
+      "b": 3.456,
+      "c": 3.888,
+      "alpha": 90.0,
+      "beta": 90.0,
+      "gamma": 90.0
+    },
+    "sites": [
+      {
+        "species": "Am",
+        "frac_coords": [
+          0.15457,
+          0.1219,
+          0.13626
+        ],
+        "coords": [
+          0.5342,
+          0.42129,
+          0.52977
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.16411,
+          0.10823,
+          0.60547
+        ],
+        "coords": [
+          0.56716,
+          0.37406,
+          2.35406
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.15192,
+          0.63276,
+          0.12475
+        ],
+        "coords": [
+          0.52503,
+          2.18681,
+          0.48502
+        ]
+      }
+    ],
+    "cif": "# generated using pymatgen\ndata_AmO2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.45600000\n_cell_length_b   3.45600000\n_cell_length_c   3.88800000\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   AmO2\n_chemical_formula_sum   'Am1 O2'\n_cell_volume   46.43802317\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Am  Am0  1  0.15457076  0.12190024  0.13625677  1\n  O  O1  1  0.16410847  0.10823447  0.60546731  1\n  O  O2  1  0.15191761  0.63275636  0.12474798  1\n",
+    "poscar": "Am1 O2\n1.0\n   3.4560000000000000    0.0000000000000000    0.0000000000000002\n   0.0000000000000006    3.4560000000000000    0.0000000000000002\n   0.0000000000000000    0.0000000000000000    3.8880000000000003\nAm O\n1 2\ndirect\n   0.1545707561963165    0.1219002384063926    0.1362567679370968 Am\n   0.1641084707458682    0.1082344721701925    0.6054673073970652 O\n   0.1519176060475093    0.6327563611148462    0.1247479826374357 O\n",
+    "rationale": "Initial reference/prototype crystal",
+    "validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "min_distance": 1.6911,
+      "min_radius_ratio": 0.7196,
+      "volume_per_atom": 15.4793,
+      "density": 9.8335,
+      "formula": "AmO2",
+      "elements": [
+        "Am",
+        "O"
+      ],
+      "spacegroup_symbol": "Pm",
+      "spacegroup_number": 6,
+      "composition_match": true,
+      "element_compatible": true,
+      "charge_balanced_heuristic": false
+    },
+    "stability": null,
+    "export_paths": {
+      "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\AmO2_g0_a94fb6bc5ac0.cif",
+      "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\AmO2_g0_a94fb6bc5ac0.vasp",
+      "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\AmO2_g0_a94fb6bc5ac0.json"
+    }
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "g0_a94fb6bc5ac0",
+      "fingerprint": "a94fb6bc5ac0",
+      "formula": "AmO2",
+      "full_formula": "Am1 O2",
+      "elements": [
+        "Am",
+        "O"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.12842,
+      "fitness_components": {
+        "novelty_score": 0.63666,
+        "symmetry_score": 0.02183,
+        "chgnet_supported": 0.0
+      },
+      "energy_per_atom": null,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": null,
+      "novelty_score": 0.6367,
+      "is_valid": true,
+      "relaxation_status": "unsupported_chgnet",
+      "relaxation_comparison": {},
+      "backend_used": "chgnet",
+      "chgnet_compatible": false,
+      "compatibility_reasons": [
+        "Element Am (Z=95) outside supported Z=[1, 94]."
+      ],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm",
+      "spacegroup_number": 6,
+      "volume": 46.438,
+      "density": 9.8335,
+      "lattice": {
+        "a": 3.456,
+        "b": 3.456,
+        "c": 3.888,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Am",
+          "frac_coords": [
+            0.15457,
+            0.1219,
+            0.13626
+          ],
+          "coords": [
+            0.5342,
+            0.42129,
+            0.52977
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.16411,
+            0.10823,
+            0.60547
+          ],
+          "coords": [
+            0.56716,
+            0.37406,
+            2.35406
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.15192,
+            0.63276,
+            0.12475
+          ],
+          "coords": [
+            0.52503,
+            2.18681,
+            0.48502
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_AmO2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.45600000\n_cell_length_b   3.45600000\n_cell_length_c   3.88800000\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   AmO2\n_chemical_formula_sum   'Am1 O2'\n_cell_volume   46.43802317\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Am  Am0  1  0.15457076  0.12190024  0.13625677  1\n  O  O1  1  0.16410847  0.10823447  0.60546731  1\n  O  O2  1  0.15191761  0.63275636  0.12474798  1\n",
+      "poscar": "Am1 O2\n1.0\n   3.4560000000000000    0.0000000000000000    0.0000000000000002\n   0.0000000000000006    3.4560000000000000    0.0000000000000002\n   0.0000000000000000    0.0000000000000000    3.8880000000000003\nAm O\n1 2\ndirect\n   0.1545707561963165    0.1219002384063926    0.1362567679370968 Am\n   0.1641084707458682    0.1082344721701925    0.6054673073970652 O\n   0.1519176060475093    0.6327563611148462    0.1247479826374357 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.6911,
+        "min_radius_ratio": 0.7196,
+        "volume_per_atom": 15.4793,
+        "density": 9.8335,
+        "formula": "AmO2",
+        "elements": [
+          "Am",
+          "O"
+        ],
+        "spacegroup_symbol": "Pm",
+        "spacegroup_number": 6,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": null,
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\AmO2_g0_a94fb6bc5ac0.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\AmO2_g0_a94fb6bc5ac0.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\AmO2_g0_a94fb6bc5ac0.json"
+      }
+    },
+    {
+      "candidate_id": "g1_6d028e216c9e",
+      "fingerprint": "6d028e216c9e",
+      "formula": "AmO",
+      "full_formula": "Am1 O1",
+      "elements": [
+        "Am",
+        "O"
+      ],
+      "atom_count": 2,
+      "num_sites": 2,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "atomic_displacement",
+      "mutation_strength": 0.92,
+      "parent_ids": [
+        "g0_a94fb6bc5ac0"
+      ],
+      "fitness": 0.10833,
+      "fitness_components": {
+        "novelty_score": 0.534,
+        "symmetry_score": 0.03057,
+        "chgnet_supported": 0.0
+      },
+      "energy_per_atom": null,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": null,
+      "novelty_score": 0.534,
+      "is_valid": true,
+      "relaxation_status": "unsupported_chgnet",
+      "relaxation_comparison": {},
+      "backend_used": "chgnet",
+      "chgnet_compatible": false,
+      "compatibility_reasons": [
+        "Element Am (Z=95) outside supported Z=[1, 94]."
+      ],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Cm",
+      "spacegroup_number": 8,
+      "volume": 46.438,
+      "density": 9.2613,
+      "lattice": {
+        "a": 3.456,
+        "b": 3.456,
+        "c": 3.888,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Am",
+          "frac_coords": [
+            0.15457,
+            0.1219,
+            0.13626
+          ],
+          "coords": [
+            0.5342,
+            0.42129,
+            0.52977
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.16411,
+            0.10823,
+            0.60547
+          ],
+          "coords": [
+            0.56716,
+            0.37406,
+            2.35406
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_AmO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.45600000\n_cell_length_b   3.45600000\n_cell_length_c   3.88800000\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   AmO\n_chemical_formula_sum   'Am1 O1'\n_cell_volume   46.43802317\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Am  Am0  1  0.15457076  0.12190024  0.13625677  1\n  O  O1  1  0.16410847  0.10823447  0.60546731  1\n",
+      "poscar": "Am1 O1\n1.0\n   3.4560000000000000    0.0000000000000000    0.0000000000000002\n   0.0000000000000006    3.4560000000000000    0.0000000000000002\n   0.0000000000000000    0.0000000000000000    3.8880000000000003\nAm O\n1 1\ndirect\n   0.1545707561963165    0.1219002384063926    0.1362567679370968 Am\n   0.1641084707458682    0.1082344721701925    0.6054673073970652 O\n",
+      "rationale": "Removed one of the excess oxygen atoms from the parent AmO2 structure to explore lower-stoichiometry Am-O phase space while retaining the base framework.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.8252,
+        "min_radius_ratio": 0.7767,
+        "volume_per_atom": 23.219,
+        "density": 9.2613,
+        "formula": "AmO",
+        "elements": [
+          "Am",
+          "O"
+        ],
+        "spacegroup_symbol": "Cm",
+        "spacegroup_number": 8,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": null,
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\AmO_g1_6d028e216c9e.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\AmO_g1_6d028e216c9e.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\AmO_g1_6d028e216c9e.json"
+      }
+    },
+    {
+      "candidate_id": "g0_8d3b57d3e33a",
+      "fingerprint": "8d3b57d3e33a",
+      "formula": "AmO",
+      "full_formula": "Am4 O4",
+      "elements": [
+        "Am",
+        "O"
+      ],
+      "atom_count": 8,
+      "num_sites": 8,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.10282,
+      "fitness_components": {
+        "novelty_score": 0.26955,
+        "symmetry_score": 0.97817,
+        "chgnet_supported": 0.0
+      },
+      "energy_per_atom": null,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": null,
+      "novelty_score": 0.2696,
+      "is_valid": true,
+      "relaxation_status": "unsupported_chgnet",
+      "relaxation_comparison": {},
+      "backend_used": "chgnet",
+      "chgnet_compatible": false,
+      "compatibility_reasons": [
+        "Element Am (Z=95) outside supported Z=[1, 94].",
+        "Element Am (Z=95) outside supported Z=[1, 94].",
+        "Element Am (Z=95) outside supported Z=[1, 94].",
+        "Element Am (Z=95) outside supported Z=[1, 94]."
+      ],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Fm-3m",
+      "spacegroup_number": 225,
+      "volume": 104.566,
+      "density": 16.4519,
+      "lattice": {
+        "a": 4.7112,
+        "b": 4.7112,
+        "c": 4.7112,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Am",
+          "frac_coords": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "coords": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "species": "Am",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "coords": [
+            2.3556,
+            2.3556,
+            0.0
+          ]
+        },
+        {
+          "species": "Am",
+          "frac_coords": [
+            0.5,
+            0.0,
+            0.5
+          ],
+          "coords": [
+            2.3556,
+            0.0,
+            2.3556
+          ]
+        },
+        {
+          "species": "Am",
+          "frac_coords": [
+            0.0,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            0.0,
+            2.3556,
+            2.3556
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            2.3556,
+            2.3556,
+            2.3556
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "coords": [
+            0.0,
+            0.0,
+            2.3556
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.0,
+            0.5,
+            0.0
+          ],
+          "coords": [
+            0.0,
+            2.3556,
+            0.0
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.0,
+            0.0
+          ],
+          "coords": [
+            2.3556,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_AmO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.71119048\n_cell_length_b   4.71119048\n_cell_length_c   4.71119048\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   AmO\n_chemical_formula_sum   'Am4 O4'\n_cell_volume   104.56635996\n_cell_formula_units_Z   4\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Am  Am0  1  0.00000000  0.00000000  0.00000000  1\n  Am  Am1  1  0.50000000  0.50000000  0.00000000  1\n  Am  Am2  1  0.50000000  0.00000000  0.50000000  1\n  Am  Am3  1  0.00000000  0.50000000  0.50000000  1\n  O  O4  1  0.50000000  0.50000000  0.50000000  1\n  O  O5  1  0.00000000  0.00000000  0.50000000  1\n  O  O6  1  0.00000000  0.50000000  0.00000000  1\n  O  O7  1  0.50000000  0.00000000  0.00000000  1\n",
+      "poscar": "Am4 O4\n1.0\n   4.7111904761904766    0.0000000000000000    0.0000000000000003\n   0.0000000000000008    4.7111904761904766    0.0000000000000003\n   0.0000000000000000    0.0000000000000000    4.7111904761904766\nAm O\n4 4\ndirect\n   0.0000000000000000    0.0000000000000000    0.0000000000000000 Am\n   0.5000000000000000    0.5000000000000000    0.0000000000000000 Am\n   0.5000000000000000    0.0000000000000000    0.5000000000000000 Am\n   0.0000000000000000    0.5000000000000000    0.5000000000000000 Am\n   0.5000000000000000    0.5000000000000000    0.5000000000000000 O\n   0.0000000000000000    0.0000000000000000    0.5000000000000000 O\n   0.0000000000000000    0.5000000000000000    0.0000000000000000 O\n   0.5000000000000000    0.0000000000000000    0.0000000000000000 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.3556,
+        "min_radius_ratio": 0.9518,
+        "volume_per_atom": 13.0708,
+        "density": 16.4519,
+        "formula": "AmO",
+        "elements": [
+          "Am",
+          "O"
+        ],
+        "spacegroup_symbol": "Fm-3m",
+        "spacegroup_number": 225,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": null,
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\AmO_g0_8d3b57d3e33a.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\AmO_g0_8d3b57d3e33a.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\AmO_g0_8d3b57d3e33a.json"
+      }
+    },
+    {
+      "candidate_id": "g0_149ba2054a4c",
+      "fingerprint": "149ba2054a4c",
+      "formula": "AmO",
+      "full_formula": "Am4 O4",
+      "elements": [
+        "Am",
+        "O"
+      ],
+      "atom_count": 8,
+      "num_sites": 8,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.05391,
+      "fitness_components": {
+        "novelty_score": 0.26955,
+        "symmetry_score": 0.0,
+        "chgnet_supported": 0.0
+      },
+      "energy_per_atom": null,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": null,
+      "novelty_score": 0.2696,
+      "is_valid": true,
+      "relaxation_status": "unsupported_chgnet",
+      "relaxation_comparison": {},
+      "backend_used": "chgnet",
+      "chgnet_compatible": false,
+      "compatibility_reasons": [
+        "Element Am (Z=95) outside supported Z=[1, 94].",
+        "Element Am (Z=95) outside supported Z=[1, 94].",
+        "Element Am (Z=95) outside supported Z=[1, 94].",
+        "Element Am (Z=95) outside supported Z=[1, 94]."
+      ],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 101.858,
+      "density": 16.8893,
+      "lattice": {
+        "a": 4.5712,
+        "b": 4.8982,
+        "c": 4.5536,
+        "alpha": 88.33,
+        "beta": 90.15,
+        "gamma": 88.11
+      },
+      "sites": [
+        {
+          "species": "Am",
+          "frac_coords": [
+            0.01757,
+            0.999,
+            0.9963
+          ],
+          "coords": [
+            0.15147,
+            4.96223,
+            4.605
+          ]
+        },
+        {
+          "species": "Am",
+          "frac_coords": [
+            0.48638,
+            0.52445,
+            0.99691
+          ],
+          "coords": [
+            2.2572,
+            2.67491,
+            4.5719
+          ]
+        },
+        {
+          "species": "Am",
+          "frac_coords": [
+            0.49143,
+            0.99296,
+            0.51065
+          ],
+          "coords": [
+            2.32008,
+            4.93609,
+            2.39017
+          ]
+        },
+        {
+          "species": "Am",
+          "frac_coords": [
+            0.00731,
+            0.50825,
+            0.50862
+          ],
+          "coords": [
+            0.0696,
+            2.52459,
+            2.35076
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.54283,
+            0.49187,
+            0.48976
+          ],
+          "coords": [
+            2.51608,
+            2.48481,
+            2.26016
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.98372,
+            0.01232,
+            0.52258
+          ],
+          "coords": [
+            4.49359,
+            0.17304,
+            2.37358
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.99772,
+            0.4832,
+            0.98351
+          ],
+          "coords": [
+            4.59117,
+            2.51182,
+            4.50461
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.51301,
+            0.01487,
+            0.01086
+          ],
+          "coords": [
+            2.34582,
+            0.11353,
+            0.04704
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_AmO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.57120019\n_cell_length_b   4.89816872\n_cell_length_c   4.55360567\n_cell_angle_alpha   88.32739135\n_cell_angle_beta   90.15395331\n_cell_angle_gamma   88.11243643\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   AmO\n_chemical_formula_sum   'Am4 O4'\n_cell_volume   101.85813218\n_cell_formula_units_Z   4\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Am  Am0  1  0.01756901  0.99900148  0.99630275  1\n  Am  Am1  1  0.48638141  0.52445083  0.99690941  1\n  Am  Am2  1  0.49143344  0.99295733  0.51064618  1\n  Am  Am3  1  0.00730888  0.50825465  0.50861642  1\n  O  O4  1  0.54283295  0.49187170  0.48975515  1\n  O  O5  1  0.98372455  0.01231959  0.52257945  1\n  O  O6  1  0.99772105  0.48319687  0.98351038  1\n  O  O7  1  0.51301186  0.01486508  0.01086309  1\n",
+      "poscar": "Am4 O4\n1.0\n   4.5705306412329891    0.0779466547552274   -0.0067193789030749\n   0.0779466547552281    4.8970631575427808    0.0689461629990904\n  -0.0067193789030751    0.0689461629990901    4.5530787260021146\nAm O\n4 4\ndirect\n   0.0175690060261455    0.9990014817802749    0.9963027527290947 Am\n   0.4863814091119212    0.5244508267734806    0.9969094103586239 Am\n   0.4914334435567378    0.9929573289902354    0.5106461837110670 Am\n   0.0073088812872816    0.5082546522319198    0.5086164200601576 Am\n   0.5428329520174092    0.4918716996723077    0.4897551454185692 O\n   0.9837245454350424    0.0123195884515099    0.5225794458544178 O\n   0.9977210508469025    0.4831968704607494    0.9835103756861752 O\n   0.5130118557564940    0.0148650834240688    0.0108630853661039 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.129,
+        "min_radius_ratio": 0.8857,
+        "volume_per_atom": 12.7323,
+        "density": 16.8893,
+        "formula": "AmO",
+        "elements": [
+          "Am",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": null,
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\AmO_g0_149ba2054a4c.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\AmO_g0_149ba2054a4c.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\AmO_g0_149ba2054a4c.json"
+      }
+    },
+    {
+      "candidate_id": "g1_fab8377d7268",
+      "fingerprint": "fab8377d7268",
+      "formula": "AmO2",
+      "full_formula": "Am1 O2",
+      "elements": [
+        "Am",
+        "O"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 0.92,
+      "parent_ids": [
+        "g0_a94fb6bc5ac0"
+      ],
+      "fitness": 0.01434,
+      "fitness_components": {
+        "novelty_score": 0.06622,
+        "symmetry_score": 0.02183,
+        "chgnet_supported": 0.0
+      },
+      "energy_per_atom": null,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": null,
+      "novelty_score": 0.0662,
+      "is_valid": true,
+      "relaxation_status": "unsupported_chgnet",
+      "relaxation_comparison": {},
+      "backend_used": "chgnet",
+      "chgnet_compatible": false,
+      "compatibility_reasons": [
+        "Element Am (Z=95) outside supported Z=[1, 94]."
+      ],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm",
+      "spacegroup_number": 6,
+      "volume": 53.758,
+      "density": 8.4945,
+      "lattice": {
+        "a": 3.6288,
+        "b": 3.6288,
+        "c": 4.0824,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Am",
+          "frac_coords": [
+            0.15457,
+            0.1219,
+            0.13626
+          ],
+          "coords": [
+            0.56091,
+            0.44235,
+            0.55625
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.16411,
+            0.10823,
+            0.60547
+          ],
+          "coords": [
+            0.59552,
+            0.39276,
+            2.47176
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.15192,
+            0.63276,
+            0.12475
+          ],
+          "coords": [
+            0.55128,
+            2.29615,
+            0.50927
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_AmO2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.62880000\n_cell_length_b   3.62880000\n_cell_length_c   4.08240000\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   AmO2\n_chemical_formula_sum   'Am1 O2'\n_cell_volume   53.75781657\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Am  Am0  1  0.15457076  0.12190024  0.13625677  1\n  O  O1  1  0.16410847  0.10823447  0.60546731  1\n  O  O2  1  0.15191761  0.63275636  0.12474798  1\n",
+      "poscar": "Am1 O2\n1.0\n   3.6288000000000000    0.0000000000000000    0.0000000000000002\n   0.0000000000000006    3.6288000000000000    0.0000000000000002\n   0.0000000000000000    0.0000000000000000    4.0823999999999998\nAm O\n1 2\ndirect\n   0.1545707561963165    0.1219002384063926    0.1362567679370968 Am\n   0.1641084707458682    0.1082344721701925    0.6054673073970652 O\n   0.1519176060475093    0.6327563611148462    0.1247479826374357 O\n",
+      "rationale": "Applied a 5% isotropic volume expansion to the parent AmO2 structure to explore expanded lattice configurations.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.7757,
+        "min_radius_ratio": 0.7556,
+        "volume_per_atom": 17.9193,
+        "density": 8.4945,
+        "formula": "AmO2",
+        "elements": [
+          "Am",
+          "O"
+        ],
+        "spacegroup_symbol": "Pm",
+        "spacegroup_number": 6,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": null,
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\AmO2_g1_fab8377d7268.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\AmO2_g1_fab8377d7268.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\AmO2_g1_fab8377d7268.json"
+      }
+    },
+    {
+      "candidate_id": "g1_5e939ea0e6ec",
+      "fingerprint": "5e939ea0e6ec",
+      "formula": "AmO2",
+      "full_formula": "Am1 O2",
+      "elements": [
+        "Am",
+        "O"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 0.92,
+      "parent_ids": [
+        "g0_a94fb6bc5ac0"
+      ],
+      "fitness": 0.01434,
+      "fitness_components": {
+        "novelty_score": 0.06622,
+        "symmetry_score": 0.02183,
+        "chgnet_supported": 0.0
+      },
+      "energy_per_atom": null,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": null,
+      "novelty_score": 0.0662,
+      "is_valid": true,
+      "relaxation_status": "unsupported_chgnet",
+      "relaxation_comparison": {},
+      "backend_used": "chgnet",
+      "chgnet_compatible": false,
+      "compatibility_reasons": [
+        "Element Am (Z=95) outside supported Z=[1, 94]."
+      ],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm",
+      "spacegroup_number": 6,
+      "volume": 56.129,
+      "density": 8.1357,
+      "lattice": {
+        "a": 3.7,
+        "b": 3.7,
+        "c": 4.1,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Am",
+          "frac_coords": [
+            0.15457,
+            0.1219,
+            0.13626
+          ],
+          "coords": [
+            0.57191,
+            0.45103,
+            0.55865
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.16411,
+            0.10823,
+            0.60547
+          ],
+          "coords": [
+            0.6072,
+            0.40047,
+            2.48242
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.15192,
+            0.63276,
+            0.12475
+          ],
+          "coords": [
+            0.5621,
+            2.3412,
+            0.51147
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_AmO2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.70000000\n_cell_length_b   3.70000000\n_cell_length_c   4.10000000\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   AmO2\n_chemical_formula_sum   'Am1 O2'\n_cell_volume   56.12900000\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Am  Am0  1  0.15457076  0.12190024  0.13625677  1\n  O  O1  1  0.16410847  0.10823447  0.60546731  1\n  O  O2  1  0.15191761  0.63275636  0.12474798  1\n",
+      "poscar": "Am1 O2\n1.0\n   3.7000000000000002    0.0000000000000000    0.0000000000000000\n   0.0000000000000000    3.7000000000000002    0.0000000000000000\n   0.0000000000000000    0.0000000000000000    4.0999999999999996\nAm O\n1 2\ndirect\n   0.1545707561963165    0.1219002384063926    0.1362567679370968 Am\n   0.1641084707458682    0.1082344721701925    0.6054673073970652 O\n   0.1519176060475093    0.6327563611148462    0.1247479826374357 O\n",
+      "rationale": "Applied isotropic volume scaling to the parent AmO2 crystal structure to generate an expanded search candidate with altered lattice parameters.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.8105,
+        "min_radius_ratio": 0.7704,
+        "volume_per_atom": 18.7097,
+        "density": 8.1357,
+        "formula": "AmO2",
+        "elements": [
+          "Am",
+          "O"
+        ],
+        "spacegroup_symbol": "Pm",
+        "spacegroup_number": 6,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": null,
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\AmO2_g1_5e939ea0e6ec.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\AmO2_g1_5e939ea0e6ec.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\AmO2_g1_5e939ea0e6ec.json"
+      }
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.12842,
+      "mean_fitness": 0.09505,
+      "min_energy_per_atom": null,
+      "mean_energy_per_atom": null,
+      "diversity_score": 0.5035,
+      "mutation_rate": 0.432,
+      "mutation_strength": 0.92,
+      "adaptive_regime": "good_exploit_refine",
+      "unique_candidates_total": 3,
+      "evaluated_total": 3
+    },
+    {
+      "generation": 1,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.12842,
+      "mean_fitness": 0.11319,
+      "min_energy_per_atom": null,
+      "mean_energy_per_atom": null,
+      "diversity_score": 0.6118,
+      "mutation_rate": 0.4147,
+      "mutation_strength": 0.8464,
+      "adaptive_regime": "good_exploit_refine",
+      "unique_candidates_total": 6,
+      "evaluated_total": 6
+    }
+  ],
+  "metrics": {
+    "total_candidates": 6,
+    "valid_rate": 1.0,
+    "relaxation_success_rate": 0.0,
+    "unique_structure_count": 6,
+    "uniqueness_rate": 1.0,
+    "mean_novelty": 0.307,
+    "diversity": 0.4943,
+    "best_fitness": 0.12842,
+    "mean_fitness": 0.07036,
+    "min_energy_per_atom": null,
+    "mean_energy_per_atom": null,
+    "min_e_above_hull": null,
+    "e_hull_available_count": 0,
+    "mean_max_force": null
+  },
+  "job_id": "job_a9bcc958eb"
+}

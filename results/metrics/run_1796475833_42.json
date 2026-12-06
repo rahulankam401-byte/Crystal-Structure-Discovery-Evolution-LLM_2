@@ -1,0 +1,1387 @@
+{
+  "run_id": "run_1796475833_42",
+  "elements_query": "Cu Zn Sn S",
+  "parsed_elements": [
+    "Cu",
+    "Zn",
+    "Sn",
+    "S"
+  ],
+  "target_formula": "Cu Zn Sn S",
+  "requested_formula": "",
+  "dataset_name": "auto",
+  "adaptive_mutation": true,
+  "initial_mutation_strength": 1.0,
+  "population_size": 3,
+  "generations": 1,
+  "max_candidates": 6,
+  "total_candidates_evaluated": 6,
+  "unique_candidates_count": 6,
+  "cache_hits": 6,
+  "stopped_early": false,
+  "runtime_seconds": 22.052,
+  "backend_used": "chgnet",
+  "llm_provider_used": "gemini",
+  "llm_metadata": {
+    "paper_reference_model": "meta-llama/Llama-3.1-70B-Instruct",
+    "local_70b_feasible": false,
+    "local_70b_reason": "Llama 3.1 70B requires ~140 GB VRAM in FP16 (~35-42 GB VRAM in 4-bit), exceeding local 6 GB RTX 3050 VRAM and 15.69 GB system RAM.",
+    "configured_provider": "gemini",
+    "active_model": "gemini-3.5-flash-lite",
+    "mode": "api_substitute_pretrained",
+    "is_substitute_for_paper_model": true,
+    "pretrained_only": true,
+    "temperature": 0.95,
+    "active_provider": "gemini",
+    "calls_total": 3,
+    "json_parse_success": 3,
+    "json_parse_failed": 0,
+    "total_proposals": 3,
+    "proposal_count": 3,
+    "successful_proposals": 3,
+    "rejected_proposals": 0,
+    "successful_proposal_rate": 1.0,
+    "rule_fallback_count": 0,
+    "last_error": null,
+    "fallback_used": false,
+    "fallback_label": null
+  },
+  "chgnet_metadata": {
+    "torch_installed": true,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "ase_installed": true,
+    "ase_version": "3.30.0",
+    "chgnet_installed": true,
+    "chgnet_version": "0.4.2",
+    "device_used": "cpu",
+    "checkpoint": "official_pretrained:0.3.0",
+    "pretrained_only": true,
+    "num_parameters": 412525,
+    "active_backend": "chgnet",
+    "screening_count": 6,
+    "incompatible_count": 0,
+    "unsupported_elements": [],
+    "evaluation_notice": null,
+    "cache_hits": 6,
+    "cache_misses": 12,
+    "relaxation_count": 6,
+    "relaxation_converged_count": 0,
+    "relaxation_success_rate": 0.0
+  },
+  "reference_ids": [
+    "mp-2133",
+    "mp-856",
+    "mp-2998"
+  ],
+  "selected_reference": {
+    "crystal_id": "mp20__train__mp-2133",
+    "material_id": "mp-2133",
+    "formula": "ZnO",
+    "atom_count": 4,
+    "dataset_name": "mp20",
+    "selection_mode": "user_selected",
+    "match_mode": "subset_match",
+    "missing_elements": [
+      "Cu",
+      "S"
+    ],
+    "notice": "No exact match found; element(s) Cu, S are absent from all four datasets. Showing 2 related subset template(s); full requested system will also use prototype synthesis."
+  },
+  "request_parameters": {
+    "elements_query": "Cu Zn Sn S",
+    "parsed_elements": [
+      "Cu",
+      "Zn",
+      "Sn",
+      "S"
+    ],
+    "target_formula": null,
+    "dataset_name": "auto",
+    "reference_crystal_id": "mp20__train__mp-2133",
+    "population_size": 3,
+    "generations": 1,
+    "initial_mutation_strength": 1.0,
+    "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+    "adaptive_mutation": true,
+    "seed": 42,
+    "llm_provider": "gemini"
+  },
+  "compatibility_report": {
+    "reference_match_mode": "subset_match",
+    "missing_from_datasets": [
+      "Cu",
+      "S"
+    ],
+    "reference_notice": "No exact match found; element(s) Cu, S are absent from all four datasets. Showing 2 related subset template(s); full requested system will also use prototype synthesis.",
+    "chgnet_supported": true,
+    "chgnet_unsupported_elements": [],
+    "chgnet_notice": null,
+    "gemini_error": null,
+    "fallback_used": false
+  },
+  "energy_distribution": [
+    {
+      "candidate_id": "g0_914cc96b4269",
+      "formula": "ZnCuSnS3",
+      "energy_per_atom": -4.01451,
+      "fitness": 0.49652,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_602720abe741",
+      "formula": "ZnCuSnS3",
+      "energy_per_atom": -4.04098,
+      "fitness": 0.43424,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_8760b599504c",
+      "formula": "ZnCuSnS3",
+      "energy_per_atom": -4.08426,
+      "fitness": 0.43189,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_f8fd41b3d33f",
+      "formula": "ZnCuSnS3",
+      "energy_per_atom": -4.08401,
+      "fitness": 0.43172,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g0_6acdd88a8dd3",
+      "formula": "ZnCu",
+      "energy_per_atom": -2.10639,
+      "fitness": 0.42529,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_f298b5095160",
+      "formula": "ZnCu",
+      "energy_per_atom": -2.11743,
+      "fitness": 0.36124,
+      "generation": 0
+    }
+  ],
+  "best_candidate": {
+    "candidate_id": "g0_914cc96b4269",
+    "fingerprint": "cea5c9119f63",
+    "formula": "ZnCuSnS3",
+    "full_formula": "Zn1 Cu1 Sn1 S3",
+    "elements": [
+      "Cu",
+      "Zn",
+      "Sn",
+      "S"
+    ],
+    "atom_count": 6,
+    "num_sites": 6,
+    "generation": 0,
+    "origin": "seed_template",
+    "operation": "init",
+    "mutation_strength": 1.0,
+    "parent_ids": [],
+    "fitness": 0.49652,
+    "fitness_components": {
+      "energy_score": 0.4456,
+      "force_score": 0.70548,
+      "novelty_score": 0.55172,
+      "symmetry_score": 0.0
+    },
+    "energy_per_atom": -4.01451,
+    "e_above_hull": null,
+    "e_hull_status": "unavailable",
+    "max_force": 0.34887,
+    "novelty_score": 0.5517,
+    "is_valid": true,
+    "relaxation_status": "max_steps_reached",
+    "relaxation_comparison": {
+      "initial_volume": 131.1552,
+      "final_volume": 133.4693,
+      "volume_change_pct": 1.764,
+      "energy_delta_per_atom": -0.22383,
+      "force_reduction_pct": 74.8,
+      "max_atomic_displacement_angstrom": 0.2831
+    },
+    "backend_used": "chgnet",
+    "chgnet_compatible": true,
+    "compatibility_reasons": [],
+    "validation_reasons": [],
+    "spacegroup_symbol": "P1",
+    "spacegroup_number": 1,
+    "volume": 133.469,
+    "density": 4.2781,
+    "lattice": {
+      "a": 4.783,
+      "b": 5.0657,
+      "c": 5.5086,
+      "alpha": 89.98,
+      "beta": 89.96,
+      "gamma": 89.82
+    },
+    "sites": [
+      {
+        "species": "Cu",
+        "frac_coords": [
+          0.15458,
+          0.12129,
+          0.12841
+        ],
+        "coords": [
+          0.74058,
+          0.61574,
+          0.70774
+        ]
+      },
+      {
+        "species": "Zn",
+        "frac_coords": [
+          0.15211,
+          0.1255,
+          0.61645
+        ],
+        "coords": [
+          0.72977,
+          0.63747,
+          3.39612
+        ]
+      },
+      {
+        "species": "Sn",
+        "frac_coords": [
+          0.15364,
+          0.62357,
+          0.109
+        ],
+        "coords": [
+          0.74002,
+          3.16015,
+          0.60115
+        ]
+      },
+      {
+        "species": "S",
+        "frac_coords": [
+          0.13216,
+          0.62879,
+          0.65315
+        ],
+        "coords": [
+          0.63842,
+          3.18686,
+          3.59862
+        ]
+      },
+      {
+        "species": "S",
+        "frac_coords": [
+          0.65128,
+          0.16227,
+          0.17748
+        ],
+        "coords": [
+          3.1167,
+          0.82724,
+          0.97897
+        ]
+      },
+      {
+        "species": "S",
+        "frac_coords": [
+          0.65213,
+          0.1496,
+          0.56127
+        ],
+        "coords": [
+          3.12147,
+          0.76342,
+          3.09309
+        ]
+      }
+    ],
+    "cif": "# generated using pymatgen\ndata_ZnCuSnS3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.78301375\n_cell_length_b   5.06574869\n_cell_length_c   5.50856405\n_cell_angle_alpha   89.98310657\n_cell_angle_beta   89.95733489\n_cell_angle_gamma   89.81697338\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   ZnCuSnS3\n_chemical_formula_sum   'Zn1 Cu1 Sn1 S3'\n_cell_volume   133.46928068\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Cu  Cu0  1  0.15458013  0.12129075  0.12841363  1\n  Zn  Zn1  1  0.15210722  0.12550254  0.61644965  1\n  Sn  Sn2  1  0.15364267  0.62357189  0.10899789  1\n  S  S3  1  0.13216284  0.62878785  0.65315154  1\n  S  S4  1  0.65127661  0.16226549  0.17748303  1\n  S  S5  1  0.65213278  0.14960339  0.56127260  1\n",
+    "poscar": "Zn1 Cu1 Sn1 S3\n1.0\n   4.7830070244801082    0.0078174906262870    0.0018062233899053\n   0.0079022374477634    5.0657424806903766    0.0007166519520853\n   0.0020203457143997    0.0008417303990887    5.5085636187187230\nCu Zn Sn S\n1 1 1 3\ndirect\n   0.1545801291317405    0.1212907544349368    0.1284136295776231 Cu\n   0.1521072199677313    0.1255025408732548    0.6164496513621718 Zn\n   0.1536426658335616    0.6235718882485094    0.1089978912052886 Sn\n   0.1321628417023210    0.6287878520919177    0.6531515367993556 S\n   0.6512766111698366    0.1622654943449037    0.1774830333993122 S\n   0.6521327783614936    0.1496033868913192    0.5612725984339223 S\n",
+    "rationale": "Initial reference/prototype crystal",
+    "validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "min_distance": 2.1151,
+      "min_radius_ratio": 0.9013,
+      "volume_per_atom": 22.2449,
+      "density": 4.2781,
+      "formula": "ZnCuSnS3",
+      "elements": [
+        "Cu",
+        "Zn",
+        "Sn",
+        "S"
+      ],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "composition_match": true,
+      "element_compatible": true,
+      "charge_balanced_heuristic": true
+    },
+    "stability": {
+      "predicted_energy_per_atom": -4.01451,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "stability_label": "hull_unavailable",
+      "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+      "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+    },
+    "export_paths": {
+      "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\ZnCuSnS3_g0_914cc96b4269.cif",
+      "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\ZnCuSnS3_g0_914cc96b4269.vasp",
+      "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\ZnCuSnS3_g0_914cc96b4269.json"
+    }
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "g0_914cc96b4269",
+      "fingerprint": "cea5c9119f63",
+      "formula": "ZnCuSnS3",
+      "full_formula": "Zn1 Cu1 Sn1 S3",
+      "elements": [
+        "Cu",
+        "Zn",
+        "Sn",
+        "S"
+      ],
+      "atom_count": 6,
+      "num_sites": 6,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.49652,
+      "fitness_components": {
+        "energy_score": 0.4456,
+        "force_score": 0.70548,
+        "novelty_score": 0.55172,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -4.01451,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.34887,
+      "novelty_score": 0.5517,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 131.1552,
+        "final_volume": 133.4693,
+        "volume_change_pct": 1.764,
+        "energy_delta_per_atom": -0.22383,
+        "force_reduction_pct": 74.8,
+        "max_atomic_displacement_angstrom": 0.2831
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 133.469,
+      "density": 4.2781,
+      "lattice": {
+        "a": 4.783,
+        "b": 5.0657,
+        "c": 5.5086,
+        "alpha": 89.98,
+        "beta": 89.96,
+        "gamma": 89.82
+      },
+      "sites": [
+        {
+          "species": "Cu",
+          "frac_coords": [
+            0.15458,
+            0.12129,
+            0.12841
+          ],
+          "coords": [
+            0.74058,
+            0.61574,
+            0.70774
+          ]
+        },
+        {
+          "species": "Zn",
+          "frac_coords": [
+            0.15211,
+            0.1255,
+            0.61645
+          ],
+          "coords": [
+            0.72977,
+            0.63747,
+            3.39612
+          ]
+        },
+        {
+          "species": "Sn",
+          "frac_coords": [
+            0.15364,
+            0.62357,
+            0.109
+          ],
+          "coords": [
+            0.74002,
+            3.16015,
+            0.60115
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.13216,
+            0.62879,
+            0.65315
+          ],
+          "coords": [
+            0.63842,
+            3.18686,
+            3.59862
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.65128,
+            0.16227,
+            0.17748
+          ],
+          "coords": [
+            3.1167,
+            0.82724,
+            0.97897
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.65213,
+            0.1496,
+            0.56127
+          ],
+          "coords": [
+            3.12147,
+            0.76342,
+            3.09309
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_ZnCuSnS3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.78301375\n_cell_length_b   5.06574869\n_cell_length_c   5.50856405\n_cell_angle_alpha   89.98310657\n_cell_angle_beta   89.95733489\n_cell_angle_gamma   89.81697338\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   ZnCuSnS3\n_chemical_formula_sum   'Zn1 Cu1 Sn1 S3'\n_cell_volume   133.46928068\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Cu  Cu0  1  0.15458013  0.12129075  0.12841363  1\n  Zn  Zn1  1  0.15210722  0.12550254  0.61644965  1\n  Sn  Sn2  1  0.15364267  0.62357189  0.10899789  1\n  S  S3  1  0.13216284  0.62878785  0.65315154  1\n  S  S4  1  0.65127661  0.16226549  0.17748303  1\n  S  S5  1  0.65213278  0.14960339  0.56127260  1\n",
+      "poscar": "Zn1 Cu1 Sn1 S3\n1.0\n   4.7830070244801082    0.0078174906262870    0.0018062233899053\n   0.0079022374477634    5.0657424806903766    0.0007166519520853\n   0.0020203457143997    0.0008417303990887    5.5085636187187230\nCu Zn Sn S\n1 1 1 3\ndirect\n   0.1545801291317405    0.1212907544349368    0.1284136295776231 Cu\n   0.1521072199677313    0.1255025408732548    0.6164496513621718 Zn\n   0.1536426658335616    0.6235718882485094    0.1089978912052886 Sn\n   0.1321628417023210    0.6287878520919177    0.6531515367993556 S\n   0.6512766111698366    0.1622654943449037    0.1774830333993122 S\n   0.6521327783614936    0.1496033868913192    0.5612725984339223 S\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.1151,
+        "min_radius_ratio": 0.9013,
+        "volume_per_atom": 22.2449,
+        "density": 4.2781,
+        "formula": "ZnCuSnS3",
+        "elements": [
+          "Cu",
+          "Zn",
+          "Sn",
+          "S"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.01451,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\ZnCuSnS3_g0_914cc96b4269.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\ZnCuSnS3_g0_914cc96b4269.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\ZnCuSnS3_g0_914cc96b4269.json"
+      }
+    },
+    {
+      "candidate_id": "g1_602720abe741",
+      "fingerprint": "5fd784c5c298",
+      "formula": "ZnCuSnS3",
+      "full_formula": "Zn1 Cu1 Sn1 S3",
+      "elements": [
+        "Cu",
+        "Zn",
+        "Sn",
+        "S"
+      ],
+      "atom_count": 6,
+      "num_sites": 6,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.1146,
+      "parent_ids": [
+        "g0_914cc96b4269"
+      ],
+      "fitness": 0.43424,
+      "fitness_components": {
+        "energy_score": 0.44854,
+        "force_score": 0.78692,
+        "novelty_score": 0.15081,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -4.04098,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.23963,
+      "novelty_score": 0.1508,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 149.6465,
+        "final_volume": 133.4105,
+        "volume_change_pct": -10.85,
+        "energy_delta_per_atom": -0.06932,
+        "force_reduction_pct": 81.15,
+        "max_atomic_displacement_angstrom": 0.1476
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 133.411,
+      "density": 4.28,
+      "lattice": {
+        "a": 4.604,
+        "b": 5.2259,
+        "c": 5.545,
+        "alpha": 89.76,
+        "beta": 89.88,
+        "gamma": 89.82
+      },
+      "sites": [
+        {
+          "species": "Cu",
+          "frac_coords": [
+            0.15364,
+            0.1172,
+            0.11655
+          ],
+          "coords": [
+            0.7089,
+            0.61507,
+            0.64828
+          ]
+        },
+        {
+          "species": "Zn",
+          "frac_coords": [
+            0.14972,
+            0.11003,
+            0.63868
+          ],
+          "coords": [
+            0.69374,
+            0.5836,
+            3.54339
+          ]
+        },
+        {
+          "species": "Sn",
+          "frac_coords": [
+            0.15132,
+            0.62542,
+            0.10288
+          ],
+          "coords": [
+            0.70192,
+            3.27078,
+            0.57791
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.13985,
+            0.63895,
+            0.6512
+          ],
+          "coords": [
+            0.6523,
+            3.34777,
+            3.61837
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.65206,
+            0.16946,
+            0.18315
+          ],
+          "coords": [
+            3.00437,
+            0.89285,
+            1.02069
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.6493,
+            0.14996,
+            0.55332
+          ],
+          "coords": [
+            2.99359,
+            0.79526,
+            3.07305
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_ZnCuSnS3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.60397175\n_cell_length_b   5.22592715\n_cell_length_c   5.54499264\n_cell_angle_alpha   89.76320828\n_cell_angle_beta   89.87769527\n_cell_angle_gamma   89.82030436\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   ZnCuSnS3\n_chemical_formula_sum   'Zn1 Cu1 Sn1 S3'\n_cell_volume   133.41054338\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Cu  Cu0  1  0.15364466  0.11720445  0.11654619  1\n  Zn  Zn1  1  0.14972108  0.11002559  0.63867762  1\n  Sn  Sn2  1  0.15132421  0.62541915  0.10288390  1\n  S  S3  1  0.13985088  0.63894922  0.65119538  1\n  S  S4  1  0.65206362  0.16945967  0.18314792  1\n  S  S5  1  0.64929781  0.14996384  0.55331733  1\n",
+      "poscar": "Zn1 Cu1 Sn1 S3\n1.0\n   4.6039621560562907    0.0078840111784162    0.0051146140374699\n   0.0074291181871754    5.2259110706581184    0.0106225562395256\n   0.0056565379676770    0.0116371690545351    5.5449775478601913\nCu Zn Sn S\n1 1 1 3\ndirect\n   0.1536446645058651    0.1172044508179125    0.1165461905553012 Cu\n   0.1497210750070554    0.1100255865564971    0.6386776214015552 Zn\n   0.1513242055099896    0.6254191530285004    0.1028838980087854 Sn\n   0.1398508788753848    0.6389492236863085    0.6511953793235438 S\n   0.6520636160645522    0.1694596664695458    0.1831479243924529 S\n   0.6492978072156285    0.1499638356975154    0.5533173287399950 S\n",
+      "rationale": "Applied a uniform volume expansion to the parent ZnCuSnS3 structure to explore extended lattice configurations.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.0547,
+        "min_radius_ratio": 0.9184,
+        "volume_per_atom": 22.2351,
+        "density": 4.28,
+        "formula": "ZnCuSnS3",
+        "elements": [
+          "Cu",
+          "Zn",
+          "Sn",
+          "S"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.04098,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\ZnCuSnS3_g1_602720abe741.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\ZnCuSnS3_g1_602720abe741.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\ZnCuSnS3_g1_602720abe741.json"
+      }
+    },
+    {
+      "candidate_id": "g1_8760b599504c",
+      "fingerprint": "dfef6b0e61dd",
+      "formula": "ZnCuSnS3",
+      "full_formula": "Zn1 Cu1 Sn1 S3",
+      "elements": [
+        "Cu",
+        "Zn",
+        "Sn",
+        "S"
+      ],
+      "atom_count": 6,
+      "num_sites": 6,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.1146,
+      "parent_ids": [
+        "g0_914cc96b4269"
+      ],
+      "fitness": 0.43189,
+      "fitness_components": {
+        "energy_score": 0.45337,
+        "force_score": 0.89338,
+        "novelty_score": 0.01388,
+        "symmetry_score": 0.02183
+      },
+      "energy_per_atom": -4.08426,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.11275,
+      "novelty_score": 0.0139,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 139.874,
+        "final_volume": 134.908,
+        "volume_change_pct": -3.55,
+        "energy_delta_per_atom": -0.07575,
+        "force_reduction_pct": 83.57,
+        "max_atomic_displacement_angstrom": 0.5723
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm",
+      "spacegroup_number": 6,
+      "volume": 134.908,
+      "density": 4.2325,
+      "lattice": {
+        "a": 4.1996,
+        "b": 5.7414,
+        "c": 5.5968,
+        "alpha": 88.7,
+        "beta": 89.65,
+        "gamma": 89.85
+      },
+      "sites": [
+        {
+          "species": "Cu",
+          "frac_coords": [
+            0.15239,
+            0.11267,
+            0.10493
+          ],
+          "coords": [
+            0.64239,
+            0.65477,
+            0.59615
+          ]
+        },
+        {
+          "species": "Zn",
+          "frac_coords": [
+            0.148,
+            0.03572,
+            0.66288
+          ],
+          "coords": [
+            0.6322,
+            0.25046,
+            3.71391
+          ]
+        },
+        {
+          "species": "Sn",
+          "frac_coords": [
+            0.14392,
+            0.62905,
+            0.09795
+          ],
+          "coords": [
+            0.61023,
+            3.61877,
+            0.58858
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.15172,
+            0.63871,
+            0.64385
+          ],
+          "coords": [
+            0.65165,
+            3.71099,
+            3.64432
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.65164,
+            0.20791,
+            0.1814
+          ],
+          "coords": [
+            2.74086,
+            1.20948,
+            1.03668
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.64825,
+            0.18696,
+            0.55476
+          ],
+          "coords": [
+            2.73236,
+            1.1143,
+            3.12485
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_ZnCuSnS3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.19958639\n_cell_length_b   5.74136069\n_cell_length_c   5.59676690\n_cell_angle_alpha   88.70087992\n_cell_angle_beta   89.65356021\n_cell_angle_gamma   89.85353993\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   ZnCuSnS3\n_chemical_formula_sum   'Zn1 Cu1 Sn1 S3'\n_cell_volume   134.90800306\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Cu  Cu0  1  0.15238941  0.11267296  0.10492567  1\n  Zn  Zn1  1  0.14799659  0.03571686  0.66288478  1\n  Sn  Sn2  1  0.14391582  0.62904772  0.09794878  1\n  S  S3  1  0.15171767  0.63870812  0.64384979  1\n  S  S4  1  0.65163515  0.20791285  0.18139520  1\n  S  S5  1  0.64824760  0.18696342  0.55476413  1\n",
+      "poscar": "Zn1 Cu1 Sn1 S3\n1.0\n   4.1995609165126790    0.0055897261353713    0.0135180539412593\n   0.0068378461272712    5.7410307898993747    0.0611663773142822\n   0.0157372401032622    0.0672535225857982    5.5963406798782120\nCu Zn Sn S\n1 1 1 3\ndirect\n   0.1523894116456901    0.1126729560035794    0.1049256661122510 Cu\n   0.1479965884471092    0.0357168555468785    0.6628847774870911 Zn\n   0.1439158235665461    0.6290477198176037    0.0979487837261252 Sn\n   0.1517176704516037    0.6387081198685153    0.6438497854334218 S\n   0.6516351451993148    0.2079128545981475    0.1813951954522297 S\n   0.6482476036073627    0.1869634218143288    0.5547641287540388 S\n",
+      "rationale": "Applied a systematic volume expansion via lattice scaling to explore wider coordination environments and relieve potential internal strain in the quaternary chalcogenide.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.0904,
+        "min_radius_ratio": 0.9345,
+        "volume_per_atom": 22.4847,
+        "density": 4.2325,
+        "formula": "ZnCuSnS3",
+        "elements": [
+          "Cu",
+          "Zn",
+          "Sn",
+          "S"
+        ],
+        "spacegroup_symbol": "Pm",
+        "spacegroup_number": 6,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.08426,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\ZnCuSnS3_g1_8760b599504c.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\ZnCuSnS3_g1_8760b599504c.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\ZnCuSnS3_g1_8760b599504c.json"
+      }
+    },
+    {
+      "candidate_id": "g1_f8fd41b3d33f",
+      "fingerprint": "b99227adf1eb",
+      "formula": "ZnCuSnS3",
+      "full_formula": "Zn1 Cu1 Sn1 S3",
+      "elements": [
+        "Cu",
+        "Zn",
+        "Sn",
+        "S"
+      ],
+      "atom_count": 6,
+      "num_sites": 6,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.1146,
+      "parent_ids": [
+        "g0_914cc96b4269"
+      ],
+      "fitness": 0.43172,
+      "fitness_components": {
+        "energy_score": 0.45334,
+        "force_score": 0.89259,
+        "novelty_score": 0.01388,
+        "symmetry_score": 0.02183
+      },
+      "energy_per_atom": -4.08401,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.11363,
+      "novelty_score": 0.0139,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 141.2643,
+        "final_volume": 135.2698,
+        "volume_change_pct": -4.243,
+        "energy_delta_per_atom": -0.07999,
+        "force_reduction_pct": 84.48,
+        "max_atomic_displacement_angstrom": 0.5695
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm",
+      "spacegroup_number": 6,
+      "volume": 135.27,
+      "density": 4.2211,
+      "lattice": {
+        "a": 4.2023,
+        "b": 5.7395,
+        "c": 5.6099,
+        "alpha": 88.73,
+        "beta": 89.67,
+        "gamma": 89.85
+      },
+      "sites": [
+        {
+          "species": "Cu",
+          "frac_coords": [
+            0.15263,
+            0.11244,
+            0.10475
+          ],
+          "coords": [
+            0.64372,
+            0.65311,
+            0.59633
+          ]
+        },
+        {
+          "species": "Zn",
+          "frac_coords": [
+            0.14752,
+            0.03644,
+            0.66316
+          ],
+          "coords": [
+            0.63001,
+            0.25379,
+            3.72406
+          ]
+        },
+        {
+          "species": "Sn",
+          "frac_coords": [
+            0.14442,
+            0.62803,
+            0.09692
+          ],
+          "coords": [
+            0.61263,
+            3.61161,
+            0.58326
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.15158,
+            0.63927,
+            0.64483
+          ],
+          "coords": [
+            0.65093,
+            3.71237,
+            3.65749
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.65166,
+            0.2086,
+            0.18175
+          ],
+          "coords": [
+            2.74258,
+            1.21285,
+            1.04042
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.64808,
+            0.18624,
+            0.55436
+          ],
+          "coords": [
+            2.73292,
+            1.10915,
+            3.12916
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_ZnCuSnS3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.20229234\n_cell_length_b   5.73952397\n_cell_length_c   5.60989254\n_cell_angle_alpha   88.72528642\n_cell_angle_beta   89.67260562\n_cell_angle_gamma   89.85316183\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   ZnCuSnS3\n_chemical_formula_sum   'Zn1 Cu1 Sn1 S3'\n_cell_volume   135.26978759\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Cu  Cu0  1  0.15263064  0.11244166  0.10475478  1\n  Zn  Zn1  1  0.14752186  0.03644167  0.66315812  1\n  Sn  Sn2  1  0.14442111  0.62802996  0.09692216  1\n  S  S3  1  0.15158368  0.63927088  0.64482626  1\n  S  S4  1  0.65166139  0.20859620  0.18175118  1\n  S  S5  1  0.64808357  0.18624157  0.55435586  1\n",
+      "poscar": "Zn1 Cu1 Sn1 S3\n1.0\n   4.2022689725761486    0.0056268703871850    0.0128344711740119\n   0.0068410626580383    5.7392055193455196    0.0600718148859952\n   0.0148347193296386    0.0660735214720471    5.6094838004296026\nCu Zn Sn S\n1 1 1 3\ndirect\n   0.1526306409309617    0.1124416575523402    0.1047547776652245 Cu\n   0.1475218573536827    0.0364416721030859    0.6631581232075450 Zn\n   0.1444211111943073    0.6280299564805176    0.0969221564157973 Sn\n   0.1515836772899973    0.6392708760927740    0.6448262551879363 S\n   0.6516613921281786    0.2085961973897048    0.1817511795424829 S\n   0.6480835700568546    0.1862415655224553    0.5543558564887671 S\n",
+      "rationale": "Applied a systematic volume expansion via isotropic scaling of the lattice parameters to probe softer local minima in the potential energy surface for the quaternary chalcogenide.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.0913,
+        "min_radius_ratio": 0.9353,
+        "volume_per_atom": 22.545,
+        "density": 4.2211,
+        "formula": "ZnCuSnS3",
+        "elements": [
+          "Cu",
+          "Zn",
+          "Sn",
+          "S"
+        ],
+        "spacegroup_symbol": "Pm",
+        "spacegroup_number": 6,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.08401,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\ZnCuSnS3_g1_f8fd41b3d33f.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\ZnCuSnS3_g1_f8fd41b3d33f.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\ZnCuSnS3_g1_f8fd41b3d33f.json"
+      }
+    },
+    {
+      "candidate_id": "g0_6acdd88a8dd3",
+      "fingerprint": "083fe0eb20a3",
+      "formula": "ZnCu",
+      "full_formula": "Zn2 Cu2",
+      "elements": [
+        "Zn",
+        "Cu"
+      ],
+      "atom_count": 4,
+      "num_sites": 4,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.42529,
+      "fitness_components": {
+        "energy_score": 0.25405,
+        "force_score": 0.90797,
+        "novelty_score": 0.31788,
+        "symmetry_score": 0.80786
+      },
+      "energy_per_atom": -2.10639,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.09654,
+      "novelty_score": 0.3179,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 109.7395,
+        "final_volume": 84.0665,
+        "volume_change_pct": -23.395,
+        "energy_delta_per_atom": -0.12022,
+        "force_reduction_pct": -266.43,
+        "max_atomic_displacement_angstrom": 0.0293
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P6_3mc",
+      "spacegroup_number": 186,
+      "volume": 84.066,
+      "density": 5.0944,
+      "lattice": {
+        "a": 3.965,
+        "b": 3.965,
+        "c": 6.1747,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 120.0
+      },
+      "sites": [
+        {
+          "species": "Zn",
+          "frac_coords": [
+            0.66667,
+            0.33333,
+            0.49526
+          ],
+          "coords": [
+            1.98248,
+            1.14458,
+            3.05806
+          ]
+        },
+        {
+          "species": "Zn",
+          "frac_coords": [
+            0.33333,
+            0.66667,
+            -0.00474
+          ],
+          "coords": [
+            0.0,
+            2.28917,
+            -0.02929
+          ]
+        },
+        {
+          "species": "Cu",
+          "frac_coords": [
+            0.66667,
+            0.33333,
+            0.88674
+          ],
+          "coords": [
+            1.98248,
+            1.14458,
+            5.47538
+          ]
+        },
+        {
+          "species": "Cu",
+          "frac_coords": [
+            0.33333,
+            0.66667,
+            0.38674
+          ],
+          "coords": [
+            0.0,
+            2.28917,
+            2.38803
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_ZnCu\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.96495153\n_cell_length_b   3.96495157\n_cell_length_c   6.17470793\n_cell_angle_alpha   89.99999542\n_cell_angle_beta   89.99999902\n_cell_angle_gamma   120.00000091\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   ZnCu\n_chemical_formula_sum   'Zn2 Cu2'\n_cell_volume   84.06647098\n_cell_formula_units_Z   2\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Zn  Zn0  1  0.66666666  0.33333338  0.49525627  1\n  Zn  Zn1  1  0.33333332  0.66666661  -0.00474373  1\n  Cu  Cu2  1  0.66666667  0.33333336  0.88674372  1\n  Cu  Cu3  1  0.33333335  0.66666665  0.38674374  1\n",
+      "poscar": "Zn2 Cu2\n1.0\n   3.9649515278995242   -0.0000000435622906    0.0000000334884248\n  -1.9824758016758206    3.4337487742142812    0.0000001596800984\n   0.0000000536771587    0.0000003137771185    6.1747079259616173\nZn Cu\n2 2\ndirect\n   0.6666666598612946    0.3333333814574285    0.4952562682507440 Zn\n   0.3333333237713624    0.6666666112249312   -0.0047437265405884 Zn\n   0.6666666693154019    0.3333333587804341    0.8867437215256782 Cu\n   0.3333333470596672    0.6666666493919609    0.3867437384654083 Cu\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.3852,
+        "min_radius_ratio": 0.8834,
+        "volume_per_atom": 21.0166,
+        "density": 5.0944,
+        "formula": "ZnCu",
+        "elements": [
+          "Zn",
+          "Cu"
+        ],
+        "spacegroup_symbol": "P6_3mc",
+        "spacegroup_number": 186,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -2.10639,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\ZnCu_g0_6acdd88a8dd3.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\ZnCu_g0_6acdd88a8dd3.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\ZnCu_g0_6acdd88a8dd3.json"
+      }
+    },
+    {
+      "candidate_id": "g0_f298b5095160",
+      "fingerprint": "8fc3b0e2e677",
+      "formula": "ZnCu",
+      "full_formula": "Zn2 Cu2",
+      "elements": [
+        "Zn",
+        "Cu"
+      ],
+      "atom_count": 4,
+      "num_sites": 4,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.36124,
+      "fitness_components": {
+        "energy_score": 0.25499,
+        "force_score": 0.77946,
+        "novelty_score": 0.31788,
+        "symmetry_score": 0.03057
+      },
+      "energy_per_atom": -2.11743,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.24916,
+      "novelty_score": 0.3179,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 120.1105,
+        "final_volume": 84.1587,
+        "volume_change_pct": -29.932,
+        "energy_delta_per_atom": -0.2404,
+        "force_reduction_pct": 64.33,
+        "max_atomic_displacement_angstrom": 0.1102
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Cm",
+      "spacegroup_number": 8,
+      "volume": 84.159,
+      "density": 5.0888,
+      "lattice": {
+        "a": 3.988,
+        "b": 4.062,
+        "c": 6.0886,
+        "alpha": 90.4,
+        "beta": 91.73,
+        "gamma": 121.36
+      },
+      "sites": [
+        {
+          "species": "Zn",
+          "frac_coords": [
+            0.6652,
+            0.32976,
+            0.50009
+          ],
+          "coords": [
+            1.92725,
+            1.06909,
+            3.00053
+          ]
+        },
+        {
+          "species": "Zn",
+          "frac_coords": [
+            0.36138,
+            0.6712,
+            0.98567
+          ],
+          "coords": [
+            -0.0316,
+            2.24722,
+            5.96942
+          ]
+        },
+        {
+          "species": "Cu",
+          "frac_coords": [
+            0.67059,
+            0.33583,
+            0.90053
+          ],
+          "coords": [
+            1.89809,
+            1.05745,
+            5.43775
+          ]
+        },
+        {
+          "species": "Cu",
+          "frac_coords": [
+            0.33441,
+            0.65885,
+            0.38217
+          ],
+          "coords": [
+            -0.05623,
+            2.25484,
+            2.29753
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_ZnCu\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.98803006\n_cell_length_b   4.06200520\n_cell_length_c   6.08856248\n_cell_angle_alpha   90.40393328\n_cell_angle_beta   91.72669406\n_cell_angle_gamma   121.35522079\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   ZnCu\n_chemical_formula_sum   'Zn2 Cu2'\n_cell_volume   84.15865201\n_cell_formula_units_Z   2\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Zn  Zn0  1  0.66520252  0.32975942  0.50008796  1\n  Zn  Zn1  1  0.36138271  0.67120175  0.98566803  1\n  Cu  Cu2  1  0.67059413  0.33583152  0.90053314  1\n  Cu  Cu3  1  0.33440807  0.65885013  0.38217226  1\n",
+      "poscar": "Zn2 Cu2\n1.0\n   3.9870006514652419   -0.0690599915672271   -0.0586537064652341\n  -2.0536817092933828    3.5045799879596582   -0.0140274755449688\n  -0.0953639159674972   -0.0812692990962835    6.0872731225955405\nZn Cu\n2 2\ndirect\n   0.6652025203597964    0.3297594177218540    0.5000879563324090 Zn\n   0.3613827094683117    0.6712017491384790    0.9856680300870959 Zn\n   0.6705941297010728    0.3358315176980753    0.9005331405570741 Cu\n   0.3344080709211277    0.6588501265165397    0.3821722562053867 Cu\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.3285,
+        "min_radius_ratio": 0.8624,
+        "volume_per_atom": 21.0397,
+        "density": 5.0888,
+        "formula": "ZnCu",
+        "elements": [
+          "Zn",
+          "Cu"
+        ],
+        "spacegroup_symbol": "Cm",
+        "spacegroup_number": 8,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": false
+      },
+      "stability": {
+        "predicted_energy_per_atom": -2.11743,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\ZnCu_g0_f298b5095160.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\ZnCu_g0_f298b5095160.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\ZnCu_g0_f298b5095160.json"
+      }
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.49652,
+      "mean_fitness": 0.42768,
+      "min_energy_per_atom": -4.01451,
+      "mean_energy_per_atom": -2.74611,
+      "diversity_score": 0.2338,
+      "mutation_rate": 0.53,
+      "mutation_strength": 1.1146,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 3,
+      "evaluated_total": 3
+    },
+    {
+      "generation": 1,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.49652,
+      "mean_fitness": 0.45202,
+      "min_energy_per_atom": -4.04098,
+      "mean_energy_per_atom": -3.38729,
+      "diversity_score": 0.2705,
+      "mutation_rate": 0.53,
+      "mutation_strength": 1.1146,
+      "adaptive_regime": "steady",
+      "unique_candidates_total": 6,
+      "evaluated_total": 6
+    }
+  ],
+  "metrics": {
+    "total_candidates": 6,
+    "valid_rate": 1.0,
+    "relaxation_success_rate": 0.0,
+    "unique_structure_count": 6,
+    "uniqueness_rate": 1.0,
+    "mean_novelty": 0.2277,
+    "diversity": 0.2775,
+    "best_fitness": 0.49652,
+    "mean_fitness": 0.43015,
+    "min_energy_per_atom": -4.08426,
+    "mean_energy_per_atom": -3.40793,
+    "min_e_above_hull": null,
+    "e_hull_available_count": 0,
+    "mean_max_force": 0.19343
+  },
+  "job_id": "job_ab47864c8d"
+}

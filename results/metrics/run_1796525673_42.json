@@ -1,0 +1,1635 @@
+{
+  "run_id": "run_1796525673_42",
+  "elements_query": "CaCl2",
+  "parsed_elements": [
+    "Ca",
+    "Cl"
+  ],
+  "target_formula": "Ca Cl",
+  "requested_formula": "",
+  "dataset_name": "auto",
+  "adaptive_mutation": true,
+  "initial_mutation_strength": 1.0,
+  "population_size": 4,
+  "generations": 2,
+  "max_candidates": 8,
+  "total_candidates_evaluated": 8,
+  "unique_candidates_count": 8,
+  "failed_candidates_count": 0,
+  "cache_hits": 8,
+  "stopped_early": false,
+  "runtime_seconds": 82.615,
+  "backend_used": "chgnet",
+  "operator_metadata": {
+    "total_proposals": 4,
+    "proposal_count": 4,
+    "successful_proposals": 4,
+    "rejected_proposals": 0,
+    "successful_proposal_rate": 1.0,
+    "rule_fallback_count": 0
+  },
+  "chgnet_metadata": {
+    "torch_installed": true,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "ase_installed": true,
+    "ase_version": "3.30.0",
+    "chgnet_installed": true,
+    "chgnet_version": "0.4.2",
+    "device_used": "cpu",
+    "checkpoint": "official_pretrained:0.3.0",
+    "pretrained_only": true,
+    "num_parameters": 412525,
+    "active_backend": "chgnet",
+    "screening_count": 8,
+    "incompatible_count": 0,
+    "unsupported_elements": [],
+    "evaluation_notice": null,
+    "cache_hits": 8,
+    "cache_misses": 16,
+    "relaxation_count": 8,
+    "relaxation_converged_count": 5,
+    "relaxation_success_rate": 0.625
+  },
+  "reference_ids": [],
+  "selected_reference": {
+    "crystal_id": null,
+    "material_id": null,
+    "formula": null,
+    "atom_count": 0,
+    "dataset_name": "auto",
+    "selection_mode": "prototype_synthesis",
+    "match_mode": "no_compatible_reference",
+    "missing_elements": [],
+    "notice": "No chemically compatible reference crystal exists across MP-20, Perov-5, Carbon-24, or MatBench MP Gap for {Ca, Cl} (dataset entries contain foreign elements absent from your request). Discovery will generate structures de novo via composition-constrained Pymatgen synthesis."
+  },
+  "request_parameters": {
+    "elements_query": "CaCl2",
+    "input_type": "chemical_formula",
+    "parsed_elements": [
+      "Ca",
+      "Cl"
+    ],
+    "target_formula": "CaCl2",
+    "dataset_name": "auto",
+    "reference_crystal_id": null,
+    "population_size": 4,
+    "generations": 2,
+    "initial_mutation_strength": 1.0,
+    "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+    "adaptive_mutation": true,
+    "seed": 42
+  },
+  "compatibility_report": {
+    "reference_match_mode": "no_compatible_reference",
+    "missing_from_datasets": [],
+    "reference_notice": "No chemically compatible reference crystal exists across MP-20, Perov-5, Carbon-24, or MatBench MP Gap for {Ca, Cl} (dataset entries contain foreign elements absent from your request). Discovery will generate structures de novo via composition-constrained Pymatgen synthesis.",
+    "chgnet_supported": true,
+    "chgnet_unsupported_elements": [],
+    "chgnet_notice": null
+  },
+  "processing_report": {
+    "status_outcome": "success",
+    "input_elements": [
+      "Ca",
+      "Cl"
+    ],
+    "parsed_formula": {
+      "input": "CaCl2",
+      "reduced_formula": "CaCl2",
+      "integer_formula": "CaCl2",
+      "supercell_atom_count": 3,
+      "stoichiometric_ratios": {
+        "Ca": 1.0,
+        "Cl": 2.0
+      }
+    },
+    "reference_search_result": {
+      "datasets_searched": [
+        "mp20",
+        "perov_5",
+        "carbon_24",
+        "matbench_mp_gap"
+      ],
+      "references_found": 0,
+      "match_mode": "no_compatible_reference",
+      "missing_elements": [],
+      "selected_reference": {
+        "crystal_id": null,
+        "material_id": null,
+        "formula": null,
+        "atom_count": 0,
+        "dataset_name": "auto",
+        "selection_mode": "prototype_synthesis",
+        "match_mode": "no_compatible_reference",
+        "missing_elements": [],
+        "notice": "No chemically compatible reference crystal exists across MP-20, Perov-5, Carbon-24, or MatBench MP Gap for {Ca, Cl} (dataset entries contain foreign elements absent from your request). Discovery will generate structures de novo via composition-constrained Pymatgen synthesis."
+      },
+      "notice": "No chemically compatible reference crystal exists across MP-20, Perov-5, Carbon-24, or MatBench MP Gap for {Ca, Cl} (dataset entries contain foreign elements absent from your request). Discovery will generate structures de novo via composition-constrained Pymatgen synthesis."
+    },
+    "reference_compatibility": "none_found",
+    "generation_method_used": "de_novo_composition_constrained_prototype_synthesis",
+    "pymatgen_validation": {
+      "valid_count": 8,
+      "invalid_count": 0,
+      "valid_rate": 1.0,
+      "sample_rejection_reasons": []
+    },
+    "chgnet_compatibility": {
+      "supported": true,
+      "max_atomic_number": 94,
+      "unsupported_elements": [],
+      "compatible_candidates": 8,
+      "incompatible_candidates": 0,
+      "evaluation_failed_candidates": 0,
+      "notice": null
+    },
+    "energy_evaluation_status": "evaluated",
+    "energy_backend": "chgnet",
+    "relaxation_status": {
+      "status_counts": {
+        "max_steps_reached": 3,
+        "converged": 5
+      },
+      "relaxation_count": 8,
+      "converged_count": 5,
+      "not_converged_count": 3,
+      "failed_count": 0,
+      "not_attempted_count": 0,
+      "summary": "5 / 8 converged (3 not converged)",
+      "fmax_threshold": 0.05,
+      "max_steps_limit": 50,
+      "mean_energy_delta_per_atom": -1.03205,
+      "median_final_max_force": 0.0458,
+      "termination_reasons": [
+        "max_steps_reached (fmax=0.1382 > 0.05 eV/A after 52 steps)",
+        "converged (fmax=0.0485 <= 0.05 eV/A in 23 steps)",
+        "converged (fmax=0.0365 <= 0.05 eV/A in 37 steps)",
+        "converged (fmax=0.0294 <= 0.05 eV/A in 20 steps)"
+      ],
+      "converged_rate": 0.625
+    },
+    "generated_candidates_count": 8,
+    "failed_candidates_count": 0,
+    "operator_summary": {
+      "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+      "operator_proposals": 4,
+      "operator_accepted": 4,
+      "operator_rejected": 0,
+      "acceptance_rate": 1.0
+    },
+    "fitness_summary": {
+      "formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "terms_used": [
+        "energy_score",
+        "force_score",
+        "novelty_score",
+        "symmetry_score"
+      ],
+      "chgnet_included": true,
+      "e_hull_included": false
+    },
+    "failure_reasons": []
+  },
+  "energy_distribution": [
+    {
+      "candidate_id": "g0_a99ba10e669d",
+      "formula": "CaCl2",
+      "energy_per_atom": -4.56681,
+      "fitness": 0.55594,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_4932fd4c1170",
+      "formula": "CaCl2",
+      "energy_per_atom": -4.43297,
+      "fitness": 0.53897,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g0_d337803a0e20",
+      "formula": "CaCl2",
+      "energy_per_atom": -4.43208,
+      "fitness": 0.50081,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_69498184ae63",
+      "formula": "CaCl2",
+      "energy_per_atom": -4.5781,
+      "fitness": 0.48175,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_f3026570c228",
+      "formula": "CaCl2",
+      "energy_per_atom": -4.57705,
+      "fitness": 0.47897,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_047cf76831fe",
+      "formula": "CaCl2",
+      "energy_per_atom": -4.5768,
+      "fitness": 0.47794,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g0_288f5183f5e9",
+      "formula": "CaCl2",
+      "energy_per_atom": -4.54683,
+      "fitness": 0.47355,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_84494e8a0642",
+      "formula": "CaCl2",
+      "energy_per_atom": -4.59415,
+      "fitness": 0.41315,
+      "generation": 0
+    }
+  ],
+  "best_candidate": {
+    "candidate_id": "g0_a99ba10e669d",
+    "fingerprint": "df3d9f9c77bf",
+    "formula": "CaCl2",
+    "full_formula": "Ca1 Cl2",
+    "elements": [
+      "Ca",
+      "Cl"
+    ],
+    "atom_count": 3,
+    "num_sites": 3,
+    "generation": 0,
+    "origin": "seed_template",
+    "operation": "init",
+    "mutation_strength": 1.0,
+    "parent_ids": [],
+    "fitness": 0.55594,
+    "fitness_components": {
+      "energy_score": 0.50752,
+      "force_score": 0.8709,
+      "novelty_score": 0.5077,
+      "symmetry_score": 0.02183
+    },
+    "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+    "fitness_weights": {
+      "energy_score": 0.55,
+      "force_score": 0.2,
+      "novelty_score": 0.2,
+      "symmetry_score": 0.05
+    },
+    "energy_per_atom": -4.56681,
+    "e_above_hull": null,
+    "e_hull_status": "unavailable",
+    "max_force": 0.13823,
+    "novelty_score": 0.5077,
+    "is_valid": true,
+    "relaxation_status": "max_steps_reached",
+    "relaxation_outcome": "not_converged",
+    "relaxation_comparison": {
+      "initial_volume": 76.7153,
+      "final_volume": 95.529,
+      "volume_change_pct": 24.524,
+      "energy_delta_per_atom": -1.9352,
+      "force_reduction_pct": 97.78,
+      "max_atomic_displacement_angstrom": 0.6328,
+      "steps_run": 52,
+      "max_steps_limit": 50,
+      "fmax_threshold": 0.05,
+      "initial_max_force": 6.23884,
+      "final_max_force": 0.13823,
+      "termination_reason": "max_steps_reached (fmax=0.1382 > 0.05 eV/A after 52 steps)"
+    },
+    "backend_used": "chgnet",
+    "chgnet_compatible": true,
+    "chgnet_evaluation_failed": false,
+    "compatibility_reasons": [],
+    "validation_reasons": [],
+    "spacegroup_symbol": "Pm",
+    "spacegroup_number": 6,
+    "volume": 95.529,
+    "density": 1.9292,
+    "lattice": {
+      "a": 4.0601,
+      "b": 4.8558,
+      "c": 5.1476,
+      "alpha": 89.96,
+      "beta": 90.8,
+      "gamma": 70.29
+    },
+    "sites": [
+      {
+        "species": "Ca",
+        "frac_coords": [
+          0.33498,
+          0.07482,
+          0.12469
+        ],
+        "coords": [
+          1.38826,
+          0.61669,
+          0.62873
+        ]
+      },
+      {
+        "species": "Cl",
+        "frac_coords": [
+          0.15247,
+          0.12729,
+          0.62273
+        ],
+        "coords": [
+          0.68943,
+          0.72767,
+          3.20019
+        ]
+      },
+      {
+        "species": "Cl",
+        "frac_coords": [
+          -0.02147,
+          0.6772,
+          0.12292
+        ],
+        "coords": [
+          0.41401,
+          3.23314,
+          0.63828
+        ]
+      }
+    ],
+    "cif": "# generated using pymatgen\ndata_CaCl2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.06007775\n_cell_length_b   4.85576738\n_cell_length_c   5.14756937\n_cell_angle_alpha   89.96128014\n_cell_angle_beta   90.79855686\n_cell_angle_gamma   70.29394022\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CaCl2\n_chemical_formula_sum   'Ca1 Cl2'\n_cell_volume   95.52904957\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Ca  Ca0  1  0.33498150  0.07481694  0.12468589  1\n  Cl  Cl1  1  0.15246788  0.12728562  0.62272745  1\n  Cl  Cl2  1  -0.02146871  0.67719816  0.12291708  1\n",
+    "poscar": "Ca1 Cl2\n1.0\n   3.9862931511849209    0.7694453778413485   -0.0406451890833559\n   0.7414345471803624    4.7988231631018108    0.0069248874017400\n  -0.0204393321159096   -0.0007501872874505    5.1475287406778500\nCa Cl\n1 2\ndirect\n   0.3349815045463990    0.0748169365096751    0.1246858869802095 Ca\n   0.1524678828488253    0.1272856246605072    0.6227274458327228 Cl\n  -0.0214687076188535    0.6771981583193440    0.1229170774268974 Cl\n",
+    "rationale": "Initial reference/prototype crystal",
+    "validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "min_distance": 2.6662,
+      "min_radius_ratio": 0.9522,
+      "volume_per_atom": 31.843,
+      "density": 1.9292,
+      "formula": "CaCl2",
+      "elements": [
+        "Ca",
+        "Cl"
+      ],
+      "spacegroup_symbol": "Pm",
+      "spacegroup_number": 6,
+      "composition_match": true,
+      "element_compatible": true,
+      "charge_balanced_heuristic": true
+    },
+    "stability": {
+      "predicted_energy_per_atom": -4.56681,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "stability_label": "hull_unavailable",
+      "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+      "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+    },
+    "export_paths": {
+      "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CaCl2_g0_a99ba10e669d.cif",
+      "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CaCl2_g0_a99ba10e669d.vasp",
+      "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CaCl2_g0_a99ba10e669d.json"
+    }
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "g0_a99ba10e669d",
+      "fingerprint": "df3d9f9c77bf",
+      "formula": "CaCl2",
+      "full_formula": "Ca1 Cl2",
+      "elements": [
+        "Ca",
+        "Cl"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.55594,
+      "fitness_components": {
+        "energy_score": 0.50752,
+        "force_score": 0.8709,
+        "novelty_score": 0.5077,
+        "symmetry_score": 0.02183
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -4.56681,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.13823,
+      "novelty_score": 0.5077,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 76.7153,
+        "final_volume": 95.529,
+        "volume_change_pct": 24.524,
+        "energy_delta_per_atom": -1.9352,
+        "force_reduction_pct": 97.78,
+        "max_atomic_displacement_angstrom": 0.6328,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 6.23884,
+        "final_max_force": 0.13823,
+        "termination_reason": "max_steps_reached (fmax=0.1382 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm",
+      "spacegroup_number": 6,
+      "volume": 95.529,
+      "density": 1.9292,
+      "lattice": {
+        "a": 4.0601,
+        "b": 4.8558,
+        "c": 5.1476,
+        "alpha": 89.96,
+        "beta": 90.8,
+        "gamma": 70.29
+      },
+      "sites": [
+        {
+          "species": "Ca",
+          "frac_coords": [
+            0.33498,
+            0.07482,
+            0.12469
+          ],
+          "coords": [
+            1.38826,
+            0.61669,
+            0.62873
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.15247,
+            0.12729,
+            0.62273
+          ],
+          "coords": [
+            0.68943,
+            0.72767,
+            3.20019
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            -0.02147,
+            0.6772,
+            0.12292
+          ],
+          "coords": [
+            0.41401,
+            3.23314,
+            0.63828
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_CaCl2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.06007775\n_cell_length_b   4.85576738\n_cell_length_c   5.14756937\n_cell_angle_alpha   89.96128014\n_cell_angle_beta   90.79855686\n_cell_angle_gamma   70.29394022\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CaCl2\n_chemical_formula_sum   'Ca1 Cl2'\n_cell_volume   95.52904957\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Ca  Ca0  1  0.33498150  0.07481694  0.12468589  1\n  Cl  Cl1  1  0.15246788  0.12728562  0.62272745  1\n  Cl  Cl2  1  -0.02146871  0.67719816  0.12291708  1\n",
+      "poscar": "Ca1 Cl2\n1.0\n   3.9862931511849209    0.7694453778413485   -0.0406451890833559\n   0.7414345471803624    4.7988231631018108    0.0069248874017400\n  -0.0204393321159096   -0.0007501872874505    5.1475287406778500\nCa Cl\n1 2\ndirect\n   0.3349815045463990    0.0748169365096751    0.1246858869802095 Ca\n   0.1524678828488253    0.1272856246605072    0.6227274458327228 Cl\n  -0.0214687076188535    0.6771981583193440    0.1229170774268974 Cl\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.6662,
+        "min_radius_ratio": 0.9522,
+        "volume_per_atom": 31.843,
+        "density": 1.9292,
+        "formula": "CaCl2",
+        "elements": [
+          "Ca",
+          "Cl"
+        ],
+        "spacegroup_symbol": "Pm",
+        "spacegroup_number": 6,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.56681,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CaCl2_g0_a99ba10e669d.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CaCl2_g0_a99ba10e669d.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CaCl2_g0_a99ba10e669d.json"
+      }
+    },
+    {
+      "candidate_id": "g1_4932fd4c1170",
+      "fingerprint": "8a22d6367bfb",
+      "formula": "CaCl2",
+      "full_formula": "Ca1 Cl2",
+      "elements": [
+        "Ca",
+        "Cl"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 1,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "volume_scale",
+      "mutation_strength": 1.0,
+      "parent_ids": [
+        "g0_d337803a0e20"
+      ],
+      "fitness": 0.53897,
+      "fitness_components": {
+        "energy_score": 0.49246,
+        "force_score": 0.95266,
+        "novelty_score": 0.26348,
+        "symmetry_score": 0.49782
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -4.43297,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.0485,
+      "novelty_score": 0.2635,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_outcome": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 111.1883,
+        "final_volume": 119.1884,
+        "volume_change_pct": 7.195,
+        "energy_delta_per_atom": -0.01883,
+        "force_reduction_pct": 16.9,
+        "max_atomic_displacement_angstrom": 0.0342,
+        "steps_run": 23,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.05836,
+        "final_max_force": 0.0485,
+        "termination_reason": "converged (fmax=0.0485 <= 0.05 eV/A in 23 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P-4m2",
+      "spacegroup_number": 115,
+      "volume": 119.188,
+      "density": 1.5462,
+      "lattice": {
+        "a": 4.2879,
+        "b": 5.2739,
+        "c": 5.2705,
+        "alpha": 90.01,
+        "beta": 89.91,
+        "gamma": 90.02
+      },
+      "sites": [
+        {
+          "species": "Ca",
+          "frac_coords": [
+            0.15344,
+            0.12092,
+            0.12218
+          ],
+          "coords": [
+            0.65832,
+            0.63751,
+            0.64446
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.1806,
+            0.12088,
+            0.62228
+          ],
+          "coords": [
+            0.77674,
+            0.63705,
+            3.2803
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.13656,
+            0.62109,
+            0.12201
+          ],
+          "coords": [
+            0.58551,
+            3.27538,
+            0.64343
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_CaCl2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.28793799\n_cell_length_b   5.27394415\n_cell_length_c   5.27048566\n_cell_angle_alpha   90.00627689\n_cell_angle_beta   89.91330645\n_cell_angle_gamma   90.02267387\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CaCl2\n_chemical_formula_sum   'Ca1 Cl2'\n_cell_volume   119.18843693\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Ca  Ca0  1  0.15344030  0.12092028  0.12218459  1\n  Cl  Cl1  1  0.18059770  0.12088347  0.62227944  1\n  Cl  Cl2  1  0.13655884  0.62108732  0.12200802  1\n",
+      "poscar": "Ca1 Cl2\n1.0\n   4.2879366097006066   -0.0010059445171454    0.0032845567047953\n  -0.0008497404295993    5.2739440813878513   -0.0001001626663113\n   0.0039374084941939   -0.0004766627112145    5.2704841658817045\nCa Cl\n1 2\ndirect\n   0.1534402980022400    0.1209202771843853    0.1221845902814053 Ca\n   0.1805976978672337    0.1208834678735634    0.6222794449751745 Cl\n   0.1365588373300141    0.6210873209363375    0.1220080196117508 Cl\n",
+      "rationale": "High volume/atom (39.9 A^3); compress cell toward equilibrium packing.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.6371,
+        "min_radius_ratio": 0.9418,
+        "volume_per_atom": 39.7295,
+        "density": 1.5462,
+        "formula": "CaCl2",
+        "elements": [
+          "Ca",
+          "Cl"
+        ],
+        "spacegroup_symbol": "P-4m2",
+        "spacegroup_number": 115,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.43297,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CaCl2_g1_4932fd4c1170.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CaCl2_g1_4932fd4c1170.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CaCl2_g1_4932fd4c1170.json"
+      }
+    },
+    {
+      "candidate_id": "g0_d337803a0e20",
+      "fingerprint": "b8263c03c400",
+      "formula": "CaCl2",
+      "full_formula": "Ca1 Cl2",
+      "elements": [
+        "Ca",
+        "Cl"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.50081,
+      "fitness_components": {
+        "energy_score": 0.49236,
+        "force_score": 0.96415,
+        "novelty_score": 0.06145,
+        "symmetry_score": 0.49782
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -4.43208,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.03651,
+      "novelty_score": 0.0614,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_outcome": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 78.755,
+        "final_volume": 119.5573,
+        "volume_change_pct": 51.809,
+        "energy_delta_per_atom": -2.10645,
+        "force_reduction_pct": 99.39,
+        "max_atomic_displacement_angstrom": 0.1174,
+        "steps_run": 37,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 6.015,
+        "final_max_force": 0.03651,
+        "termination_reason": "converged (fmax=0.0365 <= 0.05 eV/A in 37 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P-4m2",
+      "spacegroup_number": 115,
+      "volume": 119.557,
+      "density": 1.5415,
+      "lattice": {
+        "a": 4.2885,
+        "b": 5.2787,
+        "c": 5.2813,
+        "alpha": 90.02,
+        "beta": 89.94,
+        "gamma": 90.02
+      },
+      "sites": [
+        {
+          "species": "Ca",
+          "frac_coords": [
+            0.15371,
+            0.12089,
+            0.12226
+          ],
+          "coords": [
+            0.65949,
+            0.63788,
+            0.64596
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.17263,
+            0.12071,
+            0.62251
+          ],
+          "coords": [
+            0.742,
+            0.63631,
+            3.28793
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.14425,
+            0.62129,
+            0.1217
+          ],
+          "coords": [
+            0.61863,
+            3.27934,
+            0.64253
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_CaCl2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.28853546\n_cell_length_b   5.27873857\n_cell_length_c   5.28125618\n_cell_angle_alpha   90.02298585\n_cell_angle_beta   89.93794992\n_cell_angle_gamma   90.01655258\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CaCl2\n_chemical_formula_sum   'Ca1 Cl2'\n_cell_volume   119.55729670\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Ca  Ca0  1  0.15371498  0.12089094  0.12226346  1\n  Cl  Cl1  1  0.17262751  0.12071442  0.62250805  1\n  Cl  Cl2  1  0.14425434  0.62128570  0.12170054  1\n",
+      "poscar": "Ca1 Cl2\n1.0\n   4.2885347447575421   -0.0007751726521768    0.0023589612105521\n  -0.0005703764052231    5.2787384690600723   -0.0008706227098116\n   0.0028142404166164   -0.0012473858414663    5.2812552817748122\nCa Cl\n1 2\ndirect\n   0.1537149789321866    0.1208909433754829    0.1222634635765288 Ca\n   0.1726275103545253    0.1207144236140291    0.6225080476063299 Cl\n   0.1442543445744847    0.6212856982469953    0.1217005439158595 Cl\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.6376,
+        "min_radius_ratio": 0.942,
+        "volume_per_atom": 39.8524,
+        "density": 1.5415,
+        "formula": "CaCl2",
+        "elements": [
+          "Ca",
+          "Cl"
+        ],
+        "spacegroup_symbol": "P-4m2",
+        "spacegroup_number": 115,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.43208,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CaCl2_g0_d337803a0e20.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CaCl2_g0_d337803a0e20.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CaCl2_g0_d337803a0e20.json"
+      }
+    },
+    {
+      "candidate_id": "g1_69498184ae63",
+      "fingerprint": "10dcc2642cd5",
+      "formula": "CaCl2",
+      "full_formula": "Ca1 Cl2",
+      "elements": [
+        "Ca",
+        "Cl"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 1,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "shear_deformation",
+      "mutation_strength": 1.0,
+      "parent_ids": [
+        "g0_a99ba10e669d"
+      ],
+      "fitness": 0.48175,
+      "fitness_components": {
+        "energy_score": 0.50879,
+        "force_score": 0.971,
+        "novelty_score": 0.03311,
+        "symmetry_score": 0.02183
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -4.5781,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.02943,
+      "novelty_score": 0.0331,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_outcome": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 95.4693,
+        "final_volume": 101.1844,
+        "volume_change_pct": 5.986,
+        "energy_delta_per_atom": -0.01588,
+        "force_reduction_pct": 72.16,
+        "max_atomic_displacement_angstrom": 0.1991,
+        "steps_run": 20,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.1057,
+        "final_max_force": 0.02943,
+        "termination_reason": "converged (fmax=0.0294 <= 0.05 eV/A in 20 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm",
+      "spacegroup_number": 6,
+      "volume": 101.184,
+      "density": 1.8214,
+      "lattice": {
+        "a": 4.3202,
+        "b": 5.02,
+        "c": 5.2507,
+        "alpha": 90.32,
+        "beta": 91.43,
+        "gamma": 62.73
+      },
+      "sites": [
+        {
+          "species": "Ca",
+          "frac_coords": [
+            0.29064,
+            0.07179,
+            0.12537
+          ],
+          "coords": [
+            1.29014,
+            0.66181,
+            0.63874
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.19212,
+            0.11364,
+            0.62331
+          ],
+          "coords": [
+            0.89982,
+            0.75466,
+            3.25936
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            -0.01678,
+            0.69386,
+            0.12164
+          ],
+          "coords": [
+            0.70013,
+            3.37602,
+            0.63573
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_CaCl2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.32019648\n_cell_length_b   5.02001553\n_cell_length_c   5.25065419\n_cell_angle_alpha   90.32069078\n_cell_angle_beta   91.43485383\n_cell_angle_gamma   62.73137501\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CaCl2\n_chemical_formula_sum   'Ca1 Cl2'\n_cell_volume   101.18442761\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Ca  Ca0  1  0.29063985  0.07179416  0.12537294  1\n  Cl  Cl1  1  0.19212430  0.11364439  0.62331429  1\n  Cl  Cl2  1  -0.01678347  0.69386216  0.12164319  1\n",
+      "poscar": "Ca1 Cl2\n1.0\n   4.1841578838556623    1.0735930856521512   -0.0657135779322976\n   1.1190205320981463    4.8937015533902599   -0.0058343950090913\n  -0.0501040364457166   -0.0124301707444456    5.2504004115807623\nCa Cl\n1 2\ndirect\n   0.2906398517167555    0.0717941616364448    0.1253729394209079 Ca\n   0.1921243024331165    0.1136443914013415    0.6233142865196287 Cl\n  -0.0167834703390291    0.6938621604770910    0.1216431874894561 Cl\n",
+      "rationale": "Low diversity; apply bounded lattice shear to explore new basin.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.6512,
+        "min_radius_ratio": 0.9468,
+        "volume_per_atom": 33.7281,
+        "density": 1.8214,
+        "formula": "CaCl2",
+        "elements": [
+          "Ca",
+          "Cl"
+        ],
+        "spacegroup_symbol": "Pm",
+        "spacegroup_number": 6,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.5781,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CaCl2_g1_69498184ae63.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CaCl2_g1_69498184ae63.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CaCl2_g1_69498184ae63.json"
+      }
+    },
+    {
+      "candidate_id": "g1_f3026570c228",
+      "fingerprint": "fcb1ece1b808",
+      "formula": "CaCl2",
+      "full_formula": "Ca1 Cl2",
+      "elements": [
+        "Ca",
+        "Cl"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 1,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "shear_deformation",
+      "mutation_strength": 1.0,
+      "parent_ids": [
+        "g0_a99ba10e669d"
+      ],
+      "fitness": 0.47897,
+      "fitness_components": {
+        "energy_score": 0.50867,
+        "force_score": 0.96283,
+        "novelty_score": 0.03316,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -4.57705,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.03787,
+      "novelty_score": 0.0332,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_outcome": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 95.4693,
+        "final_volume": 99.772,
+        "volume_change_pct": 4.507,
+        "energy_delta_per_atom": -0.01077,
+        "force_reduction_pct": 79.04,
+        "max_atomic_displacement_angstrom": 0.1477,
+        "steps_run": 18,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.18066,
+        "final_max_force": 0.03787,
+        "termination_reason": "converged (fmax=0.0379 <= 0.05 eV/A in 18 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 99.772,
+      "density": 1.8471,
+      "lattice": {
+        "a": 4.2246,
+        "b": 5.0101,
+        "c": 5.2278,
+        "alpha": 89.63,
+        "beta": 87.44,
+        "gamma": 64.51
+      },
+      "sites": [
+        {
+          "species": "Ca",
+          "frac_coords": [
+            0.30164,
+            0.0735,
+            0.11937
+          ],
+          "coords": [
+            1.32962,
+            0.66136,
+            0.64926
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.17635,
+            0.11705,
+            0.62289
+          ],
+          "coords": [
+            0.93076,
+            0.74403,
+            3.2712
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            -0.01201,
+            0.68875,
+            0.12807
+          ],
+          "coords": [
+            0.67252,
+            3.36474,
+            0.67861
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_CaCl2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.22458319\n_cell_length_b   5.01007501\n_cell_length_c   5.22784226\n_cell_angle_alpha   89.63093009\n_cell_angle_beta   87.43610387\n_cell_angle_gamma   64.51347136\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CaCl2\n_chemical_formula_sum   'Ca1 Cl2'\n_cell_volume   99.77201423\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Ca  Ca0  1  0.30164457  0.07349549  0.11936672  1\n  Cl  Cl1  1  0.17634553  0.11705103  0.62289474  1\n  Cl  Cl2  1  -0.01200941  0.68875421  0.12806895  1\n",
+      "poscar": "Ca1 Cl2\n1.0\n   4.1032996224136067    1.0017552410507100    0.0807577181189894\n   1.0218425908753390    4.9047391318320805    0.0149472958413661\n   0.1405589170771167   -0.0108118547900686    5.2259411626504804\nCa Cl\n1 2\ndirect\n   0.3016445696628387    0.0734954886878524    0.1193667215852970 Ca\n   0.1763455264341954    0.1170510285761107    0.6228947411215037 Cl\n  -0.0120094112441793    0.6887542120725407    0.1280689450502410 Cl\n",
+      "rationale": "Low diversity; apply bounded lattice shear to explore new basin.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.6534,
+        "min_radius_ratio": 0.9476,
+        "volume_per_atom": 33.2573,
+        "density": 1.8471,
+        "formula": "CaCl2",
+        "elements": [
+          "Ca",
+          "Cl"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.57705,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CaCl2_g1_f3026570c228.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CaCl2_g1_f3026570c228.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CaCl2_g1_f3026570c228.json"
+      }
+    },
+    {
+      "candidate_id": "g1_047cf76831fe",
+      "fingerprint": "99673a32a4ab",
+      "formula": "CaCl2",
+      "full_formula": "Ca1 Cl2",
+      "elements": [
+        "Ca",
+        "Cl"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 1,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "shear_deformation",
+      "mutation_strength": 1.0,
+      "parent_ids": [
+        "g0_a99ba10e669d"
+      ],
+      "fitness": 0.47794,
+      "fitness_components": {
+        "energy_score": 0.50864,
+        "force_score": 0.95785,
+        "novelty_score": 0.03311,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -4.5768,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.04306,
+      "novelty_score": 0.0331,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_outcome": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 95.4693,
+        "final_volume": 99.3486,
+        "volume_change_pct": 4.063,
+        "energy_delta_per_atom": -0.01006,
+        "force_reduction_pct": 76.3,
+        "max_atomic_displacement_angstrom": 0.1411,
+        "steps_run": 18,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.18169,
+        "final_max_force": 0.04306,
+        "termination_reason": "converged (fmax=0.0431 <= 0.05 eV/A in 18 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 99.349,
+      "density": 1.855,
+      "lattice": {
+        "a": 4.2141,
+        "b": 5.0094,
+        "c": 5.2258,
+        "alpha": 90.94,
+        "beta": 94.8,
+        "gamma": 64.68
+      },
+      "sites": [
+        {
+          "species": "Ca",
+          "frac_coords": [
+            0.30357,
+            0.07403,
+            0.13124
+          ],
+          "coords": [
+            1.28932,
+            0.66348,
+            0.62653
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.17385,
+            0.11704,
+            0.62331
+          ],
+          "coords": [
+            0.70005,
+            0.73729,
+            3.21906
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            -0.01144,
+            0.68823,
+            0.11577
+          ],
+          "coords": [
+            0.62492,
+            3.36336,
+            0.58829
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_CaCl2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.21412790\n_cell_length_b   5.00941770\n_cell_length_c   5.22578542\n_cell_angle_alpha   90.93950340\n_cell_angle_beta   94.79916031\n_cell_angle_gamma   64.68124897\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CaCl2\n_chemical_formula_sum   'Ca1 Cl2'\n_cell_volume   99.34855834\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Ca  Ca0  1  0.30357126  0.07402625  0.13124408  1\n  Cl  Cl1  1  0.17384871  0.11704489  0.62331290  1\n  Cl  Cl2  1  -0.01143929  0.68822958  0.11577343  1\n",
+      "poscar": "Ca1 Cl2\n1.0\n   4.0903991684792933    0.9962389098161847   -0.1871273030962541\n   1.0109248447798935    4.9062800299881770   -0.0267013882878089\n  -0.2075826543599927   -0.0162973930907705    5.2216354809861283\nCa Cl\n1 2\ndirect\n   0.3035712577054382    0.0740262464364260    0.1312440751777566 Ca\n   0.1738487056818960    0.1170448931231127    0.6233129036678274 Cl\n  -0.0114392872647351    0.6882295834649753    0.1157734306351515 Cl\n",
+      "rationale": "Low diversity; apply bounded lattice shear to explore new basin.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.6582,
+        "min_radius_ratio": 0.9494,
+        "volume_per_atom": 33.1162,
+        "density": 1.855,
+        "formula": "CaCl2",
+        "elements": [
+          "Ca",
+          "Cl"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.5768,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CaCl2_g1_047cf76831fe.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CaCl2_g1_047cf76831fe.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CaCl2_g1_047cf76831fe.json"
+      }
+    },
+    {
+      "candidate_id": "g0_288f5183f5e9",
+      "fingerprint": "84192b686e6b",
+      "formula": "CaCl2",
+      "full_formula": "Ca1 Cl2",
+      "elements": [
+        "Ca",
+        "Cl"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.47355,
+      "fitness_components": {
+        "energy_score": 0.50527,
+        "force_score": 0.89061,
+        "novelty_score": 0.06145,
+        "symmetry_score": 0.1048
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -4.54683,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.11585,
+      "novelty_score": 0.0614,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 79.1247,
+        "final_volume": 92.9936,
+        "volume_change_pct": 17.528,
+        "energy_delta_per_atom": -2.1834,
+        "force_reduction_pct": 97.08,
+        "max_atomic_displacement_angstrom": 1.2412,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 3.96549,
+        "final_max_force": 0.11585,
+        "termination_reason": "max_steps_reached (fmax=0.1159 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pmm2",
+      "spacegroup_number": 25,
+      "volume": 92.994,
+      "density": 1.9818,
+      "lattice": {
+        "a": 4.2932,
+        "b": 4.8686,
+        "c": 4.4492,
+        "alpha": 90.0,
+        "beta": 89.61,
+        "gamma": 89.87
+      },
+      "sites": [
+        {
+          "species": "Ca",
+          "frac_coords": [
+            0.1631,
+            0.16625,
+            0.13039
+          ],
+          "coords": [
+            0.7028,
+            0.81036,
+            0.58272
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.52079,
+            0.16407,
+            0.62811
+          ],
+          "coords": [
+            2.24537,
+            0.80184,
+            2.80291
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            -0.05849,
+            0.66652,
+            0.13221
+          ],
+          "coords": [
+            -0.24613,
+            3.24466,
+            0.58723
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_CaCl2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.29320906\n_cell_length_b   4.86859038\n_cell_length_c   4.44917027\n_cell_angle_alpha   90.00156912\n_cell_angle_beta   89.60626189\n_cell_angle_gamma   89.86539159\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CaCl2\n_chemical_formula_sum   'Ca1 Cl2'\n_cell_volume   92.99355397\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Ca  Ca0  1  0.16309578  0.16624747  0.13038940  1\n  Cl  Cl1  1  0.52079029  0.16406660  0.62811290  1\n  Cl  Cl2  1  -0.05848628  0.66652038  0.13221096  1\n",
+      "poscar": "Ca1 Cl2\n1.0\n   4.2931749361782803    0.0059573190717510    0.0160458507368289\n   0.0046827176734866    4.8685881224943683   -0.0000918988275128\n   0.0139460838867120   -0.0000512782693767    4.4491484116595581\nCa Cl\n1 2\ndirect\n   0.1630957838740157    0.1662474738198904    0.1303894000419091 Ca\n   0.5207902908984740    0.1640666013756041    0.6281129031933063 Cl\n  -0.0584862811750854    0.6665203794554444    0.1322109619126243 Cl\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.6127,
+        "min_radius_ratio": 0.9331,
+        "volume_per_atom": 30.9979,
+        "density": 1.9818,
+        "formula": "CaCl2",
+        "elements": [
+          "Ca",
+          "Cl"
+        ],
+        "spacegroup_symbol": "Pmm2",
+        "spacegroup_number": 25,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.54683,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CaCl2_g0_288f5183f5e9.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CaCl2_g0_288f5183f5e9.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CaCl2_g0_288f5183f5e9.json"
+      }
+    },
+    {
+      "candidate_id": "g0_84494e8a0642",
+      "fingerprint": "ad67e6298ba8",
+      "formula": "CaCl2",
+      "full_formula": "Ca1 Cl2",
+      "elements": [
+        "Ca",
+        "Cl"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.41315,
+      "fitness_components": {
+        "energy_score": 0.51059,
+        "force_score": 0.59988,
+        "novelty_score": 0.06173,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -4.59415,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.51102,
+      "novelty_score": 0.0617,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 78.6489,
+        "final_volume": 89.8232,
+        "volume_change_pct": 14.208,
+        "energy_delta_per_atom": -1.97577,
+        "force_reduction_pct": 95.7,
+        "max_atomic_displacement_angstrom": 0.5797,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 11.89432,
+        "final_max_force": 0.51102,
+        "termination_reason": "max_steps_reached (fmax=0.5110 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 89.823,
+      "density": 2.0517,
+      "lattice": {
+        "a": 4.0636,
+        "b": 4.902,
+        "c": 5.2887,
+        "alpha": 93.46,
+        "beta": 117.04,
+        "gamma": 73.77
+      },
+      "sites": [
+        {
+          "species": "Ca",
+          "frac_coords": [
+            0.33519,
+            0.08571,
+            0.16035
+          ],
+          "coords": [
+            1.17155,
+            0.61856,
+            0.47154
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            0.16291,
+            0.12185,
+            0.61533
+          ],
+          "coords": [
+            0.01866,
+            0.64275,
+            2.99987
+          ]
+        },
+        {
+          "species": "Cl",
+          "frac_coords": [
+            -0.00154,
+            0.66138,
+            0.09851
+          ],
+          "coords": [
+            0.2835,
+            3.20705,
+            0.45206
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_CaCl2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.06364788\n_cell_length_b   4.90198295\n_cell_length_c   5.28868434\n_cell_angle_alpha   93.46392620\n_cell_angle_beta   117.03972735\n_cell_angle_gamma   73.77402791\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CaCl2\n_chemical_formula_sum   'Ca1 Cl2'\n_cell_volume   89.82316874\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Ca  Ca0  1  0.33518819  0.08570687  0.16035189  1\n  Cl  Cl1  1  0.16291395  0.12185310  0.61532909  1\n  Cl  Cl2  1  -0.00154366  0.66137780  0.09851032  1\n",
+      "poscar": "Ca1 Cl2\n1.0\n   3.8741995276817303    0.6444171674837228   -1.0433305310179826\n   0.6037708167133196    4.8638469112779683   -0.0888304621063157\n  -1.1149687972645856   -0.0892377626912391    5.1690485815283358\nCa Cl\n1 2\ndirect\n   0.3351881883034301    0.0857068712872409    0.1603518857461931 Ca\n   0.1629139457275363    0.1218530980524191    0.6153290937712185 Cl\n  -0.0015436589626753    0.6613777989734007    0.0985103188630338 Cl\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.6434,
+        "min_radius_ratio": 0.9441,
+        "volume_per_atom": 29.9411,
+        "density": 2.0517,
+        "formula": "CaCl2",
+        "elements": [
+          "Ca",
+          "Cl"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -4.59415,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\CaCl2_g0_84494e8a0642.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\CaCl2_g0_84494e8a0642.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\CaCl2_g0_84494e8a0642.json"
+      }
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "population_size": 4,
+      "valid_count": 4,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.25,
+      "best_fitness": 0.55594,
+      "mean_fitness": 0.48586,
+      "min_energy_per_atom": -4.59415,
+      "mean_energy_per_atom": -4.53497,
+      "diversity_score": 0.3147,
+      "mutation_rate": 0.45,
+      "mutation_strength": 1.0,
+      "adaptive_regime": "steady",
+      "unique_candidates_total": 4,
+      "evaluated_total": 4
+    },
+    {
+      "generation": 1,
+      "population_size": 4,
+      "valid_count": 4,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.5,
+      "best_fitness": 0.55594,
+      "mean_fitness": 0.51186,
+      "min_energy_per_atom": -4.57705,
+      "mean_energy_per_atom": -4.53091,
+      "diversity_score": 0.1815,
+      "mutation_rate": 0.53,
+      "mutation_strength": 1.1617,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 8,
+      "evaluated_total": 8
+    }
+  ],
+  "metrics": {
+    "total_candidates": 8,
+    "valid_rate": 1.0,
+    "relaxation_success_rate": 0.625,
+    "unique_structure_count": 8,
+    "uniqueness_rate": 1.0,
+    "mean_novelty": 0.1319,
+    "diversity": 0.223,
+    "best_fitness": 0.55594,
+    "mean_fitness": 0.49013,
+    "min_energy_per_atom": -4.59415,
+    "mean_energy_per_atom": -4.5381,
+    "min_e_above_hull": null,
+    "e_hull_available_count": 0,
+    "mean_max_force": 0.12006
+  }
+}

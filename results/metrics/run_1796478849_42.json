@@ -1,0 +1,1392 @@
+{
+  "run_id": "run_1796478849_42",
+  "elements_query": "Bi2Te3",
+  "parsed_elements": [
+    "Bi",
+    "Te"
+  ],
+  "target_formula": "Bi Te",
+  "requested_formula": "",
+  "dataset_name": "auto",
+  "adaptive_mutation": true,
+  "initial_mutation_strength": 1.0,
+  "population_size": 3,
+  "generations": 1,
+  "max_candidates": 6,
+  "total_candidates_evaluated": 6,
+  "unique_candidates_count": 6,
+  "cache_hits": 6,
+  "stopped_early": false,
+  "runtime_seconds": 12.929,
+  "backend_used": "chgnet",
+  "llm_provider_used": "gemini",
+  "llm_metadata": {
+    "paper_reference_model": "meta-llama/Llama-3.1-70B-Instruct",
+    "local_70b_feasible": false,
+    "local_70b_reason": "Llama 3.1 70B requires ~140 GB VRAM in FP16 (~35-42 GB VRAM in 4-bit), exceeding local 6 GB RTX 3050 VRAM and 15.69 GB system RAM.",
+    "configured_provider": "gemini",
+    "active_model": "gemini-3.5-flash-lite",
+    "mode": "api_substitute_pretrained",
+    "is_substitute_for_paper_model": true,
+    "pretrained_only": true,
+    "temperature": 0.95,
+    "active_provider": "gemini",
+    "calls_total": 3,
+    "json_parse_success": 3,
+    "json_parse_failed": 0,
+    "total_proposals": 3,
+    "proposal_count": 3,
+    "successful_proposals": 3,
+    "rejected_proposals": 0,
+    "successful_proposal_rate": 1.0,
+    "rule_fallback_count": 0,
+    "last_error": null,
+    "fallback_used": false,
+    "fallback_label": null
+  },
+  "chgnet_metadata": {
+    "torch_installed": true,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "ase_installed": true,
+    "ase_version": "3.30.0",
+    "chgnet_installed": true,
+    "chgnet_version": "0.4.2",
+    "device_used": "cpu",
+    "checkpoint": "official_pretrained:0.3.0",
+    "pretrained_only": true,
+    "num_parameters": 412525,
+    "active_backend": "chgnet",
+    "screening_count": 6,
+    "incompatible_count": 0,
+    "unsupported_elements": [],
+    "evaluation_notice": null,
+    "cache_hits": 6,
+    "cache_misses": 12,
+    "relaxation_count": 6,
+    "relaxation_converged_count": 0,
+    "relaxation_success_rate": 0.0
+  },
+  "reference_ids": [
+    "mp-10695"
+  ],
+  "selected_reference": {
+    "crystal_id": "matbench_mp_gap__all__mp-10695",
+    "material_id": "mp-10695",
+    "formula": "CdTe",
+    "atom_count": 8,
+    "dataset_name": "matbench_mp_gap",
+    "selection_mode": "user_selected",
+    "match_mode": "subset_match",
+    "missing_elements": [
+      "Bi"
+    ],
+    "notice": "No exact match found; element(s) Bi are absent from all four datasets. Showing 1 related subset template(s); full requested system will also use prototype synthesis."
+  },
+  "request_parameters": {
+    "elements_query": "Bi2Te3",
+    "input_type": "chemical_formula",
+    "parsed_elements": [
+      "Bi",
+      "Te"
+    ],
+    "target_formula": "Bi2Te3",
+    "dataset_name": "auto",
+    "reference_crystal_id": "matbench_mp_gap__all__mp-10695",
+    "population_size": 3,
+    "generations": 1,
+    "initial_mutation_strength": 1.0,
+    "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+    "adaptive_mutation": true,
+    "seed": 42,
+    "llm_provider": "gemini"
+  },
+  "compatibility_report": {
+    "reference_match_mode": "subset_match",
+    "missing_from_datasets": [
+      "Bi"
+    ],
+    "reference_notice": "No exact match found; element(s) Bi are absent from all four datasets. Showing 1 related subset template(s); full requested system will also use prototype synthesis.",
+    "chgnet_supported": true,
+    "chgnet_unsupported_elements": [],
+    "chgnet_notice": null,
+    "gemini_error": null,
+    "fallback_used": false
+  },
+  "processing_report": {
+    "input_elements": [
+      "Bi",
+      "Te"
+    ],
+    "parsed_formula": {
+      "input": "Bi2Te3",
+      "reduced_formula": "Bi2Te3",
+      "integer_formula": "Bi2Te3",
+      "supercell_atom_count": 5,
+      "stoichiometric_ratios": {
+        "Bi": 2.0,
+        "Te": 3.0
+      }
+    },
+    "reference_search_result": {
+      "datasets_searched": [
+        "mp20",
+        "perov_5",
+        "carbon_24",
+        "matbench_mp_gap"
+      ],
+      "references_found": 1,
+      "match_mode": "subset_match",
+      "missing_elements": [
+        "Bi"
+      ],
+      "selected_reference": {
+        "crystal_id": "matbench_mp_gap__all__mp-10695",
+        "material_id": "mp-10695",
+        "formula": "CdTe",
+        "atom_count": 8,
+        "dataset_name": "matbench_mp_gap",
+        "selection_mode": "user_selected",
+        "match_mode": "subset_match",
+        "missing_elements": [
+          "Bi"
+        ],
+        "notice": "No exact match found; element(s) Bi are absent from all four datasets. Showing 1 related subset template(s); full requested system will also use prototype synthesis."
+      },
+      "notice": "No exact match found; element(s) Bi are absent from all four datasets. Showing 1 related subset template(s); full requested system will also use prototype synthesis."
+    },
+    "reference_compatibility": "subset_match",
+    "generation_method_used": "subset_template_substitution_and_prototype_synthesis",
+    "pymatgen_validation": {
+      "valid_count": 6,
+      "invalid_count": 0,
+      "valid_rate": 1.0,
+      "sample_rejection_reasons": []
+    },
+    "chgnet_compatibility": {
+      "supported": true,
+      "max_atomic_number": 94,
+      "unsupported_elements": [],
+      "compatible_candidates": 6,
+      "incompatible_candidates": 0,
+      "notice": null
+    },
+    "energy_evaluation_status": "evaluated",
+    "energy_backend": "chgnet",
+    "relaxation_status": {
+      "status_counts": {
+        "max_steps_reached": 6
+      },
+      "relaxation_count": 6,
+      "converged_count": 0,
+      "converged_rate": 0.0
+    },
+    "generated_candidates_count": 6,
+    "failure_reasons": []
+  },
+  "energy_distribution": [
+    {
+      "candidate_id": "g0_14d97d5485b2",
+      "formula": "Bi2Te3",
+      "energy_per_atom": -3.60334,
+      "fitness": 0.43997,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_c25da66b3091",
+      "formula": "Bi2Te3",
+      "energy_per_atom": -3.60098,
+      "fitness": 0.43924,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_1e091b5321ab",
+      "formula": "Bi2Te3",
+      "energy_per_atom": -3.60246,
+      "fitness": 0.4352,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_a4baab8df198",
+      "formula": "Bi2Te3",
+      "energy_per_atom": -3.60917,
+      "fitness": 0.43428,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_de97187e52f1",
+      "formula": "Bi2Te3",
+      "energy_per_atom": -3.71233,
+      "fitness": 0.4072,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_ccf494b58dcb",
+      "formula": "Bi2Te3",
+      "energy_per_atom": -3.70772,
+      "fitness": 0.3498,
+      "generation": 1
+    }
+  ],
+  "best_candidate": {
+    "candidate_id": "g0_14d97d5485b2",
+    "fingerprint": "3689540e5111",
+    "formula": "Bi2Te3",
+    "full_formula": "Bi2 Te3",
+    "elements": [
+      "Bi",
+      "Te"
+    ],
+    "atom_count": 5,
+    "num_sites": 5,
+    "generation": 0,
+    "origin": "seed_template",
+    "operation": "init",
+    "mutation_strength": 1.0,
+    "parent_ids": [],
+    "fitness": 0.43997,
+    "fitness_components": {
+      "energy_score": 0.40047,
+      "force_score": 0.86609,
+      "novelty_score": 0.23247,
+      "symmetry_score": 0.0
+    },
+    "energy_per_atom": -3.60334,
+    "e_above_hull": null,
+    "e_hull_status": "unavailable",
+    "max_force": 0.14377,
+    "novelty_score": 0.2325,
+    "is_valid": true,
+    "relaxation_status": "max_steps_reached",
+    "relaxation_comparison": {
+      "initial_volume": 221.2363,
+      "final_volume": 228.9043,
+      "volume_change_pct": 3.466,
+      "energy_delta_per_atom": -0.07326,
+      "force_reduction_pct": 91.13,
+      "max_atomic_displacement_angstrom": 0.1534
+    },
+    "backend_used": "chgnet",
+    "chgnet_compatible": true,
+    "compatibility_reasons": [],
+    "validation_reasons": [],
+    "spacegroup_symbol": "P1",
+    "spacegroup_number": 1,
+    "volume": 228.904,
+    "density": 5.809,
+    "lattice": {
+      "a": 5.9658,
+      "b": 6.1661,
+      "c": 6.2227,
+      "alpha": 90.15,
+      "beta": 89.8,
+      "gamma": 89.89
+    },
+    "sites": [
+      {
+        "species": "Bi",
+        "frac_coords": [
+          0.12437,
+          0.11415,
+          0.12117
+        ],
+        "coords": [
+          0.7439,
+          0.70359,
+          0.7544
+        ]
+      },
+      {
+        "species": "Bi",
+        "frac_coords": [
+          0.14394,
+          0.11714,
+          0.61715
+        ],
+        "coords": [
+          0.86586,
+          0.71807,
+          3.84093
+        ]
+      },
+      {
+        "species": "Te",
+        "frac_coords": [
+          0.12721,
+          0.61618,
+          0.11282
+        ],
+        "coords": [
+          0.76357,
+          3.7992,
+          0.69845
+        ]
+      },
+      {
+        "species": "Te",
+        "frac_coords": [
+          0.11469,
+          0.61685,
+          0.64477
+        ],
+        "coords": [
+          0.69453,
+          3.79891,
+          4.00847
+        ]
+      },
+      {
+        "species": "Te",
+        "frac_coords": [
+          0.62358,
+          0.14118,
+          0.13923
+        ],
+        "coords": [
+          3.72243,
+          0.87288,
+          0.87191
+        ]
+      }
+    ],
+    "cif": "# generated using pymatgen\ndata_Bi2Te3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   5.96580542\n_cell_length_b   6.16611251\n_cell_length_c   6.22269152\n_cell_angle_alpha   90.15005396\n_cell_angle_beta   89.80074893\n_cell_angle_gamma   89.89327609\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Bi2Te3\n_chemical_formula_sum   'Bi2 Te3'\n_cell_volume   228.90428610\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Bi  Bi0  1  0.12437199  0.11415305  0.12116822  1\n  Bi  Bi1  1  0.14393583  0.11714094  0.61715268  1\n  Te  Te2  1  0.12720751  0.61617547  0.11282289  1\n  Te  Te3  1  0.11469470  0.61684599  0.64477408  1\n  Te  Te4  1  0.62358160  0.14117521  0.13923371  1\n",
+    "poscar": "Bi2 Te3\n1.0\n   5.9657932373863556    0.0056449793791735    0.0106506471836788\n   0.0056654019969566    6.1661046421710859   -0.0080590756931270\n   0.0105384287725450   -0.0081734979676874    6.2226772277108999\nBi Te\n2 3\ndirect\n   0.1243719943941455    0.1141530533681037    0.1211682176256896 Bi\n   0.1439358305941756    0.1171409350196572    0.6171526790257034 Bi\n   0.1272075148673290    0.6161754672754044    0.1128228890583278 Te\n   0.1146946989419412    0.6168459938768701    0.6447740789050295 Te\n   0.6235815958865022    0.1411752108249375    0.1392337105012513 Te\n",
+    "rationale": "Initial reference/prototype crystal",
+    "validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "min_distance": 2.9138,
+      "min_radius_ratio": 0.9653,
+      "volume_per_atom": 45.7809,
+      "density": 5.809,
+      "formula": "Bi2Te3",
+      "elements": [
+        "Bi",
+        "Te"
+      ],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "composition_match": true,
+      "element_compatible": true,
+      "charge_balanced_heuristic": true
+    },
+    "stability": {
+      "predicted_energy_per_atom": -3.60334,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "stability_label": "hull_unavailable",
+      "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+      "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+    },
+    "export_paths": {
+      "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Bi2Te3_g0_14d97d5485b2.cif",
+      "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Bi2Te3_g0_14d97d5485b2.vasp",
+      "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Bi2Te3_g0_14d97d5485b2.json"
+    }
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "g0_14d97d5485b2",
+      "fingerprint": "3689540e5111",
+      "formula": "Bi2Te3",
+      "full_formula": "Bi2 Te3",
+      "elements": [
+        "Bi",
+        "Te"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.43997,
+      "fitness_components": {
+        "energy_score": 0.40047,
+        "force_score": 0.86609,
+        "novelty_score": 0.23247,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -3.60334,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.14377,
+      "novelty_score": 0.2325,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 221.2363,
+        "final_volume": 228.9043,
+        "volume_change_pct": 3.466,
+        "energy_delta_per_atom": -0.07326,
+        "force_reduction_pct": 91.13,
+        "max_atomic_displacement_angstrom": 0.1534
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 228.904,
+      "density": 5.809,
+      "lattice": {
+        "a": 5.9658,
+        "b": 6.1661,
+        "c": 6.2227,
+        "alpha": 90.15,
+        "beta": 89.8,
+        "gamma": 89.89
+      },
+      "sites": [
+        {
+          "species": "Bi",
+          "frac_coords": [
+            0.12437,
+            0.11415,
+            0.12117
+          ],
+          "coords": [
+            0.7439,
+            0.70359,
+            0.7544
+          ]
+        },
+        {
+          "species": "Bi",
+          "frac_coords": [
+            0.14394,
+            0.11714,
+            0.61715
+          ],
+          "coords": [
+            0.86586,
+            0.71807,
+            3.84093
+          ]
+        },
+        {
+          "species": "Te",
+          "frac_coords": [
+            0.12721,
+            0.61618,
+            0.11282
+          ],
+          "coords": [
+            0.76357,
+            3.7992,
+            0.69845
+          ]
+        },
+        {
+          "species": "Te",
+          "frac_coords": [
+            0.11469,
+            0.61685,
+            0.64477
+          ],
+          "coords": [
+            0.69453,
+            3.79891,
+            4.00847
+          ]
+        },
+        {
+          "species": "Te",
+          "frac_coords": [
+            0.62358,
+            0.14118,
+            0.13923
+          ],
+          "coords": [
+            3.72243,
+            0.87288,
+            0.87191
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Bi2Te3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   5.96580542\n_cell_length_b   6.16611251\n_cell_length_c   6.22269152\n_cell_angle_alpha   90.15005396\n_cell_angle_beta   89.80074893\n_cell_angle_gamma   89.89327609\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Bi2Te3\n_chemical_formula_sum   'Bi2 Te3'\n_cell_volume   228.90428610\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Bi  Bi0  1  0.12437199  0.11415305  0.12116822  1\n  Bi  Bi1  1  0.14393583  0.11714094  0.61715268  1\n  Te  Te2  1  0.12720751  0.61617547  0.11282289  1\n  Te  Te3  1  0.11469470  0.61684599  0.64477408  1\n  Te  Te4  1  0.62358160  0.14117521  0.13923371  1\n",
+      "poscar": "Bi2 Te3\n1.0\n   5.9657932373863556    0.0056449793791735    0.0106506471836788\n   0.0056654019969566    6.1661046421710859   -0.0080590756931270\n   0.0105384287725450   -0.0081734979676874    6.2226772277108999\nBi Te\n2 3\ndirect\n   0.1243719943941455    0.1141530533681037    0.1211682176256896 Bi\n   0.1439358305941756    0.1171409350196572    0.6171526790257034 Bi\n   0.1272075148673290    0.6161754672754044    0.1128228890583278 Te\n   0.1146946989419412    0.6168459938768701    0.6447740789050295 Te\n   0.6235815958865022    0.1411752108249375    0.1392337105012513 Te\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.9138,
+        "min_radius_ratio": 0.9653,
+        "volume_per_atom": 45.7809,
+        "density": 5.809,
+        "formula": "Bi2Te3",
+        "elements": [
+          "Bi",
+          "Te"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.60334,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Bi2Te3_g0_14d97d5485b2.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Bi2Te3_g0_14d97d5485b2.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Bi2Te3_g0_14d97d5485b2.json"
+      }
+    },
+    {
+      "candidate_id": "g0_c25da66b3091",
+      "fingerprint": "0dc676e2913c",
+      "formula": "Bi2Te3",
+      "full_formula": "Bi2 Te3",
+      "elements": [
+        "Bi",
+        "Te"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.43924,
+      "fitness_components": {
+        "energy_score": 0.40022,
+        "force_score": 0.80226,
+        "novelty_score": 0.29336,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -3.60098,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.22032,
+      "novelty_score": 0.2934,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 235.8056,
+        "final_volume": 227.1648,
+        "volume_change_pct": -3.664,
+        "energy_delta_per_atom": -0.1326,
+        "force_reduction_pct": 90.56,
+        "max_atomic_displacement_angstrom": 0.1597
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 227.165,
+      "density": 5.8534,
+      "lattice": {
+        "a": 5.9832,
+        "b": 6.1962,
+        "c": 6.1354,
+        "alpha": 89.57,
+        "beta": 91.82,
+        "gamma": 92.24
+      },
+      "sites": [
+        {
+          "species": "Bi",
+          "frac_coords": [
+            0.15179,
+            0.13348,
+            0.13261
+          ],
+          "coords": [
+            0.88071,
+            0.81099,
+            0.80114
+          ]
+        },
+        {
+          "species": "Bi",
+          "frac_coords": [
+            0.11349,
+            0.11607,
+            0.62366
+          ],
+          "coords": [
+            0.60942,
+            0.7183,
+            3.81705
+          ]
+        },
+        {
+          "species": "Te",
+          "frac_coords": [
+            0.12927,
+            0.63166,
+            0.12926
+          ],
+          "coords": [
+            0.68953,
+            3.89998,
+            0.79438
+          ]
+        },
+        {
+          "species": "Te",
+          "frac_coords": [
+            0.12408,
+            0.6194,
+            0.6404
+          ],
+          "coords": [
+            0.61394,
+            3.83559,
+            3.93027
+          ]
+        },
+        {
+          "species": "Te",
+          "frac_coords": [
+            0.64545,
+            0.11402,
+            0.12629
+          ],
+          "coords": [
+            3.83611,
+            0.62915,
+            0.7116
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Bi2Te3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   5.98321702\n_cell_length_b   6.19622629\n_cell_length_c   6.13535256\n_cell_angle_alpha   89.57182986\n_cell_angle_beta   91.81991054\n_cell_angle_gamma   92.24309805\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Bi2Te3\n_chemical_formula_sum   'Bi2 Te3'\n_cell_volume   227.16482129\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Bi  Bi0  1  0.15178759  0.13348386  0.13261053  1\n  Bi  Bi1  1  0.11348573  0.11606623  0.62365805  1\n  Te  Te2  1  0.12926552  0.63166151  0.12925988  1\n  Te  Te3  1  0.12408398  0.61940411  0.64039557  1\n  Te  Te4  1  0.64544828  0.11402031  0.12628523  1\n",
+      "poscar": "Bi2 Te3\n1.0\n   5.9810681889428796   -0.1238188218271477   -0.1018728223358638\n  -0.1139602362055395    6.1951351830838641    0.0230951415302545\n  -0.0899866664439582    0.0213320160447828    6.1346555187318570\nBi Te\n2 3\ndirect\n   0.1517875904225217    0.1334838592178211    0.1326105253982807 Bi\n   0.1134857298067342    0.1160662321332645    0.6236580518616697 Bi\n   0.1292655171963586    0.6316615073731043    0.1292598762042481 Te\n   0.1240839826382311    0.6194041062715516    0.6403955736902998 Te\n   0.6454482845324184    0.1140203052274884    0.1262852298248849 Te\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.9623,
+        "min_radius_ratio": 0.9467,
+        "volume_per_atom": 45.433,
+        "density": 5.8534,
+        "formula": "Bi2Te3",
+        "elements": [
+          "Bi",
+          "Te"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.60098,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Bi2Te3_g0_c25da66b3091.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Bi2Te3_g0_c25da66b3091.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Bi2Te3_g0_c25da66b3091.json"
+      }
+    },
+    {
+      "candidate_id": "g0_1e091b5321ab",
+      "fingerprint": "d3a256866f4e",
+      "formula": "Bi2Te3",
+      "full_formula": "Bi2 Te3",
+      "elements": [
+        "Bi",
+        "Te"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.4352,
+      "fitness_components": {
+        "energy_score": 0.40038,
+        "force_score": 0.84251,
+        "novelty_score": 0.23247,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -3.60246,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.17137,
+      "novelty_score": 0.2325,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 209.3751,
+        "final_volume": 229.9664,
+        "volume_change_pct": 9.835,
+        "energy_delta_per_atom": -0.12163,
+        "force_reduction_pct": 82.13,
+        "max_atomic_displacement_angstrom": 0.1079
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 229.966,
+      "density": 5.7821,
+      "lattice": {
+        "a": 5.9513,
+        "b": 6.0307,
+        "c": 6.4074,
+        "alpha": 90.06,
+        "beta": 89.88,
+        "gamma": 90.03
+      },
+      "sites": [
+        {
+          "species": "Bi",
+          "frac_coords": [
+            0.14244,
+            0.14974,
+            0.11069
+          ],
+          "coords": [
+            0.84824,
+            0.90245,
+            0.70968
+          ]
+        },
+        {
+          "species": "Bi",
+          "frac_coords": [
+            0.16845,
+            0.13293,
+            0.60918
+          ],
+          "coords": [
+            1.00657,
+            0.79932,
+            3.90389
+          ]
+        },
+        {
+          "species": "Te",
+          "frac_coords": [
+            0.1398,
+            0.65225,
+            0.11797
+          ],
+          "coords": [
+            0.83181,
+            3.93291,
+            0.7548
+          ]
+        },
+        {
+          "species": "Te",
+          "frac_coords": [
+            0.14535,
+            0.63415,
+            0.63841
+          ],
+          "coords": [
+            0.86854,
+            3.82196,
+            4.08956
+          ]
+        },
+        {
+          "species": "Te",
+          "frac_coords": [
+            0.64308,
+            0.14246,
+            0.14372
+          ],
+          "coords": [
+            3.82796,
+            0.85763,
+            0.92427
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Bi2Te3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   5.95128577\n_cell_length_b   6.03072597\n_cell_length_c   6.40744922\n_cell_angle_alpha   90.05878860\n_cell_angle_beta   89.88005197\n_cell_angle_gamma   90.02968897\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Bi2Te3\n_chemical_formula_sum   'Bi2 Te3'\n_cell_volume   229.96637238\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Bi  Bi0  1  0.14243869  0.14974239  0.11069469  1\n  Bi  Bi1  1  0.16845324  0.13293058  0.60917928  1\n  Te  Te2  1  0.13979908  0.65224942  0.11797277  1\n  Te  Te3  1  0.14535448  0.63414812  0.63840936  1\n  Te  Te4  1  0.64308467  0.14245897  0.14371673  1\n",
+      "poscar": "Bi2 Te3\n1.0\n   5.9512825670997502   -0.0015733558839162    0.0059700053646808\n  -0.0015276081805557    6.0307250444454388   -0.0029682848915644\n   0.0069854097333549   -0.0034189191982406    6.4074444985037387\nBi Te\n2 3\ndirect\n   0.1424386868997551    0.1497423939200007    0.1106946920853178 Bi\n   0.1684532409809778    0.1329305815425931    0.6091792797650650 Bi\n   0.1397990837797164    0.6522494157272425    0.1179727714500444 Te\n   0.1453544827582732    0.6341481213134417    0.6384093635112783 Te\n   0.6430846726164900    0.1424589676751017    0.1437167292589969 Te\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.9792,
+        "min_radius_ratio": 0.9931,
+        "volume_per_atom": 45.9933,
+        "density": 5.7821,
+        "formula": "Bi2Te3",
+        "elements": [
+          "Bi",
+          "Te"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.60246,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Bi2Te3_g0_1e091b5321ab.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Bi2Te3_g0_1e091b5321ab.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Bi2Te3_g0_1e091b5321ab.json"
+      }
+    },
+    {
+      "candidate_id": "g1_a4baab8df198",
+      "fingerprint": "a3de283484a6",
+      "formula": "Bi2Te3",
+      "full_formula": "Bi2 Te3",
+      "elements": [
+        "Bi",
+        "Te"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.25,
+      "parent_ids": [
+        "g0_14d97d5485b2"
+      ],
+      "fitness": 0.43428,
+      "fitness_components": {
+        "energy_score": 0.4011,
+        "force_score": 0.87091,
+        "novelty_score": 0.19743,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -3.60917,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.13821,
+      "novelty_score": 0.1974,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 252.1021,
+        "final_volume": 232.4507,
+        "volume_change_pct": -7.795,
+        "energy_delta_per_atom": -0.03793,
+        "force_reduction_pct": 62.76,
+        "max_atomic_displacement_angstrom": 0.0798
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 232.451,
+      "density": 5.7203,
+      "lattice": {
+        "a": 5.9623,
+        "b": 6.1603,
+        "c": 6.329,
+        "alpha": 90.12,
+        "beta": 89.48,
+        "gamma": 89.9
+      },
+      "sites": [
+        {
+          "species": "Bi",
+          "frac_coords": [
+            0.12009,
+            0.11458,
+            0.12281
+          ],
+          "coords": [
+            0.72009,
+            0.70568,
+            0.77987
+          ]
+        },
+        {
+          "species": "Bi",
+          "frac_coords": [
+            0.14747,
+            0.11794,
+            0.61872
+          ],
+          "coords": [
+            0.89747,
+            0.72335,
+            3.91921
+          ]
+        },
+        {
+          "species": "Te",
+          "frac_coords": [
+            0.12825,
+            0.61517,
+            0.10027
+          ],
+          "coords": [
+            0.77078,
+            3.78967,
+            0.63423
+          ]
+        },
+        {
+          "species": "Te",
+          "frac_coords": [
+            0.11926,
+            0.61673,
+            0.6464
+          ],
+          "coords": [
+            0.73271,
+            3.79567,
+            4.09034
+          ]
+        },
+        {
+          "species": "Te",
+          "frac_coords": [
+            0.61873,
+            0.14107,
+            0.14695
+          ],
+          "coords": [
+            3.69394,
+            0.87142,
+            0.94636
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Bi2Te3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   5.96234597\n_cell_length_b   6.16025942\n_cell_length_c   6.32899192\n_cell_angle_alpha   90.11808041\n_cell_angle_beta   89.47500481\n_cell_angle_gamma   89.89897571\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Bi2Te3\n_chemical_formula_sum   'Bi2 Te3'\n_cell_volume   232.45070702\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Bi  Bi0  1  0.12008624  0.11457707  0.12281103  1\n  Bi  Bi1  1  0.14747291  0.11793945  0.61872463  1\n  Te  Te2  1  0.12824592  0.61517381  0.10027413  1\n  Te  Te3  1  0.11926046  0.61672657  0.64639599  1\n  Te  Te4  1  0.61872611  0.14107376  0.14694580  1\n",
+      "poscar": "Bi2 Te3\n1.0\n   5.9622783002904907    0.0053644168143855    0.0278945279364708\n   0.0053496033734102    6.1602537141480402   -0.0064585876494797\n   0.0283876350202309   -0.0064325953951634    6.3289249833653756\nBi Te\n2 3\ndirect\n   0.1200862413193108    0.1145770706661196    0.1228110272725233 Bi\n   0.1474729107781002    0.1179394533056090    0.6187246325208393 Bi\n   0.1282459155484313    0.6151738075465311    0.1002741264548090 Te\n   0.1192604599171979    0.6167265663556416    0.6463959861752367 Te\n   0.6187261067397007    0.1410737627080288    0.1469458040221683 Te\n",
+      "rationale": "Applied a uniform volume expansion to the parent Bi2Te3 lattice by scaling up the cell vectors slightly to explore an alternative local minima configuration.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.8736,
+        "min_radius_ratio": 0.9826,
+        "volume_per_atom": 46.4901,
+        "density": 5.7203,
+        "formula": "Bi2Te3",
+        "elements": [
+          "Bi",
+          "Te"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.60917,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Bi2Te3_g1_a4baab8df198.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Bi2Te3_g1_a4baab8df198.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Bi2Te3_g1_a4baab8df198.json"
+      }
+    },
+    {
+      "candidate_id": "g1_de97187e52f1",
+      "fingerprint": "b2665b5050d8",
+      "formula": "Bi2Te3",
+      "full_formula": "Bi2 Te3",
+      "elements": [
+        "Bi",
+        "Te"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.25,
+      "parent_ids": [
+        "g0_14d97d5485b2"
+      ],
+      "fitness": 0.4072,
+      "fitness_components": {
+        "energy_score": 0.4123,
+        "force_score": 0.84435,
+        "novelty_score": 0.05783,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -3.71233,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.16919,
+      "novelty_score": 0.0578,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 226.981,
+        "final_volume": 232.3102,
+        "volume_change_pct": 2.348,
+        "energy_delta_per_atom": -0.12204,
+        "force_reduction_pct": -23.83,
+        "max_atomic_displacement_angstrom": 0.743
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 232.31,
+      "density": 5.7238,
+      "lattice": {
+        "a": 5.9096,
+        "b": 6.0659,
+        "c": 6.5008,
+        "alpha": 89.44,
+        "beta": 85.52,
+        "gamma": 90.12
+      },
+      "sites": [
+        {
+          "species": "Bi",
+          "frac_coords": [
+            0.08198,
+            0.10858,
+            0.10514
+          ],
+          "coords": [
+            0.50775,
+            0.66126,
+            0.70702
+          ]
+        },
+        {
+          "species": "Bi",
+          "frac_coords": [
+            0.20386,
+            0.12134,
+            0.58443
+          ],
+          "coords": [
+            1.33869,
+            0.75238,
+            3.8517
+          ]
+        },
+        {
+          "species": "Te",
+          "frac_coords": [
+            0.13952,
+            0.61168,
+            0.07422
+          ],
+          "coords": [
+            0.83681,
+            3.71161,
+            0.53639
+          ]
+        },
+        {
+          "species": "Te",
+          "frac_coords": [
+            0.13637,
+            0.61992,
+            0.62421
+          ],
+          "coords": [
+            0.94605,
+            3.77844,
+            4.1089
+          ]
+        },
+        {
+          "species": "Te",
+          "frac_coords": [
+            0.57206,
+            0.14397,
+            0.24716
+          ],
+          "coords": [
+            3.43406,
+            0.87666,
+            1.75356
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Bi2Te3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   5.90958304\n_cell_length_b   6.06591640\n_cell_length_c   6.50080347\n_cell_angle_alpha   89.43555214\n_cell_angle_beta   85.51983549\n_cell_angle_gamma   90.12357093\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Bi2Te3\n_chemical_formula_sum   'Bi2 Te3'\n_cell_volume   232.31021440\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Bi  Bi0  1  0.08198394  0.10858259  0.10514088  1\n  Bi  Bi1  1  0.20385624  0.12133521  0.58443020  1\n  Te  Te2  1  0.13952262  0.61168299  0.07421805  1\n  Te  Te3  1  0.13637167  0.61992251  0.62420723  1\n  Te  Te4  1  0.57205718  0.14396737  0.24715521  1\n",
+      "poscar": "Bi2 Te3\n1.0\n   5.9042624305074369   -0.0073128583871003    0.2506060527031382\n  -0.0069179537977997    6.0658307115426648    0.0314917798966242\n   0.2325524685836889    0.0305795449506280    6.4965706361716453\nBi Te\n2 3\ndirect\n   0.0819839366801052    0.1085825875829487    0.1051408814059464 Bi\n   0.2038562354088028    0.1213352083147806    0.5844302037716170 Bi\n   0.1395226226059609    0.6116829855330725    0.0742180543098920 Te\n   0.1363716702974650    0.6199225093674398    0.6242072268132177 Te\n   0.5720571755946605    0.1439673697769467    0.2471552095491781 Te\n",
+      "rationale": "Applied a slight isotropic volume scaling to parent_0 lattice vectors while preserving fractional coordinates and stoichiometry to explore alternative atomic density configurations.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.9269,
+        "min_radius_ratio": 0.9893,
+        "volume_per_atom": 46.462,
+        "density": 5.7238,
+        "formula": "Bi2Te3",
+        "elements": [
+          "Bi",
+          "Te"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.71233,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Bi2Te3_g1_de97187e52f1.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Bi2Te3_g1_de97187e52f1.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Bi2Te3_g1_de97187e52f1.json"
+      }
+    },
+    {
+      "candidate_id": "g1_ccf494b58dcb",
+      "fingerprint": "b9917aaba38c",
+      "formula": "Bi2Te3",
+      "full_formula": "Bi2 Te3",
+      "elements": [
+        "Bi",
+        "Te"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.25,
+      "parent_ids": [
+        "g0_14d97d5485b2"
+      ],
+      "fitness": 0.3498,
+      "fitness_components": {
+        "energy_score": 0.4118,
+        "force_score": 0.55869,
+        "novelty_score": 0.05783,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -3.70772,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.58216,
+      "novelty_score": 0.0578,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 231.7381,
+        "final_volume": 232.0944,
+        "volume_change_pct": 0.154,
+        "energy_delta_per_atom": -0.10417,
+        "force_reduction_pct": -201.75,
+        "max_atomic_displacement_angstrom": 0.8056
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 232.094,
+      "density": 5.7291,
+      "lattice": {
+        "a": 5.8926,
+        "b": 6.0953,
+        "c": 6.4883,
+        "alpha": 89.25,
+        "beta": 84.89,
+        "gamma": 90.11
+      },
+      "sites": [
+        {
+          "species": "Bi",
+          "frac_coords": [
+            0.07508,
+            0.10612,
+            0.10632
+          ],
+          "coords": [
+            0.47073,
+            0.65066,
+            0.71409
+          ]
+        },
+        {
+          "species": "Bi",
+          "frac_coords": [
+            0.21135,
+            0.12196,
+            0.58411
+          ],
+          "coords": [
+            1.40534,
+            0.76586,
+            3.84907
+          ]
+        },
+        {
+          "species": "Te",
+          "frac_coords": [
+            0.14223,
+            0.61015,
+            0.06646
+          ],
+          "coords": [
+            0.85141,
+            3.72072,
+            0.49497
+          ]
+        },
+        {
+          "species": "Te",
+          "frac_coords": [
+            0.13854,
+            0.62057,
+            0.62165
+          ],
+          "coords": [
+            0.98373,
+            3.80699,
+            4.09326
+          ]
+        },
+        {
+          "species": "Te",
+          "frac_coords": [
+            0.5666,
+            0.14668,
+            0.25661
+          ],
+          "coords": [
+            3.40539,
+            0.90071,
+            1.82415
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_Bi2Te3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   5.89262679\n_cell_length_b   6.09528258\n_cell_length_c   6.48826029\n_cell_angle_alpha   89.25134332\n_cell_angle_beta   84.89340419\n_cell_angle_gamma   90.11275653\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Bi2Te3\n_chemical_formula_sum   'Bi2 Te3'\n_cell_volume   232.09436780\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Bi  Bi0  1  0.07508235  0.10611947  0.10631998  1\n  Bi  Bi1  1  0.21134641  0.12196375  0.58411014  1\n  Te  Te2  1  0.14222669  0.61015241  0.06645998  1\n  Te  Te3  1  0.13853598  0.62057382  0.62165257  1\n  Te  Te4  1  0.56660020  0.14668123  0.25660891  1\n",
+      "poscar": "Bi2 Te3\n1.0\n   5.8862969111883139   -0.0067733246133210    0.2729711339313826\n  -0.0069205241529587    6.0951371655951805    0.0415301483309880\n   0.2775763035944285    0.0409263858457733    6.4821908297780686\nBi Te\n2 3\ndirect\n   0.0750823537548275    0.1061194661789413    0.1063199806327662 Bi\n   0.2113464139893862    0.1219637523255851    0.5841101405227548 Bi\n   0.1422266911560436    0.6101524110916754    0.0664599786868171 Te\n   0.1385359784339192    0.6205738151479658    0.6216525650452381 Te\n   0.5666002002293957    0.1466812268958549    0.2566089076929849 Te\n",
+      "rationale": "Applied a slight isotropic volume expansion and orthogonalized the lattice vectors to generate a relaxed exploratory configuration for Bi2Te3.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.8493,
+        "min_radius_ratio": 0.9498,
+        "volume_per_atom": 46.4189,
+        "density": 5.7291,
+        "formula": "Bi2Te3",
+        "elements": [
+          "Bi",
+          "Te"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.70772,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\Bi2Te3_g1_ccf494b58dcb.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\Bi2Te3_g1_ccf494b58dcb.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\Bi2Te3_g1_ccf494b58dcb.json"
+      }
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.43997,
+      "mean_fitness": 0.43814,
+      "min_energy_per_atom": -3.60334,
+      "mean_energy_per_atom": -3.60226,
+      "diversity_score": 0.0267,
+      "mutation_rate": 0.53,
+      "mutation_strength": 1.25,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 3,
+      "evaluated_total": 3
+    },
+    {
+      "generation": 1,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.43997,
+      "mean_fitness": 0.42881,
+      "min_energy_per_atom": -3.71233,
+      "mean_energy_per_atom": -3.63888,
+      "diversity_score": 0.132,
+      "mutation_rate": 0.61,
+      "mutation_strength": 1.4562,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 6,
+      "evaluated_total": 6
+    }
+  ],
+  "metrics": {
+    "total_candidates": 6,
+    "valid_rate": 1.0,
+    "relaxation_success_rate": 0.0,
+    "unique_structure_count": 6,
+    "uniqueness_rate": 1.0,
+    "mean_novelty": 0.1786,
+    "diversity": 0.1107,
+    "best_fitness": 0.43997,
+    "mean_fitness": 0.41762,
+    "min_energy_per_atom": -3.71233,
+    "mean_energy_per_atom": -3.63933,
+    "min_e_above_hull": null,
+    "e_hull_available_count": 0,
+    "mean_max_force": 0.2375
+  },
+  "job_id": "job_5f2e29b831"
+}

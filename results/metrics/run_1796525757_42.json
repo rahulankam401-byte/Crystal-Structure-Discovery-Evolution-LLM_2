@@ -1,0 +1,1896 @@
+{
+  "run_id": "run_1796525757_42",
+  "elements_query": "SrTiO3",
+  "parsed_elements": [
+    "Sr",
+    "Ti",
+    "O"
+  ],
+  "target_formula": "Sr Ti O",
+  "requested_formula": "",
+  "dataset_name": "auto",
+  "adaptive_mutation": true,
+  "initial_mutation_strength": 1.0,
+  "population_size": 4,
+  "generations": 2,
+  "max_candidates": 8,
+  "total_candidates_evaluated": 8,
+  "unique_candidates_count": 8,
+  "failed_candidates_count": 0,
+  "cache_hits": 8,
+  "stopped_early": false,
+  "runtime_seconds": 143.708,
+  "backend_used": "chgnet",
+  "operator_metadata": {
+    "total_proposals": 4,
+    "proposal_count": 4,
+    "successful_proposals": 4,
+    "rejected_proposals": 0,
+    "successful_proposal_rate": 1.0,
+    "rule_fallback_count": 0
+  },
+  "chgnet_metadata": {
+    "torch_installed": true,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "ase_installed": true,
+    "ase_version": "3.30.0",
+    "chgnet_installed": true,
+    "chgnet_version": "0.4.2",
+    "device_used": "cpu",
+    "checkpoint": "official_pretrained:0.3.0",
+    "pretrained_only": true,
+    "num_parameters": 412525,
+    "active_backend": "chgnet",
+    "screening_count": 8,
+    "incompatible_count": 0,
+    "unsupported_elements": [],
+    "evaluation_notice": null,
+    "cache_hits": 8,
+    "cache_misses": 16,
+    "relaxation_count": 8,
+    "relaxation_converged_count": 4,
+    "relaxation_success_rate": 0.5
+  },
+  "reference_ids": [
+    "mp-5229",
+    "mp-2657"
+  ],
+  "selected_reference": {
+    "crystal_id": "mp20__train__mp-5229",
+    "material_id": "mp-5229",
+    "formula": "SrTiO3",
+    "atom_count": 5,
+    "dataset_name": "mp20",
+    "selection_mode": "auto_selected",
+    "match_mode": "exact_composition",
+    "missing_elements": [],
+    "notice": "Found 1 exact composition match(es) (SrTiO3) across integrated datasets."
+  },
+  "request_parameters": {
+    "elements_query": "SrTiO3",
+    "input_type": "chemical_formula",
+    "parsed_elements": [
+      "Sr",
+      "Ti",
+      "O"
+    ],
+    "target_formula": "SrTiO3",
+    "dataset_name": "auto",
+    "reference_crystal_id": null,
+    "population_size": 4,
+    "generations": 2,
+    "initial_mutation_strength": 1.0,
+    "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+    "adaptive_mutation": true,
+    "seed": 42
+  },
+  "compatibility_report": {
+    "reference_match_mode": "exact_composition",
+    "missing_from_datasets": [],
+    "reference_notice": "Found 1 exact composition match(es) (SrTiO3) across integrated datasets.",
+    "chgnet_supported": true,
+    "chgnet_unsupported_elements": [],
+    "chgnet_notice": null
+  },
+  "processing_report": {
+    "status_outcome": "success",
+    "input_elements": [
+      "Sr",
+      "Ti",
+      "O"
+    ],
+    "parsed_formula": {
+      "input": "SrTiO3",
+      "reduced_formula": "SrTiO3",
+      "integer_formula": "SrTiO3",
+      "supercell_atom_count": 5,
+      "stoichiometric_ratios": {
+        "Sr": 1.0,
+        "Ti": 1.0,
+        "O": 3.0
+      }
+    },
+    "reference_search_result": {
+      "datasets_searched": [
+        "mp20",
+        "perov_5",
+        "carbon_24",
+        "matbench_mp_gap"
+      ],
+      "references_found": 2,
+      "match_mode": "exact_composition",
+      "missing_elements": [],
+      "selected_reference": {
+        "crystal_id": "mp20__train__mp-5229",
+        "material_id": "mp-5229",
+        "formula": "SrTiO3",
+        "atom_count": 5,
+        "dataset_name": "mp20",
+        "selection_mode": "auto_selected",
+        "match_mode": "exact_composition",
+        "missing_elements": [],
+        "notice": "Found 1 exact composition match(es) (SrTiO3) across integrated datasets."
+      },
+      "notice": "Found 1 exact composition match(es) (SrTiO3) across integrated datasets."
+    },
+    "reference_compatibility": "exact_composition",
+    "generation_method_used": "reference_seed_adaptation_and_evolution",
+    "pymatgen_validation": {
+      "valid_count": 8,
+      "invalid_count": 0,
+      "valid_rate": 1.0,
+      "sample_rejection_reasons": []
+    },
+    "chgnet_compatibility": {
+      "supported": true,
+      "max_atomic_number": 94,
+      "unsupported_elements": [],
+      "compatible_candidates": 8,
+      "incompatible_candidates": 0,
+      "evaluation_failed_candidates": 0,
+      "notice": null
+    },
+    "energy_evaluation_status": "evaluated",
+    "energy_backend": "chgnet",
+    "relaxation_status": {
+      "status_counts": {
+        "converged": 4,
+        "max_steps_reached": 4
+      },
+      "relaxation_count": 8,
+      "converged_count": 4,
+      "not_converged_count": 4,
+      "failed_count": 0,
+      "not_attempted_count": 0,
+      "summary": "4 / 8 converged (4 not converged)",
+      "fmax_threshold": 0.05,
+      "max_steps_limit": 50,
+      "mean_energy_delta_per_atom": -1.28719,
+      "median_final_max_force": 0.213,
+      "termination_reasons": [
+        "converged (fmax=0.0000 <= 0.05 eV/A in 20 steps)",
+        "converged (fmax=0.0446 <= 0.05 eV/A in 29 steps)",
+        "converged (fmax=0.0000 <= 0.05 eV/A in 7 steps)",
+        "max_steps_reached (fmax=0.3764 > 0.05 eV/A after 52 steps)"
+      ],
+      "converged_rate": 0.5
+    },
+    "generated_candidates_count": 8,
+    "failed_candidates_count": 0,
+    "operator_summary": {
+      "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+      "operator_proposals": 4,
+      "operator_accepted": 4,
+      "operator_rejected": 0,
+      "acceptance_rate": 1.0
+    },
+    "fitness_summary": {
+      "formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "terms_used": [
+        "energy_score",
+        "force_score",
+        "novelty_score",
+        "symmetry_score"
+      ],
+      "chgnet_included": true,
+      "e_hull_included": false
+    },
+    "failure_reasons": []
+  },
+  "energy_distribution": [
+    {
+      "candidate_id": "g1_13bff2421cb5",
+      "formula": "SrTiO3",
+      "energy_per_atom": -8.4235,
+      "fitness": 0.79312,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_3e4c741a48cb",
+      "formula": "SrTiO3",
+      "energy_per_atom": -8.42404,
+      "fitness": 0.73389,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g0_e8c10528ade8",
+      "formula": "SrTiO3",
+      "energy_per_atom": -8.42361,
+      "fitness": 0.71769,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_292783a73937",
+      "formula": "SrTiO3",
+      "energy_per_atom": -8.25453,
+      "fitness": 0.71512,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_22f8f98067bf",
+      "formula": "SrTiO3",
+      "energy_per_atom": -8.42338,
+      "fitness": 0.69972,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g0_6555e61bc38d",
+      "formula": "SrTiO3",
+      "energy_per_atom": -7.08423,
+      "fitness": 0.66288,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_4c549f7d8e7a",
+      "formula": "SrTiO3",
+      "energy_per_atom": -8.04627,
+      "fitness": 0.60312,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_d75426951db9",
+      "formula": "SrTiO3",
+      "energy_per_atom": -7.78548,
+      "fitness": 0.54409,
+      "generation": 0
+    }
+  ],
+  "best_candidate": {
+    "candidate_id": "g1_13bff2421cb5",
+    "fingerprint": "92ea3581cf1a",
+    "formula": "SrTiO3",
+    "full_formula": "Sr1 Ti1 O3",
+    "elements": [
+      "Sr",
+      "Ti",
+      "O"
+    ],
+    "atom_count": 5,
+    "num_sites": 5,
+    "generation": 1,
+    "origin": "mutation:crystallographic_operator",
+    "operation": "lattice_strain",
+    "mutation_strength": 1.0,
+    "parent_ids": [
+      "g0_e8c10528ade8"
+    ],
+    "fitness": 0.79312,
+    "fitness_components": {
+      "energy_score": 0.85391,
+      "force_score": 0.99999,
+      "novelty_score": 0.37719,
+      "symmetry_score": 0.9607
+    },
+    "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+    "fitness_weights": {
+      "energy_score": 0.55,
+      "force_score": 0.2,
+      "novelty_score": 0.2,
+      "symmetry_score": 0.05
+    },
+    "energy_per_atom": -8.4235,
+    "e_above_hull": null,
+    "e_hull_status": "unavailable",
+    "max_force": 1e-05,
+    "novelty_score": 0.3772,
+    "is_valid": true,
+    "relaxation_status": "converged",
+    "relaxation_outcome": "converged",
+    "relaxation_comparison": {
+      "initial_volume": 60.7176,
+      "final_volume": 61.2994,
+      "volume_change_pct": 0.958,
+      "energy_delta_per_atom": -0.02674,
+      "force_reduction_pct": -91.45,
+      "max_atomic_displacement_angstrom": 0.0,
+      "steps_run": 20,
+      "max_steps_limit": 50,
+      "fmax_threshold": 0.05,
+      "initial_max_force": 0.0,
+      "final_max_force": 1e-05,
+      "termination_reason": "converged (fmax=0.0000 <= 0.05 eV/A in 20 steps)"
+    },
+    "backend_used": "chgnet",
+    "chgnet_compatible": true,
+    "chgnet_evaluation_failed": false,
+    "compatibility_reasons": [],
+    "validation_reasons": [],
+    "spacegroup_symbol": "Pm-3m",
+    "spacegroup_number": 221,
+    "volume": 61.299,
+    "density": 4.9704,
+    "lattice": {
+      "a": 3.9347,
+      "b": 3.9346,
+      "c": 3.9595,
+      "alpha": 90.0,
+      "beta": 90.0,
+      "gamma": 90.0
+    },
+    "sites": [
+      {
+        "species": "Sr",
+        "frac_coords": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "coords": [
+          -0.0,
+          0.0,
+          -0.0
+        ]
+      },
+      {
+        "species": "Ti",
+        "frac_coords": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "coords": [
+          1.96734,
+          1.9673,
+          1.97977
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.5,
+          0.5,
+          -0.0
+        ],
+        "coords": [
+          1.96734,
+          1.9673,
+          -0.0
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.5,
+          0.0,
+          0.5
+        ],
+        "coords": [
+          1.96735,
+          0.0,
+          1.97977
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          -0.0,
+          0.5,
+          0.5
+        ],
+        "coords": [
+          -0.0,
+          1.9673,
+          1.97977
+        ]
+      }
+    ],
+    "cif": "# generated using pymatgen\ndata_SrTiO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.93468971\n_cell_length_b   3.93460455\n_cell_length_c   3.95953900\n_cell_angle_alpha   90.00000290\n_cell_angle_beta   89.99999950\n_cell_angle_gamma   89.99999867\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   SrTiO3\n_chemical_formula_sum   'Sr1 Ti1 O3'\n_cell_volume   61.29939730\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Sr  Sr0  1  -0.00000005  0.00000003  -0.00000000  1\n  Ti  Ti1  1  0.49999999  0.50000000  0.49999998  1\n  O  O2  1  0.49999996  0.49999989  -0.00000002  1\n  O  O3  1  0.50000011  0.00000013  0.50000006  1\n  O  O4  1  -0.00000001  0.49999996  0.49999998  1\n",
+    "poscar": "Sr1 Ti1 O3\n1.0\n   3.9346897139509949    0.0000000456985959    0.0000000122047363\n   0.0000000456377779    3.9346045523695299   -0.0000001135661083\n   0.0000000224449695   -0.0000000862985109    3.9595389953937219\nSr Ti O\n1 1 3\ndirect\n  -0.0000000469134288    0.0000000251518131   -0.0000000008894312 Sr\n   0.4999999928313951    0.4999999956011449    0.4999999829605621 Ti\n   0.4999999634532030    0.4999998870068810   -0.0000000178548451 O\n   0.5000001103159351    0.0000001266734921    0.5000000582813231 O\n  -0.0000000117174173    0.4999999595867631    0.4999999755639321 O\n",
+    "rationale": "Explore anisotropic lattice relaxation around candidate basin.",
+    "validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "min_distance": 1.9673,
+      "min_radius_ratio": 0.9837,
+      "volume_per_atom": 12.2599,
+      "density": 4.9704,
+      "formula": "SrTiO3",
+      "elements": [
+        "Sr",
+        "Ti",
+        "O"
+      ],
+      "spacegroup_symbol": "Pm-3m",
+      "spacegroup_number": 221,
+      "composition_match": true,
+      "element_compatible": true,
+      "charge_balanced_heuristic": true
+    },
+    "stability": {
+      "predicted_energy_per_atom": -8.4235,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "stability_label": "hull_unavailable",
+      "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+      "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+    },
+    "export_paths": {
+      "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\SrTiO3_g1_13bff2421cb5.cif",
+      "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\SrTiO3_g1_13bff2421cb5.vasp",
+      "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\SrTiO3_g1_13bff2421cb5.json"
+    }
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "g1_13bff2421cb5",
+      "fingerprint": "92ea3581cf1a",
+      "formula": "SrTiO3",
+      "full_formula": "Sr1 Ti1 O3",
+      "elements": [
+        "Sr",
+        "Ti",
+        "O"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 1,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "lattice_strain",
+      "mutation_strength": 1.0,
+      "parent_ids": [
+        "g0_e8c10528ade8"
+      ],
+      "fitness": 0.79312,
+      "fitness_components": {
+        "energy_score": 0.85391,
+        "force_score": 0.99999,
+        "novelty_score": 0.37719,
+        "symmetry_score": 0.9607
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -8.4235,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1e-05,
+      "novelty_score": 0.3772,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_outcome": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 60.7176,
+        "final_volume": 61.2994,
+        "volume_change_pct": 0.958,
+        "energy_delta_per_atom": -0.02674,
+        "force_reduction_pct": -91.45,
+        "max_atomic_displacement_angstrom": 0.0,
+        "steps_run": 20,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.0,
+        "final_max_force": 1e-05,
+        "termination_reason": "converged (fmax=0.0000 <= 0.05 eV/A in 20 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm-3m",
+      "spacegroup_number": 221,
+      "volume": 61.299,
+      "density": 4.9704,
+      "lattice": {
+        "a": 3.9347,
+        "b": 3.9346,
+        "c": 3.9595,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Sr",
+          "frac_coords": [
+            -0.0,
+            0.0,
+            -0.0
+          ],
+          "coords": [
+            -0.0,
+            0.0,
+            -0.0
+          ]
+        },
+        {
+          "species": "Ti",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            1.96734,
+            1.9673,
+            1.97977
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.5,
+            -0.0
+          ],
+          "coords": [
+            1.96734,
+            1.9673,
+            -0.0
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.0,
+            0.5
+          ],
+          "coords": [
+            1.96735,
+            0.0,
+            1.97977
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.0,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            -0.0,
+            1.9673,
+            1.97977
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_SrTiO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.93468971\n_cell_length_b   3.93460455\n_cell_length_c   3.95953900\n_cell_angle_alpha   90.00000290\n_cell_angle_beta   89.99999950\n_cell_angle_gamma   89.99999867\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   SrTiO3\n_chemical_formula_sum   'Sr1 Ti1 O3'\n_cell_volume   61.29939730\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Sr  Sr0  1  -0.00000005  0.00000003  -0.00000000  1\n  Ti  Ti1  1  0.49999999  0.50000000  0.49999998  1\n  O  O2  1  0.49999996  0.49999989  -0.00000002  1\n  O  O3  1  0.50000011  0.00000013  0.50000006  1\n  O  O4  1  -0.00000001  0.49999996  0.49999998  1\n",
+      "poscar": "Sr1 Ti1 O3\n1.0\n   3.9346897139509949    0.0000000456985959    0.0000000122047363\n   0.0000000456377779    3.9346045523695299   -0.0000001135661083\n   0.0000000224449695   -0.0000000862985109    3.9595389953937219\nSr Ti O\n1 1 3\ndirect\n  -0.0000000469134288    0.0000000251518131   -0.0000000008894312 Sr\n   0.4999999928313951    0.4999999956011449    0.4999999829605621 Ti\n   0.4999999634532030    0.4999998870068810   -0.0000000178548451 O\n   0.5000001103159351    0.0000001266734921    0.5000000582813231 O\n  -0.0000000117174173    0.4999999595867631    0.4999999755639321 O\n",
+      "rationale": "Explore anisotropic lattice relaxation around candidate basin.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.9673,
+        "min_radius_ratio": 0.9837,
+        "volume_per_atom": 12.2599,
+        "density": 4.9704,
+        "formula": "SrTiO3",
+        "elements": [
+          "Sr",
+          "Ti",
+          "O"
+        ],
+        "spacegroup_symbol": "Pm-3m",
+        "spacegroup_number": 221,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -8.4235,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\SrTiO3_g1_13bff2421cb5.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\SrTiO3_g1_13bff2421cb5.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\SrTiO3_g1_13bff2421cb5.json"
+      }
+    },
+    {
+      "candidate_id": "g1_3e4c741a48cb",
+      "fingerprint": "7f2ad2c99f55",
+      "formula": "SrTiO3",
+      "full_formula": "Sr1 Ti1 O3",
+      "elements": [
+        "Sr",
+        "Ti",
+        "O"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 1,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "atomic_displacement",
+      "mutation_strength": 1.0,
+      "parent_ids": [
+        "g0_e8c10528ade8"
+      ],
+      "fitness": 0.73389,
+      "fitness_components": {
+        "energy_score": 0.85394,
+        "force_score": 0.95641,
+        "novelty_score": 0.19114,
+        "symmetry_score": 0.69432
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -8.42404,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.04457,
+      "novelty_score": 0.1911,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_outcome": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 61.2161,
+        "final_volume": 61.7208,
+        "volume_change_pct": 0.824,
+        "energy_delta_per_atom": -0.03093,
+        "force_reduction_pct": 97.35,
+        "max_atomic_displacement_angstrom": 0.1197,
+        "steps_run": 29,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 1.68381,
+        "final_max_force": 0.04457,
+        "termination_reason": "converged (fmax=0.0446 <= 0.05 eV/A in 29 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "R3m",
+      "spacegroup_number": 160,
+      "volume": 61.721,
+      "density": 4.9365,
+      "lattice": {
+        "a": 3.9441,
+        "b": 3.961,
+        "c": 3.9508,
+        "alpha": 89.88,
+        "beta": 90.06,
+        "gamma": 90.15
+      },
+      "sites": [
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.01046,
+            0.98246,
+            -0.00632
+          ],
+          "coords": [
+            0.0361,
+            3.89141,
+            -0.021
+          ]
+        },
+        {
+          "species": "Ti",
+          "frac_coords": [
+            0.51005,
+            0.4803,
+            0.49548
+          ],
+          "coords": [
+            2.00822,
+            1.90178,
+            1.95847
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.49587,
+            0.50424,
+            1.00778
+          ],
+          "coords": [
+            1.95114,
+            1.99876,
+            3.98256
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.49787,
+            0.00346,
+            0.5078
+          ],
+          "coords": [
+            1.96265,
+            0.01316,
+            2.0052
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.00253,
+            0.50353,
+            0.5088
+          ],
+          "coords": [
+            -0.01364,
+            1.99657,
+            2.01217
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_SrTiO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.94412141\n_cell_length_b   3.96099173\n_cell_length_c   3.95075101\n_cell_angle_alpha   89.88211344\n_cell_angle_beta   90.05743548\n_cell_angle_gamma   90.15255685\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   SrTiO3\n_chemical_formula_sum   'Sr1 Ti1 O3'\n_cell_volume   61.72075014\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Sr  Sr0  1  0.01045638  0.98245532  -0.00632041  1\n  Ti  Ti1  1  0.51005482  0.48029810  0.49548326  1\n  O  O2  1  0.49587234  0.50423733  1.00778216  1\n  O  O3  1  0.49787286  0.00346377  0.50779537  1\n  O  O4  1  -0.00253424  0.50353301  0.50879504  1\n",
+      "poscar": "Sr1 Ti1 O3\n1.0\n   3.9441173851538576   -0.0052750564603070   -0.0019778868803513\n  -0.0052469556518731    3.9609861670899900    0.0040648072445846\n  -0.0019737290235475    0.0040717941657298    3.9507484190231832\nSr Ti O\n1 1 3\ndirect\n   0.0104563820180876    0.9824553243891179   -0.0063204071375217 Sr\n   0.5100548234973294    0.4802981035699693    0.4954832639016216 Ti\n   0.4958723419768155    0.5042373308248308    1.0077821636071391 O\n   0.4978728649857908    0.0034637715720412    0.5077953694241264 O\n  -0.0025342351584057    0.5035330136578576    0.5087950431403316 O\n",
+      "rationale": "Fine-tune internal fractional coordinates.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.8897,
+        "min_radius_ratio": 0.9449,
+        "volume_per_atom": 12.3442,
+        "density": 4.9365,
+        "formula": "SrTiO3",
+        "elements": [
+          "Sr",
+          "Ti",
+          "O"
+        ],
+        "spacegroup_symbol": "R3m",
+        "spacegroup_number": 160,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -8.42404,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\SrTiO3_g1_3e4c741a48cb.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\SrTiO3_g1_3e4c741a48cb.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\SrTiO3_g1_3e4c741a48cb.json"
+      }
+    },
+    {
+      "candidate_id": "g0_e8c10528ade8",
+      "fingerprint": "adaf34bccaf8",
+      "formula": "SrTiO3",
+      "full_formula": "Sr1 Ti1 O3",
+      "elements": [
+        "Sr",
+        "Ti",
+        "O"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.71769,
+      "fitness_components": {
+        "energy_score": 0.85391,
+        "force_score": 0.99999,
+        "novelty_score": 0.0,
+        "symmetry_score": 0.9607
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -8.42361,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1e-05,
+      "novelty_score": 0.0,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_outcome": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 59.7765,
+        "final_volume": 61.2161,
+        "volume_change_pct": 2.408,
+        "energy_delta_per_atom": -0.00401,
+        "force_reduction_pct": -57.26,
+        "max_atomic_displacement_angstrom": 0.0,
+        "steps_run": 7,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.0,
+        "final_max_force": 1e-05,
+        "termination_reason": "converged (fmax=0.0000 <= 0.05 eV/A in 7 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pm-3m",
+      "spacegroup_number": 221,
+      "volume": 61.216,
+      "density": 4.9772,
+      "lattice": {
+        "a": 3.9411,
+        "b": 3.9411,
+        "c": 3.9411,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "coords": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "species": "Ti",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            1.97057,
+            1.97057,
+            1.97057
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            0.5,
+            -0.0
+          ],
+          "coords": [
+            1.97057,
+            1.97057,
+            0.0
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5,
+            -0.0,
+            0.5
+          ],
+          "coords": [
+            1.97057,
+            -0.0,
+            1.97057
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.0,
+            0.5,
+            0.5
+          ],
+          "coords": [
+            0.0,
+            1.97057,
+            1.97057
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_SrTiO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.94114015\n_cell_length_b   3.94114004\n_cell_length_c   3.94114015\n_cell_angle_alpha   90.00000056\n_cell_angle_beta   89.99999592\n_cell_angle_gamma   89.99999728\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   SrTiO3\n_chemical_formula_sum   'Sr1 Ti1 O3'\n_cell_volume   61.21609542\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Sr  Sr0  1  0.00000001  0.00000000  0.00000003  1\n  Ti  Ti1  1  0.50000004  0.50000001  0.49999996  1\n  O  O2  1  0.50000000  0.50000000  -0.00000001  1\n  O  O3  1  0.49999998  -0.00000001  0.50000005  1\n  O  O4  1  -0.00000002  0.50000000  0.49999997  1\n",
+      "poscar": "Sr1 Ti1 O3\n1.0\n   3.9411401523763501    0.0000000936878961    0.0000001402465264\n   0.0000000936878927    3.9411400441743503   -0.0000000193202082\n   0.0000001402465254   -0.0000000193202082    3.9411401473855450\nSr Ti O\n1 1 3\ndirect\n   0.0000000070797395    0.0000000035199715    0.0000000266408982 Sr\n   0.5000000440793092    0.5000000116094903    0.4999999559559237 Ti\n   0.4999999951714933    0.4999999972516196   -0.0000000095705526 O\n   0.4999999775331433   -0.0000000143006821    0.5000000516826556 O\n  -0.0000000221831802    0.4999999997648116    0.4999999741204055 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.9706,
+        "min_radius_ratio": 0.9853,
+        "volume_per_atom": 12.2432,
+        "density": 4.9772,
+        "formula": "SrTiO3",
+        "elements": [
+          "Sr",
+          "Ti",
+          "O"
+        ],
+        "spacegroup_symbol": "Pm-3m",
+        "spacegroup_number": 221,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -8.42361,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\SrTiO3_g0_e8c10528ade8.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\SrTiO3_g0_e8c10528ade8.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\SrTiO3_g0_e8c10528ade8.json"
+      }
+    },
+    {
+      "candidate_id": "g1_292783a73937",
+      "fingerprint": "1dbf58de6f8f",
+      "formula": "SrTiO3",
+      "full_formula": "Sr1 Ti1 O3",
+      "elements": [
+        "Sr",
+        "Ti",
+        "O"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 1,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "atomic_displacement",
+      "mutation_strength": 1.0,
+      "parent_ids": [
+        "g0_6555e61bc38d"
+      ],
+      "fitness": 0.71512,
+      "fitness_components": {
+        "energy_score": 0.84416,
+        "force_score": 0.68633,
+        "novelty_score": 0.56783,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -8.25453,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.3764,
+      "novelty_score": 0.5678,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 121.9476,
+        "final_volume": 79.1933,
+        "volume_change_pct": -35.06,
+        "energy_delta_per_atom": -1.17937,
+        "force_reduction_pct": 71.06,
+        "max_atomic_displacement_angstrom": 0.9815,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 1.30076,
+        "final_max_force": 0.3764,
+        "termination_reason": "max_steps_reached (fmax=0.3764 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 79.193,
+      "density": 3.8473,
+      "lattice": {
+        "a": 4.042,
+        "b": 3.5137,
+        "c": 6.0137,
+        "alpha": 88.13,
+        "beta": 68.08,
+        "gamma": 89.38
+      },
+      "sites": [
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.06885,
+            0.40511,
+            0.17544
+          ],
+          "coords": [
+            0.46821,
+            1.41642,
+            1.14769
+          ]
+        },
+        {
+          "species": "Ti",
+          "frac_coords": [
+            0.18813,
+            0.92996,
+            0.62722
+          ],
+          "coords": [
+            1.43268,
+            3.24445,
+            3.98796
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.32042,
+            0.91627,
+            0.87448
+          ],
+          "coords": [
+            2.21898,
+            3.18748,
+            5.5584
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            -0.00073,
+            0.43396,
+            0.61871
+          ],
+          "coords": [
+            0.66507,
+            1.50549,
+            3.71789
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.54263,
+            -0.04778,
+            0.3326
+          ],
+          "coords": [
+            2.50024,
+            -0.18429,
+            2.40832
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_SrTiO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.04203241\n_cell_length_b   3.51371464\n_cell_length_c   6.01373467\n_cell_angle_alpha   88.12803553\n_cell_angle_beta   68.08002311\n_cell_angle_gamma   89.38460866\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   SrTiO3\n_chemical_formula_sum   'Sr1 Ti1 O3'\n_cell_volume   79.19333047\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Sr  Sr0  1  0.06884580  0.40511440  0.17544203  1\n  Ti  Ti1  1  0.18812726  0.92995650  0.62721611  1\n  O  O2  1  0.32042424  0.91627463  0.87447870  1\n  O  O3  1  -0.00072520  0.43396392  0.61870897  1\n  O  O4  1  0.54262643  -0.04777946  0.33260293  1\n",
+      "poscar": "Sr1 Ti1 O3\n1.0\n   3.9575949157213954   -0.0123624278262396    0.8217759244902021\n   0.0224999545357285    3.5112336239027426    0.1300874055581647\n   1.0637846759508138   -0.0295185504508098    5.9188255172842155\nSr Ti O\n1 1 3\ndirect\n   0.0688457968588213    0.4051144026974679    0.1754420294785451 Sr\n   0.1881272605036091    0.9299564989142238    0.6272161086135283 Ti\n   0.3204242408687220    0.9162746251668231    0.8744786966329887 O\n  -0.0007252039113125    0.4339639174956295    0.6187089690944876 O\n   0.5426264272762493   -0.0477794584662024    0.3326029291109189 O\n",
+      "rationale": "Fine-tune internal fractional coordinates.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.7572,
+        "min_radius_ratio": 0.8784,
+        "volume_per_atom": 15.8387,
+        "density": 3.8473,
+        "formula": "SrTiO3",
+        "elements": [
+          "Sr",
+          "Ti",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -8.25453,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\SrTiO3_g1_292783a73937.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\SrTiO3_g1_292783a73937.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\SrTiO3_g1_292783a73937.json"
+      }
+    },
+    {
+      "candidate_id": "g1_22f8f98067bf",
+      "fingerprint": "68da1b4a9169",
+      "formula": "SrTiO3",
+      "full_formula": "Sr1 Ti1 O3",
+      "elements": [
+        "Sr",
+        "Ti",
+        "O"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 1,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "atomic_displacement",
+      "mutation_strength": 1.0,
+      "parent_ids": [
+        "g0_e8c10528ade8"
+      ],
+      "fitness": 0.69972,
+      "fitness_components": {
+        "energy_score": 0.8539,
+        "force_score": 0.9516,
+        "novelty_score": 0.19114,
+        "symmetry_score": 0.03057
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -8.42338,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.04961,
+      "novelty_score": 0.1911,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_outcome": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 61.2161,
+        "final_volume": 61.4466,
+        "volume_change_pct": 0.377,
+        "energy_delta_per_atom": -0.04472,
+        "force_reduction_pct": 96.07,
+        "max_atomic_displacement_angstrom": 0.1392,
+        "steps_run": 29,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 1.26101,
+        "final_max_force": 0.04961,
+        "termination_reason": "converged (fmax=0.0496 <= 0.05 eV/A in 29 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Cm",
+      "spacegroup_number": 8,
+      "volume": 61.447,
+      "density": 4.9585,
+      "lattice": {
+        "a": 3.9426,
+        "b": 3.9458,
+        "c": 3.9498,
+        "alpha": 89.93,
+        "beta": 90.08,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.01207,
+            1.00289,
+            1.00306
+          ],
+          "coords": [
+            0.04488,
+            3.95963,
+            3.96433
+          ]
+        },
+        {
+          "species": "Ti",
+          "frac_coords": [
+            0.50914,
+            0.5044,
+            0.50499
+          ],
+          "coords": [
+            2.00597,
+            1.99147,
+            1.99447
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.49892,
+            0.4974,
+            1.0003
+          ],
+          "coords": [
+            1.96436,
+            1.96505,
+            3.95089
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.50248,
+            -0.00031,
+            0.50136
+          ],
+          "coords": [
+            1.97974,
+            -4e-05,
+            1.97894
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            1.00138,
+            0.50253,
+            0.49934
+          ],
+          "coords": [
+            3.94668,
+            1.98407,
+            1.97086
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_SrTiO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.94259128\n_cell_length_b   3.94581902\n_cell_length_c   3.94984146\n_cell_angle_alpha   89.92981697\n_cell_angle_beta   90.07725596\n_cell_angle_gamma   90.00068237\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   SrTiO3\n_chemical_formula_sum   'Sr1 Ti1 O3'\n_cell_volume   61.44660069\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Sr  Sr0  1  0.01206624  1.00288598  1.00306080  1\n  Ti  Ti1  1  0.50913814  0.50439793  0.50498508  1\n  O  O2  1  0.49891891  0.49739826  1.00029841  1\n  O  O3  1  0.50248024  -0.00031360  0.50135776  1\n  O  O4  1  1.00137669  0.50252790  0.49933972  1\n",
+      "poscar": "Sr1 Ti1 O3\n1.0\n   3.9425903770570665   -0.0000218715068645   -0.0026638471390851\n  -0.0000234680348487    3.9458182814046796    0.0024207445341595\n  -0.0026570922199205    0.0024150312871454    3.9498398244344597\nSr Ti O\n1 1 3\ndirect\n   0.0120662439459237    1.0028859822058294    1.0030608004026798 Sr\n   0.5091381389308018    0.5043979306683926    0.5049850811181139 Ti\n   0.4989189073282349    0.4973982639184404    1.0002984088793556 O\n   0.5024802379126181   -0.0003136021320698    0.5013577603858314 O\n   1.0013766870577796    0.5025278957369211    0.4993397188869445 O\n",
+      "rationale": "Fine-tune internal fractional coordinates.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.9409,
+        "min_radius_ratio": 0.9704,
+        "volume_per_atom": 12.2893,
+        "density": 4.9585,
+        "formula": "SrTiO3",
+        "elements": [
+          "Sr",
+          "Ti",
+          "O"
+        ],
+        "spacegroup_symbol": "Cm",
+        "spacegroup_number": 8,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -8.42338,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\SrTiO3_g1_22f8f98067bf.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\SrTiO3_g1_22f8f98067bf.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\SrTiO3_g1_22f8f98067bf.json"
+      }
+    },
+    {
+      "candidate_id": "g0_6555e61bc38d",
+      "fingerprint": "438b8317a532",
+      "formula": "SrTiO3",
+      "full_formula": "Sr1 Ti1 O3",
+      "elements": [
+        "Sr",
+        "Ti",
+        "O"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.66288,
+      "fitness_components": {
+        "energy_score": 0.76186,
+        "force_score": 0.4753,
+        "novelty_score": 0.744,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -7.08423,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.74382,
+      "novelty_score": 0.744,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 173.0174,
+        "final_volume": 121.9476,
+        "volume_change_pct": -29.517,
+        "energy_delta_per_atom": -2.60362,
+        "force_reduction_pct": 73.44,
+        "max_atomic_displacement_angstrom": 1.0313,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 2.80021,
+        "final_max_force": 0.74382,
+        "termination_reason": "max_steps_reached (fmax=0.7438 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 121.948,
+      "density": 2.4985,
+      "lattice": {
+        "a": 4.5813,
+        "b": 4.1934,
+        "c": 6.3984,
+        "alpha": 82.9,
+        "beta": 89.56,
+        "gamma": 91.12
+      },
+      "sites": [
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.10452,
+            0.2161,
+            0.19066
+          ],
+          "coords": [
+            0.47286,
+            0.94815,
+            1.29675
+          ]
+        },
+        {
+          "species": "Ti",
+          "frac_coords": [
+            0.16269,
+            -0.0925,
+            0.71875
+          ],
+          "coords": [
+            0.7624,
+            -0.20615,
+            4.56673
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.13346,
+            0.75569,
+            -0.02124
+          ],
+          "coords": [
+            0.5781,
+            3.14637,
+            0.13089
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.13048,
+            0.60565,
+            0.56265
+          ],
+          "coords": [
+            0.58161,
+            2.67184,
+            3.81134
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.60265,
+            0.12056,
+            0.18433
+          ],
+          "coords": [
+            2.75884,
+            0.52547,
+            1.23497
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_SrTiO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.58129868\n_cell_length_b   4.19335996\n_cell_length_c   6.39844172\n_cell_angle_alpha   82.89596302\n_cell_angle_beta   89.55867453\n_cell_angle_gamma   91.11525135\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   SrTiO3\n_chemical_formula_sum   'Sr1 Ti1 O3'\n_cell_volume   121.94761220\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Sr  Sr0  1  0.10451800  0.21609635  0.19065781  1\n  Ti  Ti1  1  0.16268812  -0.09250342  0.71875496  1\n  O  O2  1  0.13346035  0.75569380  -0.02123908  1\n  O  O3  1  0.13048015  0.60564843  0.56264642  1\n  O  O4  1  0.60264500  0.12055549  0.18433147  1\n",
+      "poscar": "Sr1 Ti1 O3\n1.0\n   4.5810265403341317   -0.0437606829553882    0.0240505598168600\n  -0.0435364174220242    4.1786147411434564    0.3486419205110263\n   0.0182150548221759    0.2608796188993642    6.3930952232834821\nSr Ti O\n1 1 3\ndirect\n   0.1045179979538273    0.2160963466451296    0.1906578060257072 Sr\n   0.1626881238245667   -0.0925034194464570    0.7187549603045487 Ti\n   0.1334603544363446    0.7556938023808512   -0.0212390765431301 O\n   0.1304801526019354    0.6056484309197817    0.5626464221546194 O\n   0.6026450013195594    0.1205554884979042    0.1843314732360043 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.7094,
+        "min_radius_ratio": 0.8547,
+        "volume_per_atom": 24.3895,
+        "density": 2.4985,
+        "formula": "SrTiO3",
+        "elements": [
+          "Sr",
+          "Ti",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -7.08423,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\SrTiO3_g0_6555e61bc38d.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\SrTiO3_g0_6555e61bc38d.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\SrTiO3_g0_6555e61bc38d.json"
+      }
+    },
+    {
+      "candidate_id": "g0_4c549f7d8e7a",
+      "fingerprint": "20d1c3092c9b",
+      "formula": "SrTiO3",
+      "full_formula": "Sr1 Ti1 O3",
+      "elements": [
+        "Sr",
+        "Ti",
+        "O"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.60312,
+      "fitness_components": {
+        "energy_score": 0.83143,
+        "force_score": 0.64938,
+        "novelty_score": 0.07977,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -8.04627,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.43173,
+      "novelty_score": 0.0798,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 72.6507,
+        "final_volume": 88.6716,
+        "volume_change_pct": 22.052,
+        "energy_delta_per_atom": -3.31942,
+        "force_reduction_pct": 88.31,
+        "max_atomic_displacement_angstrom": 1.444,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 3.69413,
+        "final_max_force": 0.43173,
+        "termination_reason": "max_steps_reached (fmax=0.4317 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 88.672,
+      "density": 3.4361,
+      "lattice": {
+        "a": 4.3625,
+        "b": 3.4919,
+        "c": 6.0378,
+        "alpha": 84.18,
+        "beta": 76.08,
+        "gamma": 91.74
+      },
+      "sites": [
+        {
+          "species": "Sr",
+          "frac_coords": [
+            -0.03633,
+            0.2046,
+            -0.03164
+          ],
+          "coords": [
+            -0.19122,
+            0.70946,
+            -0.16102
+          ]
+        },
+        {
+          "species": "Ti",
+          "frac_coords": [
+            0.25547,
+            0.00852,
+            0.39804
+          ],
+          "coords": [
+            1.34183,
+            0.0841,
+            2.55194
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.24458,
+            0.63848,
+            0.1973
+          ],
+          "coords": [
+            1.1266,
+            2.24008,
+            1.49878
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.11199,
+            0.76464,
+            0.68592
+          ],
+          "coords": [
+            0.83901,
+            2.78421,
+            4.38175
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.66342,
+            0.09529,
+            0.37035
+          ],
+          "coords": [
+            3.07957,
+            0.34615,
+            2.66262
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_SrTiO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.36245863\n_cell_length_b   3.49191244\n_cell_length_c   6.03780721\n_cell_angle_alpha   84.18229744\n_cell_angle_beta   76.07916990\n_cell_angle_gamma   91.74193855\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   SrTiO3\n_chemical_formula_sum   'Sr1 Ti1 O3'\n_cell_volume   88.67159031\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Sr  Sr0  1  -0.03632535  0.20460159  -0.03163546  1\n  Ti  Ti1  1  0.25547411  0.00852362  0.39803830  1\n  O  O2  1  0.24457818  0.63847534  0.19729783  1\n  O  O3  1  0.11198500  0.76464317  0.68592042  1\n  O  O4  1  0.66341825  0.09528574  0.37035173  1\n",
+      "poscar": "Sr1 Ti1 O3\n1.0\n   4.3165935525708683   -0.0851979362992951    0.6251453463412442\n  -0.0751103873645506    3.4819651205247624    0.2524477208915269\n   0.6021767027703234    0.1914060460211024    6.0046534288921585\nSr Ti O\n1 1 3\ndirect\n  -0.0363253504104801    0.2046015948474554   -0.0316354583476569 Sr\n   0.2554741123632365    0.0085236172597269    0.3980382987856341 Ti\n   0.2445781837499145    0.6384753401873126    0.1972978274443453 O\n   0.1119850002110873    0.7646431659546997    0.6859204173318567 O\n   0.6634182484470640    0.0952857433130287    0.3703517261471038 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.7609,
+        "min_radius_ratio": 0.873,
+        "volume_per_atom": 17.7343,
+        "density": 3.4361,
+        "formula": "SrTiO3",
+        "elements": [
+          "Sr",
+          "Ti",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -8.04627,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\SrTiO3_g0_4c549f7d8e7a.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\SrTiO3_g0_4c549f7d8e7a.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\SrTiO3_g0_4c549f7d8e7a.json"
+      }
+    },
+    {
+      "candidate_id": "g0_d75426951db9",
+      "fingerprint": "98cbca8c3459",
+      "formula": "SrTiO3",
+      "full_formula": "Sr1 Ti1 O3",
+      "elements": [
+        "Sr",
+        "Ti",
+        "O"
+      ],
+      "atom_count": 5,
+      "num_sites": 5,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.54409,
+      "fitness_components": {
+        "energy_score": 0.81434,
+        "force_score": 0.40126,
+        "novelty_score": 0.07977,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -7.78548,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.91316,
+      "novelty_score": 0.0798,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 77.435,
+        "final_volume": 107.7405,
+        "volume_change_pct": 39.137,
+        "energy_delta_per_atom": -3.08875,
+        "force_reduction_pct": 73.46,
+        "max_atomic_displacement_angstrom": 1.6695,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 3.44022,
+        "final_max_force": 0.91316,
+        "termination_reason": "max_steps_reached (fmax=0.9132 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 107.74,
+      "density": 2.8279,
+      "lattice": {
+        "a": 4.4229,
+        "b": 4.099,
+        "c": 6.0349,
+        "alpha": 86.73,
+        "beta": 99.46,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Sr",
+          "frac_coords": [
+            0.23008,
+            0.29265,
+            0.02016
+          ],
+          "coords": [
+            1.00598,
+            1.20406,
+            0.06085
+          ]
+        },
+        {
+          "species": "Ti",
+          "frac_coords": [
+            0.01149,
+            -0.11602,
+            0.42885
+          ],
+          "coords": [
+            -0.10722,
+            -0.42531,
+            2.5595
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.20842,
+            0.75039,
+            0.22712
+          ],
+          "coords": [
+            0.83692,
+            3.10271,
+            1.38857
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.09808,
+            0.6252,
+            0.68356
+          ],
+          "coords": [
+            0.18361,
+            2.6414,
+            4.16896
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.72135,
+            0.16845,
+            0.27734
+          ],
+          "coords": [
+            3.0721,
+            0.73153,
+            1.36393
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_SrTiO3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.42288315\n_cell_length_b   4.09900128\n_cell_length_c   6.03493794\n_cell_angle_alpha   86.73055975\n_cell_angle_beta   99.46261931\n_cell_angle_gamma   89.99507903\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   SrTiO3\n_chemical_formula_sum   'Sr1 Ti1 O3'\n_cell_volume   107.74046614\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Sr  Sr0  1  0.23007540  0.29265306  0.02015510  1\n  Ti  Ti1  1  0.01149057  -0.11601528  0.42885472  1\n  O  O2  1  0.20842202  0.75039385  0.22712124  1\n  O  O3  1  0.09807625  0.62519762  0.68356244  1\n  O  O4  1  0.72134542  0.16844558  0.27733702  1\n",
+      "poscar": "Sr1 Ti1 O3\n1.0\n   4.3987649200170242    0.0130341758183642   -0.4610777096618168\n   0.0045308608750407    4.0960429049261293    0.1556389555479340\n  -0.3666568602643764    0.1159900780214391    6.0226725807520332\nSr Ti O\n1 1 3\ndirect\n   0.2300753970563745    0.2926530623888744    0.0201550991936681 Sr\n   0.0114905704825170   -0.1160152766712457    0.4288547206775839 Ti\n   0.2084220184016682    0.7503938533073956    0.2271212424840312 O\n   0.0980762530765759    0.6251976179381181    0.6835624374676245 O\n   0.7213454202329578    0.1684455769410974    0.2773370208862288 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.722,
+        "min_radius_ratio": 0.861,
+        "volume_per_atom": 21.5481,
+        "density": 2.8279,
+        "formula": "SrTiO3",
+        "elements": [
+          "Sr",
+          "Ti",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -7.78548,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\SrTiO3_g0_d75426951db9.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\SrTiO3_g0_d75426951db9.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\SrTiO3_g0_d75426951db9.json"
+      }
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "population_size": 4,
+      "valid_count": 4,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.25,
+      "best_fitness": 0.71769,
+      "mean_fitness": 0.63195,
+      "min_energy_per_atom": -8.42361,
+      "mean_energy_per_atom": -7.8349,
+      "diversity_score": 0.3623,
+      "mutation_rate": 0.45,
+      "mutation_strength": 1.0,
+      "adaptive_regime": "steady",
+      "unique_candidates_total": 4,
+      "evaluated_total": 4
+    },
+    {
+      "generation": 1,
+      "population_size": 4,
+      "valid_count": 4,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.75,
+      "best_fitness": 0.79312,
+      "mean_fitness": 0.70746,
+      "min_energy_per_atom": -8.42404,
+      "mean_energy_per_atom": -8.3293,
+      "diversity_score": 0.293,
+      "mutation_rate": 0.45,
+      "mutation_strength": 1.0,
+      "adaptive_regime": "steady",
+      "unique_candidates_total": 8,
+      "evaluated_total": 8
+    }
+  ],
+  "metrics": {
+    "total_candidates": 8,
+    "valid_rate": 1.0,
+    "relaxation_success_rate": 0.5,
+    "unique_structure_count": 8,
+    "uniqueness_rate": 1.0,
+    "mean_novelty": 0.2789,
+    "diversity": 0.3248,
+    "best_fitness": 0.79312,
+    "mean_fitness": 0.6837,
+    "min_energy_per_atom": -8.42404,
+    "mean_energy_per_atom": -8.10813,
+    "min_e_above_hull": null,
+    "e_hull_available_count": 0,
+    "mean_max_force": 0.31991
+  }
+}

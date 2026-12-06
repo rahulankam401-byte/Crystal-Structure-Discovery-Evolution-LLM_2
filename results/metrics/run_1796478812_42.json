@@ -1,0 +1,1605 @@
+{
+  "run_id": "run_1796478812_42",
+  "elements_query": "LiFePO4",
+  "parsed_elements": [
+    "Li",
+    "Fe",
+    "P",
+    "O"
+  ],
+  "target_formula": "Li Fe P O",
+  "requested_formula": "",
+  "dataset_name": "auto",
+  "adaptive_mutation": true,
+  "initial_mutation_strength": 1.0,
+  "population_size": 3,
+  "generations": 1,
+  "max_candidates": 6,
+  "total_candidates_evaluated": 6,
+  "unique_candidates_count": 6,
+  "cache_hits": 6,
+  "stopped_early": false,
+  "runtime_seconds": 23.677,
+  "backend_used": "chgnet",
+  "llm_provider_used": "gemini",
+  "llm_metadata": {
+    "paper_reference_model": "meta-llama/Llama-3.1-70B-Instruct",
+    "local_70b_feasible": false,
+    "local_70b_reason": "Llama 3.1 70B requires ~140 GB VRAM in FP16 (~35-42 GB VRAM in 4-bit), exceeding local 6 GB RTX 3050 VRAM and 15.69 GB system RAM.",
+    "configured_provider": "gemini",
+    "active_model": "gemini-3.5-flash-lite",
+    "mode": "api_substitute_pretrained",
+    "is_substitute_for_paper_model": true,
+    "pretrained_only": true,
+    "temperature": 0.95,
+    "active_provider": "gemini",
+    "calls_total": 4,
+    "json_parse_success": 4,
+    "json_parse_failed": 0,
+    "total_proposals": 4,
+    "proposal_count": 4,
+    "successful_proposals": 4,
+    "rejected_proposals": 0,
+    "successful_proposal_rate": 1.0,
+    "rule_fallback_count": 0,
+    "last_error": null,
+    "fallback_used": false,
+    "fallback_label": null
+  },
+  "chgnet_metadata": {
+    "torch_installed": true,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "ase_installed": true,
+    "ase_version": "3.30.0",
+    "chgnet_installed": true,
+    "chgnet_version": "0.4.2",
+    "device_used": "cpu",
+    "checkpoint": "official_pretrained:0.3.0",
+    "pretrained_only": true,
+    "num_parameters": 412525,
+    "active_backend": "chgnet",
+    "screening_count": 6,
+    "incompatible_count": 0,
+    "unsupported_elements": [],
+    "evaluation_notice": null,
+    "cache_hits": 6,
+    "cache_misses": 12,
+    "relaxation_count": 6,
+    "relaxation_converged_count": 0,
+    "relaxation_success_rate": 0.0
+  },
+  "reference_ids": [
+    "mp-19306",
+    "mp-1265",
+    "mp-2133"
+  ],
+  "selected_reference": {
+    "crystal_id": "matbench_mp_gap__all__mp-19306",
+    "material_id": "mp-19306",
+    "formula": "Fe2O5",
+    "atom_count": 56,
+    "dataset_name": "matbench_mp_gap",
+    "selection_mode": "user_selected",
+    "match_mode": "subset_match",
+    "missing_elements": [],
+    "notice": "All requested elements (Fe, Li, O, P) exist individually across datasets (16 subset match(es)), though no single entry contains the full combination; compatible templates & stoichiometry-aware prototype synthesis will be used."
+  },
+  "request_parameters": {
+    "elements_query": "LiFePO4",
+    "input_type": "chemical_formula",
+    "parsed_elements": [
+      "Li",
+      "Fe",
+      "P",
+      "O"
+    ],
+    "target_formula": "LiFePO4",
+    "dataset_name": "auto",
+    "reference_crystal_id": "matbench_mp_gap__all__mp-19306",
+    "population_size": 3,
+    "generations": 1,
+    "initial_mutation_strength": 1.0,
+    "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+    "adaptive_mutation": true,
+    "seed": 42,
+    "llm_provider": "gemini"
+  },
+  "compatibility_report": {
+    "reference_match_mode": "subset_match",
+    "missing_from_datasets": [],
+    "reference_notice": "All requested elements (Fe, Li, O, P) exist individually across datasets (16 subset match(es)), though no single entry contains the full combination; compatible templates & stoichiometry-aware prototype synthesis will be used.",
+    "chgnet_supported": true,
+    "chgnet_unsupported_elements": [],
+    "chgnet_notice": null,
+    "gemini_error": null,
+    "fallback_used": false
+  },
+  "processing_report": {
+    "input_elements": [
+      "Li",
+      "Fe",
+      "P",
+      "O"
+    ],
+    "parsed_formula": {
+      "input": "LiFePO4",
+      "reduced_formula": "LiFePO4",
+      "integer_formula": "LiFePO4",
+      "supercell_atom_count": 7,
+      "stoichiometric_ratios": {
+        "Li": 1.0,
+        "Fe": 1.0,
+        "P": 1.0,
+        "O": 4.0
+      }
+    },
+    "reference_search_result": {
+      "datasets_searched": [
+        "mp20",
+        "perov_5",
+        "carbon_24",
+        "matbench_mp_gap"
+      ],
+      "references_found": 3,
+      "match_mode": "subset_match",
+      "missing_elements": [],
+      "selected_reference": {
+        "crystal_id": "matbench_mp_gap__all__mp-19306",
+        "material_id": "mp-19306",
+        "formula": "Fe2O5",
+        "atom_count": 56,
+        "dataset_name": "matbench_mp_gap",
+        "selection_mode": "user_selected",
+        "match_mode": "subset_match",
+        "missing_elements": [],
+        "notice": "All requested elements (Fe, Li, O, P) exist individually across datasets (16 subset match(es)), though no single entry contains the full combination; compatible templates & stoichiometry-aware prototype synthesis will be used."
+      },
+      "notice": "All requested elements (Fe, Li, O, P) exist individually across datasets (16 subset match(es)), though no single entry contains the full combination; compatible templates & stoichiometry-aware prototype synthesis will be used."
+    },
+    "reference_compatibility": "subset_match",
+    "generation_method_used": "subset_template_substitution_and_prototype_synthesis",
+    "pymatgen_validation": {
+      "valid_count": 6,
+      "invalid_count": 0,
+      "valid_rate": 1.0,
+      "sample_rejection_reasons": []
+    },
+    "chgnet_compatibility": {
+      "supported": true,
+      "max_atomic_number": 94,
+      "unsupported_elements": [],
+      "compatible_candidates": 6,
+      "incompatible_candidates": 0,
+      "notice": null
+    },
+    "energy_evaluation_status": "evaluated",
+    "energy_backend": "chgnet",
+    "relaxation_status": {
+      "status_counts": {
+        "max_steps_reached": 6
+      },
+      "relaxation_count": 6,
+      "converged_count": 0,
+      "converged_rate": 0.0
+    },
+    "generated_candidates_count": 6,
+    "failure_reasons": []
+  },
+  "energy_distribution": [
+    {
+      "candidate_id": "g0_80e623287c9c",
+      "formula": "LiFePO4",
+      "energy_per_atom": -5.79115,
+      "fitness": 0.45412,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_846b77fb0cc6",
+      "formula": "LiFePO4",
+      "energy_per_atom": -6.36944,
+      "fitness": 0.44373,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_394c607f852c",
+      "formula": "LiFePO4",
+      "energy_per_atom": -6.49119,
+      "fitness": 0.44142,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_1e2be5c533e8",
+      "formula": "LiFePO4",
+      "energy_per_atom": -6.3753,
+      "fitness": 0.43743,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g0_6b87cac22f88",
+      "formula": "LiFePO4",
+      "energy_per_atom": -5.72937,
+      "fitness": 0.41934,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_eea0396e6d91",
+      "formula": "LiFePO4",
+      "energy_per_atom": -5.77636,
+      "fitness": 0.41578,
+      "generation": 0
+    }
+  ],
+  "best_candidate": {
+    "candidate_id": "g0_80e623287c9c",
+    "fingerprint": "6d56908bb2de",
+    "formula": "LiFePO4",
+    "full_formula": "Li1 Fe1 P1 O4",
+    "elements": [
+      "Li",
+      "Fe",
+      "P",
+      "O"
+    ],
+    "atom_count": 7,
+    "num_sites": 7,
+    "generation": 0,
+    "origin": "seed_template",
+    "operation": "init",
+    "mutation_strength": 1.0,
+    "parent_ids": [],
+    "fitness": 0.45412,
+    "fitness_components": {
+      "energy_score": 0.6413,
+      "force_score": 0.31536,
+      "novelty_score": 0.19164,
+      "symmetry_score": 0.0
+    },
+    "energy_per_atom": -5.79115,
+    "e_above_hull": null,
+    "e_hull_status": "unavailable",
+    "max_force": 1.15404,
+    "novelty_score": 0.1916,
+    "is_valid": true,
+    "relaxation_status": "max_steps_reached",
+    "relaxation_comparison": {
+      "initial_volume": 89.0323,
+      "final_volume": 85.7833,
+      "volume_change_pct": -3.649,
+      "energy_delta_per_atom": -0.82113,
+      "force_reduction_pct": 31.12,
+      "max_atomic_displacement_angstrom": 0.4936
+    },
+    "backend_used": "chgnet",
+    "chgnet_compatible": true,
+    "compatibility_reasons": [],
+    "validation_reasons": [],
+    "spacegroup_symbol": "P1",
+    "spacegroup_number": 1,
+    "volume": 85.783,
+    "density": 3.0538,
+    "lattice": {
+      "a": 4.1671,
+      "b": 4.5377,
+      "c": 4.5366,
+      "alpha": 89.93,
+      "beta": 90.05,
+      "gamma": 89.95
+    },
+    "sites": [
+      {
+        "species": "Li",
+        "frac_coords": [
+          0.13486,
+          0.12013,
+          0.12693
+        ],
+        "coords": [
+          0.56198,
+          0.54577,
+          0.57591
+        ]
+      },
+      {
+        "species": "Fe",
+        "frac_coords": [
+          0.14817,
+          0.08715,
+          0.62074
+        ],
+        "coords": [
+          0.61644,
+          0.39754,
+          2.81599
+        ]
+      },
+      {
+        "species": "P",
+        "frac_coords": [
+          0.04845,
+          0.61633,
+          0.04328
+        ],
+        "coords": [
+          0.20298,
+          2.79694,
+          0.19805
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.11676,
+          0.64202,
+          0.70897
+        ],
+        "coords": [
+          0.48641,
+          2.91561,
+          3.21797
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.61677,
+          0.13442,
+          0.14598
+        ],
+        "coords": [
+          2.57012,
+          0.61161,
+          0.66142
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.6138,
+          0.13115,
+          0.59245
+        ],
+        "coords": [
+          2.55692,
+          0.59804,
+          2.68686
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.70526,
+          0.62908,
+          0.12964
+        ],
+        "coords": [
+          2.93984,
+          2.85634,
+          0.58858
+        ]
+      }
+    ],
+    "cif": "# generated using pymatgen\ndata_LiFePO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.16712284\n_cell_length_b   4.53771622\n_cell_length_c   4.53659474\n_cell_angle_alpha   89.92634910\n_cell_angle_beta   90.05128024\n_cell_angle_gamma   89.94922992\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   LiFePO4\n_chemical_formula_sum   'Li1 Fe1 P1 O4'\n_cell_volume   85.78333325\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Li  Li0  1  0.13486314  0.12013336  0.12692886  1\n  Fe  Fe1  1  0.14817168  0.08714686  0.62073703  1\n  P  P2  1  0.04845362  0.61632752  0.04327959  1\n  O  O3  1  0.11676037  0.64202426  0.70897388  1\n  O  O4  1  0.61676644  0.13442037  0.14598177  1\n  O  O5  1  0.61380286  0.13114501  0.59244955  1\n  O  O6  1  0.70526090  0.62907566  0.12964472  1\n",
+    "poscar": "Li1 Fe1 P1 O4\n1.0\n   4.1671218959549901    0.0019793921424665   -0.0019946687122797\n   0.0018668703461796    4.5377148948627566    0.0029273949483655\n  -0.0018901505202739    0.0029056750594568    4.5365934176343794\nLi Fe P O\n1 1 1 4\ndirect\n   0.1348631350449852    0.1201333617995605    0.1269288603918538 Li\n   0.1481716773268461    0.0871468572623504    0.6207370349404664 Fe\n   0.0484536155382468    0.6163275163503220    0.0432795949946063 P\n   0.1167603731540877    0.6420242583269424    0.7089738804576337 O\n   0.6167664434949184    0.1344203667618323    0.1459817697191718 O\n   0.6138028558209563    0.1311450135488592    0.5924495475890468 O\n   0.7052609027541069    0.6290756550849994    0.1296447166291294 O\n",
+    "rationale": "Initial reference/prototype crystal",
+    "validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "min_distance": 1.4843,
+      "min_radius_ratio": 0.7879,
+      "volume_per_atom": 12.2548,
+      "density": 3.0538,
+      "formula": "LiFePO4",
+      "elements": [
+        "Li",
+        "Fe",
+        "P",
+        "O"
+      ],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "composition_match": true,
+      "element_compatible": true,
+      "charge_balanced_heuristic": true
+    },
+    "stability": {
+      "predicted_energy_per_atom": -5.79115,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "stability_label": "hull_unavailable",
+      "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+      "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+    },
+    "export_paths": {
+      "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\LiFePO4_g0_80e623287c9c.cif",
+      "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\LiFePO4_g0_80e623287c9c.vasp",
+      "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\LiFePO4_g0_80e623287c9c.json"
+    }
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "g0_80e623287c9c",
+      "fingerprint": "6d56908bb2de",
+      "formula": "LiFePO4",
+      "full_formula": "Li1 Fe1 P1 O4",
+      "elements": [
+        "Li",
+        "Fe",
+        "P",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.45412,
+      "fitness_components": {
+        "energy_score": 0.6413,
+        "force_score": 0.31536,
+        "novelty_score": 0.19164,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -5.79115,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1.15404,
+      "novelty_score": 0.1916,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 89.0323,
+        "final_volume": 85.7833,
+        "volume_change_pct": -3.649,
+        "energy_delta_per_atom": -0.82113,
+        "force_reduction_pct": 31.12,
+        "max_atomic_displacement_angstrom": 0.4936
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 85.783,
+      "density": 3.0538,
+      "lattice": {
+        "a": 4.1671,
+        "b": 4.5377,
+        "c": 4.5366,
+        "alpha": 89.93,
+        "beta": 90.05,
+        "gamma": 89.95
+      },
+      "sites": [
+        {
+          "species": "Li",
+          "frac_coords": [
+            0.13486,
+            0.12013,
+            0.12693
+          ],
+          "coords": [
+            0.56198,
+            0.54577,
+            0.57591
+          ]
+        },
+        {
+          "species": "Fe",
+          "frac_coords": [
+            0.14817,
+            0.08715,
+            0.62074
+          ],
+          "coords": [
+            0.61644,
+            0.39754,
+            2.81599
+          ]
+        },
+        {
+          "species": "P",
+          "frac_coords": [
+            0.04845,
+            0.61633,
+            0.04328
+          ],
+          "coords": [
+            0.20298,
+            2.79694,
+            0.19805
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.11676,
+            0.64202,
+            0.70897
+          ],
+          "coords": [
+            0.48641,
+            2.91561,
+            3.21797
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.61677,
+            0.13442,
+            0.14598
+          ],
+          "coords": [
+            2.57012,
+            0.61161,
+            0.66142
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.6138,
+            0.13115,
+            0.59245
+          ],
+          "coords": [
+            2.55692,
+            0.59804,
+            2.68686
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.70526,
+            0.62908,
+            0.12964
+          ],
+          "coords": [
+            2.93984,
+            2.85634,
+            0.58858
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_LiFePO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.16712284\n_cell_length_b   4.53771622\n_cell_length_c   4.53659474\n_cell_angle_alpha   89.92634910\n_cell_angle_beta   90.05128024\n_cell_angle_gamma   89.94922992\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   LiFePO4\n_chemical_formula_sum   'Li1 Fe1 P1 O4'\n_cell_volume   85.78333325\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Li  Li0  1  0.13486314  0.12013336  0.12692886  1\n  Fe  Fe1  1  0.14817168  0.08714686  0.62073703  1\n  P  P2  1  0.04845362  0.61632752  0.04327959  1\n  O  O3  1  0.11676037  0.64202426  0.70897388  1\n  O  O4  1  0.61676644  0.13442037  0.14598177  1\n  O  O5  1  0.61380286  0.13114501  0.59244955  1\n  O  O6  1  0.70526090  0.62907566  0.12964472  1\n",
+      "poscar": "Li1 Fe1 P1 O4\n1.0\n   4.1671218959549901    0.0019793921424665   -0.0019946687122797\n   0.0018668703461796    4.5377148948627566    0.0029273949483655\n  -0.0018901505202739    0.0029056750594568    4.5365934176343794\nLi Fe P O\n1 1 1 4\ndirect\n   0.1348631350449852    0.1201333617995605    0.1269288603918538 Li\n   0.1481716773268461    0.0871468572623504    0.6207370349404664 Fe\n   0.0484536155382468    0.6163275163503220    0.0432795949946063 P\n   0.1167603731540877    0.6420242583269424    0.7089738804576337 O\n   0.6167664434949184    0.1344203667618323    0.1459817697191718 O\n   0.6138028558209563    0.1311450135488592    0.5924495475890468 O\n   0.7052609027541069    0.6290756550849994    0.1296447166291294 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.4843,
+        "min_radius_ratio": 0.7879,
+        "volume_per_atom": 12.2548,
+        "density": 3.0538,
+        "formula": "LiFePO4",
+        "elements": [
+          "Li",
+          "Fe",
+          "P",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -5.79115,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\LiFePO4_g0_80e623287c9c.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\LiFePO4_g0_80e623287c9c.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\LiFePO4_g0_80e623287c9c.json"
+      }
+    },
+    {
+      "candidate_id": "g1_846b77fb0cc6",
+      "fingerprint": "d4d04b26e56b",
+      "formula": "LiFePO4",
+      "full_formula": "Li1 Fe1 P1 O4",
+      "elements": [
+        "Li",
+        "Fe",
+        "P",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.2159,
+      "parent_ids": [
+        "g0_80e623287c9c"
+      ],
+      "fitness": 0.44373,
+      "fitness_components": {
+        "energy_score": 0.69873,
+        "force_score": 0.29342,
+        "novelty_score": 0.00372,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -6.36944,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1.22616,
+      "novelty_score": 0.0037,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 91.0333,
+        "final_volume": 112.4445,
+        "volume_change_pct": 23.52,
+        "energy_delta_per_atom": -0.56708,
+        "force_reduction_pct": 11.5,
+        "max_atomic_displacement_angstrom": 0.6249
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 112.444,
+      "density": 2.3297,
+      "lattice": {
+        "a": 3.3694,
+        "b": 5.9193,
+        "c": 5.6422,
+        "alpha": 91.32,
+        "beta": 88.52,
+        "gamma": 91.06
+      },
+      "sites": [
+        {
+          "species": "Li",
+          "frac_coords": [
+            0.02951,
+            0.12377,
+            0.17458
+          ],
+          "coords": [
+            0.1033,
+            0.72259,
+            0.97637
+          ]
+        },
+        {
+          "species": "Fe",
+          "frac_coords": [
+            0.19769,
+            0.02091,
+            0.61027
+          ],
+          "coords": [
+            0.69038,
+            0.08452,
+            3.45363
+          ]
+        },
+        {
+          "species": "P",
+          "frac_coords": [
+            0.05343,
+            0.56743,
+            -0.05607
+          ],
+          "coords": [
+            0.16276,
+            3.35869,
+            -0.36078
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.12272,
+            0.7259,
+            0.73179
+          ],
+          "coords": [
+            0.42429,
+            4.25465,
+            4.07524
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.53138,
+            0.12388,
+            0.19655
+          ],
+          "coords": [
+            1.79473,
+            0.69874,
+            1.13163
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.7074,
+            0.14593,
+            0.59373
+          ],
+          "coords": [
+            2.40333,
+            0.80148,
+            3.3816
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.74196,
+            0.65245,
+            0.11714
+          ],
+          "coords": [
+            2.48691,
+            3.8212,
+            0.65225
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_LiFePO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.36935008\n_cell_length_b   5.91932014\n_cell_length_c   5.64222693\n_cell_angle_alpha   91.31572116\n_cell_angle_beta   88.51619922\n_cell_angle_gamma   91.06392068\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   LiFePO4\n_chemical_formula_sum   'Li1 Fe1 P1 O4'\n_cell_volume   112.44447078\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Li  Li0  1  0.02950664  0.12377026  0.17457878  1\n  Fe  Fe1  1  0.19769100  0.02090868  0.61027038  1\n  P  P2  1  0.05342829  0.56743015  -0.05607295  1\n  O  O3  1  0.12271599  0.72589994  0.73179414  1\n  O  O4  1  0.53138152  0.12388377  0.19655142  1\n  O  O5  1  0.70739547  0.14593119  0.59373319  1\n  O  O6  1  0.74196010  0.65244901  0.11714045  1\n",
+      "poscar": "Li1 Fe1 P1 O4\n1.0\n   3.3684487928900637   -0.0467251045694489    0.0623654100652325\n  -0.0262799498028729    5.9186633428211843   -0.0841695555892732\n   0.0410021246548136   -0.0491539704521718    5.6418638225159849\nLi Fe P O\n1 1 1 4\ndirect\n   0.0295066376453553    0.1237702639933093    0.1745787849755543 Li\n   0.1976909997679712    0.0209086787524305    0.6102703781153912 Fe\n   0.0534282883724491    0.5674301521568133   -0.0560729499342059 P\n   0.1227159924698659    0.7258999433312966    0.7317941383675486 O\n   0.5313815164236712    0.1238837689805973    0.1965514228304482 O\n   0.7073954715435889    0.1459311929645992    0.5937331914888212 O\n   0.7419601047123203    0.6524490137582593    0.1171404456508403 O\n",
+      "rationale": "Applied a uniform volume expansion of approximately 2% to the parent LiFePO4 lattice to explore the potential energy surface under slight tensile strain.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.5012,
+        "min_radius_ratio": 0.8194,
+        "volume_per_atom": 16.0635,
+        "density": 2.3297,
+        "formula": "LiFePO4",
+        "elements": [
+          "Li",
+          "Fe",
+          "P",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.36944,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\LiFePO4_g1_846b77fb0cc6.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\LiFePO4_g1_846b77fb0cc6.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\LiFePO4_g1_846b77fb0cc6.json"
+      }
+    },
+    {
+      "candidate_id": "g1_394c607f852c",
+      "fingerprint": "93bf06c12616",
+      "formula": "LiFePO4",
+      "full_formula": "Li1 Fe1 P1 O4",
+      "elements": [
+        "Li",
+        "Fe",
+        "P",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 1,
+      "origin": "crossover",
+      "operation": "crossover",
+      "mutation_strength": 1.2159,
+      "parent_ids": [
+        "g0_80e623287c9c",
+        "g0_80e623287c9c"
+      ],
+      "fitness": 0.44142,
+      "fitness_components": {
+        "energy_score": 0.71013,
+        "force_score": 0.14713,
+        "novelty_score": 0.10711,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -6.49119,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1.91641,
+      "novelty_score": 0.1071,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 85.7833,
+        "final_volume": 108.483,
+        "volume_change_pct": 26.462,
+        "energy_delta_per_atom": -0.70004,
+        "force_reduction_pct": -66.06,
+        "max_atomic_displacement_angstrom": 0.6125
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 108.483,
+      "density": 2.4148,
+      "lattice": {
+        "a": 3.3336,
+        "b": 5.8541,
+        "c": 5.5633,
+        "alpha": 91.82,
+        "beta": 88.86,
+        "gamma": 90.9
+      },
+      "sites": [
+        {
+          "species": "Li",
+          "frac_coords": [
+            0.06916,
+            0.15308,
+            0.22541
+          ],
+          "coords": [
+            0.23602,
+            0.87235,
+            1.24331
+          ]
+        },
+        {
+          "species": "Fe",
+          "frac_coords": [
+            0.18156,
+            0.03551,
+            0.69106
+          ],
+          "coords": [
+            0.6334,
+            0.13645,
+            3.84816
+          ]
+        },
+        {
+          "species": "P",
+          "frac_coords": [
+            0.05404,
+            0.56085,
+            -0.04528
+          ],
+          "coords": [
+            0.1635,
+            3.28514,
+            -0.29845
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.10679,
+            0.71709,
+            0.7378
+          ],
+          "coords": [
+            0.36828,
+            4.12439,
+            4.04585
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56794,
+            0.12266,
+            0.0688
+          ],
+          "coords": [
+            1.89273,
+            0.69075,
+            0.39492
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.69107,
+            0.1285,
+            0.57175
+          ],
+          "coords": [
+            2.32421,
+            0.67329,
+            3.19693
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.71352,
+            0.64258,
+            0.11845
+          ],
+          "coords": [
+            2.36643,
+            3.72411,
+            0.63172
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_LiFePO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.33362621\n_cell_length_b   5.85412641\n_cell_length_c   5.56334336\n_cell_angle_alpha   91.81871195\n_cell_angle_beta   88.86278849\n_cell_angle_gamma   90.89574657\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   LiFePO4\n_chemical_formula_sum   'Li1 Fe1 P1 O4'\n_cell_volume   108.48296029\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Li  Li0  1  0.06915992  0.15307529  0.22541292  1\n  Fe  Fe1  1  0.18156101  0.03551209  0.69105707  1\n  P  P2  1  0.05403814  0.56084735  -0.04527507  1\n  O  O3  1  0.10679396  0.71709370  0.73779909  1\n  O  O4  1  0.56793795  0.12265907  0.06880376  1\n  O  O5  1  0.69106974  0.12850106  0.57174591  1\n  O  O6  1  0.71351829  0.64258449  0.11845169  1\n",
+      "poscar": "Li1 Fe1 P1 O4\n1.0\n   3.3331820752956802   -0.0365881236302565    0.0402775296676318\n  -0.0262265243612147    5.8534213487226161   -0.0869865436240296\n   0.0421853538943604   -0.0937354528746322    5.5623936725115461\nLi Fe P O\n1 1 1 4\ndirect\n   0.0691599202027629    0.1530752937310338    0.2254129222642254 Li\n   0.1815610064981636    0.0355120896795494    0.6910570709826843 Fe\n   0.0540381435768599    0.5608473461335348   -0.0452750688694748 P\n   0.1067939628949239    0.7170937017229322    0.7377990946087372 O\n   0.5679379490606102    0.1226590660619525    0.0688037588203139 O\n   0.6910697391710650    0.1285010598657316    0.5717459073283396 O\n   0.7135182916514586    0.6425844861865900    0.1184516887066860 O\n",
+      "rationale": "Cut-and-splice crossover (z_cut=0.48, lattice_blend=0.61).",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.5151,
+        "min_radius_ratio": 0.9123,
+        "volume_per_atom": 15.4976,
+        "density": 2.4148,
+        "formula": "LiFePO4",
+        "elements": [
+          "Li",
+          "Fe",
+          "P",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.49119,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\LiFePO4_g1_394c607f852c.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\LiFePO4_g1_394c607f852c.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\LiFePO4_g1_394c607f852c.json"
+      }
+    },
+    {
+      "candidate_id": "g1_1e2be5c533e8",
+      "fingerprint": "f5b7430ff354",
+      "formula": "LiFePO4",
+      "full_formula": "Li1 Fe1 P1 O4",
+      "elements": [
+        "Li",
+        "Fe",
+        "P",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 1.2159,
+      "parent_ids": [
+        "g0_80e623287c9c"
+      ],
+      "fitness": 0.43743,
+      "fitness_components": {
+        "energy_score": 0.69928,
+        "force_score": 0.26042,
+        "novelty_score": 0.00372,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -6.3753,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1.34545,
+      "novelty_score": 0.0037,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 91.034,
+        "final_volume": 112.3187,
+        "volume_change_pct": 23.381,
+        "energy_delta_per_atom": -0.57252,
+        "force_reduction_pct": 2.9,
+        "max_atomic_displacement_angstrom": 0.6343
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 112.319,
+      "density": 2.3323,
+      "lattice": {
+        "a": 3.3703,
+        "b": 5.9158,
+        "c": 5.6405,
+        "alpha": 91.73,
+        "beta": 88.08,
+        "gamma": 91.31
+      },
+      "sites": [
+        {
+          "species": "Li",
+          "frac_coords": [
+            0.03053,
+            0.12804,
+            0.17531
+          ],
+          "coords": [
+            0.10864,
+            0.74071,
+            0.97973
+          ]
+        },
+        {
+          "species": "Fe",
+          "frac_coords": [
+            0.19856,
+            0.01943,
+            0.60767
+          ],
+          "coords": [
+            0.70774,
+            0.05238,
+            3.43985
+          ]
+        },
+        {
+          "species": "P",
+          "frac_coords": [
+            0.05143,
+            0.56694,
+            -0.05814
+          ],
+          "coords": [
+            0.14451,
+            3.35585,
+            -0.37353
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.1205,
+            0.72604,
+            0.73032
+          ],
+          "coords": [
+            0.42163,
+            4.22544,
+            4.06417
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.53127,
+            0.12125,
+            0.19953
+          ],
+          "coords": [
+            1.79755,
+            0.67281,
+            1.1537
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.70967,
+            0.14591,
+            0.59375
+          ],
+          "coords": [
+            2.42324,
+            0.77557,
+            3.38785
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.74213,
+            0.65265,
+            0.11955
+          ],
+          "coords": [
+            2.47934,
+            3.81219,
+            0.67176
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_LiFePO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.37025733\n_cell_length_b   5.91580853\n_cell_length_c   5.64054958\n_cell_angle_alpha   91.72533213\n_cell_angle_beta   88.07578673\n_cell_angle_gamma   91.31445324\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   LiFePO4\n_chemical_formula_sum   'Li1 Fe1 P1 O4'\n_cell_volume   112.31869310\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Li  Li0  1  0.03052603  0.12804440  0.17530941  1\n  Fe  Fe1  1  0.19855743  0.01942753  0.60766963  1\n  P  P2  1  0.05142986  0.56694380  -0.05813532  1\n  O  O3  1  0.12049876  0.72604458  0.73032061  1\n  O  O4  1  0.53126530  0.12124830  0.19953166  1\n  O  O5  1  0.70967109  0.14590966  0.59375084  1\n  O  O6  1  0.74213056  0.65265476  0.11954862  1\n",
+      "poscar": "Li1 Fe1 P1 O4\n1.0\n   3.3690689154635463   -0.0511535554726442    0.0734332671496833\n  -0.0440432046517396    5.9150013946699804   -0.0872308033565463\n   0.0652332898473996   -0.0861960233605270    5.6395136684595837\nLi Fe P O\n1 1 1 4\ndirect\n   0.0305260292288317    0.1280444044579040    0.1753094102910185 Li\n   0.1985574297777842    0.0194275340450691    0.6076696281859014 Fe\n   0.0514298559606881    0.5669437972104101   -0.0581353152282621 P\n   0.1204987628189534    0.7260445778796408    0.7303206096745083 O\n   0.5312652950823863    0.1212483038080397    0.1995316607042384 O\n   0.7096710916221155    0.1459096555224883    0.5937508384249985 O\n   0.7421305636654295    0.6526547595221316    0.1195486249529973 O\n",
+      "rationale": "Applied a 2% isotropic volume expansion to the parent LiFePO4 crystal structure to explore the local potential energy surface with relaxed internal atomic packing.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.5072,
+        "min_radius_ratio": 0.8211,
+        "volume_per_atom": 16.0455,
+        "density": 2.3323,
+        "formula": "LiFePO4",
+        "elements": [
+          "Li",
+          "Fe",
+          "P",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -6.3753,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\LiFePO4_g1_1e2be5c533e8.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\LiFePO4_g1_1e2be5c533e8.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\LiFePO4_g1_1e2be5c533e8.json"
+      }
+    },
+    {
+      "candidate_id": "g0_6b87cac22f88",
+      "fingerprint": "b8bcf2217739",
+      "formula": "LiFePO4",
+      "full_formula": "Li1 Fe1 P1 O4",
+      "elements": [
+        "Li",
+        "Fe",
+        "P",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.41934,
+      "fitness_components": {
+        "energy_score": 0.63488,
+        "force_score": 0.13968,
+        "novelty_score": 0.21107,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -5.72937,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1.96838,
+      "novelty_score": 0.2111,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 76.9095,
+        "final_volume": 75.8557,
+        "volume_change_pct": -1.37,
+        "energy_delta_per_atom": -0.62279,
+        "force_reduction_pct": -24.59,
+        "max_atomic_displacement_angstrom": 0.4292
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 75.856,
+      "density": 3.4534,
+      "lattice": {
+        "a": 4.0043,
+        "b": 4.3772,
+        "c": 4.3278,
+        "alpha": 89.79,
+        "beta": 90.17,
+        "gamma": 90.01
+      },
+      "sites": [
+        {
+          "species": "Li",
+          "frac_coords": [
+            0.11801,
+            0.13913,
+            0.12449
+          ],
+          "coords": [
+            0.47175,
+            0.60997,
+            0.53916
+          ]
+        },
+        {
+          "species": "Fe",
+          "frac_coords": [
+            0.12516,
+            0.11633,
+            0.63058
+          ],
+          "coords": [
+            0.49731,
+            0.5143,
+            2.72921
+          ]
+        },
+        {
+          "species": "P",
+          "frac_coords": [
+            0.06318,
+            0.63463,
+            0.20838
+          ],
+          "coords": [
+            0.25157,
+            2.7796,
+            0.90659
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.14665,
+            0.61748,
+            0.54601
+          ],
+          "coords": [
+            0.58376,
+            2.70726,
+            2.36712
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.61591,
+            0.13178,
+            0.13608
+          ],
+          "coords": [
+            2.46542,
+            0.57778,
+            0.58621
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.62536,
+            0.12341,
+            0.61443
+          ],
+          "coords": [
+            2.50033,
+            0.54498,
+            2.65626
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.69754,
+            0.63317,
+            0.13219
+          ],
+          "coords": [
+            2.79218,
+            2.77241,
+            0.57295
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_LiFePO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.00428873\n_cell_length_b   4.37724358\n_cell_length_c   4.32779882\n_cell_angle_alpha   89.78648550\n_cell_angle_beta   90.16855473\n_cell_angle_gamma   90.00745518\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   LiFePO4\n_chemical_formula_sum   'Li1 Fe1 P1 O4'\n_cell_volume   75.85570786\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Li  Li0  1  0.11800977  0.13912787  0.12448688  1\n  Fe  Fe1  1  0.12516023  0.11633395  0.63058434  1\n  P  P2  1  0.06318207  0.63463062  0.20838222  1\n  O  O3  1  0.14665291  0.61748427  0.54600988  1\n  O  O4  1  0.61591117  0.13178476  0.13607933  1\n  O  O5  1  0.62535639  0.12340571  0.61442516  1\n  O  O6  1  0.69753806  0.63316987  0.13219224  1\n",
+      "poscar": "Li1 Fe1 P1 O4\n1.0\n   4.0042840024922040   -0.0002822302843993   -0.0061439259885713\n  -0.0002486016886777    4.3772360677142883    0.0081062059388873\n  -0.0060908056969409    0.0081126897681706    4.3277869325754876\nLi Fe P O\n1 1 1 4\ndirect\n   0.1180097699419510    0.1391278723765625    0.1244868837487500 Li\n   0.1251602315339811    0.1163339529330263    0.6305843350187014 Fe\n   0.0631820739052048    0.6346306155023674    0.2083822220172636 P\n   0.1466529103170058    0.6174842671476171    0.5460098788019013 O\n   0.6159111667548790    0.1317847560723737    0.1360793325206886 O\n   0.6253563931707922    0.1234057117170368    0.6144251587882077 O\n   0.6975380562377499    0.6331698661401187    0.1321922392804074 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.4996,
+        "min_radius_ratio": 0.751,
+        "volume_per_atom": 10.8365,
+        "density": 3.4534,
+        "formula": "LiFePO4",
+        "elements": [
+          "Li",
+          "Fe",
+          "P",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -5.72937,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\LiFePO4_g0_6b87cac22f88.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\LiFePO4_g0_6b87cac22f88.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\LiFePO4_g0_6b87cac22f88.json"
+      }
+    },
+    {
+      "candidate_id": "g0_eea0396e6d91",
+      "fingerprint": "7d4b2fcc7d6c",
+      "formula": "LiFePO4",
+      "full_formula": "Li1 Fe1 P1 O4",
+      "elements": [
+        "Li",
+        "Fe",
+        "P",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.41578,
+      "fitness_components": {
+        "energy_score": 0.63977,
+        "force_score": 0.1279,
+        "novelty_score": 0.19164,
+        "symmetry_score": 0.0
+      },
+      "energy_per_atom": -5.77636,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 2.05654,
+      "novelty_score": 0.1916,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_comparison": {
+        "initial_volume": 96.0581,
+        "final_volume": 92.1083,
+        "volume_change_pct": -4.112,
+        "energy_delta_per_atom": -0.83519,
+        "force_reduction_pct": 48.71,
+        "max_atomic_displacement_angstrom": 0.4724
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 92.108,
+      "density": 2.8441,
+      "lattice": {
+        "a": 4.3232,
+        "b": 4.6244,
+        "c": 4.6072,
+        "alpha": 89.87,
+        "beta": 89.71,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "Li",
+          "frac_coords": [
+            0.09503,
+            0.12286,
+            0.12048
+          ],
+          "coords": [
+            0.41216,
+            0.56882,
+            0.55682
+          ]
+        },
+        {
+          "species": "Fe",
+          "frac_coords": [
+            0.12866,
+            0.15881,
+            0.62778
+          ],
+          "coords": [
+            0.56312,
+            0.73779,
+            2.89461
+          ]
+        },
+        {
+          "species": "P",
+          "frac_coords": [
+            0.20318,
+            0.62432,
+            0.20928
+          ],
+          "coords": [
+            0.8807,
+            2.88826,
+            0.96985
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.13979,
+            0.58859,
+            0.54224
+          ],
+          "coords": [
+            0.61032,
+            2.7248,
+            2.50294
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.62435,
+            0.11717,
+            0.1059
+          ],
+          "coords": [
+            2.70037,
+            0.54245,
+            0.49553
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.65413,
+            0.11269,
+            0.65692
+          ],
+          "coords": [
+            2.83517,
+            0.52464,
+            3.0345
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.53293,
+            0.61867,
+            0.12988
+          ],
+          "coords": [
+            2.30541,
+            2.86172,
+            0.60766
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_LiFePO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.32320904\n_cell_length_b   4.62444569\n_cell_length_c   4.60722238\n_cell_angle_alpha   89.86691309\n_cell_angle_beta   89.71494177\n_cell_angle_gamma   89.99892373\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   LiFePO4\n_chemical_formula_sum   'Li1 Fe1 P1 O4'\n_cell_volume   92.10825350\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Li  Li0  1  0.09503045  0.12286228  0.12048312  1\n  Fe  Fe1  1  0.12866003  0.15881456  0.62778138  1\n  P  P2  1  0.20317710  0.62432066  0.20928450  1\n  O  O3  1  0.13979131  0.58858978  0.54223856  1\n  O  O4  1  0.62435378  0.11717339  0.10590100  1\n  O  O5  1  0.65413471  0.11268527  0.65692012  1\n  O  O6  1  0.53292879  0.61867035  0.12987561  1\n",
+      "poscar": "Li1 Fe1 P1 O4\n1.0\n   4.3231945283282283    0.0000320140303442    0.0112016471292459\n   0.0000386865405263    4.6244425598770169    0.0053786817325887\n   0.0109842793579768    0.0053429500067410    4.6072061906581299\nLi Fe P O\n1 1 1 4\ndirect\n   0.0950304531387228    0.1228622822639389    0.1204831240674154 Li\n   0.1286600287407182    0.1588145584728469    0.6277813770439064 Fe\n   0.2031771015047161    0.6243206577771677    0.2092844973695815 P\n   0.1397913125757903    0.5885897754662598    0.5422385560321060 O\n   0.6243537793400072    0.1171733898305194    0.1059009963566981 O\n   0.6541347139724425    0.1126852721944452    0.6569201210092677 O\n   0.5329287877497827    0.6186703531990212    0.1298756149464275 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.4703,
+        "min_radius_ratio": 0.7999,
+        "volume_per_atom": 13.1583,
+        "density": 2.8441,
+        "formula": "LiFePO4",
+        "elements": [
+          "Li",
+          "Fe",
+          "P",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -5.77636,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\LiFePO4_g0_eea0396e6d91.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\LiFePO4_g0_eea0396e6d91.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\LiFePO4_g0_eea0396e6d91.json"
+      }
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.45412,
+      "mean_fitness": 0.42974,
+      "min_energy_per_atom": -5.79115,
+      "mean_energy_per_atom": -5.76563,
+      "diversity_score": 0.1212,
+      "mutation_rate": 0.53,
+      "mutation_strength": 1.2159,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 3,
+      "evaluated_total": 3
+    },
+    {
+      "generation": 1,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.45412,
+      "mean_fitness": 0.43906,
+      "min_energy_per_atom": -6.36944,
+      "mean_energy_per_atom": -5.96332,
+      "diversity_score": 0.2401,
+      "mutation_rate": 0.61,
+      "mutation_strength": 1.3249,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 6,
+      "evaluated_total": 6
+    }
+  ],
+  "metrics": {
+    "total_candidates": 6,
+    "valid_rate": 1.0,
+    "relaxation_success_rate": 0.0,
+    "unique_structure_count": 6,
+    "uniqueness_rate": 1.0,
+    "mean_novelty": 0.1181,
+    "diversity": 0.1919,
+    "best_fitness": 0.45412,
+    "mean_fitness": 0.4353,
+    "min_energy_per_atom": -6.49119,
+    "mean_energy_per_atom": -6.0888,
+    "min_e_above_hull": null,
+    "e_hull_available_count": 0,
+    "mean_max_force": 1.61116
+  },
+  "job_id": "job_66fad4a4f6"
+}

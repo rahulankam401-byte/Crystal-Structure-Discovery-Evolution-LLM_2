@@ -1,0 +1,1094 @@
+{
+  "run_id": "run_1796477716_42",
+  "elements_query": "He",
+  "parsed_elements": [
+    "He"
+  ],
+  "target_formula": "He",
+  "requested_formula": "",
+  "dataset_name": "auto",
+  "adaptive_mutation": true,
+  "initial_mutation_strength": 1.0,
+  "population_size": 3,
+  "generations": 1,
+  "max_candidates": 6,
+  "total_candidates_evaluated": 6,
+  "unique_candidates_count": 6,
+  "cache_hits": 6,
+  "stopped_early": false,
+  "runtime_seconds": 15.621,
+  "backend_used": "chgnet",
+  "llm_provider_used": "gemini",
+  "llm_metadata": {
+    "paper_reference_model": "meta-llama/Llama-3.1-70B-Instruct",
+    "local_70b_feasible": false,
+    "local_70b_reason": "Llama 3.1 70B requires ~140 GB VRAM in FP16 (~35-42 GB VRAM in 4-bit), exceeding local 6 GB RTX 3050 VRAM and 15.69 GB system RAM.",
+    "configured_provider": "gemini",
+    "active_model": "gemini-3.5-flash-lite",
+    "mode": "api_substitute_pretrained",
+    "is_substitute_for_paper_model": true,
+    "pretrained_only": true,
+    "temperature": 0.95,
+    "active_provider": "gemini",
+    "calls_total": 4,
+    "json_parse_success": 4,
+    "json_parse_failed": 0,
+    "total_proposals": 4,
+    "proposal_count": 4,
+    "successful_proposals": 4,
+    "rejected_proposals": 0,
+    "successful_proposal_rate": 1.0,
+    "rule_fallback_count": 0,
+    "last_error": null,
+    "fallback_used": false,
+    "fallback_label": null
+  },
+  "chgnet_metadata": {
+    "torch_installed": true,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "ase_installed": true,
+    "ase_version": "3.30.0",
+    "chgnet_installed": true,
+    "chgnet_version": "0.4.2",
+    "device_used": "cpu",
+    "checkpoint": "official_pretrained:0.3.0",
+    "pretrained_only": true,
+    "num_parameters": 412525,
+    "active_backend": "chgnet",
+    "screening_count": 6,
+    "incompatible_count": 0,
+    "unsupported_elements": [],
+    "evaluation_notice": null,
+    "cache_hits": 6,
+    "cache_misses": 12,
+    "relaxation_count": 6,
+    "relaxation_converged_count": 6,
+    "relaxation_success_rate": 1.0
+  },
+  "reference_ids": [],
+  "selected_reference": {
+    "crystal_id": null,
+    "material_id": null,
+    "formula": null,
+    "atom_count": 0,
+    "dataset_name": "auto",
+    "selection_mode": "prototype_synthesis",
+    "match_mode": "no_compatible_reference",
+    "missing_elements": [
+      "He"
+    ],
+    "notice": "No compatible reference crystal was found across MP-20, Perov-5, Carbon-24, or MatBench MP Gap (missing element(s): He). Unrelated crystals are not selected; Discovery will use composition-constrained de novo prototype synthesis."
+  },
+  "request_parameters": {
+    "elements_query": "He",
+    "parsed_elements": [
+      "He"
+    ],
+    "target_formula": null,
+    "dataset_name": "auto",
+    "reference_crystal_id": null,
+    "population_size": 3,
+    "generations": 1,
+    "initial_mutation_strength": 1.0,
+    "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+    "adaptive_mutation": true,
+    "seed": 42,
+    "llm_provider": "gemini"
+  },
+  "compatibility_report": {
+    "reference_match_mode": "no_compatible_reference",
+    "missing_from_datasets": [
+      "He"
+    ],
+    "reference_notice": "No compatible reference crystal was found across MP-20, Perov-5, Carbon-24, or MatBench MP Gap (missing element(s): He). Unrelated crystals are not selected; Discovery will use composition-constrained de novo prototype synthesis.",
+    "chgnet_supported": true,
+    "chgnet_unsupported_elements": [],
+    "chgnet_notice": null,
+    "gemini_error": null,
+    "fallback_used": false
+  },
+  "processing_report": {
+    "input_elements": [
+      "He"
+    ],
+    "parsed_formula": null,
+    "reference_search_result": {
+      "datasets_searched": [
+        "mp20",
+        "perov_5",
+        "carbon_24",
+        "matbench_mp_gap"
+      ],
+      "references_found": 0,
+      "match_mode": "no_compatible_reference",
+      "missing_elements": [
+        "He"
+      ],
+      "selected_reference": {
+        "crystal_id": null,
+        "material_id": null,
+        "formula": null,
+        "atom_count": 0,
+        "dataset_name": "auto",
+        "selection_mode": "prototype_synthesis",
+        "match_mode": "no_compatible_reference",
+        "missing_elements": [
+          "He"
+        ],
+        "notice": "No compatible reference crystal was found across MP-20, Perov-5, Carbon-24, or MatBench MP Gap (missing element(s): He). Unrelated crystals are not selected; Discovery will use composition-constrained de novo prototype synthesis."
+      },
+      "notice": "No compatible reference crystal was found across MP-20, Perov-5, Carbon-24, or MatBench MP Gap (missing element(s): He). Unrelated crystals are not selected; Discovery will use composition-constrained de novo prototype synthesis."
+    },
+    "reference_compatibility": "none_found",
+    "generation_method_used": "de_novo_composition_constrained_prototype_synthesis",
+    "pymatgen_validation": {
+      "valid_count": 6,
+      "invalid_count": 0,
+      "valid_rate": 1.0,
+      "sample_rejection_reasons": []
+    },
+    "chgnet_compatibility": {
+      "supported": true,
+      "max_atomic_number": 94,
+      "unsupported_elements": [],
+      "compatible_candidates": 6,
+      "incompatible_candidates": 0,
+      "notice": null
+    },
+    "energy_evaluation_status": "evaluated",
+    "energy_backend": "chgnet",
+    "relaxation_status": {
+      "status_counts": {
+        "converged": 6
+      },
+      "relaxation_count": 6,
+      "converged_count": 6,
+      "converged_rate": 1.0
+    },
+    "generated_candidates_count": 6,
+    "failure_reasons": []
+  },
+  "energy_distribution": [
+    {
+      "candidate_id": "g1_7e1cdbb35471",
+      "formula": "He",
+      "energy_per_atom": -0.05354,
+      "fitness": 0.45112,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_ff924e481ec7",
+      "formula": "He",
+      "energy_per_atom": -0.05346,
+      "fitness": 0.30512,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_38a8f33c830b",
+      "formula": "He",
+      "energy_per_atom": -0.05381,
+      "fitness": 0.30117,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g0_f1b04e8aa1f5",
+      "formula": "He",
+      "energy_per_atom": -0.03223,
+      "fitness": 0.28738,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_2664526fff13",
+      "formula": "He",
+      "energy_per_atom": -0.00808,
+      "fitness": 0.2869,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_0ef822352a65",
+      "formula": "He",
+      "energy_per_atom": -0.02099,
+      "fitness": 0.28114,
+      "generation": 0
+    }
+  ],
+  "best_candidate": {
+    "candidate_id": "g1_7e1cdbb35471",
+    "fingerprint": "69912f344b29",
+    "formula": "He",
+    "full_formula": "He2",
+    "elements": [
+      "He"
+    ],
+    "atom_count": 2,
+    "num_sites": 2,
+    "generation": 1,
+    "origin": "crossover",
+    "operation": "crossover",
+    "mutation_strength": 0.92,
+    "parent_ids": [
+      "g0_f1b04e8aa1f5",
+      "g0_f1b04e8aa1f5"
+    ],
+    "fitness": 0.45112,
+    "fitness_components": {
+      "energy_score": 0.11911,
+      "force_score": 0.97976,
+      "novelty_score": 0.88062,
+      "symmetry_score": 0.27074
+    },
+    "energy_per_atom": -0.05354,
+    "e_above_hull": null,
+    "e_hull_status": "unavailable",
+    "max_force": 0.02045,
+    "novelty_score": 0.8806,
+    "is_valid": true,
+    "relaxation_status": "converged",
+    "relaxation_comparison": {
+      "initial_volume": 31.9039,
+      "final_volume": 24.0898,
+      "volume_change_pct": -24.493,
+      "energy_delta_per_atom": -0.02132,
+      "force_reduction_pct": -16.73,
+      "max_atomic_displacement_angstrom": 0.0156
+    },
+    "backend_used": "chgnet",
+    "chgnet_compatible": true,
+    "compatibility_reasons": [],
+    "validation_reasons": [],
+    "spacegroup_symbol": "Cmcm",
+    "spacegroup_number": 63,
+    "volume": 24.09,
+    "density": 0.5518,
+    "lattice": {
+      "a": 2.5077,
+      "b": 2.5078,
+      "c": 3.8305,
+      "alpha": 90.12,
+      "beta": 89.9,
+      "gamma": 89.98
+    },
+    "sites": [
+      {
+        "species": "He",
+        "frac_coords": [
+          0.15294,
+          0.1242,
+          0.12224
+        ],
+        "coords": [
+          0.38354,
+          0.31173,
+          0.46818
+        ]
+      },
+      {
+        "species": "He",
+        "frac_coords": [
+          0.16574,
+          0.10594,
+          0.61948
+        ],
+        "coords": [
+          0.41547,
+          0.2666,
+          2.37301
+        ]
+      }
+    ],
+    "cif": "# generated using pymatgen\ndata_He\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   2.50774674\n_cell_length_b   2.50782368\n_cell_length_c   3.83048682\n_cell_angle_alpha   90.12107650\n_cell_angle_beta   89.90143831\n_cell_angle_gamma   89.97614907\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   He\n_chemical_formula_sum   He2\n_cell_volume   24.08978902\n_cell_formula_units_Z   2\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  He  He0  1  0.15294013  0.12419702  0.12224436  1\n  He  He1  1  0.16573909  0.10593769  0.61947972  1\n",
+    "poscar": "He2\n1.0\n   2.5077425605903438    0.0007140983915582    0.0045246434190205\n   0.0003409344339522    2.5078161120720535   -0.0061531485347022\n  -0.0003222903921172    0.0013039412138779    3.8304865836913971\nHe\n2\ndirect\n   0.1529401345767362    0.1241970209701578    0.1222443557788635 He\n   0.1657390911347607    0.1059376913951226    0.6194797178325658 He\n",
+    "rationale": "Cut-and-splice crossover (z_cut=0.48, lattice_blend=0.61).",
+    "validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "min_distance": 1.9056,
+      "min_radius_ratio": 0.7623,
+      "volume_per_atom": 12.0449,
+      "density": 0.5518,
+      "formula": "He",
+      "elements": [
+        "He"
+      ],
+      "spacegroup_symbol": "Cmcm",
+      "spacegroup_number": 63,
+      "composition_match": true,
+      "element_compatible": true,
+      "charge_balanced_heuristic": true
+    },
+    "stability": {
+      "predicted_energy_per_atom": -0.05354,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "stability_label": "hull_unavailable",
+      "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+      "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+    },
+    "export_paths": {
+      "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\He_g1_7e1cdbb35471.cif",
+      "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\He_g1_7e1cdbb35471.vasp",
+      "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\He_g1_7e1cdbb35471.json"
+    }
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "g1_7e1cdbb35471",
+      "fingerprint": "69912f344b29",
+      "formula": "He",
+      "full_formula": "He2",
+      "elements": [
+        "He"
+      ],
+      "atom_count": 2,
+      "num_sites": 2,
+      "generation": 1,
+      "origin": "crossover",
+      "operation": "crossover",
+      "mutation_strength": 0.92,
+      "parent_ids": [
+        "g0_f1b04e8aa1f5",
+        "g0_f1b04e8aa1f5"
+      ],
+      "fitness": 0.45112,
+      "fitness_components": {
+        "energy_score": 0.11911,
+        "force_score": 0.97976,
+        "novelty_score": 0.88062,
+        "symmetry_score": 0.27074
+      },
+      "energy_per_atom": -0.05354,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.02045,
+      "novelty_score": 0.8806,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 31.9039,
+        "final_volume": 24.0898,
+        "volume_change_pct": -24.493,
+        "energy_delta_per_atom": -0.02132,
+        "force_reduction_pct": -16.73,
+        "max_atomic_displacement_angstrom": 0.0156
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Cmcm",
+      "spacegroup_number": 63,
+      "volume": 24.09,
+      "density": 0.5518,
+      "lattice": {
+        "a": 2.5077,
+        "b": 2.5078,
+        "c": 3.8305,
+        "alpha": 90.12,
+        "beta": 89.9,
+        "gamma": 89.98
+      },
+      "sites": [
+        {
+          "species": "He",
+          "frac_coords": [
+            0.15294,
+            0.1242,
+            0.12224
+          ],
+          "coords": [
+            0.38354,
+            0.31173,
+            0.46818
+          ]
+        },
+        {
+          "species": "He",
+          "frac_coords": [
+            0.16574,
+            0.10594,
+            0.61948
+          ],
+          "coords": [
+            0.41547,
+            0.2666,
+            2.37301
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_He\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   2.50774674\n_cell_length_b   2.50782368\n_cell_length_c   3.83048682\n_cell_angle_alpha   90.12107650\n_cell_angle_beta   89.90143831\n_cell_angle_gamma   89.97614907\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   He\n_chemical_formula_sum   He2\n_cell_volume   24.08978902\n_cell_formula_units_Z   2\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  He  He0  1  0.15294013  0.12419702  0.12224436  1\n  He  He1  1  0.16573909  0.10593769  0.61947972  1\n",
+      "poscar": "He2\n1.0\n   2.5077425605903438    0.0007140983915582    0.0045246434190205\n   0.0003409344339522    2.5078161120720535   -0.0061531485347022\n  -0.0003222903921172    0.0013039412138779    3.8304865836913971\nHe\n2\ndirect\n   0.1529401345767362    0.1241970209701578    0.1222443557788635 He\n   0.1657390911347607    0.1059376913951226    0.6194797178325658 He\n",
+      "rationale": "Cut-and-splice crossover (z_cut=0.48, lattice_blend=0.61).",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.9056,
+        "min_radius_ratio": 0.7623,
+        "volume_per_atom": 12.0449,
+        "density": 0.5518,
+        "formula": "He",
+        "elements": [
+          "He"
+        ],
+        "spacegroup_symbol": "Cmcm",
+        "spacegroup_number": 63,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -0.05354,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\He_g1_7e1cdbb35471.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\He_g1_7e1cdbb35471.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\He_g1_7e1cdbb35471.json"
+      }
+    },
+    {
+      "candidate_id": "g1_ff924e481ec7",
+      "fingerprint": "c7811b428921",
+      "formula": "He",
+      "full_formula": "He2",
+      "elements": [
+        "He"
+      ],
+      "atom_count": 2,
+      "num_sites": 2,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 0.92,
+      "parent_ids": [
+        "g0_f1b04e8aa1f5"
+      ],
+      "fitness": 0.30512,
+      "fitness_components": {
+        "energy_score": 0.1191,
+        "force_score": 0.99551,
+        "novelty_score": 0.13485,
+        "symmetry_score": 0.27074
+      },
+      "energy_per_atom": -0.05346,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.0045,
+      "novelty_score": 0.1348,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 36.9327,
+        "final_volume": 24.6836,
+        "volume_change_pct": -33.166,
+        "energy_delta_per_atom": -0.03701,
+        "force_reduction_pct": -49.93,
+        "max_atomic_displacement_angstrom": 0.0135
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Cmcm",
+      "spacegroup_number": 63,
+      "volume": 24.684,
+      "density": 0.5385,
+      "lattice": {
+        "a": 2.5236,
+        "b": 2.5236,
+        "c": 3.8759,
+        "alpha": 90.11,
+        "beta": 89.93,
+        "gamma": 90.01
+      },
+      "sites": [
+        {
+          "species": "He",
+          "frac_coords": [
+            0.15332,
+            0.12369,
+            0.12154
+          ],
+          "coords": [
+            0.38717,
+            0.31172,
+            0.47103
+          ]
+        },
+        {
+          "species": "He",
+          "frac_coords": [
+            0.16536,
+            0.10644,
+            0.62018
+          ],
+          "coords": [
+            0.41866,
+            0.26654,
+            2.40376
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_He\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   2.52361646\n_cell_length_b   2.52357035\n_cell_length_c   3.87588643\n_cell_angle_alpha   90.10920177\n_cell_angle_beta   89.92699002\n_cell_angle_gamma   90.00829967\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   He\n_chemical_formula_sum   He2\n_cell_volume   24.68360936\n_cell_formula_units_Z   2\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  He  He0  1  0.15332191  0.12369211  0.12154295  1\n  He  He1  1  0.16535731  0.10644260  0.62018112  1\n",
+      "poscar": "He2\n1.0\n   2.5236158333451324   -0.0001818016824389    0.0017700664385504\n  -0.0001818898407182    2.5235689346362253   -0.0026629985439982\n   0.0022201184417428   -0.0032969785324180    3.8758843964768492\nHe\n2\ndirect\n   0.1533219124365098    0.1236921068255316    0.1215429496149668 He\n   0.1653573132885775    0.1064426043926873    0.6201811248949812 He\n",
+      "rationale": "Applied a moderate isotropic volume expansion (scaling factor of approximately 1.05 in lattice parameters) to the parent helium structure to generate an expanded initial candidate for high-pressure or weakly-bound search space exploration.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.9335,
+        "min_radius_ratio": 0.7734,
+        "volume_per_atom": 12.3418,
+        "density": 0.5385,
+        "formula": "He",
+        "elements": [
+          "He"
+        ],
+        "spacegroup_symbol": "Cmcm",
+        "spacegroup_number": 63,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -0.05346,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\He_g1_ff924e481ec7.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\He_g1_ff924e481ec7.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\He_g1_ff924e481ec7.json"
+      }
+    },
+    {
+      "candidate_id": "g1_38a8f33c830b",
+      "fingerprint": "37c0f8eb8dbf",
+      "formula": "He",
+      "full_formula": "He2",
+      "elements": [
+        "He"
+      ],
+      "atom_count": 2,
+      "num_sites": 2,
+      "generation": 1,
+      "origin": "mutation:gemini",
+      "operation": "volume_scale",
+      "mutation_strength": 0.92,
+      "parent_ids": [
+        "g0_f1b04e8aa1f5"
+      ],
+      "fitness": 0.30117,
+      "fitness_components": {
+        "energy_score": 0.11912,
+        "force_score": 0.97574,
+        "novelty_score": 0.13485,
+        "symmetry_score": 0.27074
+      },
+      "energy_per_atom": -0.05381,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.02456,
+      "novelty_score": 0.1348,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 42.4641,
+        "final_volume": 25.0513,
+        "volume_change_pct": -41.006,
+        "energy_delta_per_atom": -0.05287,
+        "force_reduction_pct": -147.83,
+        "max_atomic_displacement_angstrom": 0.0178
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Cmcm",
+      "spacegroup_number": 63,
+      "volume": 25.051,
+      "density": 0.5306,
+      "lattice": {
+        "a": 2.512,
+        "b": 2.5127,
+        "c": 3.9689,
+        "alpha": 90.12,
+        "beta": 89.92,
+        "gamma": 89.98
+      },
+      "sites": [
+        {
+          "species": "He",
+          "frac_coords": [
+            0.15306,
+            0.12405,
+            0.12263
+          ],
+          "coords": [
+            0.38482,
+            0.31132,
+            0.48661
+          ]
+        },
+        {
+          "species": "He",
+          "frac_coords": [
+            0.16562,
+            0.10609,
+            0.6191
+          ],
+          "coords": [
+            0.41748,
+            0.26443,
+            2.45716
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_He\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   2.51198796\n_cell_length_b   2.51269280\n_cell_length_c   3.96893418\n_cell_angle_alpha   90.11877946\n_cell_angle_beta   89.92421193\n_cell_angle_gamma   89.98132088\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   He\n_chemical_formula_sum   He2\n_cell_volume   25.05125621\n_cell_formula_units_Z   2\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  He  He0  1  0.15306303  0.12404687  0.12262581  1\n  He  He1  1  0.16561619  0.10608785  0.61909827  1\n",
+      "poscar": "He2\n1.0\n   2.5119872151516280    0.0004106090476400    0.0018841419559444\n   0.0004106650241783    2.5126910249720802   -0.0029604408416142\n   0.0022735553120596   -0.0035521625709173    3.9689319403094907\nHe\n2\ndirect\n   0.1530630318197118    0.1240468653320219    0.1226258068124536 He\n   0.1656161932400263    0.1060878461235979    0.6190982688795420 He\n",
+      "rationale": "Scaled the lattice volume of the He parent structure by approximately 1.33 to explore expanded atomic packing and interatomic distances for helium.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.9714,
+        "min_radius_ratio": 0.7885,
+        "volume_per_atom": 12.5256,
+        "density": 0.5306,
+        "formula": "He",
+        "elements": [
+          "He"
+        ],
+        "spacegroup_symbol": "Cmcm",
+        "spacegroup_number": 63,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -0.05381,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\He_g1_38a8f33c830b.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\He_g1_38a8f33c830b.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\He_g1_38a8f33c830b.json"
+      }
+    },
+    {
+      "candidate_id": "g0_f1b04e8aa1f5",
+      "fingerprint": "d8c99a37f351",
+      "formula": "He",
+      "full_formula": "He2",
+      "elements": [
+        "He"
+      ],
+      "atom_count": 2,
+      "num_sites": 2,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.28738,
+      "fitness_components": {
+        "energy_score": 0.11811,
+        "force_score": 0.98263,
+        "novelty_score": 0.06178,
+        "symmetry_score": 0.27074
+      },
+      "energy_per_atom": -0.03223,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.01752,
+      "novelty_score": 0.0618,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 78.7597,
+        "final_volume": 31.9039,
+        "volume_change_pct": -59.492,
+        "energy_delta_per_atom": -0.11488,
+        "force_reduction_pct": 79.26,
+        "max_atomic_displacement_angstrom": 0.0739
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Cmcm",
+      "spacegroup_number": 63,
+      "volume": 31.904,
+      "density": 0.4167,
+      "lattice": {
+        "a": 2.8065,
+        "b": 2.8068,
+        "c": 4.0502,
+        "alpha": 90.15,
+        "beta": 89.9,
+        "gamma": 90.01
+      },
+      "sites": [
+        {
+          "species": "He",
+          "frac_coords": [
+            0.15251,
+            0.12486,
+            0.1182
+          ],
+          "coords": [
+            0.42842,
+            0.3498,
+            0.47863
+          ]
+        },
+        {
+          "species": "He",
+          "frac_coords": [
+            0.16616,
+            0.10528,
+            0.62353
+          ],
+          "coords": [
+            0.46853,
+            0.29219,
+            2.52541
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_He\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   2.80649567\n_cell_length_b   2.80677878\n_cell_length_c   4.05017039\n_cell_angle_alpha   90.15165343\n_cell_angle_beta   89.89783321\n_cell_angle_gamma   90.00877393\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   He\n_chemical_formula_sum   He2\n_cell_volume   31.90388993\n_cell_formula_units_Z   2\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  He  He0  1  0.15251423  0.12485943  0.11819686  1\n  He  He1  1  0.16616499  0.10527528  0.62352721  1\n",
+      "poscar": "He2\n1.0\n   2.8064945033029511   -0.0002130999128679    0.0025502800275605\n  -0.0002132352328183    2.8067761894967029   -0.0038041497774684\n   0.0035412386791926   -0.0052305573497521    4.0501654667906628\nHe\n2\ndirect\n   0.1525142321008034    0.1248594269558181    0.1181968618575905 He\n   0.1661649940252778    0.1052752843548532    0.6235272127159868 He\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.0044,
+        "min_radius_ratio": 0.8018,
+        "volume_per_atom": 15.9519,
+        "density": 0.4167,
+        "formula": "He",
+        "elements": [
+          "He"
+        ],
+        "spacegroup_symbol": "Cmcm",
+        "spacegroup_number": 63,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -0.03223,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\He_g0_f1b04e8aa1f5.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\He_g0_f1b04e8aa1f5.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\He_g0_f1b04e8aa1f5.json"
+      }
+    },
+    {
+      "candidate_id": "g0_2664526fff13",
+      "fingerprint": "4577f6ce5b6b",
+      "formula": "He",
+      "full_formula": "He2",
+      "elements": [
+        "He"
+      ],
+      "atom_count": 2,
+      "num_sites": 2,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.2869,
+      "fitness_components": {
+        "energy_score": 0.11698,
+        "force_score": 0.99643,
+        "novelty_score": 0.06178,
+        "symmetry_score": 0.21834
+      },
+      "energy_per_atom": -0.00808,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.00358,
+      "novelty_score": 0.0618,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 79.1293,
+        "final_volume": 39.268,
+        "volume_change_pct": -50.375,
+        "energy_delta_per_atom": -0.09479,
+        "force_reduction_pct": 80.12,
+        "max_atomic_displacement_angstrom": 0.0368
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Pmma",
+      "spacegroup_number": 51,
+      "volume": 39.268,
+      "density": 0.3385,
+      "lattice": {
+        "a": 3.044,
+        "b": 3.046,
+        "c": 4.2352,
+        "alpha": 89.88,
+        "beta": 90.02,
+        "gamma": 90.02
+      },
+      "sites": [
+        {
+          "species": "He",
+          "frac_coords": [
+            0.18881,
+            0.18679,
+            0.13021
+          ],
+          "coords": [
+            0.57454,
+            0.56938,
+            0.55201
+          ]
+        },
+        {
+          "species": "He",
+          "frac_coords": [
+            0.19456,
+            0.15126,
+            0.62545
+          ],
+          "coords": [
+            0.59173,
+            0.46308,
+            2.64933
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_He\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.04396076\n_cell_length_b   3.04597161\n_cell_length_c   4.23520388\n_cell_angle_alpha   89.88257011\n_cell_angle_beta   90.02028012\n_cell_angle_gamma   90.01754809\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   He\n_chemical_formula_sum   He2\n_cell_volume   39.26795318\n_cell_formula_units_Z   2\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  He  He0  1  0.18880582  0.18679137  0.13021327  1\n  He  He1  1  0.19455532  0.15126475  0.62545342  1\n",
+      "poscar": "He2\n1.0\n   3.0439606693864891   -0.0004659041816813   -0.0006008160939842\n  -0.0004660022214345    3.0459696186318328    0.0034540880510974\n  -0.0006625345031500    0.0038774489666901    4.2352020579027521\nHe\n2\ndirect\n   0.1888058208337329    0.1867913685450066    0.1302132748634454 He\n   0.1945553196115520    0.1512647478048808    0.6254534205711633 He\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.1001,
+        "min_radius_ratio": 0.84,
+        "volume_per_atom": 19.634,
+        "density": 0.3385,
+        "formula": "He",
+        "elements": [
+          "He"
+        ],
+        "spacegroup_symbol": "Pmma",
+        "spacegroup_number": 51,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -0.00808,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\He_g0_2664526fff13.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\He_g0_2664526fff13.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\He_g0_2664526fff13.json"
+      }
+    },
+    {
+      "candidate_id": "g0_0ef822352a65",
+      "fingerprint": "857cb4e85dbb",
+      "formula": "He",
+      "full_formula": "He2",
+      "elements": [
+        "He"
+      ],
+      "atom_count": 2,
+      "num_sites": 2,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.28114,
+      "fitness_components": {
+        "energy_score": 0.11758,
+        "force_score": 0.97809,
+        "novelty_score": 0.10319,
+        "symmetry_score": 0.00437
+      },
+      "energy_per_atom": -0.02099,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.02215,
+      "novelty_score": 0.1032,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 82.7598,
+        "final_volume": 34.9472,
+        "volume_change_pct": -57.773,
+        "energy_delta_per_atom": -0.10552,
+        "force_reduction_pct": 51.83,
+        "max_atomic_displacement_angstrom": 0.0443
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P-1",
+      "spacegroup_number": 2,
+      "volume": 34.947,
+      "density": 0.3804,
+      "lattice": {
+        "a": 2.8693,
+        "b": 2.9716,
+        "c": 4.1141,
+        "alpha": 85.59,
+        "beta": 89.62,
+        "gamma": 92.17
+      },
+      "sites": [
+        {
+          "species": "He",
+          "frac_coords": [
+            0.1312,
+            0.13203,
+            0.10731
+          ],
+          "coords": [
+            0.37065,
+            0.39806,
+            0.46094
+          ]
+        },
+        {
+          "species": "He",
+          "frac_coords": [
+            0.18786,
+            0.10448,
+            0.61154
+          ],
+          "coords": [
+            0.54184,
+            0.37672,
+            2.53119
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_He\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   2.86928079\n_cell_length_b   2.97158094\n_cell_length_c   4.11407062\n_cell_angle_alpha   85.58693520\n_cell_angle_beta   89.61570581\n_cell_angle_gamma   92.16569502\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   He\n_chemical_formula_sum   He2\n_cell_volume   34.94719472\n_cell_formula_units_Z   2\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  He  He0  1  0.13120444  0.13203416  0.10731323  1\n  He  He1  1  0.18785795  0.10447704  0.61153594  1\n",
+      "poscar": "He2\n1.0\n   2.8687144807902150   -0.0559174284448591    0.0110781483153715\n  -0.0549990753243703    2.9678701750695229    0.1378948687464205\n   0.0141785142226583    0.1261621351319060    4.1121112724382280\nHe\n2\ndirect\n   0.1312044361095919    0.1320341639958687    0.1073132341515692 He\n   0.1878579483691550    0.1044770447891008    0.6115359414059180 He\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.0532,
+        "min_radius_ratio": 0.8213,
+        "volume_per_atom": 17.4736,
+        "density": 0.3804,
+        "formula": "He",
+        "elements": [
+          "He"
+        ],
+        "spacegroup_symbol": "P-1",
+        "spacegroup_number": 2,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -0.02099,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\He_g0_0ef822352a65.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\He_g0_0ef822352a65.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\He_g0_0ef822352a65.json"
+      }
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 1.0,
+      "best_fitness": 0.28738,
+      "mean_fitness": 0.28514,
+      "min_energy_per_atom": -0.03223,
+      "mean_energy_per_atom": -0.02043,
+      "diversity_score": 0.525,
+      "mutation_rate": 0.432,
+      "mutation_strength": 0.92,
+      "adaptive_regime": "good_exploit_refine",
+      "unique_candidates_total": 3,
+      "evaluated_total": 3
+    },
+    {
+      "generation": 1,
+      "population_size": 3,
+      "valid_count": 3,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 1.0,
+      "best_fitness": 0.45112,
+      "mean_fitness": 0.34771,
+      "min_energy_per_atom": -0.05354,
+      "mean_energy_per_atom": -0.03836,
+      "diversity_score": 0.5122,
+      "mutation_rate": 0.4147,
+      "mutation_strength": 0.8464,
+      "adaptive_regime": "good_exploit_refine",
+      "unique_candidates_total": 6,
+      "evaluated_total": 6
+    }
+  ],
+  "metrics": {
+    "total_candidates": 6,
+    "valid_rate": 1.0,
+    "relaxation_success_rate": 1.0,
+    "unique_structure_count": 6,
+    "uniqueness_rate": 1.0,
+    "mean_novelty": 0.2295,
+    "diversity": 0.3187,
+    "best_fitness": 0.45112,
+    "mean_fitness": 0.3188,
+    "min_energy_per_atom": -0.05381,
+    "mean_energy_per_atom": -0.03702,
+    "min_e_above_hull": null,
+    "e_hull_available_count": 0,
+    "mean_max_force": 0.01546
+  },
+  "job_id": "job_def0d5baa6"
+}

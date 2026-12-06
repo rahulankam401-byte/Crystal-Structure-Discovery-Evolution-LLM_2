@@ -1,0 +1,91 @@
+{
+  "task": "Crystal Band-Gap Classification (band_gap > 2.5 eV)",
+  "evaluation_protocol": "Stratified 5-Fold Cross-Validation (out-of-fold predictions)",
+  "dataset_samples": 44,
+  "class_counts": {
+    "Narrow/Metal (<= 2.5 eV)": 24,
+    "Wide-Gap (> 2.5 eV)": 20
+  },
+  "best_model": "LogisticRegression",
+  "model_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\models\\auxiliary_models\\bandgap_classifier.joblib",
+  "best_metrics": {
+    "accuracy": 0.8182,
+    "precision": 0.8,
+    "recall": 0.8,
+    "f1_score": 0.8,
+    "f1_macro": 0.8167,
+    "roc_auc": 0.8312,
+    "confusion_matrix": [
+      [
+        20,
+        4
+      ],
+      [
+        4,
+        16
+      ]
+    ]
+  },
+  "all_models": {
+    "RandomForest": {
+      "accuracy": 0.7955,
+      "precision": 0.7895,
+      "recall": 0.75,
+      "f1_score": 0.7692,
+      "f1_macro": 0.7928,
+      "roc_auc": 0.874,
+      "confusion_matrix": [
+        [
+          20,
+          4
+        ],
+        [
+          5,
+          15
+        ]
+      ]
+    },
+    "GradientBoosting": {
+      "accuracy": 0.7045,
+      "precision": 0.7059,
+      "recall": 0.6,
+      "f1_score": 0.6486,
+      "f1_macro": 0.6969,
+      "roc_auc": 0.7969,
+      "confusion_matrix": [
+        [
+          19,
+          5
+        ],
+        [
+          8,
+          12
+        ]
+      ]
+    },
+    "LogisticRegression": {
+      "accuracy": 0.8182,
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1_score": 0.8,
+      "f1_macro": 0.8167,
+      "roc_auc": 0.8312,
+      "confusion_matrix": [
+        [
+          20,
+          4
+        ],
+        [
+          4,
+          16
+        ]
+      ]
+    }
+  },
+  "plots": {
+    "confusion_matrix": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\graphs\\confusion_matrix.png",
+    "f1_score": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\graphs\\f1_score_metrics.png",
+    "roc_curve": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\graphs\\roc_curve.png",
+    "combined_summary": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\graphs\\model_evaluation_combined.png"
+  }
+}
