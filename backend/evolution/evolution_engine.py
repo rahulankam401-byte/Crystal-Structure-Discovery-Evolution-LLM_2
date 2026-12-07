@@ -156,6 +156,7 @@ class EvolutionEngine:
         references_override: Optional[Sequence[DatasetEntry]] = None,
         stop_event: Optional[threading.Event] = None,
         progress_callback: Optional[Callable[[Dict[str, Any]], None]] = None,
+        status_callback: Optional[Callable[[Dict[str, Any]], None]] = None,
     ) -> EvolutionResult:
         """Execute crystal discovery with deduplication, budget enforcement, and telemetry."""
         t0 = time.perf_counter()
@@ -372,12 +373,44 @@ class EvolutionEngine:
         seen_fingerprints: set[str] = set()
         all_unique: Dict[str, CandidateIndividual] = {}
         total_evaluated = 0
+        expected_total = min(config.max_candidates, config.population_size * (config.generations + 1))
         history: List[Dict[str, Any]] = []
         stopped_early = False
         init_rejection_reasons: List[str] = list(gen_failed_attempts)
 
+        def _emit_status(detail: str, eval_done: int, gen_idx: int, live_best: Optional[CandidateIndividual] = None) -> None:
+            if not status_callback:
+                return
+            pct = min(99, max(2, int(round(100.0 * eval_done / max(1, expected_total)))))
+            payload: Dict[str, Any] = {
+                "stage_detail": detail,
+                "evaluated_candidates": eval_done,
+                "expected_candidates": expected_total,
+                "progress_percent": pct,
+                "current_generation": gen_idx,
+            }
+            if live_best is not None and live_best.is_valid:
+                payload["live_best_candidate"] = live_best.to_summary_dict()
+            status_callback(payload)
+
+        _emit_status(
+            f"Generated {len(raw_init_pop)} initial structure(s); validating & screening with CHGNet...",
+            0,
+            0,
+        )
+
         if len(raw_init_pop) > 0:
-            self._evaluate_population(raw_init_pop, evaluator, diversity_calc, ref_structures)
+            self._evaluate_population(
+                raw_init_pop,
+                evaluator,
+                diversity_calc,
+                ref_structures,
+                on_candidate=lambda idx, tot, ind: _emit_status(
+                    f"Gen 0/{config.generations}: evaluating initial candidate {idx}/{tot}",
+                    idx,
+                    0,
+                ),
+            )
             total_evaluated += len(raw_init_pop)
             for ind in raw_init_pop.individuals:
                 seen_fingerprints.add(ind.fingerprint)
@@ -424,6 +457,13 @@ class EvolutionEngine:
             history.append(gen0_record)
             if progress_callback:
                 progress_callback(gen0_record)
+            valid_top = population.valid_individuals()
+            _emit_status(
+                f"Gen 0/{config.generations} complete ({len(valid_top)} valid initial candidates)",
+                total_evaluated,
+                0,
+                valid_top[0] if valid_top else None,
+            )
 
         # 4. Evolutionary loop bounded by generation count, candidate budget, and stop_event
         total_gens = config.generations if len(population) > 0 else 0
@@ -489,7 +529,18 @@ class EvolutionEngine:
                 break
 
             offspring_pop = Population(offspring)
-            self._evaluate_population(offspring_pop, evaluator, diversity_calc, ref_structures)
+            base_eval = total_evaluated
+            self._evaluate_population(
+                offspring_pop,
+                evaluator,
+                diversity_calc,
+                ref_structures,
+                on_candidate=lambda idx, tot, ind: _emit_status(
+                    f"Gen {gen}/{config.generations}: evaluating offspring {idx}/{tot}",
+                    base_eval + idx,
+                    gen,
+                ),
+            )
             total_evaluated += len(offspring_pop)
 
             for ind in offspring_pop.individuals:
@@ -524,6 +575,13 @@ class EvolutionEngine:
             history.append(gen_rec)
             if progress_callback:
                 progress_callback(gen_rec)
+            valid_top = population.valid_individuals()
+            _emit_status(
+                f"Gen {gen}/{config.generations} complete ({len(all_unique)} unique structures)",
+                total_evaluated,
+                gen,
+                valid_top[0] if valid_top else None,
+            )
 
         # 5. Rank valid/successful candidates across all generations and export top-k
         # Invalid or failed candidates are tracked separately and excluded from top_candidates.
@@ -902,10 +960,14 @@ class EvolutionEngine:
         evaluator: FitnessEvaluator,
         diversity_calc: DiversityCalculator,
         ref_structures: List[Structure],
+        on_candidate: Optional[Callable[[int, int, CandidateIndividual], None]] = None,
     ) -> None:
         novelties = diversity_calc.novelty_scores(population.individuals, ref_structures)
-        for ind, nov in zip(population.individuals, novelties):
+        total = len(population.individuals)
+        for idx, (ind, nov) in enumerate(zip(population.individuals, novelties), start=1):
             evaluator.evaluate(ind, novelty_score=nov)
+            if on_candidate is not None:
+                on_candidate(idx, total, ind)
 
     @staticmethod
     def _build_generation_record(

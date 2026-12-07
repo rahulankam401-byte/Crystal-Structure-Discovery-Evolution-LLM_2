@@ -84,61 +84,178 @@ def parse_element_symbols_only(elements_input: str) -> Tuple[List[str], List[str
     return elements, invalid, hint
 
 
+# Common inorganic elements favored when segmenting ambiguous lowercase-only formulas
+_COMMON_ELEMENTS = {
+    "H", "Li", "Be", "B", "C", "N", "O", "F", "Na", "Mg", "Al", "Si", "P", "S", "Cl",
+    "K", "Ca", "Sc", "Ti", "V", "Cr", "Mn", "Fe", "Co", "Ni", "Cu", "Zn", "Ga", "Ge",
+    "As", "Se", "Br", "Rb", "Sr", "Y", "Zr", "Nb", "Mo", "Ru", "Rh", "Pd", "Ag", "Cd",
+    "In", "Sn", "Sb", "Te", "I", "Cs", "Ba", "La", "Ce", "Nd", "Eu", "Gd", "Hf", "Ta",
+    "W", "Re", "Ir", "Pt", "Au", "Hg", "Tl", "Pb", "Bi", "Th", "U",
+}
+
+
+def _segment_alpha_run_case_insensitive(alpha: str) -> Optional[str]:
+    """Segment a pure-alphabetic string into canonical IUPAC element symbols."""
+    lower = alpha.lower()
+    n = len(lower)
+    if n == 0:
+        return None
+
+    memo: Dict[int, Optional[Tuple[Tuple[int, int, int], List[str]]]] = {}
+
+    def _solve(pos: int) -> Optional[Tuple[Tuple[int, int, int], List[str]]]:
+        if pos == n:
+            return (0, 0, 0), []
+        if pos in memo:
+            return memo[pos]
+
+        best: Optional[Tuple[Tuple[int, int, int], List[str]]] = None
+        for step in (2, 1):
+            if pos + step > n:
+                continue
+            sub = lower[pos : pos + step]
+            canon = PERIODIC_TABLE_LOWER.get(sub)
+            if canon is None:
+                continue
+            tail = _solve(pos + step)
+            if tail is None:
+                continue
+            tail_score, tail_syms = tail
+
+            # Penalty tuple (lower is better):
+            # 1) Prefer respecting user uppercase boundary if provided (e.g. 'Na' matches 'N' uppercase)
+            case_pen = 0 if alpha[pos].isupper() else 1
+            if step == 2 and pos + 1 < n and alpha[pos + 1].isupper():
+                case_pen += 2
+            # 2) Prefer fewer fragments (2-letter elements over 1-letter fragments) + common elements
+            uncommon_pen = 0 if canon in _COMMON_ELEMENTS else 1
+            heavy_pen = 1 if Element(canon).Z > 83 and canon not in ("Bi", "Th", "U") else 0
+            cand_score = (
+                tail_score[0] + case_pen + heavy_pen,
+                tail_score[1] + 1,
+                tail_score[2] + uncommon_pen,
+            )
+            if best is None or cand_score < best[0]:
+                best = (cand_score, [canon] + tail_syms)
+
+        memo[pos] = best
+        return best
+
+    ans = _solve(0)
+    return "".join(ans[1]) if ans is not None else None
+
+
+def normalize_compact_formula(raw: str) -> Optional[str]:
+    """Normalize a compact formula (preserving valid IUPAC case first; segmenting lowercase/caps safely)."""
+    cleaned = (raw or "").strip()
+    if not cleaned:
+        return None
+
+    # 1. Exact-case Pymatgen parse first (preserves Co vs CO, No vs NO, Cs vs CS)
+    try:
+        comp = Composition(cleaned)
+        syms = [el.symbol for el in comp.elements]
+        if syms and all(s.lower() in PERIODIC_TABLE_LOWER for s in syms):
+            return cleaned
+    except Exception:
+        pass
+
+    # 2. Case-insensitive segmentation of letter runs while preserving numbers/parentheses/dots
+    out_parts: List[str] = []
+    i = 0
+    while i < len(cleaned):
+        ch = cleaned[i]
+        if ch.isalpha():
+            j = i
+            while j < len(cleaned) and cleaned[j].isalpha():
+                j += 1
+            seg = _segment_alpha_run_case_insensitive(cleaned[i:j])
+            if seg is None:
+                return None
+            out_parts.append(seg)
+            i = j
+        elif ch.isdigit() or ch in ".()":
+            out_parts.append(ch)
+            i += 1
+        else:
+            return None
+
+    candidate = "".join(out_parts)
+    try:
+        comp = Composition(candidate)
+        syms = [el.symbol for el in comp.elements]
+        if syms and all(s.lower() in PERIODIC_TABLE_LOWER for s in syms):
+            return candidate
+    except Exception:
+        return None
+    return None
+
+
 def parse_elements_detailed(target: str) -> Tuple[List[str], List[str]]:
     """Parse any periodic-table element list or formula into (canonical_elements, invalid_tokens).
 
     Supports all 118 IUPAC symbols with case-insensitive token normalization (e.g. 'li fe o' -> ['Li', 'Fe', 'O']),
-    deduplication preserving order, and formula parsing via Pymatgen Composition.
+    compact formulas with or without proper casing ('NaCl', 'nacl', 'lifeo2', 'Ca Cl 2'), and Pymatgen Composition.
     """
     cleaned = (target or "").strip()
     if not cleaned:
         return [], []
 
     if "-" in cleaned or "," in cleaned or " " in cleaned:
-        tokens = [
+        raw_tokens = [
             tok.strip()
             for tok in cleaned.replace(",", " ").replace("-", " ").split()
             if tok.strip()
         ]
+        # Attach standalone stoichiometric number tokens (e.g. "Ca Cl 2" -> ["Ca", "Cl2"])
+        tokens: List[str] = []
+        for tok in raw_tokens:
+            if tok.replace(".", "", 1).isdigit() and tokens:
+                tokens[-1] = tokens[-1] + tok
+            else:
+                tokens.append(tok)
+
         elements: List[str] = []
         invalid: List[str] = []
         for tok in tokens:
-            # Direct case-insensitive periodic-table match first (handles 'li', 'FE', 'Og', etc.)
             canon = PERIODIC_TABLE_LOWER.get(tok.lower())
             if canon is not None:
                 if canon not in elements:
                     elements.append(canon)
                 continue
-            # Also support formula tokens like 'Li2O' or 'TiO2' inside multi-token strings
-            try:
-                comp = Composition(tok)
-                parsed_syms = [el.symbol for el in comp.elements]
-                if not parsed_syms or any(sym.lower() not in PERIODIC_TABLE_LOWER for sym in parsed_syms):
-                    invalid.append(tok)
+            norm_tok = normalize_compact_formula(tok)
+            if norm_tok is not None:
+                try:
+                    comp = Composition(norm_tok)
+                    for el in comp.elements:
+                        if el.symbol not in elements:
+                            elements.append(el.symbol)
                     continue
-                for sym in parsed_syms:
-                    if sym not in elements:
-                        elements.append(sym)
-            except Exception:
-                invalid.append(tok)
+                except Exception:
+                    pass
+            invalid.append(tok)
         return elements, invalid
 
-    # Single token without spaces/delimiters: try canonical symbol first, then Pymatgen formula
+    # Single token without spaces/delimiters: exact-case symbol/formula first, then lowercase/mixed segmentation
+    if cleaned in PERIODIC_TABLE_EXACT:
+        return [cleaned], []
+    if cleaned == cleaned.lower() and cleaned in PERIODIC_TABLE_LOWER:
+        return [PERIODIC_TABLE_LOWER[cleaned]], []
+
+    norm = normalize_compact_formula(cleaned)
+    if norm is not None:
+        try:
+            comp = Composition(norm)
+            syms = [el.symbol for el in comp.elements]
+            if syms:
+                return syms, []
+        except Exception:
+            pass
+
     canon = PERIODIC_TABLE_LOWER.get(cleaned.lower())
     if canon is not None:
         return [canon], []
-
-    try:
-        comp = Composition(cleaned)
-        syms: List[str] = []
-        for el in comp.elements:
-            if el.symbol.lower() not in PERIODIC_TABLE_LOWER:
-                return [], [cleaned]
-            if el.symbol not in syms:
-                syms.append(el.symbol)
-        return syms, ([] if syms else [cleaned])
-    except Exception:
-        return [], [cleaned]
+    return [], [cleaned]
 
 
 def parse_target_elements(target: str) -> List[str]:
@@ -246,40 +363,64 @@ def parse_universal_chemical_input(
 
     if raw_primary:
         if any(sep in raw_primary for sep in (" ", ",", "-")):
-            # Separated list of elements (or tokens)
-            tokens = [
+            # Separated list of elements or spaced formula tokens (e.g. "Li Fe O", "Ca Cl 2", "li fe o")
+            raw_tokens = [
                 tok.strip()
                 for tok in raw_primary.replace(",", " ").replace("-", " ").split()
                 if tok.strip()
             ]
+            # Attach standalone stoichiometric numbers onto the preceding element token (e.g. "Ca Cl 2" -> ["Ca", "Cl2"])
+            tokens: List[str] = []
+            for tok in raw_tokens:
+                if tok.replace(".", "", 1).isdigit() and tokens:
+                    tokens[-1] = tokens[-1] + tok
+                else:
+                    tokens.append(tok)
+
             bad_tokens: List[str] = []
+            has_stoich_token = False
+            normalized_parts: List[str] = []
             for tok in tokens:
                 canon = PERIODIC_TABLE_LOWER.get(tok.lower())
-                if canon is not None:
+                if canon is not None and not any(ch.isdigit() or ch in "()" for ch in tok):
                     if canon not in primary_elements:
                         primary_elements.append(canon)
+                    normalized_parts.append(canon)
                     continue
-                # Fallback: formula token inside space-separated query
-                try:
-                    c_tok = Composition(tok)
-                    err = _validate_comp_real_elements(c_tok, tok)
-                    if err:
-                        bad_tokens.append(tok)
-                    else:
-                        for el in c_tok.elements:
-                            if el.symbol not in primary_elements:
-                                primary_elements.append(el.symbol)
-                except Exception:
-                    bad_tokens.append(tok)
+                norm_tok = normalize_compact_formula(tok)
+                if norm_tok is not None:
+                    try:
+                        c_tok = Composition(norm_tok)
+                        err = _validate_comp_real_elements(c_tok, tok)
+                        if not err:
+                            has_stoich_token = True
+                            normalized_parts.append(norm_tok)
+                            for el in c_tok.elements:
+                                if el.symbol not in primary_elements:
+                                    primary_elements.append(el.symbol)
+                            continue
+                    except Exception:
+                        pass
+                bad_tokens.append(tok)
+
             if bad_tokens:
                 result["input_type"] = "invalid"
                 result["errors"].append(
                     f"Invalid chemical symbol(s): {', '.join(bad_tokens)}. Use valid periodic-table symbols (Z=1–118)."
                 )
                 return result
-            result["input_type"] = "element" if len(primary_elements) == 1 else "element_list"
+
+            if has_stoich_token:
+                try:
+                    primary_comp = Composition("".join(normalized_parts))
+                    primary_elements = [el.symbol for el in primary_comp.elements]
+                    result["input_type"] = "chemical_formula"
+                except Exception:
+                    result["input_type"] = "element" if len(primary_elements) == 1 else "element_list"
+            else:
+                result["input_type"] = "element" if len(primary_elements) == 1 else "element_list"
         else:
-            # Single token: exact-case IUPAC element, all-lowercase symbol, or chemical formula
+            # Single compact token: exact-case IUPAC element/formula first, then case-insensitive formula segmentation
             if raw_primary in PERIODIC_TABLE_EXACT:
                 primary_elements = [raw_primary]
                 result["input_type"] = "element"
@@ -287,30 +428,42 @@ def parse_universal_chemical_input(
                 primary_elements = [PERIODIC_TABLE_LOWER[raw_primary]]
                 result["input_type"] = "element"
             else:
-                try:
-                    c_prim = Composition(raw_primary)
-                    err = _validate_comp_real_elements(c_prim, raw_primary)
-                    if err:
-                        result["input_type"] = "invalid"
-                        result["errors"].append(err)
-                        return result
-                    # If single-element without numbers (e.g. 'LI' -> Li), treat as single element;
-                    # if formula with stoichiometry/parentheses/multiple elements (CaCl2, La0.7Sr0.3MnO3, Ca(OH)2, O2), treat as formula
-                    syms = [el.symbol for el in c_prim.elements]
-                    has_digits_or_parens = any(ch.isdigit() or ch in "()" for ch in raw_primary)
-                    if len(syms) == 1 and not has_digits_or_parens:
-                        primary_elements = syms
+                norm_prim = normalize_compact_formula(raw_primary)
+                if norm_prim is None:
+                    # Final single-element check for mixed-case single symbol like 'LI' or 'fe'
+                    canon = PERIODIC_TABLE_LOWER.get(raw_primary.lower())
+                    if canon is not None:
+                        primary_elements = [canon]
                         result["input_type"] = "element"
                     else:
-                        primary_comp = c_prim
-                        primary_elements = syms
-                        result["input_type"] = "chemical_formula"
-                except Exception as exc:
-                    result["input_type"] = "invalid"
-                    result["errors"].append(
-                        f"Could not parse '{raw_primary}' as a periodic-table element or chemical formula: {exc}"
-                    )
-                    return result
+                        result["input_type"] = "invalid"
+                        result["errors"].append(
+                            f"Could not parse '{raw_primary}' as a periodic-table element or chemical formula."
+                        )
+                        return result
+                else:
+                    try:
+                        c_prim = Composition(norm_prim)
+                        err = _validate_comp_real_elements(c_prim, raw_primary)
+                        if err:
+                            result["input_type"] = "invalid"
+                            result["errors"].append(err)
+                            return result
+                        syms = [el.symbol for el in c_prim.elements]
+                        has_digits_or_parens = any(ch.isdigit() or ch in "()" for ch in norm_prim)
+                        if len(syms) == 1 and not has_digits_or_parens:
+                            primary_elements = syms
+                            result["input_type"] = "element"
+                        else:
+                            primary_comp = c_prim
+                            primary_elements = syms
+                            result["input_type"] = "chemical_formula"
+                    except Exception as exc:
+                        result["input_type"] = "invalid"
+                        result["errors"].append(
+                            f"Could not parse '{raw_primary}' as a periodic-table element or chemical formula: {exc}"
+                        )
+                        return result
 
     target_comp: Optional[Composition] = None
     if raw_target:
@@ -361,7 +514,7 @@ def parse_universal_chemical_input(
         int_formula, _ = active_comp.get_integer_formula_and_factor()
         int_comp = Composition(int_formula)
         sc_atoms = int(round(float(int_comp.num_atoms)))
-        result["effective_formula"] = raw_target or raw_primary
+        result["effective_formula"] = raw_target or active_comp.formula.replace(" ", "")
         result["reduced_formula"] = active_comp.reduced_formula
         result["integer_formula"] = int_formula
         result["supercell_atom_count"] = sc_atoms

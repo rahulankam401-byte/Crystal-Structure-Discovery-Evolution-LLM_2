@@ -69,6 +69,7 @@ class StructureRelaxer:
         self.fmax = fmax if fmax is not None else settings.relaxation_fmax
         self.use_cache = use_cache
         self._cache: Dict[str, RelaxationResult] = {}
+        self._chgnet_optimizer: Any = None
 
     def relax(
         self,
@@ -159,11 +160,12 @@ class StructureRelaxer:
         from chgnet.model import StructOptimizer  # type: ignore
 
         initial = self.screener.predict(structure)
-        relaxer = StructOptimizer(
-            model=self.screener._chgnet_model,
-            use_device=self.screener.device_used,
-        )
-        result = relaxer.relax(
+        if self._chgnet_optimizer is None:
+            self._chgnet_optimizer = StructOptimizer(
+                model=self.screener._chgnet_model,
+                use_device=self.screener.device_used,
+            )
+        result = self._chgnet_optimizer.relax(
             structure,
             fmax=self.fmax,
             steps=self.max_steps,

@@ -1,0 +1,3678 @@
+{
+  "run_id": "run_1796667539_42",
+  "elements_query": "H2SO4",
+  "parsed_elements": [
+    "H",
+    "S",
+    "O"
+  ],
+  "target_formula": "H S O",
+  "requested_formula": "",
+  "dataset_name": "auto",
+  "adaptive_mutation": true,
+  "initial_mutation_strength": 1.0,
+  "population_size": 6,
+  "generations": 2,
+  "max_candidates": 18,
+  "total_candidates_evaluated": 18,
+  "unique_candidates_count": 17,
+  "failed_candidates_count": 1,
+  "cache_hits": 17,
+  "stopped_early": false,
+  "runtime_seconds": 474.724,
+  "backend_used": "chgnet",
+  "operator_metadata": {
+    "total_proposals": 12,
+    "proposal_count": 12,
+    "successful_proposals": 12,
+    "rejected_proposals": 0,
+    "successful_proposal_rate": 1.0,
+    "rule_fallback_count": 0
+  },
+  "chgnet_metadata": {
+    "torch_installed": true,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "ase_installed": true,
+    "ase_version": "3.30.0",
+    "chgnet_installed": true,
+    "chgnet_version": "0.4.2",
+    "device_used": "cpu",
+    "checkpoint": "official_pretrained:0.3.0",
+    "pretrained_only": true,
+    "num_parameters": 412525,
+    "active_backend": "chgnet",
+    "screening_count": 17,
+    "incompatible_count": 0,
+    "unsupported_elements": [],
+    "evaluation_notice": null,
+    "cache_hits": 17,
+    "cache_misses": 34,
+    "relaxation_count": 17,
+    "relaxation_converged_count": 0,
+    "relaxation_success_rate": 0.0
+  },
+  "reference_ids": [],
+  "selected_reference": {
+    "crystal_id": null,
+    "material_id": null,
+    "formula": null,
+    "atom_count": 0,
+    "dataset_name": "auto",
+    "selection_mode": "prototype_synthesis",
+    "match_mode": "no_compatible_reference",
+    "missing_elements": [
+      "H",
+      "S"
+    ],
+    "notice": "No dataset reference found for {H, O, S}. Element(s) absent from the 4 datasets: H, S."
+  },
+  "request_parameters": {
+    "elements_query": "H2SO4",
+    "input_type": "chemical_formula",
+    "parsed_elements": [
+      "H",
+      "S",
+      "O"
+    ],
+    "target_formula": "H2S1O4",
+    "dataset_name": "auto",
+    "reference_crystal_id": null,
+    "population_size": 6,
+    "generations": 2,
+    "initial_mutation_strength": 1.0,
+    "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+    "adaptive_mutation": true,
+    "seed": 42
+  },
+  "compatibility_report": {
+    "reference_match_mode": "no_compatible_reference",
+    "missing_from_datasets": [
+      "H",
+      "S"
+    ],
+    "reference_notice": "No dataset reference found for {H, O, S}. Element(s) absent from the 4 datasets: H, S.",
+    "chgnet_supported": true,
+    "chgnet_unsupported_elements": [],
+    "chgnet_notice": null
+  },
+  "processing_report": {
+    "status_outcome": "success",
+    "status_message": "Generation successful.",
+    "reference_status": "No dataset reference found.",
+    "pipeline_stages": [
+      {
+        "stage": "No dataset reference found.",
+        "status": "completed",
+        "detail": "No dataset reference found for {H, O, S}. Element(s) absent from the 4 datasets: H, S."
+      },
+      {
+        "stage": "Initial structures generated.",
+        "status": "completed",
+        "detail": "6 distinct structure(s) generated from 6 attempt(s)"
+      },
+      {
+        "stage": "Pymatgen validation completed.",
+        "status": "completed",
+        "detail": "17 / 18 candidate(s) passed Pymatgen validation"
+      },
+      {
+        "stage": "CHGNet evaluation completed.",
+        "status": "completed",
+        "detail": "17 evaluated by CHGNet; 0 / 17 converged (17 not converged, 1 not attempted)"
+      },
+      {
+        "stage": "Generation successful.",
+        "status": "completed",
+        "detail": "17 valid candidate(s) ready"
+      }
+    ],
+    "initial_population": {
+      "requested_population_size": 6,
+      "attempted_count": 6,
+      "generated_count": 6,
+      "pymatgen_passed_count": 6,
+      "actual_population_size": 6,
+      "duplicate_skipped_count": 0,
+      "strategies_applied": [
+        "bravais_electronegativity_repulsion_packing"
+      ],
+      "underfilled": false,
+      "underfilled_reason": null
+    },
+    "input_elements": [
+      "H",
+      "S",
+      "O"
+    ],
+    "parsed_formula": {
+      "input": "H2S1O4",
+      "reduced_formula": "H2SO4",
+      "integer_formula": "H2SO4",
+      "supercell_atom_count": 7,
+      "stoichiometric_ratios": {
+        "H": 2.0,
+        "S": 1.0,
+        "O": 4.0
+      }
+    },
+    "reference_search_result": {
+      "datasets_searched": [
+        "mp20",
+        "perov_5",
+        "carbon_24",
+        "matbench_mp_gap"
+      ],
+      "references_found": 0,
+      "match_mode": "no_compatible_reference",
+      "missing_elements": [
+        "H",
+        "S"
+      ],
+      "selected_reference": {
+        "crystal_id": null,
+        "material_id": null,
+        "formula": null,
+        "atom_count": 0,
+        "dataset_name": "auto",
+        "selection_mode": "prototype_synthesis",
+        "match_mode": "no_compatible_reference",
+        "missing_elements": [
+          "H",
+          "S"
+        ],
+        "notice": "No dataset reference found for {H, O, S}. Element(s) absent from the 4 datasets: H, S."
+      },
+      "notice": "No dataset reference found for {H, O, S}. Element(s) absent from the 4 datasets: H, S."
+    },
+    "reference_compatibility": "none_found",
+    "generation_method_used": "de_novo_composition_constrained_prototype_synthesis",
+    "pymatgen_validation": {
+      "valid_count": 17,
+      "invalid_count": 1,
+      "valid_rate": 0.9444,
+      "sample_rejection_reasons": [
+        "Interatomic collision: min periodic distance 1.000 A < 1.150 A"
+      ]
+    },
+    "chgnet_compatibility": {
+      "supported": true,
+      "max_atomic_number": 94,
+      "unsupported_elements": [],
+      "compatible_candidates": 17,
+      "incompatible_candidates": 0,
+      "evaluation_failed_candidates": 0,
+      "notice": null
+    },
+    "energy_evaluation_status": "evaluated",
+    "energy_backend": "chgnet",
+    "relaxation_status": {
+      "status_counts": {
+        "max_steps_reached": 17,
+        "skipped_invalid": 1
+      },
+      "relaxation_count": 17,
+      "converged_count": 0,
+      "not_converged_count": 17,
+      "failed_count": 0,
+      "not_attempted_count": 1,
+      "summary": "0 / 17 converged (17 not converged, 1 not attempted)",
+      "fmax_threshold": 0.05,
+      "max_steps_limit": 50,
+      "mean_energy_delta_per_atom": -1.615,
+      "median_final_max_force": 2.7133,
+      "termination_reasons": [
+        "max_steps_reached (fmax=1.3636 > 0.05 eV/A after 52 steps)",
+        "max_steps_reached (fmax=0.4521 > 0.05 eV/A after 52 steps)",
+        "max_steps_reached (fmax=1.3117 > 0.05 eV/A after 52 steps)",
+        "max_steps_reached (fmax=0.2628 > 0.05 eV/A after 52 steps)"
+      ],
+      "error_messages": [],
+      "converged_rate": 0.0
+    },
+    "generated_candidates_count": 17,
+    "failed_candidates_count": 1,
+    "operator_summary": {
+      "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+      "operator_proposals": 12,
+      "operator_accepted": 12,
+      "operator_rejected": 0,
+      "acceptance_rate": 1.0
+    },
+    "fitness_summary": {
+      "formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "terms_used": [
+        "energy_score",
+        "force_score",
+        "novelty_score",
+        "symmetry_score"
+      ],
+      "chgnet_included": true,
+      "e_hull_included": false
+    },
+    "failure_reasons": []
+  },
+  "energy_distribution": [
+    {
+      "candidate_id": "g2_165a88d4d81c",
+      "formula": "H2SO4",
+      "energy_per_atom": -3.05996,
+      "fitness": 0.36255,
+      "generation": 2
+    },
+    {
+      "candidate_id": "g0_65f8462ae83d",
+      "formula": "H2SO4",
+      "energy_per_atom": -3.21921,
+      "fitness": 0.31862,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_15b1094c4a2e",
+      "formula": "H2SO4",
+      "energy_per_atom": -3.24757,
+      "fitness": 0.30856,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g2_cb934945b56e",
+      "formula": "H2SO4",
+      "energy_per_atom": -3.45896,
+      "fitness": 0.27267,
+      "generation": 2
+    },
+    {
+      "candidate_id": "g2_1205eae5f6cf",
+      "formula": "H2SO4",
+      "energy_per_atom": -3.17622,
+      "fitness": 0.26553,
+      "generation": 2
+    },
+    {
+      "candidate_id": "g2_e61d3b44ed2b",
+      "formula": "H2SO4",
+      "energy_per_atom": -3.28961,
+      "fitness": 0.26503,
+      "generation": 2
+    },
+    {
+      "candidate_id": "g0_8f6c430f52da",
+      "formula": "H2SO4",
+      "energy_per_atom": -3.15269,
+      "fitness": 0.26377,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_bd4e70c05706",
+      "formula": "H2SO4",
+      "energy_per_atom": -3.2551,
+      "fitness": 0.24045,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_b0817f3e2e8c",
+      "formula": "H2SO4",
+      "energy_per_atom": -3.2233,
+      "fitness": 0.23747,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g2_943bd5b5c94e",
+      "formula": "H2SO4",
+      "energy_per_atom": -3.2184,
+      "fitness": 0.23736,
+      "generation": 2
+    },
+    {
+      "candidate_id": "g1_06cc31091be5",
+      "formula": "H2SO4",
+      "energy_per_atom": -3.21853,
+      "fitness": 0.23719,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g0_cd79c191e356",
+      "formula": "H2SO4",
+      "energy_per_atom": -3.12056,
+      "fitness": 0.23274,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g2_9cd17e8a823f",
+      "formula": "H2SO4",
+      "energy_per_atom": -3.34044,
+      "fitness": 0.23108,
+      "generation": 2
+    },
+    {
+      "candidate_id": "g0_87a06e4856bc",
+      "formula": "H2SO4",
+      "energy_per_atom": -3.1822,
+      "fitness": 0.22522,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_2e3961915f4b",
+      "formula": "H2SO4",
+      "energy_per_atom": -3.21949,
+      "fitness": 0.22349,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g0_06c48eda37dc",
+      "formula": "H2SO4",
+      "energy_per_atom": -3.13677,
+      "fitness": 0.22211,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_2930b8ae5dd9",
+      "formula": "H2SO4",
+      "energy_per_atom": -3.3284,
+      "fitness": 0.21825,
+      "generation": 1
+    }
+  ],
+  "best_candidate": {
+    "candidate_id": "g2_165a88d4d81c",
+    "fingerprint": "165a88d4d81c",
+    "formula": "H2SO4",
+    "full_formula": "H2 S1 O4",
+    "elements": [
+      "H",
+      "O",
+      "S"
+    ],
+    "atom_count": 7,
+    "num_sites": 7,
+    "generation": 2,
+    "origin": "mutation:crystallographic_operator",
+    "operation": "site_swap",
+    "mutation_strength": 1.2307,
+    "parent_ids": [
+      "g0_8f6c430f52da"
+    ],
+    "fitness": 0.36255,
+    "fitness_components": {
+      "energy_score": 0.34344,
+      "force_score": 0.59576,
+      "novelty_score": 0.27254,
+      "symmetry_score": 0.0
+    },
+    "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+    "fitness_weights": {
+      "energy_score": 0.55,
+      "force_score": 0.2,
+      "novelty_score": 0.2,
+      "symmetry_score": 0.05
+    },
+    "energy_per_atom": -3.05996,
+    "e_above_hull": null,
+    "e_hull_status": "unavailable",
+    "max_force": 0.51791,
+    "novelty_score": 0.2725,
+    "is_valid": true,
+    "relaxation_status": "max_steps_reached",
+    "relaxation_outcome": "not_converged",
+    "relaxation_comparison": {
+      "initial_volume": 98.0,
+      "final_volume": 78.8301,
+      "volume_change_pct": -19.561,
+      "energy_delta_per_atom": -1.7671,
+      "force_reduction_pct": -163.29,
+      "max_atomic_displacement_angstrom": 1.0887,
+      "steps_run": 52,
+      "max_steps_limit": 50,
+      "fmax_threshold": 0.05,
+      "initial_max_force": 0.51791,
+      "final_max_force": 1.3636,
+      "termination_reason": "max_steps_reached (fmax=1.3636 > 0.05 eV/A after 52 steps)"
+    },
+    "backend_used": "chgnet",
+    "chgnet_compatible": true,
+    "chgnet_evaluation_failed": false,
+    "compatibility_reasons": [],
+    "validation_reasons": [],
+    "spacegroup_symbol": "P1",
+    "spacegroup_number": 1,
+    "volume": 98.0,
+    "density": 1.6619,
+    "lattice": {
+      "a": 4.2914,
+      "b": 4.2914,
+      "c": 5.3214,
+      "alpha": 90.0,
+      "beta": 90.0,
+      "gamma": 90.0
+    },
+    "sites": [
+      {
+        "species": "H",
+        "frac_coords": [
+          0.39957,
+          0.57668,
+          0.65536
+        ],
+        "coords": [
+          1.71473,
+          2.47476,
+          3.48743
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.40715,
+          0.52944,
+          0.17597
+        ],
+        "coords": [
+          1.74725,
+          2.27203,
+          0.9364
+        ]
+      },
+      {
+        "species": "H",
+        "frac_coords": [
+          0.43096,
+          0.05238,
+          0.67292
+        ],
+        "coords": [
+          1.84945,
+          0.22479,
+          3.58088
+        ]
+      },
+      {
+        "species": "S",
+        "frac_coords": [
+          0.48425,
+          0.02781,
+          0.14463
+        ],
+        "coords": [
+          2.07812,
+          0.11933,
+          0.76964
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.89559,
+          0.55848,
+          0.69387
+        ],
+        "coords": [
+          3.84334,
+          2.39667,
+          3.69233
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.91658,
+          0.5148,
+          0.13527
+        ],
+        "coords": [
+          3.93344,
+          2.20921,
+          0.7198
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.93952,
+          0.0623,
+          0.67629
+        ],
+        "coords": [
+          4.03187,
+          0.26735,
+          3.59881
+        ]
+      }
+    ],
+    "cif": "# generated using pymatgen\ndata_H2SO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.29142437\n_cell_length_b   4.29142437\n_cell_length_c   5.32136622\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   H2SO4\n_chemical_formula_sum   'H2 S1 O4'\n_cell_volume   98.00000000\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  H  H0  1  0.39957211  0.57667624  0.65536412  1\n  O  O1  1  0.40715017  0.52943599  0.17596928  1\n  H  H2  1  0.43096332  0.05238198  0.67292463  1\n  S  S3  1  0.48424943  0.02780755  0.14463272  1\n  O  O4  1  0.89558682  0.55847938  0.69386917  1\n  O  O5  1  0.91658158  0.51479531  0.13526556  1\n  O  O6  1  0.93951778  0.06229763  0.67629463  1\n",
+    "poscar": "H2 S1 O4\n1.0\n   4.2914243737436815    0.0000000000000000    0.0000000000000003\n   0.0000000000000007    4.2914243737436815    0.0000000000000003\n   0.0000000000000000    0.0000000000000000    5.3213662234421646\nH O H S O\n1 1 1 1 3\ndirect\n   0.3995721136678818    0.5766762401602209    0.6553641155379358 H\n   0.4071501653351068    0.5294359934853532    0.1759692755666004 O\n   0.4309633219309224    0.0523819783478797    0.6729246300902364 H\n   0.4842494280261139    0.0278075495084616    0.1446327181278538 S\n   0.8955868181525637    0.5584793826772649    0.6938691687816266 O\n   0.9165815762703537    0.5147953056911242    0.1352655635292627 O\n   0.9395177836347410    0.0622976251361033    0.6762946280491557 O\n",
+    "rationale": "Low diversity; swap distinct atomic sites while preserving composition.",
+    "validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "min_distance": 2.048,
+      "min_radius_ratio": 1.3566,
+      "volume_per_atom": 14.0,
+      "density": 1.6619,
+      "formula": "H2SO4",
+      "elements": [
+        "H",
+        "O",
+        "S"
+      ],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "composition_match": true,
+      "element_compatible": true,
+      "charge_balanced_heuristic": true
+    },
+    "stability": {
+      "predicted_energy_per_atom": -3.05996,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "stability_label": "hull_unavailable",
+      "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+      "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+    },
+    "export_paths": {
+      "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\H2SO4_g2_165a88d4d81c.cif",
+      "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\H2SO4_g2_165a88d4d81c.vasp",
+      "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\H2SO4_g2_165a88d4d81c.json"
+    }
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "g2_165a88d4d81c",
+      "fingerprint": "165a88d4d81c",
+      "formula": "H2SO4",
+      "full_formula": "H2 S1 O4",
+      "elements": [
+        "H",
+        "O",
+        "S"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 2,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "site_swap",
+      "mutation_strength": 1.2307,
+      "parent_ids": [
+        "g0_8f6c430f52da"
+      ],
+      "fitness": 0.36255,
+      "fitness_components": {
+        "energy_score": 0.34344,
+        "force_score": 0.59576,
+        "novelty_score": 0.27254,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -3.05996,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.51791,
+      "novelty_score": 0.2725,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 98.0,
+        "final_volume": 78.8301,
+        "volume_change_pct": -19.561,
+        "energy_delta_per_atom": -1.7671,
+        "force_reduction_pct": -163.29,
+        "max_atomic_displacement_angstrom": 1.0887,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.51791,
+        "final_max_force": 1.3636,
+        "termination_reason": "max_steps_reached (fmax=1.3636 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 98.0,
+      "density": 1.6619,
+      "lattice": {
+        "a": 4.2914,
+        "b": 4.2914,
+        "c": 5.3214,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "H",
+          "frac_coords": [
+            0.39957,
+            0.57668,
+            0.65536
+          ],
+          "coords": [
+            1.71473,
+            2.47476,
+            3.48743
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.40715,
+            0.52944,
+            0.17597
+          ],
+          "coords": [
+            1.74725,
+            2.27203,
+            0.9364
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.43096,
+            0.05238,
+            0.67292
+          ],
+          "coords": [
+            1.84945,
+            0.22479,
+            3.58088
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.48425,
+            0.02781,
+            0.14463
+          ],
+          "coords": [
+            2.07812,
+            0.11933,
+            0.76964
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.89559,
+            0.55848,
+            0.69387
+          ],
+          "coords": [
+            3.84334,
+            2.39667,
+            3.69233
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.91658,
+            0.5148,
+            0.13527
+          ],
+          "coords": [
+            3.93344,
+            2.20921,
+            0.7198
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.93952,
+            0.0623,
+            0.67629
+          ],
+          "coords": [
+            4.03187,
+            0.26735,
+            3.59881
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_H2SO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.29142437\n_cell_length_b   4.29142437\n_cell_length_c   5.32136622\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   H2SO4\n_chemical_formula_sum   'H2 S1 O4'\n_cell_volume   98.00000000\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  H  H0  1  0.39957211  0.57667624  0.65536412  1\n  O  O1  1  0.40715017  0.52943599  0.17596928  1\n  H  H2  1  0.43096332  0.05238198  0.67292463  1\n  S  S3  1  0.48424943  0.02780755  0.14463272  1\n  O  O4  1  0.89558682  0.55847938  0.69386917  1\n  O  O5  1  0.91658158  0.51479531  0.13526556  1\n  O  O6  1  0.93951778  0.06229763  0.67629463  1\n",
+      "poscar": "H2 S1 O4\n1.0\n   4.2914243737436815    0.0000000000000000    0.0000000000000003\n   0.0000000000000007    4.2914243737436815    0.0000000000000003\n   0.0000000000000000    0.0000000000000000    5.3213662234421646\nH O H S O\n1 1 1 1 3\ndirect\n   0.3995721136678818    0.5766762401602209    0.6553641155379358 H\n   0.4071501653351068    0.5294359934853532    0.1759692755666004 O\n   0.4309633219309224    0.0523819783478797    0.6729246300902364 H\n   0.4842494280261139    0.0278075495084616    0.1446327181278538 S\n   0.8955868181525637    0.5584793826772649    0.6938691687816266 O\n   0.9165815762703537    0.5147953056911242    0.1352655635292627 O\n   0.9395177836347410    0.0622976251361033    0.6762946280491557 O\n",
+      "rationale": "Low diversity; swap distinct atomic sites while preserving composition.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.048,
+        "min_radius_ratio": 1.3566,
+        "volume_per_atom": 14.0,
+        "density": 1.6619,
+        "formula": "H2SO4",
+        "elements": [
+          "H",
+          "O",
+          "S"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.05996,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\H2SO4_g2_165a88d4d81c.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\H2SO4_g2_165a88d4d81c.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\H2SO4_g2_165a88d4d81c.json"
+      }
+    },
+    {
+      "candidate_id": "g0_65f8462ae83d",
+      "fingerprint": "65f8462ae83d",
+      "formula": "H2SO4",
+      "full_formula": "H2 S1 O4",
+      "elements": [
+        "H",
+        "O",
+        "S"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.31862,
+      "fitness_components": {
+        "energy_score": 0.35977,
+        "force_score": 0.09407,
+        "novelty_score": 0.50968,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -3.21921,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 2.36372,
+      "novelty_score": 0.5097,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 98.0,
+        "final_volume": 84.8027,
+        "volume_change_pct": -13.467,
+        "energy_delta_per_atom": -1.35882,
+        "force_reduction_pct": 80.87,
+        "max_atomic_displacement_angstrom": 0.5576,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 2.36372,
+        "final_max_force": 0.4521,
+        "termination_reason": "max_steps_reached (fmax=0.4521 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 98.0,
+      "density": 1.6619,
+      "lattice": {
+        "a": 4.3445,
+        "b": 4.3445,
+        "c": 5.9954,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 120.0
+      },
+      "sites": [
+        {
+          "species": "H",
+          "frac_coords": [
+            0.77759,
+            0.14134,
+            0.5038
+          ],
+          "coords": [
+            3.0712,
+            0.53177,
+            3.02048
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.74954,
+            0.10613,
+            0.00574
+          ],
+          "coords": [
+            3.02582,
+            0.39931,
+            0.03441
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.75426,
+            0.58173,
+            0.446
+          ],
+          "coords": [
+            2.01322,
+            2.18872,
+            2.67395
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.73242,
+            0.63491,
+            0.98427
+          ],
+          "coords": [
+            1.80279,
+            2.38883,
+            5.90111
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.28071,
+            0.10718,
+            0.48476
+          ],
+          "coords": [
+            0.98674,
+            0.40327,
+            2.90631
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.27877,
+            0.11072,
+            0.9937
+          ],
+          "coords": [
+            0.97059,
+            0.41658,
+            5.95764
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.24014,
+            0.60911,
+            0.46855
+          ],
+          "coords": [
+            -0.27984,
+            2.29173,
+            2.80913
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_H2SO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.34448984\n_cell_length_b   4.34448984\n_cell_length_c   5.99539598\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   120.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   H2SO4\n_chemical_formula_sum   'H2 S1 O4'\n_cell_volume   98.00000000\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  H  H0  1  0.77758667  0.14133680  0.50380042  1\n  O  O1  1  0.74953825  0.10612945  0.00573928  1\n  H  H2  1  0.75426087  0.58172941  0.44600138  1\n  O  O3  1  0.73241643  0.63491482  0.98427277  1\n  S  S4  1  0.28071456  0.10718242  0.48475619  1\n  O  O5  1  0.27876771  0.11071960  0.99370326  1\n  O  O6  1  0.24014222  0.60910838  0.46854786  1\n",
+      "poscar": "H2 S1 O4\n1.0\n   4.3444898394370171    0.0000000000000000    0.0000000000000003\n  -2.1722449197185081    3.7624385674358338    0.0000000000000003\n   0.0000000000000000    0.0000000000000000    5.9953959784230832\nH O H O S O\n1 1 1 1 1 2\ndirect\n   0.7775866699407783    0.1413367973937855    0.5038004170559978 H\n   0.7495382478325469    0.1061294462200629    0.0057392764377147 O\n   0.7542608702535516    0.5817294102998622    0.4460013835798955 H\n   0.7324164314199517    0.6349148223216128    0.9842727720821169 O\n   0.2807145606220330    0.1071824206099039    0.4847561907323014 S\n   0.2787677118190201    0.1107196038083927    0.9937032571267224 O\n   0.2401422217680005    0.6091083846030477    0.4685478631800501 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.9962,
+        "min_radius_ratio": 1.3023,
+        "volume_per_atom": 14.0,
+        "density": 1.6619,
+        "formula": "H2SO4",
+        "elements": [
+          "H",
+          "O",
+          "S"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.21921,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\H2SO4_g0_65f8462ae83d.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\H2SO4_g0_65f8462ae83d.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\H2SO4_g0_65f8462ae83d.json"
+      }
+    },
+    {
+      "candidate_id": "g1_15b1094c4a2e",
+      "fingerprint": "15b1094c4a2e",
+      "formula": "H2SO4",
+      "full_formula": "H2 S1 O4",
+      "elements": [
+        "H",
+        "O",
+        "S"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 1,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "shear_deformation",
+      "mutation_strength": 1.1154,
+      "parent_ids": [
+        "g0_bd4e70c05706"
+      ],
+      "fitness": 0.30856,
+      "fitness_components": {
+        "energy_score": 0.36272,
+        "force_score": 0.06632,
+        "novelty_score": 0.47901,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -3.24757,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 2.71333,
+      "novelty_score": 0.479,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 97.9238,
+        "final_volume": 90.8949,
+        "volume_change_pct": -7.178,
+        "energy_delta_per_atom": -1.7798,
+        "force_reduction_pct": 51.66,
+        "max_atomic_displacement_angstrom": 0.7006,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 2.71333,
+        "final_max_force": 1.3117,
+        "termination_reason": "max_steps_reached (fmax=1.3117 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 97.924,
+      "density": 1.6632,
+      "lattice": {
+        "a": 4.0588,
+        "b": 4.7949,
+        "c": 5.0396,
+        "alpha": 90.0,
+        "beta": 93.19,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "H",
+          "frac_coords": [
+            0.57003,
+            0.83696,
+            0.0735
+          ],
+          "coords": [
+            2.30241,
+            4.01312,
+            0.30578
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.59656,
+            0.85614,
+            0.57671
+          ],
+          "coords": [
+            2.33934,
+            4.10508,
+            2.83775
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.61037,
+            0.33203,
+            0.07867
+          ],
+          "coords": [
+            2.46532,
+            1.59202,
+            0.32727
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.60894,
+            0.28629,
+            0.56041
+          ],
+          "coords": [
+            2.39185,
+            1.3727,
+            2.75424
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.07589,
+            0.81083,
+            0.06175
+          ],
+          "coords": [
+            0.29922,
+            3.88783,
+            0.30247
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.13485,
+            0.80403,
+            0.59905
+          ],
+          "coords": [
+            0.46295,
+            3.85518,
+            3.00253
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.03951,
+            0.31995,
+            0.07488
+          ],
+          "coords": [
+            0.1498,
+            1.53413,
+            0.37276
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_H2SO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.05876112\n_cell_length_b   4.79485374\n_cell_length_c   5.03958538\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   93.19466574\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   H2SO4\n_chemical_formula_sum   'H2 S1 O4'\n_cell_volume   97.92379267\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  H  H0  1  0.57003471  0.83696484  0.07350057  1\n  O  O1  1  0.59656066  0.85614286  0.57670787  1\n  H  H2  1  0.61036741  0.33202737  0.07867358  1\n  O  O3  1  0.60893865  0.28628533  0.56040986  1\n  S  S4  1  0.07588882  0.81083366  0.06174573  1\n  O  O5  1  0.13484824  0.80402507  0.59904835  1\n  O  O6  1  0.03951391  0.31995345  0.07488259  1\n",
+      "poscar": "H2 S1 O4\n1.0\n   4.0571839370114322    0.0000000000000000   -0.1131383988049197\n   0.0000000000000008    4.7948537437407834    0.0000000000000003\n  -0.1404789797621484    0.0000000000000000    5.0376270673715560\nH O H O S O\n1 1 1 1 1 2\ndirect\n   0.5700347087813392    0.8369648396920015    0.0735005742742217 H\n   0.5965606579018705    0.8561428633384457    0.5767078664632403 O\n   0.6103674068921570    0.3320273720846668    0.0786735819606994 H\n   0.6089386467751563    0.2862853254043300    0.5604098635092808 O\n   0.0758888203712162    0.8108336645526997    0.0617457324631993 S\n   0.1348482393370319    0.8040250665292027    0.5990483506377443 O\n   0.0395139068515259    0.3199534491004268    0.0748825919531500 O\n",
+      "rationale": "Low diversity; apply bounded lattice shear to explore new basin.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.7439,
+        "min_radius_ratio": 1.4734,
+        "volume_per_atom": 13.9891,
+        "density": 1.6632,
+        "formula": "H2SO4",
+        "elements": [
+          "H",
+          "O",
+          "S"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.24757,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\H2SO4_g1_15b1094c4a2e.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\H2SO4_g1_15b1094c4a2e.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\H2SO4_g1_15b1094c4a2e.json"
+      }
+    },
+    {
+      "candidate_id": "g2_cb934945b56e",
+      "fingerprint": "cb934945b56e",
+      "formula": "H2SO4",
+      "full_formula": "H2 S1 O4",
+      "elements": [
+        "H",
+        "O",
+        "S"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 2,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "shear_deformation",
+      "mutation_strength": 1.2307,
+      "parent_ids": [
+        "g2_dff7b5507625"
+      ],
+      "fitness": 0.27267,
+      "fitness_components": {
+        "energy_score": 0.38498,
+        "force_score": 0.03318,
+        "novelty_score": 0.27146,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -3.45896,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 3.40576,
+      "novelty_score": 0.2715,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 101.7751,
+        "final_volume": 94.5275,
+        "volume_change_pct": -7.121,
+        "energy_delta_per_atom": -1.59198,
+        "force_reduction_pct": 92.28,
+        "max_atomic_displacement_angstrom": 0.7654,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 3.40576,
+        "final_max_force": 0.26276,
+        "termination_reason": "max_steps_reached (fmax=0.2628 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 101.775,
+      "density": 1.6002,
+      "lattice": {
+        "a": 4.1626,
+        "b": 4.5842,
+        "c": 5.3804,
+        "alpha": 90.0,
+        "beta": 92.05,
+        "gamma": 97.28
+      },
+      "sites": [
+        {
+          "species": "H",
+          "frac_coords": [
+            0.57003,
+            0.83696,
+            0.0735
+          ],
+          "coords": [
+            1.76704,
+            3.86199,
+            0.31039
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.59656,
+            0.85614,
+            0.57671
+          ],
+          "coords": [
+            1.86352,
+            3.95221,
+            3.01388
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.61037,
+            0.33203,
+            0.07867
+          ],
+          "coords": [
+            2.29862,
+            1.58122,
+            0.3322
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.60894,
+            0.28629,
+            0.56041
+          ],
+          "coords": [
+            2.32564,
+            1.37396,
+            2.92435
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.07589,
+            0.81083,
+            0.06175
+          ],
+          "coords": [
+            -0.26877,
+            3.68048,
+            0.32089
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.27877,
+            0.11072,
+            0.9937
+          ],
+          "coords": [
+            1.07932,
+            0.53691,
+            5.30491
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.03951,
+            0.31995,
+            0.07488
+          ],
+          "coords": [
+            -0.06627,
+            1.45353,
+            0.397
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_H2SO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.16260703\n_cell_length_b   4.58415144\n_cell_length_c   5.38039000\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   92.05460168\n_cell_angle_gamma   97.27745743\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   H2SO4\n_chemical_formula_sum   'H2 S1 O4'\n_cell_volume   101.77511205\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  H  H0  1  0.57003471  0.83696484  0.07350057  1\n  O  O1  1  0.59656066  0.85614286  0.57670787  1\n  H  H2  1  0.61036741  0.33202737  0.07867358  1\n  O  O3  1  0.60893865  0.28628533  0.56040986  1\n  S  S4  1  0.07588882  0.81083366  0.06174573  1\n  O  O5  1  0.27876771  0.11071960  0.99370326  1\n  O  O6  1  0.03951391  0.31995345  0.07488259  1\n",
+      "poscar": "H2 S1 O4\n1.0\n   4.1579634430662109    0.1279277836124388   -0.1492372846595137\n  -0.7206295922522625    4.5271555517320312    0.0000000000000003\n   0.0000000000000000    0.0000000000000000    5.3803900029672267\nH O H O S O\n1 1 1 1 1 2\ndirect\n   0.5700347087813392    0.8369648396920015    0.0735005742742217 H\n   0.5965606579018705    0.8561428633384457    0.5767078664632403 O\n   0.6103674068921570    0.3320273720846668    0.0786735819606994 H\n   0.6089386467751563    0.2862853254043300    0.5604098635092808 O\n   0.0758888203712162    0.8108336645526997    0.0617457324631993 S\n   0.2787677118190201    0.1107196038083927    0.9937032571267224 O\n   0.0395139068515259    0.3199534491004268    0.0748825919531500 O\n",
+      "rationale": "Low diversity; apply bounded lattice shear to explore new basin.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.5414,
+        "min_radius_ratio": 0.9813,
+        "volume_per_atom": 14.5393,
+        "density": 1.6002,
+        "formula": "H2SO4",
+        "elements": [
+          "H",
+          "O",
+          "S"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.45896,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\H2SO4_g2_cb934945b56e.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\H2SO4_g2_cb934945b56e.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\H2SO4_g2_cb934945b56e.json"
+      }
+    },
+    {
+      "candidate_id": "g2_1205eae5f6cf",
+      "fingerprint": "1205eae5f6cf",
+      "formula": "H2SO4",
+      "full_formula": "H2 S1 O4",
+      "elements": [
+        "H",
+        "O",
+        "S"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 2,
+      "origin": "crossover",
+      "operation": "crossover",
+      "mutation_strength": 1.2307,
+      "parent_ids": [
+        "g1_15b1094c4a2e",
+        "g0_65f8462ae83d"
+      ],
+      "fitness": 0.26553,
+      "fitness_components": {
+        "energy_score": 0.35533,
+        "force_score": 0.03294,
+        "novelty_score": 0.31756,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -3.17622,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 3.41303,
+      "novelty_score": 0.3176,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 101.8846,
+        "final_volume": 93.8521,
+        "volume_change_pct": -7.884,
+        "energy_delta_per_atom": -1.83125,
+        "force_reduction_pct": 73.53,
+        "max_atomic_displacement_angstrom": 0.6833,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 3.41303,
+        "final_max_force": 0.90335,
+        "termination_reason": "max_steps_reached (fmax=0.9033 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 101.885,
+      "density": 1.5985,
+      "lattice": {
+        "a": 4.248,
+        "b": 4.4966,
+        "c": 5.6726,
+        "alpha": 90.0,
+        "beta": 91.08,
+        "gamma": 109.87
+      },
+      "sites": [
+        {
+          "species": "H",
+          "frac_coords": [
+            0.57003,
+            0.83696,
+            0.0735
+          ],
+          "coords": [
+            1.14171,
+            3.53933,
+            0.37135
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.59656,
+            0.85614,
+            0.57671
+          ],
+          "coords": [
+            1.22506,
+            3.62043,
+            3.22375
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.61037,
+            0.33203,
+            0.07867
+          ],
+          "coords": [
+            2.08485,
+            1.40407,
+            0.39747
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.60894,
+            0.28629,
+            0.56041
+          ],
+          "coords": [
+            2.14871,
+            1.21064,
+            3.13031
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.07589,
+            0.81083,
+            0.06175
+          ],
+          "coords": [
+            -0.91711,
+            3.42883,
+            0.34419
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.13485,
+            0.80403,
+            0.59905
+          ],
+          "coords": [
+            -0.65629,
+            3.40004,
+            3.38741
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.03951,
+            0.31995,
+            0.07488
+          ],
+          "coords": [
+            -0.32125,
+            1.35301,
+            0.42162
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_H2SO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.24800755\n_cell_length_b   4.49656464\n_cell_length_c   5.67264652\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   91.07874578\n_cell_angle_gamma   109.86987183\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   H2SO4\n_chemical_formula_sum   'H2 S1 O4'\n_cell_volume   101.88455672\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  H  H0  1  0.57003471  0.83696484  0.07350057  1\n  O  O1  1  0.59656066  0.85614286  0.57670787  1\n  H  H2  1  0.61036741  0.33202737  0.07867358  1\n  O  O3  1  0.60893865  0.28628533  0.56040986  1\n  S  S4  1  0.07588882  0.81083366  0.06174573  1\n  O  O5  1  0.13484824  0.80402507  0.59904835  1\n  O  O6  1  0.03951391  0.31995345  0.07488259  1\n",
+      "poscar": "H2 S1 O4\n1.0\n   4.2472546562922995    0.0000000000000000   -0.0799753407035077\n  -1.5285860893529859    4.2287726525322524    0.0000000000000003\n   0.0000000000000000    0.0000000000000000    5.6726465163797757\nH O H O S O\n1 1 1 1 1 2\ndirect\n   0.5700347087813392    0.8369648396920015    0.0735005742742217 H\n   0.5965606579018705    0.8561428633384457    0.5767078664632403 O\n   0.6103674068921570    0.3320273720846668    0.0786735819606994 H\n   0.6089386467751563    0.2862853254043300    0.5604098635092808 O\n   0.0758888203712162    0.8108336645526997    0.0617457324631993 S\n   0.1348482393370319    0.8040250665292027    0.5990483506377443 O\n   0.0395139068515259    0.3199534491004268    0.0748825919531500 O\n",
+      "rationale": "Cut-and-splice crossover (z_cut=0.69, lattice_blend=0.34).",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.8427,
+        "min_radius_ratio": 1.3506,
+        "volume_per_atom": 14.5549,
+        "density": 1.5985,
+        "formula": "H2SO4",
+        "elements": [
+          "H",
+          "O",
+          "S"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.17622,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\H2SO4_g2_1205eae5f6cf.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\H2SO4_g2_1205eae5f6cf.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\H2SO4_g2_1205eae5f6cf.json"
+      }
+    },
+    {
+      "candidate_id": "g2_e61d3b44ed2b",
+      "fingerprint": "e61d3b44ed2b",
+      "formula": "H2SO4",
+      "full_formula": "H2 S1 O4",
+      "elements": [
+        "H",
+        "O",
+        "S"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 2,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "site_swap",
+      "mutation_strength": 1.2307,
+      "parent_ids": [
+        "g2_cdf260ffbbee"
+      ],
+      "fitness": 0.26503,
+      "fitness_components": {
+        "energy_score": 0.3671,
+        "force_score": 0.04416,
+        "novelty_score": 0.27146,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -3.28961,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 3.11999,
+      "novelty_score": 0.2715,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 97.9238,
+        "final_volume": 87.9911,
+        "volume_change_pct": -10.143,
+        "energy_delta_per_atom": -1.45395,
+        "force_reduction_pct": 83.26,
+        "max_atomic_displacement_angstrom": 0.7107,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 3.11999,
+        "final_max_force": 0.52239,
+        "termination_reason": "max_steps_reached (fmax=0.5224 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 97.924,
+      "density": 1.6632,
+      "lattice": {
+        "a": 4.0588,
+        "b": 4.7949,
+        "c": 5.0396,
+        "alpha": 90.0,
+        "beta": 93.19,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "H",
+          "frac_coords": [
+            0.57003,
+            0.83696,
+            0.0735
+          ],
+          "coords": [
+            2.31004,
+            4.01312,
+            0.24148
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.59656,
+            0.85614,
+            0.57671
+          ],
+          "coords": [
+            2.41753,
+            4.10508,
+            2.77143
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.61037,
+            0.33203,
+            0.07867
+          ],
+          "coords": [
+            2.47349,
+            1.59202,
+            0.25842
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.60894,
+            0.28629,
+            0.56041
+          ],
+          "coords": [
+            2.4677,
+            1.3727,
+            2.6865
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.07589,
+            0.81083,
+            0.06175
+          ],
+          "coords": [
+            0.30754,
+            3.88783,
+            0.29401
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.13485,
+            0.80403,
+            0.59905
+          ],
+          "coords": [
+            0.54647,
+            3.85518,
+            2.98845
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.03951,
+            0.31995,
+            0.07488
+          ],
+          "coords": [
+            0.16013,
+            1.53413,
+            0.36844
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_H2SO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.05876112\n_cell_length_b   4.79485374\n_cell_length_c   5.03958538\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   93.19466574\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   H2SO4\n_chemical_formula_sum   'H2 S1 O4'\n_cell_volume   97.92379267\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  H  H0  1  0.57003471  0.83696484  0.07350057  1\n  H  H1  1  0.59656066  0.85614286  0.57670787  1\n  O  O2  1  0.61036741  0.33202737  0.07867358  1\n  O  O3  1  0.60893865  0.28628533  0.56040986  1\n  S  S4  1  0.07588882  0.81083366  0.06174573  1\n  O  O5  1  0.13484824  0.80402507  0.59904835  1\n  O  O6  1  0.03951391  0.31995345  0.07488259  1\n",
+      "poscar": "H2 S1 O4\n1.0\n   4.0524536260541524    0.0000000000000000   -0.2261888695499316\n   0.0000000000000008    4.7948537437407834    0.0000000000000003\n   0.0000000000000000    0.0000000000000000    5.0395853811270586\nH O S O\n2 2 1 2\ndirect\n   0.5700347087813392    0.8369648396920015    0.0735005742742217 H\n   0.5965606579018705    0.8561428633384457    0.5767078664632403 H\n   0.6103674068921570    0.3320273720846668    0.0786735819606994 O\n   0.6089386467751563    0.2862853254043300    0.5604098635092808 O\n   0.0758888203712162    0.8108336645526997    0.0617457324631993 S\n   0.1348482393370319    0.8040250665292027    0.5990483506377443 O\n   0.0395139068515259    0.3199534491004268    0.0748825919531500 O\n",
+      "rationale": "Low diversity; swap distinct atomic sites while preserving composition.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.7439,
+        "min_radius_ratio": 1.4533,
+        "volume_per_atom": 13.9891,
+        "density": 1.6632,
+        "formula": "H2SO4",
+        "elements": [
+          "H",
+          "O",
+          "S"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.28961,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\H2SO4_g2_e61d3b44ed2b.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\H2SO4_g2_e61d3b44ed2b.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\H2SO4_g2_e61d3b44ed2b.json"
+      }
+    },
+    {
+      "candidate_id": "g0_8f6c430f52da",
+      "fingerprint": "8f6c430f52da",
+      "formula": "H2SO4",
+      "full_formula": "H2 S1 O4",
+      "elements": [
+        "H",
+        "O",
+        "S"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.26377,
+      "fitness_components": {
+        "energy_score": 0.35291,
+        "force_score": 0.21078,
+        "novelty_score": 0.1376,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -3.15269,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 1.55695,
+      "novelty_score": 0.1376,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 98.0,
+        "final_volume": 74.3707,
+        "volume_change_pct": -24.112,
+        "energy_delta_per_atom": -1.55934,
+        "force_reduction_pct": -78.29,
+        "max_atomic_displacement_angstrom": 0.9849,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 1.55695,
+        "final_max_force": 2.77586,
+        "termination_reason": "max_steps_reached (fmax=2.7759 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 98.0,
+      "density": 1.6619,
+      "lattice": {
+        "a": 4.2914,
+        "b": 4.2914,
+        "c": 5.3214,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "H",
+          "frac_coords": [
+            0.39957,
+            0.57668,
+            0.65536
+          ],
+          "coords": [
+            1.71473,
+            2.47476,
+            3.48743
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.40715,
+            0.52944,
+            0.17597
+          ],
+          "coords": [
+            1.74725,
+            2.27203,
+            0.9364
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.43096,
+            0.05238,
+            0.67292
+          ],
+          "coords": [
+            1.84945,
+            0.22479,
+            3.58088
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.48425,
+            0.02781,
+            0.14463
+          ],
+          "coords": [
+            2.07812,
+            0.11933,
+            0.76964
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.89559,
+            0.55848,
+            0.69387
+          ],
+          "coords": [
+            3.84334,
+            2.39667,
+            3.69233
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.91658,
+            0.5148,
+            0.13527
+          ],
+          "coords": [
+            3.93344,
+            2.20921,
+            0.7198
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.93952,
+            0.0623,
+            0.67629
+          ],
+          "coords": [
+            4.03187,
+            0.26735,
+            3.59881
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_H2SO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.29142437\n_cell_length_b   4.29142437\n_cell_length_c   5.32136622\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   H2SO4\n_chemical_formula_sum   'H2 S1 O4'\n_cell_volume   98.00000000\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  H  H0  1  0.39957211  0.57667624  0.65536412  1\n  O  O1  1  0.40715017  0.52943599  0.17596928  1\n  H  H2  1  0.43096332  0.05238198  0.67292463  1\n  O  O3  1  0.48424943  0.02780755  0.14463272  1\n  S  S4  1  0.89558682  0.55847938  0.69386917  1\n  O  O5  1  0.91658158  0.51479531  0.13526556  1\n  O  O6  1  0.93951778  0.06229763  0.67629463  1\n",
+      "poscar": "H2 S1 O4\n1.0\n   4.2914243737436815    0.0000000000000000    0.0000000000000003\n   0.0000000000000007    4.2914243737436815    0.0000000000000003\n   0.0000000000000000    0.0000000000000000    5.3213662234421646\nH O H O S O\n1 1 1 1 1 2\ndirect\n   0.3995721136678818    0.5766762401602209    0.6553641155379358 H\n   0.4071501653351068    0.5294359934853532    0.1759692755666004 O\n   0.4309633219309224    0.0523819783478797    0.6729246300902364 H\n   0.4842494280261139    0.0278075495084616    0.1446327181278538 O\n   0.8955868181525637    0.5584793826772649    0.6938691687816266 S\n   0.9165815762703537    0.5147953056911242    0.1352655635292627 O\n   0.9395177836347410    0.0622976251361033    0.6762946280491557 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.048,
+        "min_radius_ratio": 1.3373,
+        "volume_per_atom": 14.0,
+        "density": 1.6619,
+        "formula": "H2SO4",
+        "elements": [
+          "H",
+          "O",
+          "S"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.15269,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\H2SO4_g0_8f6c430f52da.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\H2SO4_g0_8f6c430f52da.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\H2SO4_g0_8f6c430f52da.json"
+      }
+    },
+    {
+      "candidate_id": "g0_bd4e70c05706",
+      "fingerprint": "bd4e70c05706",
+      "formula": "H2SO4",
+      "full_formula": "H2 S1 O4",
+      "elements": [
+        "H",
+        "O",
+        "S"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.24045,
+      "fitness_components": {
+        "energy_score": 0.3635,
+        "force_score": 0.06487,
+        "novelty_score": 0.13774,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -3.2551,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 2.73541,
+      "novelty_score": 0.1377,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 98.0,
+        "final_volume": 90.8946,
+        "volume_change_pct": -7.25,
+        "energy_delta_per_atom": -1.77421,
+        "force_reduction_pct": 66.52,
+        "max_atomic_displacement_angstrom": 0.6899,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 2.73541,
+        "final_max_force": 0.91593,
+        "termination_reason": "max_steps_reached (fmax=0.9159 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 98.0,
+      "density": 1.6619,
+      "lattice": {
+        "a": 4.0572,
+        "b": 4.7949,
+        "c": 5.0376,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "H",
+          "frac_coords": [
+            0.57003,
+            0.83696,
+            0.0735
+          ],
+          "coords": [
+            2.31274,
+            4.01312,
+            0.37027
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.59656,
+            0.85614,
+            0.57671
+          ],
+          "coords": [
+            2.42036,
+            4.10508,
+            2.90524
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.61037,
+            0.33203,
+            0.07867
+          ],
+          "coords": [
+            2.47637,
+            1.59202,
+            0.39633
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.60894,
+            0.28629,
+            0.56041
+          ],
+          "coords": [
+            2.47058,
+            1.3727,
+            2.82314
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.07589,
+            0.81083,
+            0.06175
+          ],
+          "coords": [
+            0.30789,
+            3.88783,
+            0.31105
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.13485,
+            0.80403,
+            0.59905
+          ],
+          "coords": [
+            0.5471,
+            3.85518,
+            3.01778
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.03951,
+            0.31995,
+            0.07488
+          ],
+          "coords": [
+            0.16032,
+            1.53413,
+            0.37723
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_H2SO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.05718394\n_cell_length_b   4.79485374\n_cell_length_c   5.03762707\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   H2SO4\n_chemical_formula_sum   'H2 S1 O4'\n_cell_volume   98.00000000\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  H  H0  1  0.57003471  0.83696484  0.07350057  1\n  O  O1  1  0.59656066  0.85614286  0.57670787  1\n  H  H2  1  0.61036741  0.33202737  0.07867358  1\n  O  O3  1  0.60893865  0.28628533  0.56040986  1\n  S  S4  1  0.07588882  0.81083366  0.06174573  1\n  O  O5  1  0.13484824  0.80402507  0.59904835  1\n  O  O6  1  0.03951391  0.31995345  0.07488259  1\n",
+      "poscar": "H2 S1 O4\n1.0\n   4.0571839370114322    0.0000000000000000    0.0000000000000002\n   0.0000000000000008    4.7948537437407834    0.0000000000000003\n   0.0000000000000000    0.0000000000000000    5.0376270673715560\nH O H O S O\n1 1 1 1 1 2\ndirect\n   0.5700347087813392    0.8369648396920015    0.0735005742742217 H\n   0.5965606579018705    0.8561428633384457    0.5767078664632403 O\n   0.6103674068921570    0.3320273720846668    0.0786735819606994 H\n   0.6089386467751563    0.2862853254043300    0.5604098635092808 O\n   0.0758888203712162    0.8108336645526997    0.0617457324631993 S\n   0.1348482393370319    0.8040250665292027    0.5990483506377443 O\n   0.0395139068515259    0.3199534491004268    0.0748825919531500 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.7422,
+        "min_radius_ratio": 1.4646,
+        "volume_per_atom": 14.0,
+        "density": 1.6619,
+        "formula": "H2SO4",
+        "elements": [
+          "H",
+          "O",
+          "S"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.2551,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\H2SO4_g0_bd4e70c05706.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\H2SO4_g0_bd4e70c05706.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\H2SO4_g0_bd4e70c05706.json"
+      }
+    },
+    {
+      "candidate_id": "g1_b0817f3e2e8c",
+      "fingerprint": "b0817f3e2e8c",
+      "formula": "H2SO4",
+      "full_formula": "H2 S1 O4",
+      "elements": [
+        "H",
+        "O",
+        "S"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 1,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "shear_deformation",
+      "mutation_strength": 1.1154,
+      "parent_ids": [
+        "g0_65f8462ae83d"
+      ],
+      "fitness": 0.23747,
+      "fitness_components": {
+        "energy_score": 0.3602,
+        "force_score": 0.09791,
+        "novelty_score": 0.09891,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -3.2233,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 2.32372,
+      "novelty_score": 0.0989,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 97.9238,
+        "final_volume": 87.2815,
+        "volume_change_pct": -10.868,
+        "energy_delta_per_atom": -1.3376,
+        "force_reduction_pct": 83.74,
+        "max_atomic_displacement_angstrom": 0.5926,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 2.32372,
+        "final_max_force": 0.37776,
+        "termination_reason": "max_steps_reached (fmax=0.3778 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 97.924,
+      "density": 1.6632,
+      "lattice": {
+        "a": 4.3462,
+        "b": 4.4498,
+        "c": 5.9954,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 122.38
+      },
+      "sites": [
+        {
+          "species": "H",
+          "frac_coords": [
+            0.77759,
+            0.14134,
+            0.5038
+          ],
+          "coords": [
+            3.05637,
+            0.44613,
+            3.02048
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.74954,
+            0.10613,
+            0.00574
+          ],
+          "coords": [
+            3.01469,
+            0.31493,
+            0.03441
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.75426,
+            0.58173,
+            0.446
+          ],
+          "coords": [
+            1.95219,
+            2.13258,
+            2.67395
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.73242,
+            0.63491,
+            0.98427
+          ],
+          "coords": [
+            1.73617,
+            2.33856,
+            5.90111
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.28071,
+            0.10718,
+            0.48476
+          ],
+          "coords": [
+            0.97549,
+            0.37575,
+            2.90631
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.27877,
+            0.11072,
+            0.9937
+          ],
+          "coords": [
+            0.95898,
+            0.38951,
+            5.95764
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.24014,
+            0.60911,
+            0.46855
+          ],
+          "coords": [
+            -0.34374,
+            2.29954,
+            2.80913
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_H2SO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.34617870\n_cell_length_b   4.44982131\n_cell_length_c   5.99539598\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   122.37732028\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   H2SO4\n_chemical_formula_sum   'H2 S1 O4'\n_cell_volume   97.92379267\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  H  H0  1  0.77758667  0.14133680  0.50380042  1\n  O  O1  1  0.74953825  0.10612945  0.00573928  1\n  H  H2  1  0.75426087  0.58172941  0.44600138  1\n  O  O3  1  0.73241643  0.63491482  0.98427277  1\n  S  S4  1  0.28071456  0.10718242  0.48475619  1\n  O  O5  1  0.27876771  0.11071960  0.99370326  1\n  O  O6  1  0.24014222  0.60910838  0.46854786  1\n",
+      "poscar": "H2 S1 O4\n1.0\n   4.3444898394370171   -0.1211501947383272    0.0000000000000003\n  -2.2771640660353314    3.8230136648049973    0.0000000000000003\n   0.0000000000000000    0.0000000000000000    5.9953959784230832\nH O H O S O\n1 1 1 1 1 2\ndirect\n   0.7775866699407783    0.1413367973937855    0.5038004170559978 H\n   0.7495382478325469    0.1061294462200629    0.0057392764377147 O\n   0.7542608702535516    0.5817294102998622    0.4460013835798955 H\n   0.7324164314199517    0.6349148223216128    0.9842727720821169 O\n   0.2807145606220330    0.1071824206099039    0.4847561907323014 S\n   0.2787677118190201    0.1107196038083927    0.9937032571267224 O\n   0.2401422217680005    0.6091083846030477    0.4685478631800501 O\n",
+      "rationale": "Low diversity; apply bounded lattice shear to explore new basin.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.9842,
+        "min_radius_ratio": 1.3308,
+        "volume_per_atom": 13.9891,
+        "density": 1.6632,
+        "formula": "H2SO4",
+        "elements": [
+          "H",
+          "O",
+          "S"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.2233,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\H2SO4_g1_b0817f3e2e8c.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\H2SO4_g1_b0817f3e2e8c.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\H2SO4_g1_b0817f3e2e8c.json"
+      }
+    },
+    {
+      "candidate_id": "g2_943bd5b5c94e",
+      "fingerprint": "943bd5b5c94e",
+      "formula": "H2SO4",
+      "full_formula": "H2 S1 O4",
+      "elements": [
+        "H",
+        "O",
+        "S"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 2,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "shear_deformation",
+      "mutation_strength": 1.2307,
+      "parent_ids": [
+        "g0_65f8462ae83d"
+      ],
+      "fitness": 0.23736,
+      "fitness_components": {
+        "energy_score": 0.35969,
+        "force_score": 0.09872,
+        "novelty_score": 0.09893,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -3.2184,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 2.31551,
+      "novelty_score": 0.0989,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 97.9072,
+        "final_volume": 84.9622,
+        "volume_change_pct": -13.222,
+        "energy_delta_per_atom": -1.27613,
+        "force_reduction_pct": 78.58,
+        "max_atomic_displacement_angstrom": 0.5659,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 2.31551,
+        "final_max_force": 0.49587,
+        "termination_reason": "max_steps_reached (fmax=0.4959 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 97.907,
+      "density": 1.6634,
+      "lattice": {
+        "a": 4.3445,
+        "b": 4.346,
+        "c": 5.9982,
+        "alpha": 86.95,
+        "beta": 90.0,
+        "gamma": 119.99
+      },
+      "sites": [
+        {
+          "species": "H",
+          "frac_coords": [
+            0.77759,
+            0.14134,
+            0.5038
+          ],
+          "coords": [
+            3.0712,
+            0.6247,
+            3.03684
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.74954,
+            0.10613,
+            0.00574
+          ],
+          "coords": [
+            3.02582,
+            0.40036,
+            0.04669
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.75426,
+            0.58173,
+            0.446
+          ],
+          "coords": [
+            2.01322,
+            2.27099,
+            2.7413
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.73242,
+            0.63491,
+            0.98427
+          ],
+          "coords": [
+            1.80279,
+            2.57039,
+            5.9746
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.28071,
+            0.10718,
+            0.48476
+          ],
+          "coords": [
+            0.98674,
+            0.49269,
+            2.91871
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.27877,
+            0.11072,
+            0.9937
+          ],
+          "coords": [
+            0.97059,
+            0.59987,
+            5.97046
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.24014,
+            0.60911,
+            0.46855
+          ],
+          "coords": [
+            -0.27984,
+            2.37816,
+            2.87964
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_H2SO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.34448984\n_cell_length_b   4.34603176\n_cell_length_c   5.99823294\n_cell_angle_alpha   86.94779760\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   119.98826441\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   H2SO4\n_chemical_formula_sum   'H2 S1 O4'\n_cell_volume   97.90723279\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  H  H0  1  0.77758667  0.14133680  0.50380042  1\n  O  O1  1  0.74953825  0.10612945  0.00573928  1\n  H  H2  1  0.75426087  0.58172941  0.44600138  1\n  O  O3  1  0.73241643  0.63491482  0.98427277  1\n  S  S4  1  0.28071456  0.10718242  0.48475619  1\n  O  O5  1  0.27876771  0.11071960  0.99370326  1\n  O  O6  1  0.24014222  0.60910838  0.46854786  1\n",
+      "poscar": "H2 S1 O4\n1.0\n   4.3444898394370171    0.0000000000000000    0.0000000000000003\n  -2.1722449197185081    3.7624385674358338    0.1157586961743670\n   0.0000000000000000    0.1844599477365776    5.9953959784230832\nH O H O S O\n1 1 1 1 1 2\ndirect\n   0.7775866699407783    0.1413367973937855    0.5038004170559978 H\n   0.7495382478325469    0.1061294462200629    0.0057392764377147 O\n   0.7542608702535516    0.5817294102998622    0.4460013835798955 H\n   0.7324164314199517    0.6349148223216128    0.9842727720821169 O\n   0.2807145606220330    0.1071824206099039    0.4847561907323014 S\n   0.2787677118190201    0.1107196038083927    0.9937032571267224 O\n   0.2401422217680005    0.6091083846030477    0.4685478631800501 O\n",
+      "rationale": "Low diversity; apply bounded lattice shear to explore new basin.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.9791,
+        "min_radius_ratio": 1.3061,
+        "volume_per_atom": 13.9867,
+        "density": 1.6634,
+        "formula": "H2SO4",
+        "elements": [
+          "H",
+          "O",
+          "S"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.2184,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\H2SO4_g2_943bd5b5c94e.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\H2SO4_g2_943bd5b5c94e.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\H2SO4_g2_943bd5b5c94e.json"
+      }
+    },
+    {
+      "candidate_id": "g1_06cc31091be5",
+      "fingerprint": "06cc31091be5",
+      "formula": "H2SO4",
+      "full_formula": "H2 S1 O4",
+      "elements": [
+        "H",
+        "O",
+        "S"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 1,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "shear_deformation",
+      "mutation_strength": 1.1154,
+      "parent_ids": [
+        "g0_65f8462ae83d"
+      ],
+      "fitness": 0.23719,
+      "fitness_components": {
+        "energy_score": 0.3597,
+        "force_score": 0.09832,
+        "novelty_score": 0.09843,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -3.21853,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 2.3195,
+      "novelty_score": 0.0984,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 97.9238,
+        "final_volume": 84.9147,
+        "volume_change_pct": -13.285,
+        "energy_delta_per_atom": -1.27633,
+        "force_reduction_pct": 79.14,
+        "max_atomic_displacement_angstrom": 0.565,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 2.3195,
+        "final_max_force": 0.48393,
+        "termination_reason": "max_steps_reached (fmax=0.4839 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 97.924,
+      "density": 1.6632,
+      "lattice": {
+        "a": 4.3445,
+        "b": 4.3458,
+        "c": 5.9977,
+        "alpha": 87.23,
+        "beta": 90.0,
+        "gamma": 119.99
+      },
+      "sites": [
+        {
+          "species": "H",
+          "frac_coords": [
+            0.77759,
+            0.14134,
+            0.5038
+          ],
+          "coords": [
+            3.0712,
+            0.616,
+            3.03531
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.74954,
+            0.10613,
+            0.00574
+          ],
+          "coords": [
+            3.02582,
+            0.40027,
+            0.04554
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.75426,
+            0.58173,
+            0.446
+          ],
+          "coords": [
+            2.01322,
+            2.26329,
+            2.73499
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.73242,
+            0.63491,
+            0.98427
+          ],
+          "coords": [
+            1.80279,
+            2.55339,
+            5.96772
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.28071,
+            0.10718,
+            0.48476
+          ],
+          "coords": [
+            0.98674,
+            0.48431,
+            2.91755
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.27877,
+            0.11072,
+            0.9937
+          ],
+          "coords": [
+            0.97059,
+            0.58271,
+            5.96926
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.24014,
+            0.60911,
+            0.46855
+          ],
+          "coords": [
+            -0.27984,
+            2.37007,
+            2.87304
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_H2SO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.34448984\n_cell_length_b   4.34575655\n_cell_length_c   5.99772661\n_cell_angle_alpha   87.23342809\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   119.99035832\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   H2SO4\n_chemical_formula_sum   'H2 S1 O4'\n_cell_volume   97.92379267\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  H  H0  1  0.77758667  0.14133680  0.50380042  1\n  O  O1  1  0.74953825  0.10612945  0.00573928  1\n  H  H2  1  0.75426087  0.58172941  0.44600138  1\n  O  O3  1  0.73241643  0.63491482  0.98427277  1\n  S  S4  1  0.28071456  0.10718242  0.48475619  1\n  O  O5  1  0.27876771  0.11071960  0.99370326  1\n  O  O6  1  0.24014222  0.60910838  0.46854786  1\n",
+      "poscar": "H2 S1 O4\n1.0\n   4.3444898394370171    0.0000000000000000    0.0000000000000003\n  -2.1722449197185081    3.7624385674358338    0.1049191463168235\n   0.0000000000000000    0.1671872687388915    5.9953959784230832\nH O H O S O\n1 1 1 1 1 2\ndirect\n   0.7775866699407783    0.1413367973937855    0.5038004170559978 H\n   0.7495382478325469    0.1061294462200629    0.0057392764377147 O\n   0.7542608702535516    0.5817294102998622    0.4460013835798955 H\n   0.7324164314199517    0.6349148223216128    0.9842727720821169 O\n   0.2807145606220330    0.1071824206099039    0.4847561907323014 S\n   0.2787677118190201    0.1107196038083927    0.9937032571267224 O\n   0.2401422217680005    0.6091083846030477    0.4685478631800501 O\n",
+      "rationale": "Low diversity; apply bounded lattice shear to explore new basin.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.9807,
+        "min_radius_ratio": 1.3057,
+        "volume_per_atom": 13.9891,
+        "density": 1.6632,
+        "formula": "H2SO4",
+        "elements": [
+          "H",
+          "O",
+          "S"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.21853,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\H2SO4_g1_06cc31091be5.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\H2SO4_g1_06cc31091be5.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\H2SO4_g1_06cc31091be5.json"
+      }
+    },
+    {
+      "candidate_id": "g0_cd79c191e356",
+      "fingerprint": "cd79c191e356",
+      "formula": "H2SO4",
+      "full_formula": "H2 S1 O4",
+      "elements": [
+        "H",
+        "O",
+        "S"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.23274,
+      "fitness_components": {
+        "energy_score": 0.34961,
+        "force_score": 0.0709,
+        "novelty_score": 0.13137,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -3.12056,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 2.64643,
+      "novelty_score": 0.1314,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 98.0,
+        "final_volume": 82.388,
+        "volume_change_pct": -15.931,
+        "energy_delta_per_atom": -1.75578,
+        "force_reduction_pct": 90.05,
+        "max_atomic_displacement_angstrom": 0.8229,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 2.64643,
+        "final_max_force": 0.26333,
+        "termination_reason": "max_steps_reached (fmax=0.2633 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 98.0,
+      "density": 1.6619,
+      "lattice": {
+        "a": 4.3175,
+        "b": 4.6629,
+        "c": 4.9219,
+        "alpha": 90.0,
+        "beta": 96.0,
+        "gamma": 96.0
+      },
+      "sites": [
+        {
+          "species": "H",
+          "frac_coords": [
+            0.09384,
+            0.6715,
+            0.28983
+          ],
+          "coords": [
+            0.07383,
+            3.11379,
+            1.38417
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.12521,
+            0.64818,
+            0.81303
+          ],
+          "coords": [
+            0.21996,
+            3.00566,
+            3.94519
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.10713,
+            0.18218,
+            0.25662
+          ],
+          "coords": [
+            0.37073,
+            0.84476,
+            1.21471
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.10216,
+            0.18412,
+            0.80698
+          ],
+          "coords": [
+            0.34844,
+            0.85375,
+            3.9258
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.60066,
+            0.74805,
+            0.29282
+          ],
+          "coords": [
+            2.21251,
+            3.46877,
+            1.17016
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.5693,
+            0.70538,
+            0.8066
+          ],
+          "coords": [
+            2.09876,
+            3.27089,
+            3.71312
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.64078,
+            0.22505,
+            0.31071
+          ],
+          "coords": [
+            2.64109,
+            1.04359,
+            1.2401
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_H2SO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.31749415\n_cell_length_b   4.66289368\n_cell_length_c   4.92194333\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   96.00000000\n_cell_angle_gamma   96.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   H2SO4\n_chemical_formula_sum   'H2 S1 O4'\n_cell_volume   98.00000000\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  H  H0  1  0.09383687  0.67149934  0.28982901  1\n  O  O1  1  0.12520924  0.64818039  0.81303271  1\n  H  H2  1  0.10713207  0.18217550  0.25661826  1\n  O  O3  1  0.10216389  0.18411522  0.80698029  1\n  S  S4  1  0.60065556  0.74805337  0.29281933  1\n  O  O5  1  0.56929508  0.70537827  0.80659990  1\n  O  O6  1  0.64077563  0.22505334  0.31070613  1\n",
+      "poscar": "H2 S1 O4\n1.0\n   4.2938424603422858    0.0000000000000000   -0.4513010281455671\n  -0.4900898740059670    4.6370668913473407    0.0000000000000003\n   0.0000000000000000    0.0000000000000000    4.9219433253177254\nH O H O S O\n1 1 1 1 1 2\ndirect\n   0.0938368732639712    0.6714993383526825    0.2898290077229829 H\n   0.1252092441237219    0.6481803873042296    0.8130327093063755 O\n   0.1071320680699684    0.1821755013290961    0.2566182643683462 H\n   0.1021638852314162    0.1841152187280859    0.8069802863406409 O\n   0.6006555643657033    0.7480533667396274    0.2928193311758091 S\n   0.5692950752213441    0.7053782690486894    0.8065999005191528 O\n   0.6407756272572132    0.2250533373774373    0.3107061317744851 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.9116,
+        "min_radius_ratio": 1.3837,
+        "volume_per_atom": 14.0,
+        "density": 1.6619,
+        "formula": "H2SO4",
+        "elements": [
+          "H",
+          "O",
+          "S"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.12056,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\H2SO4_g0_cd79c191e356.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\H2SO4_g0_cd79c191e356.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\H2SO4_g0_cd79c191e356.json"
+      }
+    },
+    {
+      "candidate_id": "g2_9cd17e8a823f",
+      "fingerprint": "9cd17e8a823f",
+      "formula": "H2SO4",
+      "full_formula": "H2 S1 O4",
+      "elements": [
+        "H",
+        "S",
+        "O"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 2,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "site_swap",
+      "mutation_strength": 1.2307,
+      "parent_ids": [
+        "g0_65f8462ae83d"
+      ],
+      "fitness": 0.23108,
+      "fitness_components": {
+        "energy_score": 0.37243,
+        "force_score": 0.03229,
+        "novelty_score": 0.09893,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -3.34044,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 3.43292,
+      "novelty_score": 0.0989,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 98.0,
+        "final_volume": 92.7789,
+        "volume_change_pct": -5.328,
+        "energy_delta_per_atom": -1.80001,
+        "force_reduction_pct": 82.91,
+        "max_atomic_displacement_angstrom": 0.8167,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 3.43292,
+        "final_max_force": 0.58674,
+        "termination_reason": "max_steps_reached (fmax=0.5867 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 98.0,
+      "density": 1.6619,
+      "lattice": {
+        "a": 4.3445,
+        "b": 4.3445,
+        "c": 5.9954,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 120.0
+      },
+      "sites": [
+        {
+          "species": "H",
+          "frac_coords": [
+            0.77759,
+            0.14134,
+            0.5038
+          ],
+          "coords": [
+            3.0712,
+            0.53177,
+            3.02048
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.74954,
+            0.10613,
+            0.00574
+          ],
+          "coords": [
+            3.02582,
+            0.39931,
+            0.03441
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.75426,
+            0.58173,
+            0.446
+          ],
+          "coords": [
+            2.01322,
+            2.18872,
+            2.67395
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.73242,
+            0.63491,
+            0.98427
+          ],
+          "coords": [
+            1.80279,
+            2.38883,
+            5.90111
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.28071,
+            0.10718,
+            0.48476
+          ],
+          "coords": [
+            0.98674,
+            0.40327,
+            2.90631
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.27877,
+            0.11072,
+            0.9937
+          ],
+          "coords": [
+            0.97059,
+            0.41658,
+            5.95764
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.24014,
+            0.60911,
+            0.46855
+          ],
+          "coords": [
+            -0.27984,
+            2.29173,
+            2.80913
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_H2SO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.34448984\n_cell_length_b   4.34448984\n_cell_length_c   5.99539598\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   120.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   H2SO4\n_chemical_formula_sum   'H2 S1 O4'\n_cell_volume   98.00000000\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  H  H0  1  0.77758667  0.14133680  0.50380042  1\n  S  S1  1  0.74953825  0.10612945  0.00573928  1\n  H  H2  1  0.75426087  0.58172941  0.44600138  1\n  O  O3  1  0.73241643  0.63491482  0.98427277  1\n  O  O4  1  0.28071456  0.10718242  0.48475619  1\n  O  O5  1  0.27876771  0.11071960  0.99370326  1\n  O  O6  1  0.24014222  0.60910838  0.46854786  1\n",
+      "poscar": "H2 S1 O4\n1.0\n   4.3444898394370171    0.0000000000000000    0.0000000000000003\n  -2.1722449197185081    3.7624385674358338    0.0000000000000003\n   0.0000000000000000    0.0000000000000000    5.9953959784230832\nH S H O\n1 1 1 4\ndirect\n   0.7775866699407783    0.1413367973937855    0.5038004170559978 H\n   0.7495382478325469    0.1061294462200629    0.0057392764377147 S\n   0.7542608702535516    0.5817294102998622    0.4460013835798955 H\n   0.7324164314199517    0.6349148223216128    0.9842727720821169 O\n   0.2807145606220330    0.1071824206099039    0.4847561907323014 O\n   0.2787677118190201    0.1107196038083927    0.9937032571267224 O\n   0.2401422217680005    0.6091083846030477    0.4685478631800501 O\n",
+      "rationale": "Low diversity; swap distinct atomic sites while preserving composition.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.9962,
+        "min_radius_ratio": 1.2595,
+        "volume_per_atom": 14.0,
+        "density": 1.6619,
+        "formula": "H2SO4",
+        "elements": [
+          "H",
+          "S",
+          "O"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.34044,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\H2SO4_g2_9cd17e8a823f.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\H2SO4_g2_9cd17e8a823f.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\H2SO4_g2_9cd17e8a823f.json"
+      }
+    },
+    {
+      "candidate_id": "g0_87a06e4856bc",
+      "fingerprint": "87a06e4856bc",
+      "formula": "H2SO4",
+      "full_formula": "H2 S1 O4",
+      "elements": [
+        "H",
+        "O",
+        "S"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.22522,
+      "fitness_components": {
+        "energy_score": 0.35594,
+        "force_score": 0.00951,
+        "novelty_score": 0.13774,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -3.1822,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 4.65541,
+      "novelty_score": 0.1377,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 98.0,
+        "final_volume": 85.8079,
+        "volume_change_pct": -12.441,
+        "energy_delta_per_atom": -1.74147,
+        "force_reduction_pct": 70.25,
+        "max_atomic_displacement_angstrom": 0.7814,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 4.65541,
+        "final_max_force": 1.38491,
+        "termination_reason": "max_steps_reached (fmax=1.3849 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 98.0,
+      "density": 1.6619,
+      "lattice": {
+        "a": 4.6104,
+        "b": 4.6104,
+        "c": 4.6104,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "H",
+          "frac_coords": [
+            0.25914,
+            0.2188,
+            0.27251
+          ],
+          "coords": [
+            1.19476,
+            1.00877,
+            1.25641
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.27822,
+            0.19147,
+            0.71093
+          ],
+          "coords": [
+            1.2827,
+            0.88276,
+            3.27772
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.25384,
+            0.74051,
+            0.2495
+          ],
+          "coords": [
+            1.17029,
+            3.41409,
+            1.15029
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.22441,
+            0.77638,
+            0.77333
+          ],
+          "coords": [
+            1.03462,
+            3.57946,
+            3.56541
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.75198,
+            0.28382,
+            0.26403
+          ],
+          "coords": [
+            3.46696,
+            1.30852,
+            1.21727
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.72422,
+            0.26106,
+            0.72123
+          ],
+          "coords": [
+            3.33898,
+            1.20361,
+            3.3252
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.77635,
+            0.7485,
+            0.24445
+          ],
+          "coords": [
+            3.57933,
+            3.45092,
+            1.12704
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_H2SO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.61043629\n_cell_length_b   4.61043629\n_cell_length_c   4.61043629\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   H2SO4\n_chemical_formula_sum   'H2 S1 O4'\n_cell_volume   98.00000000\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  H  H0  1  0.25914151  0.21880048  0.27251354  1\n  O  O1  1  0.27821694  0.19146894  0.71093461  1\n  H  H2  1  0.25383521  0.74051272  0.24949597  1\n  O  O3  1  0.22440868  0.77638194  0.77333376  1\n  S  S4  1  0.75198092  0.28381724  0.26402528  1\n  O  O5  1  0.72422123  0.26106252  0.72123352  1\n  O  O6  1  0.77635351  0.74850222  0.24445413  1\n",
+      "poscar": "H2 S1 O4\n1.0\n   4.6104362920584459    0.0000000000000000    0.0000000000000000\n   0.0000000000000000    4.6104362920584459    0.0000000000000000\n   0.0000000000000000    0.0000000000000000    4.6104362920584459\nH O H O S O\n1 1 1 1 1 2\ndirect\n   0.2591415123926329    0.2188004768127851    0.2725135358741937 H\n   0.2782169414917364    0.1914689443403849    0.7109346147941304 O\n   0.2538352120950186    0.7405127222296926    0.2494959652748713 H\n   0.2244086821727926    0.7763819392458848    0.7733337580628684 O\n   0.7519809209268364    0.2838172362090410    0.2640252802675614 S\n   0.7242212261135028    0.2610625235224749    0.7212335219751300 O\n   0.7763535090392182    0.7485022226704124    0.2444541290936422 O\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 1.9511,
+        "min_radius_ratio": 1.3215,
+        "volume_per_atom": 14.0,
+        "density": 1.6619,
+        "formula": "H2SO4",
+        "elements": [
+          "H",
+          "O",
+          "S"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.1822,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\H2SO4_g0_87a06e4856bc.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\H2SO4_g0_87a06e4856bc.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\H2SO4_g0_87a06e4856bc.json"
+      }
+    },
+    {
+      "candidate_id": "g1_2e3961915f4b",
+      "fingerprint": "2e3961915f4b",
+      "formula": "H2SO4",
+      "full_formula": "H2 S1 O4",
+      "elements": [
+        "H",
+        "O",
+        "S"
+      ],
+      "atom_count": 7,
+      "num_sites": 7,
+      "generation": 1,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "shear_deformation",
+      "mutation_strength": 1.1154,
+      "parent_ids": [
+        "g0_65f8462ae83d"
+      ],
+      "fitness": 0.22349,
+      "fitness_components": {
+        "energy_score": 0.3598,
+        "force_score": 0.09868,
+        "novelty_score": 0.02933,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -3.21949,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 2.31592,
+      "novelty_score": 0.0293,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 97.9238,
+        "final_volume": 89.3878,
+        "volume_change_pct": -8.717,
+        "energy_delta_per_atom": -1.43125,
+        "force_reduction_pct": 55.51,
+        "max_atomic_displacement_angstrom": 0.6771,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 2.31592,
+        "final_max_force": 1.0303,
+        "termination_reason": "max_steps_reached (fmax=1.0303 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 97.924,
+      "density": 1.6632,
+      "lattice": {
+        "a": 4.3462,
+        "b": 4.3449,
+        "c": 5.9977,
+        "alpha": 91.6,
+        "beta": 86.81,
+        "gamma": 120.01
+      },
+      "sites": [
+        {
+          "species": "H",
+          "frac_coords": [
+            0.77759,
+            0.14134,
+            0.5038
+          ],
+          "coords": [
+            3.15543,
+            0.53177,
+            3.10613
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.74954,
+            0.10613,
+            0.00574
+          ],
+          "coords": [
+            3.02678,
+            0.39931,
+            0.11879
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.75426,
+            0.58173,
+            0.446
+          ],
+          "coords": [
+            2.08779,
+            2.18872,
+            2.7301
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.73242,
+            0.63491,
+            0.98427
+          ],
+          "coords": [
+            1.96734,
+            2.38883,
+            5.95138
+          ]
+        },
+        {
+          "species": "S",
+          "frac_coords": [
+            0.28071,
+            0.10718,
+            0.48476
+          ],
+          "coords": [
+            1.06778,
+            0.40327,
+            2.93382
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.27877,
+            0.11072,
+            0.9937
+          ],
+          "coords": [
+            1.13673,
+            0.41658,
+            5.98471
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.24014,
+            0.60911,
+            0.46855
+          ],
+          "coords": [
+            -0.2015,
+            2.29173,
+            2.80133
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_H2SO4\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.34617870\n_cell_length_b   4.34491212\n_cell_length_c   5.99772661\n_cell_angle_alpha   91.59717758\n_cell_angle_beta   86.80533426\n_cell_angle_gamma   120.00964356\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   H2SO4\n_chemical_formula_sum   'H2 S1 O4'\n_cell_volume   97.92379267\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  H  H0  1  0.77758667  0.14133680  0.50380042  1\n  O  O1  1  0.74953825  0.10612945  0.00573928  1\n  H  H2  1  0.75426087  0.58172941  0.44600138  1\n  O  O3  1  0.73241643  0.63491482  0.98427277  1\n  S  S4  1  0.28071456  0.10718242  0.48475619  1\n  O  O5  1  0.27876771  0.11071960  0.99370326  1\n  O  O6  1  0.24014222  0.60910838  0.46854786  1\n",
+      "poscar": "H2 S1 O4\n1.0\n   4.3444898394370171    0.0000000000000000    0.1211501947383275\n  -2.1722449197185081    3.7624385674358338   -0.0605750973691633\n   0.1671872687388915    0.0000000000000000    5.9953959784230832\nH O H O S O\n1 1 1 1 1 2\ndirect\n   0.7775866699407783    0.1413367973937855    0.5038004170559978 H\n   0.7495382478325469    0.1061294462200629    0.0057392764377147 O\n   0.7542608702535516    0.5817294102998622    0.4460013835798955 H\n   0.7324164314199517    0.6349148223216128    0.9842727720821169 O\n   0.2807145606220330    0.1071824206099039    0.4847561907323014 S\n   0.2787677118190201    0.1107196038083927    0.9937032571267224 O\n   0.2401422217680005    0.6091083846030477    0.4685478631800501 O\n",
+      "rationale": "Low diversity; apply bounded lattice shear to explore new basin.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.0067,
+        "min_radius_ratio": 1.3009,
+        "volume_per_atom": 13.9891,
+        "density": 1.6632,
+        "formula": "H2SO4",
+        "elements": [
+          "H",
+          "O",
+          "S"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -3.21949,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\H2SO4_g1_2e3961915f4b.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\H2SO4_g1_2e3961915f4b.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\H2SO4_g1_2e3961915f4b.json"
+      }
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "population_size": 6,
+      "valid_count": 6,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.31862,
+      "mean_fitness": 0.25049,
+      "min_energy_per_atom": -3.2551,
+      "mean_energy_per_atom": -3.17776,
+      "diversity_score": 0.2328,
+      "mutation_rate": 0.53,
+      "mutation_strength": 1.1154,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 6,
+      "evaluated_total": 6
+    },
+    {
+      "generation": 1,
+      "population_size": 6,
+      "valid_count": 6,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.31862,
+      "mean_fitness": 0.26438,
+      "min_energy_per_atom": -3.2551,
+      "mean_energy_per_atom": -3.18865,
+      "diversity_score": 0.2331,
+      "mutation_rate": 0.61,
+      "mutation_strength": 1.2307,
+      "adaptive_regime": "low_diversity_boost",
+      "unique_candidates_total": 12,
+      "evaluated_total": 12
+    },
+    {
+      "generation": 2,
+      "population_size": 6,
+      "valid_count": 6,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.36255,
+      "mean_fitness": 0.29392,
+      "min_energy_per_atom": -3.45896,
+      "mean_energy_per_atom": -3.22613,
+      "diversity_score": 0.301,
+      "mutation_rate": 0.61,
+      "mutation_strength": 1.2307,
+      "adaptive_regime": "steady",
+      "unique_candidates_total": 18,
+      "evaluated_total": 18
+    }
+  ],
+  "metrics": {
+    "total_candidates": 18,
+    "valid_rate": 0.9444,
+    "relaxation_success_rate": 0.0,
+    "unique_structure_count": 18,
+    "uniqueness_rate": 1.0,
+    "mean_novelty": 0.1806,
+    "diversity": 0.2841,
+    "best_fitness": 0.36255,
+    "mean_fitness": 0.23678,
+    "min_energy_per_atom": -3.45896,
+    "mean_energy_per_atom": -3.22632,
+    "min_e_above_hull": null,
+    "e_hull_available_count": 0,
+    "mean_max_force": 2.78542
+  },
+  "job_id": "job_dbbc40f138"
+}

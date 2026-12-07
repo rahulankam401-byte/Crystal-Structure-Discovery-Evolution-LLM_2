@@ -15,8 +15,8 @@ export default function InputPanel({
   onSelectReference,
   running,
 }) {
-  // Single source of truth for chemical input (elements, element lists, or chemical formulas)
-  const [elementsQuery, setElementsQuery] = useState("Li Fe O");
+  // Single source of truth for chemical input (compact formulas without spaces or element lists)
+  const [elementsQuery, setElementsQuery] = useState("LiFeO2");
   const [referenceCrystalId, setReferenceCrystalId] = useState("");
   const [refCatalog, setRefCatalog] = useState({
     references: [],
@@ -32,7 +32,7 @@ export default function InputPanel({
   const [loadingLookup, setLoadingLookup] = useState(false);
 
   const [populationSize, setPopulationSize] = useState(6);
-  const [generations, setGenerations] = useState(3);
+  const [generations, setGenerations] = useState(2);
   const [mutationStrength, setMutationStrength] = useState(1.0);
   const [adaptiveMutation, setAdaptiveMutation] = useState(true);
 
@@ -226,7 +226,7 @@ export default function InputPanel({
             setElementsQuery(e.target.value);
             setValidationError("");
           }}
-          placeholder="e.g. Ca, Li Fe O, CaCl2, LiFePO4, La0.7Sr0.3MnO3, Ca(OH)2"
+          placeholder="e.g. NaCl, CaCl2, LiFeO2, nacl, SrTiO3, or Li Fe O"
         />
 
         {liveValidation && !liveValidation.valid ? (

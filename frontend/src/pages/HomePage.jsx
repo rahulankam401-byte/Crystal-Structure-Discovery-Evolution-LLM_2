@@ -116,9 +116,9 @@ export default function HomePage({
 
       {/* Live Status Cards */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-        <div className="glass-card p-4 cursor-pointer" onClick={() => onNavigate("datasets")}>
+        <div className="glass-card p-4 cursor-pointer" onClick={() => onNavigate("gallery")}>
           <div className="flex items-center justify-between mb-2">
-            <span className="text-xs font-semibold text-purple-300 uppercase tracking-wider">Datasets</span>
+            <span className="text-xs font-semibold text-purple-300 uppercase tracking-wider">Reference Corpus</span>
             <Database className="w-4 h-4 text-purple-400" />
           </div>
           <div className="text-2xl font-bold text-white">

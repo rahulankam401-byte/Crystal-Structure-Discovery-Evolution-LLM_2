@@ -17,7 +17,15 @@ export default function DiscoveryPage({
   const [selectedReference, setSelectedReference] = useState(null);
   const [running, setRunning] = useState(false);
   const [jobId, setJobId] = useState(null);
-  const [progress, setProgress] = useState({ current: 0, total: 0, status: "idle", history: [] });
+  const [progress, setProgress] = useState({
+    current: 0,
+    total: 0,
+    percent: 0,
+    stageDetail: "",
+    liveBest: null,
+    status: "idle",
+    history: [],
+  });
   const [error, setError] = useState("");
   const pollRef = useRef(null);
 
@@ -45,22 +53,39 @@ export default function DiscoveryPage({
     setError("");
     setRunning(true);
     onSelectCandidate(null);
-    setProgress({ current: 0, total: payload.generations, status: "running", history: [] });
+    setProgress({
+      current: 0,
+      total: payload.generations,
+      percent: 2,
+      stageDetail: "Initializing discovery job...",
+      liveBest: null,
+      status: "running",
+      history: [],
+    });
     stopPolling();
 
     try {
       const started = await api.startDiscovery(payload);
       setJobId(started.job_id);
 
+      let pollErrors = 0;
       pollRef.current = setInterval(async () => {
         try {
           const st = await api.getJobStatus(started.job_id);
+          pollErrors = 0;
           setProgress({
             current: st.current_generation || 0,
             total: st.total_generations || payload.generations,
+            percent: st.progress_percent ?? 0,
+            stageDetail: st.stage_detail || "",
+            liveBest: st.live_best_candidate || null,
             status: st.status,
             history: st.history || [],
           });
+
+          if (st.live_best_candidate && !discoveryResult) {
+            onSelectCandidate(st.live_best_candidate);
+          }
 
           if (st.status === "completed" || st.status === "stopped") {
             stopPolling();
@@ -75,11 +100,14 @@ export default function DiscoveryPage({
             setError(st.error || "Discovery job failed.");
           }
         } catch (err) {
-          stopPolling();
-          setRunning(false);
-          setError(err.message || "Error polling discovery status.");
+          pollErrors += 1;
+          if (pollErrors >= 4) {
+            stopPolling();
+            setRunning(false);
+            setError(err.message || "Error polling discovery status.");
+          }
         }
-      }, 500);
+      }, 600);
     } catch (err) {
       setRunning(false);
       setError(err.message || "Failed to start discovery job.");
@@ -96,7 +124,9 @@ export default function DiscoveryPage({
   };
 
   const pct =
-    progress.total > 0
+    progress.percent > 0
+      ? Math.min(100, Math.round(progress.percent))
+      : progress.total > 0
       ? Math.min(100, Math.round((progress.current / progress.total) * 100))
       : 0;
 
@@ -141,9 +171,13 @@ export default function DiscoveryPage({
                 {!selectedReference
                   ? `De novo generation running. (${jobId})`
                   : `Dataset reference found. Evolutionary discovery running (${jobId})`}
+                {progress.stageDetail ? ` — ${progress.stageDetail}` : ""}
               </span>
               <span className="px-2.5 py-0.5 rounded-full bg-purple-500/20 text-purple-200 font-semibold border border-purple-400/30">
                 Generation {progress.current} / {progress.total} ({pct}%)
+                {progress.liveBest?.energy_per_atom !== undefined && progress.liveBest?.energy_per_atom !== null
+                  ? ` · Best E=${Number(progress.liveBest.energy_per_atom).toFixed(3)} eV/at`
+                  : ""}
                 {latestProgress?.mutation_strength !== undefined
                   ? ` · σ=${latestProgress.mutation_strength.toFixed(3)} (${latestProgress.adaptive_regime})`
                   : ""}

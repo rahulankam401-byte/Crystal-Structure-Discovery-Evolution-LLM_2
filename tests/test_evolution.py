@@ -410,6 +410,26 @@ def test_periodic_table_parsing_all_elements_and_chgnet_limit():
     assert f_body["parsed_elements"] == ["S", "O", "Cl"]
     assert f_body["parsed_formula"]["reduced_formula"] == "S(ClO2)2"
 
+    # Case-insensitive compact and spaced-stoichiometry inputs work seamlessly
+    for q_in, exp_els, exp_red in (
+        ("nacl", ["Na", "Cl"], "NaCl"),
+        ("Nacl", ["Na", "Cl"], "NaCl"),
+        ("lifeo2", ["Li", "Fe", "O"], "LiFeO2"),
+        ("cacl2", ["Ca", "Cl"], "CaCl2"),
+        ("Ca Cl 2", ["Ca", "Cl"], "CaCl2"),
+        ("CO", ["C", "O"], "CO"),
+    ):
+        r_ci = client.post("/api/validate-input", json={"elements_query": q_in}).json()
+        assert r_ci["valid"] is True
+        assert r_ci["parsed_elements"] == exp_els
+        assert r_ci["parsed_formula"]["reduced_formula"] == exp_red
+
+    # Preserve exact element Co vs formula CO
+    r_co = client.post("/api/validate-input", json={"elements_query": "Co"}).json()
+    assert r_co["valid"] is True
+    assert r_co["input_type"] == "element"
+    assert r_co["parsed_elements"] == ["Co"]
+
     # Decimal and parenthesized formulas accepted & supercell integer size computed
     val_dec = client.post(
         "/api/validate-input",

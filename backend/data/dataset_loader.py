@@ -77,6 +77,7 @@ class DatasetLoader:
     """Loads crystal datasets from CSV and JSON formats with schema auto-detection and reporting."""
 
     SUPPORTED_DATASETS = ("mp20", "perov_5", "carbon_24", "matbench_mp_gap")
+    _RAW_CACHE: Dict[Tuple[str, str, str], Tuple[List[DatasetEntry], Dict[str, Any]]] = {}
 
     STRUCTURE_KEYS = ("cif", "cif_str", "structure", "structure_dict", "poscar")
     ID_KEYS = ("material_id", "id", "task_id", "mp_id", "uid")
@@ -166,10 +167,35 @@ class DatasetLoader:
                 f"Unsupported dataset '{dataset_name}'. Supported: {self.SUPPORTED_DATASETS}"
             )
 
+        cache_key = (str(self.datasets_dir.resolve()), dataset_name, split)
+        if limit is None and cache_key in DatasetLoader._RAW_CACHE:
+            cached_entries, cached_stats = DatasetLoader._RAW_CACHE[cache_key]
+            cloned = [
+                DatasetEntry(
+                    material_id=e.material_id,
+                    formula=e.formula,
+                    structure=e.structure.copy(),
+                    dataset_name=e.dataset_name,
+                    split=e.split,
+                    formation_energy_per_atom=e.formation_energy_per_atom,
+                    e_above_hull=e.e_above_hull,
+                    band_gap=e.band_gap,
+                    energy_per_atom=e.energy_per_atom,
+                    total_energy=e.total_energy,
+                    spacegroup_number=e.spacegroup_number,
+                    metadata=dict(e.metadata),
+                )
+                for e in cached_entries
+            ]
+            return cloned, dict(cached_stats)
+
         if dataset_name == "matbench_mp_gap":
             entries, stats = self._load_matbench_mp_gap(limit=limit)
         else:
             entries, stats = self._load_csv_dataset(dataset_name, split=split, limit=limit)
+
+        if limit is None:
+            DatasetLoader._RAW_CACHE[cache_key] = (entries, dict(stats))
 
         logger.info(
             "Loaded %d/%d structures from dataset=%s split=%s (success=%.1f%%)",

@@ -1,0 +1,2851 @@
+{
+  "run_id": "run_1796666496_42",
+  "elements_query": "KOH",
+  "parsed_elements": [
+    "K",
+    "O",
+    "H"
+  ],
+  "target_formula": "K O H",
+  "requested_formula": "",
+  "dataset_name": "auto",
+  "adaptive_mutation": true,
+  "initial_mutation_strength": 1.0,
+  "population_size": 6,
+  "generations": 2,
+  "max_candidates": 18,
+  "total_candidates_evaluated": 18,
+  "unique_candidates_count": 18,
+  "failed_candidates_count": 0,
+  "cache_hits": 18,
+  "stopped_early": false,
+  "runtime_seconds": 96.958,
+  "backend_used": "chgnet",
+  "operator_metadata": {
+    "total_proposals": 9,
+    "proposal_count": 9,
+    "successful_proposals": 9,
+    "rejected_proposals": 0,
+    "successful_proposal_rate": 1.0,
+    "rule_fallback_count": 0
+  },
+  "chgnet_metadata": {
+    "torch_installed": true,
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "ase_installed": true,
+    "ase_version": "3.30.0",
+    "chgnet_installed": true,
+    "chgnet_version": "0.4.2",
+    "device_used": "cpu",
+    "checkpoint": "official_pretrained:0.3.0",
+    "pretrained_only": true,
+    "num_parameters": 412525,
+    "active_backend": "chgnet",
+    "screening_count": 18,
+    "incompatible_count": 0,
+    "unsupported_elements": [],
+    "evaluation_notice": null,
+    "cache_hits": 18,
+    "cache_misses": 36,
+    "relaxation_count": 18,
+    "relaxation_converged_count": 4,
+    "relaxation_success_rate": 0.2222
+  },
+  "reference_ids": [],
+  "selected_reference": {
+    "crystal_id": null,
+    "material_id": null,
+    "formula": null,
+    "atom_count": 0,
+    "dataset_name": "auto",
+    "selection_mode": "prototype_synthesis",
+    "match_mode": "no_compatible_reference",
+    "missing_elements": [
+      "H"
+    ],
+    "notice": "No dataset reference found for {H, K, O}. Element(s) absent from the 4 datasets: H."
+  },
+  "request_parameters": {
+    "elements_query": "KOH",
+    "input_type": "chemical_formula",
+    "parsed_elements": [
+      "K",
+      "O",
+      "H"
+    ],
+    "target_formula": "K1H1O1",
+    "dataset_name": "auto",
+    "reference_crystal_id": null,
+    "population_size": 6,
+    "generations": 2,
+    "initial_mutation_strength": 1.0,
+    "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+    "adaptive_mutation": true,
+    "seed": 42
+  },
+  "compatibility_report": {
+    "reference_match_mode": "no_compatible_reference",
+    "missing_from_datasets": [
+      "H"
+    ],
+    "reference_notice": "No dataset reference found for {H, K, O}. Element(s) absent from the 4 datasets: H.",
+    "chgnet_supported": true,
+    "chgnet_unsupported_elements": [],
+    "chgnet_notice": null
+  },
+  "processing_report": {
+    "status_outcome": "success",
+    "status_message": "Generation successful.",
+    "reference_status": "No dataset reference found.",
+    "pipeline_stages": [
+      {
+        "stage": "No dataset reference found.",
+        "status": "completed",
+        "detail": "No dataset reference found for {H, K, O}. Element(s) absent from the 4 datasets: H."
+      },
+      {
+        "stage": "Initial structures generated.",
+        "status": "completed",
+        "detail": "6 distinct structure(s) generated from 6 attempt(s)"
+      },
+      {
+        "stage": "Pymatgen validation completed.",
+        "status": "completed",
+        "detail": "18 / 18 candidate(s) passed Pymatgen validation"
+      },
+      {
+        "stage": "CHGNet evaluation completed.",
+        "status": "completed",
+        "detail": "18 evaluated by CHGNet; 4 / 18 converged (14 not converged)"
+      },
+      {
+        "stage": "Generation successful.",
+        "status": "completed",
+        "detail": "18 valid candidate(s) ready"
+      }
+    ],
+    "initial_population": {
+      "requested_population_size": 6,
+      "attempted_count": 6,
+      "generated_count": 6,
+      "pymatgen_passed_count": 6,
+      "actual_population_size": 6,
+      "duplicate_skipped_count": 0,
+      "strategies_applied": [
+        "bravais_electronegativity_repulsion_packing"
+      ],
+      "underfilled": false,
+      "underfilled_reason": null
+    },
+    "input_elements": [
+      "K",
+      "O",
+      "H"
+    ],
+    "parsed_formula": {
+      "input": "K1H1O1",
+      "reduced_formula": "KHO",
+      "integer_formula": "KHO",
+      "supercell_atom_count": 3,
+      "stoichiometric_ratios": {
+        "K": 1.0,
+        "O": 1.0,
+        "H": 1.0
+      }
+    },
+    "reference_search_result": {
+      "datasets_searched": [
+        "mp20",
+        "perov_5",
+        "carbon_24",
+        "matbench_mp_gap"
+      ],
+      "references_found": 0,
+      "match_mode": "no_compatible_reference",
+      "missing_elements": [
+        "H"
+      ],
+      "selected_reference": {
+        "crystal_id": null,
+        "material_id": null,
+        "formula": null,
+        "atom_count": 0,
+        "dataset_name": "auto",
+        "selection_mode": "prototype_synthesis",
+        "match_mode": "no_compatible_reference",
+        "missing_elements": [
+          "H"
+        ],
+        "notice": "No dataset reference found for {H, K, O}. Element(s) absent from the 4 datasets: H."
+      },
+      "notice": "No dataset reference found for {H, K, O}. Element(s) absent from the 4 datasets: H."
+    },
+    "reference_compatibility": "none_found",
+    "generation_method_used": "de_novo_composition_constrained_prototype_synthesis",
+    "pymatgen_validation": {
+      "valid_count": 18,
+      "invalid_count": 0,
+      "valid_rate": 1.0,
+      "sample_rejection_reasons": []
+    },
+    "chgnet_compatibility": {
+      "supported": true,
+      "max_atomic_number": 94,
+      "unsupported_elements": [],
+      "compatible_candidates": 18,
+      "incompatible_candidates": 0,
+      "evaluation_failed_candidates": 0,
+      "notice": null
+    },
+    "energy_evaluation_status": "evaluated",
+    "energy_backend": "chgnet",
+    "relaxation_status": {
+      "status_counts": {
+        "max_steps_reached": 14,
+        "converged": 4
+      },
+      "relaxation_count": 18,
+      "converged_count": 4,
+      "not_converged_count": 14,
+      "failed_count": 0,
+      "not_attempted_count": 0,
+      "summary": "4 / 18 converged (14 not converged)",
+      "fmax_threshold": 0.05,
+      "max_steps_limit": 50,
+      "mean_energy_delta_per_atom": -1.12416,
+      "median_final_max_force": 0.1796,
+      "termination_reasons": [
+        "max_steps_reached (fmax=0.0601 > 0.05 eV/A after 52 steps)",
+        "converged (fmax=0.0499 <= 0.05 eV/A in 27 steps)",
+        "max_steps_reached (fmax=0.3683 > 0.05 eV/A after 52 steps)",
+        "max_steps_reached (fmax=0.1620 > 0.05 eV/A after 52 steps)"
+      ],
+      "error_messages": [],
+      "converged_rate": 0.2222
+    },
+    "generated_candidates_count": 18,
+    "failed_candidates_count": 0,
+    "operator_summary": {
+      "mutation_strategy": "Adaptive Diversity-Aware Mutation",
+      "operator_proposals": 9,
+      "operator_accepted": 9,
+      "operator_rejected": 0,
+      "acceptance_rate": 1.0
+    },
+    "fitness_summary": {
+      "formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "terms_used": [
+        "energy_score",
+        "force_score",
+        "novelty_score",
+        "symmetry_score"
+      ],
+      "chgnet_included": true,
+      "e_hull_included": false
+    },
+    "failure_reasons": []
+  },
+  "energy_distribution": [
+    {
+      "candidate_id": "g0_96be2a743572",
+      "formula": "KHO",
+      "energy_per_atom": -2.96856,
+      "fitness": 0.47634,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g1_5ba4a40a9f2a",
+      "formula": "KHO",
+      "energy_per_atom": -2.97719,
+      "fitness": 0.47595,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_580a7e42ea5c",
+      "formula": "KHO",
+      "energy_per_atom": -2.56667,
+      "fitness": 0.45666,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g2_afa4d46b4e0b",
+      "formula": "KHO",
+      "energy_per_atom": -2.56884,
+      "fitness": 0.45373,
+      "generation": 2
+    },
+    {
+      "candidate_id": "g1_b6b342651015",
+      "formula": "KHO",
+      "energy_per_atom": -2.5632,
+      "fitness": 0.45061,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g0_dbf3c92fd7b1",
+      "formula": "KHO",
+      "energy_per_atom": -2.64054,
+      "fitness": 0.44444,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_86224ecb228f",
+      "formula": "KHO",
+      "energy_per_atom": -2.53989,
+      "fitness": 0.44343,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g2_4e9f73e1d8be",
+      "formula": "KHO",
+      "energy_per_atom": -2.97667,
+      "fitness": 0.39341,
+      "generation": 2
+    },
+    {
+      "candidate_id": "g2_3c891a0045f2",
+      "formula": "KHO",
+      "energy_per_atom": -2.97636,
+      "fitness": 0.39337,
+      "generation": 2
+    },
+    {
+      "candidate_id": "g1_41507663f01f",
+      "formula": "KHO",
+      "energy_per_atom": -2.97731,
+      "fitness": 0.38599,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g1_a89d63e3b249",
+      "formula": "KHO",
+      "energy_per_atom": -2.96574,
+      "fitness": 0.34714,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g2_223f78caf593",
+      "formula": "KHO",
+      "energy_per_atom": -2.97165,
+      "fitness": 0.34697,
+      "generation": 2
+    },
+    {
+      "candidate_id": "g2_11d2bba13be5",
+      "formula": "KHO",
+      "energy_per_atom": -2.97025,
+      "fitness": 0.34562,
+      "generation": 2
+    },
+    {
+      "candidate_id": "g1_72c29120aed1",
+      "formula": "KHO",
+      "energy_per_atom": -2.96378,
+      "fitness": 0.3406,
+      "generation": 1
+    },
+    {
+      "candidate_id": "g2_28da84edebd8",
+      "formula": "KHO",
+      "energy_per_atom": -2.96191,
+      "fitness": 0.32488,
+      "generation": 2
+    },
+    {
+      "candidate_id": "g0_4d44ec3ea61b",
+      "formula": "KHO",
+      "energy_per_atom": -3.2215,
+      "fitness": 0.30364,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_6e6f3b46c26c",
+      "formula": "KHO",
+      "energy_per_atom": -4.28671,
+      "fitness": 0.29258,
+      "generation": 0
+    },
+    {
+      "candidate_id": "g0_320e1a612fa7",
+      "formula": "KHO",
+      "energy_per_atom": -3.26079,
+      "fitness": 0.26889,
+      "generation": 0
+    }
+  ],
+  "best_candidate": {
+    "candidate_id": "g0_96be2a743572",
+    "fingerprint": "de8b00b6a91c",
+    "formula": "KHO",
+    "full_formula": "K1 H1 O1",
+    "elements": [
+      "K",
+      "O",
+      "H"
+    ],
+    "atom_count": 3,
+    "num_sites": 3,
+    "generation": 0,
+    "origin": "seed_template",
+    "operation": "init",
+    "mutation_strength": 1.0,
+    "parent_ids": [],
+    "fitness": 0.47634,
+    "fitness_components": {
+      "energy_score": 0.33422,
+      "force_score": 0.94171,
+      "novelty_score": 0.52089,
+      "symmetry_score": 0.0
+    },
+    "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+    "fitness_weights": {
+      "energy_score": 0.55,
+      "force_score": 0.2,
+      "novelty_score": 0.2,
+      "symmetry_score": 0.05
+    },
+    "energy_per_atom": -2.96856,
+    "e_above_hull": null,
+    "e_hull_status": "unavailable",
+    "max_force": 0.06005,
+    "novelty_score": 0.5209,
+    "is_valid": true,
+    "relaxation_status": "max_steps_reached",
+    "relaxation_outcome": "not_converged",
+    "relaxation_comparison": {
+      "initial_volume": 182.2899,
+      "final_volume": 81.3222,
+      "volume_change_pct": -55.389,
+      "energy_delta_per_atom": -0.40544,
+      "force_reduction_pct": 39.82,
+      "max_atomic_displacement_angstrom": 0.203,
+      "steps_run": 52,
+      "max_steps_limit": 50,
+      "fmax_threshold": 0.05,
+      "initial_max_force": 0.09979,
+      "final_max_force": 0.06005,
+      "termination_reason": "max_steps_reached (fmax=0.0601 > 0.05 eV/A after 52 steps)"
+    },
+    "backend_used": "chgnet",
+    "chgnet_compatible": true,
+    "chgnet_evaluation_failed": false,
+    "compatibility_reasons": [],
+    "validation_reasons": [],
+    "spacegroup_symbol": "P1",
+    "spacegroup_number": 1,
+    "volume": 81.322,
+    "density": 1.1456,
+    "lattice": {
+      "a": 3.6863,
+      "b": 5.8992,
+      "c": 5.191,
+      "alpha": 96.43,
+      "beta": 133.5,
+      "gamma": 87.02
+    },
+    "sites": [
+      {
+        "species": "K",
+        "frac_coords": [
+          0.94149,
+          0.40528,
+          0.87055
+        ],
+        "coords": [
+          2.0537,
+          2.16179,
+          2.47911
+        ]
+      },
+      {
+        "species": "O",
+        "frac_coords": [
+          0.95859,
+          0.42596,
+          0.38084
+        ],
+        "coords": [
+          2.62297,
+          2.45418,
+          -0.04328
+        ]
+      },
+      {
+        "species": "H",
+        "frac_coords": [
+          0.88605,
+          0.90282,
+          0.91367
+        ],
+        "coords": [
+          1.85939,
+          5.07457,
+          2.67415
+        ]
+      }
+    ],
+    "cif": "# generated using pymatgen\ndata_KHO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.68631841\n_cell_length_b   5.89923804\n_cell_length_c   5.19101545\n_cell_angle_alpha   96.42542339\n_cell_angle_beta   133.49959837\n_cell_angle_gamma   87.01538229\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   KHO\n_chemical_formula_sum   'K1 H1 O1'\n_cell_volume   81.32215223\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  K  K0  1  0.94148964  0.40528097  0.87055166  1\n  O  O1  1  0.95859414  0.42595778  0.38083954  1\n  H  H2  1  0.88605029  0.90281902  0.91366956  1\n",
+    "poscar": "K1 H1 O1\n1.0\n   3.1318205995946311    0.0787980012421357   -1.9427902690474386\n   0.0494978618955077    5.8931197522960082   -0.2640055742981117\n  -1.0509833865346883   -0.3454921933779505    5.0717561567327998\nK O H\n1 1 1\ndirect\n   0.9414896440844804    0.4052809697284751    0.8705516553936808 K\n   0.9585941372840601    0.4259577786876980    0.3808395433909383 O\n   0.8860502871397392    0.9028190225618472    0.9136695631698575 H\n",
+    "rationale": "Initial reference/prototype crystal",
+    "validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "min_distance": 2.595,
+      "min_radius_ratio": 0.8378,
+      "volume_per_atom": 27.1074,
+      "density": 1.1456,
+      "formula": "KHO",
+      "elements": [
+        "K",
+        "O",
+        "H"
+      ],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "composition_match": true,
+      "element_compatible": true,
+      "charge_balanced_heuristic": true
+    },
+    "stability": {
+      "predicted_energy_per_atom": -2.96856,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "stability_label": "hull_unavailable",
+      "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+      "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+    },
+    "export_paths": {
+      "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\KHO_g0_96be2a743572.cif",
+      "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\KHO_g0_96be2a743572.vasp",
+      "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\KHO_g0_96be2a743572.json"
+    }
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "g0_96be2a743572",
+      "fingerprint": "de8b00b6a91c",
+      "formula": "KHO",
+      "full_formula": "K1 H1 O1",
+      "elements": [
+        "K",
+        "O",
+        "H"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.47634,
+      "fitness_components": {
+        "energy_score": 0.33422,
+        "force_score": 0.94171,
+        "novelty_score": 0.52089,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -2.96856,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.06005,
+      "novelty_score": 0.5209,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 182.2899,
+        "final_volume": 81.3222,
+        "volume_change_pct": -55.389,
+        "energy_delta_per_atom": -0.40544,
+        "force_reduction_pct": 39.82,
+        "max_atomic_displacement_angstrom": 0.203,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.09979,
+        "final_max_force": 0.06005,
+        "termination_reason": "max_steps_reached (fmax=0.0601 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 81.322,
+      "density": 1.1456,
+      "lattice": {
+        "a": 3.6863,
+        "b": 5.8992,
+        "c": 5.191,
+        "alpha": 96.43,
+        "beta": 133.5,
+        "gamma": 87.02
+      },
+      "sites": [
+        {
+          "species": "K",
+          "frac_coords": [
+            0.94149,
+            0.40528,
+            0.87055
+          ],
+          "coords": [
+            2.0537,
+            2.16179,
+            2.47911
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.95859,
+            0.42596,
+            0.38084
+          ],
+          "coords": [
+            2.62297,
+            2.45418,
+            -0.04328
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.88605,
+            0.90282,
+            0.91367
+          ],
+          "coords": [
+            1.85939,
+            5.07457,
+            2.67415
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_KHO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.68631841\n_cell_length_b   5.89923804\n_cell_length_c   5.19101545\n_cell_angle_alpha   96.42542339\n_cell_angle_beta   133.49959837\n_cell_angle_gamma   87.01538229\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   KHO\n_chemical_formula_sum   'K1 H1 O1'\n_cell_volume   81.32215223\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  K  K0  1  0.94148964  0.40528097  0.87055166  1\n  O  O1  1  0.95859414  0.42595778  0.38083954  1\n  H  H2  1  0.88605029  0.90281902  0.91366956  1\n",
+      "poscar": "K1 H1 O1\n1.0\n   3.1318205995946311    0.0787980012421357   -1.9427902690474386\n   0.0494978618955077    5.8931197522960082   -0.2640055742981117\n  -1.0509833865346883   -0.3454921933779505    5.0717561567327998\nK O H\n1 1 1\ndirect\n   0.9414896440844804    0.4052809697284751    0.8705516553936808 K\n   0.9585941372840601    0.4259577786876980    0.3808395433909383 O\n   0.8860502871397392    0.9028190225618472    0.9136695631698575 H\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.595,
+        "min_radius_ratio": 0.8378,
+        "volume_per_atom": 27.1074,
+        "density": 1.1456,
+        "formula": "KHO",
+        "elements": [
+          "K",
+          "O",
+          "H"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -2.96856,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\KHO_g0_96be2a743572.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\KHO_g0_96be2a743572.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\KHO_g0_96be2a743572.json"
+      }
+    },
+    {
+      "candidate_id": "g1_5ba4a40a9f2a",
+      "fingerprint": "fd15e4604f8d",
+      "formula": "KHO",
+      "full_formula": "K1 H1 O1",
+      "elements": [
+        "K",
+        "O",
+        "H"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 1,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "atomic_displacement",
+      "mutation_strength": 0.92,
+      "parent_ids": [
+        "g0_96be2a743572"
+      ],
+      "fitness": 0.47595,
+      "fitness_components": {
+        "energy_score": 0.33509,
+        "force_score": 0.95133,
+        "novelty_score": 0.50693,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -2.97719,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.04989,
+      "novelty_score": 0.5069,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_outcome": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 81.3222,
+        "final_volume": 83.7751,
+        "volume_change_pct": 3.016,
+        "energy_delta_per_atom": -0.025,
+        "force_reduction_pct": 90.18,
+        "max_atomic_displacement_angstrom": 0.139,
+        "steps_run": 27,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.50809,
+        "final_max_force": 0.04989,
+        "termination_reason": "converged (fmax=0.0499 <= 0.05 eV/A in 27 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 83.775,
+      "density": 1.1121,
+      "lattice": {
+        "a": 3.6971,
+        "b": 6.1427,
+        "c": 5.2298,
+        "alpha": 98.13,
+        "beta": 134.49,
+        "gamma": 86.31
+      },
+      "sites": [
+        {
+          "species": "K",
+          "frac_coords": [
+            0.96701,
+            0.38894,
+            0.87023
+          ],
+          "coords": [
+            2.07958,
+            2.10602,
+            2.37953
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.96177,
+            0.3829,
+            0.36301
+          ],
+          "coords": [
+            2.61757,
+            2.28974,
+            -0.19252
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.88262,
+            0.90136,
+            0.92136
+          ],
+          "coords": [
+            1.7788,
+            5.21714,
+            2.62347
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_KHO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.69705118\n_cell_length_b   6.14273981\n_cell_length_c   5.22980327\n_cell_angle_alpha   98.12881784\n_cell_angle_beta   134.48899722\n_cell_angle_gamma   86.31150838\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   KHO\n_chemical_formula_sum   'K1 H1 O1'\n_cell_volume   83.77506177\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  K  K0  1  0.96701221  0.38894464  0.87023096  1\n  O  O1  1  0.96176673  0.38289850  0.36300633  1\n  H  H2  1  0.88262058  0.90136101  0.92136254  1\n",
+      "poscar": "K1 H1 O1\n1.0\n   3.1199850548140660    0.1041249180131935   -1.9806662235250492\n   0.0359544162664053    6.1321576245103762   -0.3586119339201518\n  -1.0933487220670595   -0.4363625625082683    5.0955881421610485\nK O H\n1 1 1\ndirect\n   0.9670122062799359    0.3889446435224854    0.8702309618586883 K\n   0.9617667271271615    0.3828984989769728    0.3630063262863743 O\n   0.8826205809414144    0.9013610105966878    0.9213625355533417 H\n",
+      "rationale": "Fine-tune internal fractional coordinates.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.5962,
+        "min_radius_ratio": 0.8402,
+        "volume_per_atom": 27.925,
+        "density": 1.1121,
+        "formula": "KHO",
+        "elements": [
+          "K",
+          "O",
+          "H"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -2.97719,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\KHO_g1_5ba4a40a9f2a.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\KHO_g1_5ba4a40a9f2a.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\KHO_g1_5ba4a40a9f2a.json"
+      }
+    },
+    {
+      "candidate_id": "g1_580a7e42ea5c",
+      "fingerprint": "580a7e42ea5c",
+      "formula": "KHO",
+      "full_formula": "K1 H1 O1",
+      "elements": [
+        "K",
+        "O",
+        "H"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 1,
+      "origin": "crossover",
+      "operation": "crossover",
+      "mutation_strength": 0.92,
+      "parent_ids": [
+        "g0_dbf3c92fd7b1",
+        "g0_86224ecb228f"
+      ],
+      "fitness": 0.45666,
+      "fitness_components": {
+        "energy_score": 0.29525,
+        "force_score": 0.90496,
+        "novelty_score": 0.5664,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -2.56667,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.09986,
+      "novelty_score": 0.5664,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 142.3983,
+        "final_volume": 50.1466,
+        "volume_change_pct": -64.784,
+        "energy_delta_per_atom": -2.04739,
+        "force_reduction_pct": -268.86,
+        "max_atomic_displacement_angstrom": 1.283,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.09986,
+        "final_max_force": 0.36835,
+        "termination_reason": "max_steps_reached (fmax=0.3683 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 142.398,
+      "density": 0.6543,
+      "lattice": {
+        "a": 4.507,
+        "b": 5.1446,
+        "c": 6.5576,
+        "alpha": 90.34,
+        "beta": 89.33,
+        "gamma": 110.52
+      },
+      "sites": [
+        {
+          "species": "K",
+          "frac_coords": [
+            0.61635,
+            0.8285,
+            0.06445
+          ],
+          "coords": [
+            1.28412,
+            3.99201,
+            0.42981
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56957,
+            0.86668,
+            0.56536
+          ],
+          "coords": [
+            1.00447,
+            4.17594,
+            3.71094
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.57715,
+            0.31944,
+            0.08597
+          ],
+          "coords": [
+            2.02518,
+            1.53915,
+            0.58449
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_KHO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.50703490\n_cell_length_b   5.14464872\n_cell_length_c   6.55761580\n_cell_angle_alpha   90.34264837\n_cell_angle_beta   89.32678084\n_cell_angle_gamma   110.51577747\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   KHO\n_chemical_formula_sum   'K1 H1 O1'\n_cell_volume   142.39825592\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  K  K0  1  0.61635351  0.82850222  0.06445413  1\n  O  O1  1  0.56957211  0.86667624  0.56536412  1\n  H  H2  1  0.57715017  0.31943599  0.08596928  1\n",
+      "poscar": "K1 H1 O1\n1.0\n   4.5067237818746220    0.0000000000000000    0.0529559502306291\n  -1.8027837971005318    4.8183435379341182   -0.0307665767968574\n   0.0000000000000000    0.0000000000000000    6.5576157957545380\nK O H\n1 1 1\ndirect\n   0.6163535090392183    0.8285022226704124    0.0644541290936420 K\n   0.5695721136678819    0.8666762401602208    0.5653641155379358 O\n   0.5771501653351069    0.3194359934853532    0.0859692755666003 H\n",
+      "rationale": "Cut-and-splice crossover (z_cut=0.48, lattice_blend=0.61).",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.567,
+        "min_radius_ratio": 1.0243,
+        "volume_per_atom": 47.4661,
+        "density": 0.6543,
+        "formula": "KHO",
+        "elements": [
+          "K",
+          "O",
+          "H"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -2.56667,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\KHO_g1_580a7e42ea5c.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\KHO_g1_580a7e42ea5c.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\KHO_g1_580a7e42ea5c.json"
+      }
+    },
+    {
+      "candidate_id": "g2_afa4d46b4e0b",
+      "fingerprint": "afa4d46b4e0b",
+      "formula": "KHO",
+      "full_formula": "K1 H1 O1",
+      "elements": [
+        "K",
+        "O",
+        "H"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 2,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "volume_scale",
+      "mutation_strength": 0.8464,
+      "parent_ids": [
+        "g1_580a7e42ea5c"
+      ],
+      "fitness": 0.45373,
+      "fitness_components": {
+        "energy_score": 0.29546,
+        "force_score": 0.85433,
+        "novelty_score": 0.60179,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -2.56884,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.15743,
+      "novelty_score": 0.6018,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 132.8678,
+        "final_volume": 51.7556,
+        "volume_change_pct": -61.047,
+        "energy_delta_per_atom": -2.05907,
+        "force_reduction_pct": -2.93,
+        "max_atomic_displacement_angstrom": 1.2453,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.15743,
+        "final_max_force": 0.16205,
+        "termination_reason": "max_steps_reached (fmax=0.1620 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 132.868,
+      "density": 0.7012,
+      "lattice": {
+        "a": 4.4042,
+        "b": 5.0272,
+        "c": 6.4079,
+        "alpha": 90.34,
+        "beta": 89.33,
+        "gamma": 110.52
+      },
+      "sites": [
+        {
+          "species": "K",
+          "frac_coords": [
+            0.61635,
+            0.8285,
+            0.06445
+          ],
+          "coords": [
+            1.25481,
+            3.90089,
+            0.42
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56957,
+            0.86668,
+            0.56536
+          ],
+          "coords": [
+            0.98155,
+            4.08062,
+            3.62623
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.57715,
+            0.31944,
+            0.08597
+          ],
+          "coords": [
+            1.97895,
+            1.50402,
+            0.57115
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_KHO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.40415545\n_cell_length_b   5.02721484\n_cell_length_c   6.40792894\n_cell_angle_alpha   90.34264837\n_cell_angle_beta   89.32678084\n_cell_angle_gamma   110.51577747\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   KHO\n_chemical_formula_sum   'K1 H1 O1'\n_cell_volume   132.86782545\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  K  K0  1  0.61635351  0.82850222  0.06445413  1\n  O  O1  1  0.56957211  0.86667624  0.56536412  1\n  H  H2  1  0.57715017  0.31943599  0.08596928  1\n",
+      "poscar": "K1 H1 O1\n1.0\n   4.4038514391475445    0.0000000000000000    0.0517471557880957\n  -1.7616327078360805    4.7083580336516748   -0.0300642861782234\n   0.0000000000000000    0.0000000000000000    6.4079289428955963\nK O H\n1 1 1\ndirect\n   0.6163535090392183    0.8285022226704124    0.0644541290936420 K\n   0.5695721136678819    0.8666762401602208    0.5653641155379358 O\n   0.5771501653351069    0.3194359934853532    0.0859692755666003 H\n",
+      "rationale": "High volume/atom (47.5 A^3); compress cell toward equilibrium packing.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.5084,
+        "min_radius_ratio": 1.0009,
+        "volume_per_atom": 44.2893,
+        "density": 0.7012,
+        "formula": "KHO",
+        "elements": [
+          "K",
+          "O",
+          "H"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -2.56884,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\KHO_g2_afa4d46b4e0b.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\KHO_g2_afa4d46b4e0b.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\KHO_g2_afa4d46b4e0b.json"
+      }
+    },
+    {
+      "candidate_id": "g1_b6b342651015",
+      "fingerprint": "b6b342651015",
+      "formula": "KHO",
+      "full_formula": "K1 H1 O1",
+      "elements": [
+        "K",
+        "O",
+        "H"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 1,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "volume_scale",
+      "mutation_strength": 0.92,
+      "parent_ids": [
+        "g0_86224ecb228f"
+      ],
+      "fitness": 0.45061,
+      "fitness_components": {
+        "energy_score": 0.29493,
+        "force_score": 0.87559,
+        "novelty_score": 0.5664,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -2.5632,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.13286,
+      "novelty_score": 0.5664,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 165.8048,
+        "final_volume": 54.9974,
+        "volume_change_pct": -66.83,
+        "energy_delta_per_atom": -2.03918,
+        "force_reduction_pct": -992.1,
+        "max_atomic_displacement_angstrom": 1.0545,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.13286,
+        "final_max_force": 1.45097,
+        "termination_reason": "max_steps_reached (fmax=1.4510 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 165.805,
+      "density": 0.5619,
+      "lattice": {
+        "a": 4.8345,
+        "b": 5.7135,
+        "c": 6.0027,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "K",
+          "frac_coords": [
+            0.61635,
+            0.8285,
+            0.06445
+          ],
+          "coords": [
+            2.97974,
+            4.73361,
+            0.3869
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56957,
+            0.86668,
+            0.56536
+          ],
+          "coords": [
+            2.75358,
+            4.95172,
+            3.39373
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.57715,
+            0.31944,
+            0.08597
+          ],
+          "coords": [
+            2.79021,
+            1.82508,
+            0.51605
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_KHO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.83446431\n_cell_length_b   5.71345783\n_cell_length_c   6.00274197\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   KHO\n_chemical_formula_sum   'K1 H1 O1'\n_cell_volume   165.80478516\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  K  K0  1  0.61635351  0.82850222  0.06445413  1\n  O  O1  1  0.56957211  0.86667624  0.56536412  1\n  H  H2  1  0.57715017  0.31943599  0.08596928  1\n",
+      "poscar": "K1 H1 O1\n1.0\n   4.8344643149877946    0.0000000000000000    0.0000000000000003\n   0.0000000000000009    5.7134578268037588    0.0000000000000003\n   0.0000000000000000    0.0000000000000000    6.0027419677117217\nK O H\n1 1 1\ndirect\n   0.6163535090392183    0.8285022226704124    0.0644541290936420 K\n   0.5695721136678819    0.8666762401602208    0.5653641155379358 O\n   0.5771501653351069    0.3194359934853532    0.0859692755666003 H\n",
+      "rationale": "High volume/atom (59.3 A^3); compress cell toward equilibrium packing.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.8143,
+        "min_radius_ratio": 1.0758,
+        "volume_per_atom": 55.2683,
+        "density": 0.5619,
+        "formula": "KHO",
+        "elements": [
+          "K",
+          "O",
+          "H"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -2.5632,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\KHO_g1_b6b342651015.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\KHO_g1_b6b342651015.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\KHO_g1_b6b342651015.json"
+      }
+    },
+    {
+      "candidate_id": "g0_dbf3c92fd7b1",
+      "fingerprint": "ef3925f00c60",
+      "formula": "KHO",
+      "full_formula": "K1 H1 O1",
+      "elements": [
+        "K",
+        "O",
+        "H"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.44444,
+      "fitness_components": {
+        "energy_score": 0.30222,
+        "force_score": 0.8085,
+        "novelty_score": 0.57493,
+        "symmetry_score": 0.03057
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -2.64054,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.21257,
+      "novelty_score": 0.5749,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 207.1476,
+        "final_volume": 112.5109,
+        "volume_change_pct": -45.686,
+        "energy_delta_per_atom": -0.17008,
+        "force_reduction_pct": 31.07,
+        "max_atomic_displacement_angstrom": 0.576,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.30838,
+        "final_max_force": 0.21257,
+        "termination_reason": "max_steps_reached (fmax=0.2126 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "Cm",
+      "spacegroup_number": 8,
+      "volume": 112.511,
+      "density": 0.8281,
+      "lattice": {
+        "a": 4.2233,
+        "b": 4.6929,
+        "c": 6.8211,
+        "alpha": 90.56,
+        "beta": 88.9,
+        "gamma": 123.66
+      },
+      "sites": [
+        {
+          "species": "K",
+          "frac_coords": [
+            0.93059,
+            0.20026,
+            0.50875
+          ],
+          "coords": [
+            3.48378,
+            0.55647,
+            3.50625
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.77865,
+            0.13252,
+            0.97804
+          ],
+          "coords": [
+            3.03049,
+            0.32112,
+            6.70211
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.62156,
+            0.54588,
+            0.48463
+          ],
+          "coords": [
+            1.37115,
+            2.04751,
+            3.32017
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_KHO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.22333026\n_cell_length_b   4.69289432\n_cell_length_c   6.82111571\n_cell_angle_alpha   90.56210344\n_cell_angle_beta   88.89560600\n_cell_angle_gamma   123.65546121\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   KHO\n_chemical_formula_sum   'K1 H1 O1'\n_cell_volume   112.51091374\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  K  K0  1  0.93059079  0.20026375  0.50875500  1\n  O  O1  1  0.77864945  0.13252357  0.97804279  1\n  H  H2  1  0.62155933  0.54588160  0.48462873  1\n",
+      "poscar": "K1 H1 O1\n1.0\n   4.2141113509667978   -0.2754398690470822    0.0437817739711976\n  -2.3403762781897171    4.0675990067789289   -0.0231147651790227\n   0.0606632051650711   -0.0035405399924355    6.8208450332346136\nK O H\n1 1 1\ndirect\n   0.9305907902623207    0.2002637504324304    0.5087549954377195 K\n   0.7786494502964072    0.1325235651430209    0.9780427902993728 O\n   0.6215593277811845    0.5458815977322103    0.4846287317534448 H\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.4319,
+        "min_radius_ratio": 0.9598,
+        "volume_per_atom": 37.5036,
+        "density": 0.8281,
+        "formula": "KHO",
+        "elements": [
+          "K",
+          "O",
+          "H"
+        ],
+        "spacegroup_symbol": "Cm",
+        "spacegroup_number": 8,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -2.64054,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\KHO_g0_dbf3c92fd7b1.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\KHO_g0_dbf3c92fd7b1.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\KHO_g0_dbf3c92fd7b1.json"
+      }
+    },
+    {
+      "candidate_id": "g0_86224ecb228f",
+      "fingerprint": "86224ecb228f",
+      "formula": "KHO",
+      "full_formula": "K1 H1 O1",
+      "elements": [
+        "K",
+        "O",
+        "H"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 0,
+      "origin": "seed_template",
+      "operation": "init",
+      "mutation_strength": 1.0,
+      "parent_ids": [],
+      "fitness": 0.44343,
+      "fitness_components": {
+        "energy_score": 0.29275,
+        "force_score": 0.89273,
+        "novelty_score": 0.51936,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -2.53989,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.11347,
+      "novelty_score": 0.5194,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 177.9785,
+        "final_volume": 53.7867,
+        "volume_change_pct": -69.779,
+        "energy_delta_per_atom": -2.06837,
+        "force_reduction_pct": -409.56,
+        "max_atomic_displacement_angstrom": 1.0663,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.11347,
+        "final_max_force": 0.57819,
+        "termination_reason": "max_steps_reached (fmax=0.5782 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 177.979,
+      "density": 0.5235,
+      "lattice": {
+        "a": 4.95,
+        "b": 5.85,
+        "c": 6.1462,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      },
+      "sites": [
+        {
+          "species": "K",
+          "frac_coords": [
+            0.61635,
+            0.8285,
+            0.06445
+          ],
+          "coords": [
+            3.05095,
+            4.84674,
+            0.39615
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.56957,
+            0.86668,
+            0.56536
+          ],
+          "coords": [
+            2.81938,
+            5.07006,
+            3.47484
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.57715,
+            0.31944,
+            0.08597
+          ],
+          "coords": [
+            2.85689,
+            1.8687,
+            0.52838
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_KHO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.95000000\n_cell_length_b   5.85000000\n_cell_length_c   6.14619755\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   KHO\n_chemical_formula_sum   'K1 H1 O1'\n_cell_volume   177.97851563\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  K  K0  1  0.61635351  0.82850222  0.06445413  1\n  O  O1  1  0.56957211  0.86667624  0.56536412  1\n  H  H2  1  0.57715017  0.31943599  0.08596928  1\n",
+      "poscar": "K1 H1 O1\n1.0\n   4.9500000000000002    0.0000000000000000    0.0000000000000003\n   0.0000000000000009    5.8500000000000014    0.0000000000000004\n   0.0000000000000000    0.0000000000000000    6.1461975524475534\nK O H\n1 1 1\ndirect\n   0.6163535090392183    0.8285022226704124    0.0644541290936420 K\n   0.5695721136678819    0.8666762401602208    0.5653641155379358 O\n   0.5771501653351069    0.3194359934853532    0.0859692755666003 H\n",
+      "rationale": "Initial reference/prototype crystal",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.8815,
+        "min_radius_ratio": 1.1015,
+        "volume_per_atom": 59.3262,
+        "density": 0.5235,
+        "formula": "KHO",
+        "elements": [
+          "K",
+          "O",
+          "H"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -2.53989,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\KHO_g0_86224ecb228f.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\KHO_g0_86224ecb228f.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\KHO_g0_86224ecb228f.json"
+      }
+    },
+    {
+      "candidate_id": "g2_4e9f73e1d8be",
+      "fingerprint": "20a98f817483",
+      "formula": "KHO",
+      "full_formula": "K1 H1 O1",
+      "elements": [
+        "K",
+        "O",
+        "H"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 2,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "symmetry_preserving_strain",
+      "mutation_strength": 0.8464,
+      "parent_ids": [
+        "g0_96be2a743572"
+      ],
+      "fitness": 0.39341,
+      "fitness_components": {
+        "energy_score": 0.33504,
+        "force_score": 0.96504,
+        "novelty_score": 0.08067,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -2.97667,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.03559,
+      "novelty_score": 0.0807,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_outcome": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 79.4953,
+        "final_volume": 84.1193,
+        "volume_change_pct": 5.817,
+        "energy_delta_per_atom": -0.0084,
+        "force_reduction_pct": 50.79,
+        "max_atomic_displacement_angstrom": 0.1169,
+        "steps_run": 17,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.07231,
+        "final_max_force": 0.03559,
+        "termination_reason": "converged (fmax=0.0356 <= 0.05 eV/A in 17 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 84.119,
+      "density": 1.1075,
+      "lattice": {
+        "a": 3.7176,
+        "b": 6.1423,
+        "c": 5.2771,
+        "alpha": 97.77,
+        "beta": 135.03,
+        "gamma": 87.71
+      },
+      "sites": [
+        {
+          "species": "K",
+          "frac_coords": [
+            0.9583,
+            0.40591,
+            0.87104
+          ],
+          "coords": [
+            1.99662,
+            2.17671,
+            2.39879
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.96474,
+            0.41564,
+            0.3756
+          ],
+          "coords": [
+            2.57072,
+            2.44522,
+            -0.16419
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.8631,
+            0.91251,
+            0.91841
+          ],
+          "coords": [
+            1.61924,
+            5.25748,
+            2.65074
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_KHO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.71759745\n_cell_length_b   6.14228987\n_cell_length_c   5.27706046\n_cell_angle_alpha   97.76849338\n_cell_angle_beta   135.02527033\n_cell_angle_gamma   87.71201729\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   KHO\n_chemical_formula_sum   'K1 H1 O1'\n_cell_volume   84.11933722\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  K  K0  1  0.95829536  0.40591336  0.87104467  1\n  O  O1  1  0.96473823  0.41563716  0.37560355  1\n  H  H2  1  0.86310047  0.91250725  0.91841254  1\n",
+      "poscar": "K1 H1 O1\n1.0\n   3.1234121686307357    0.0568882437902521   -2.0153389132176152\n  -0.0533552318191321    6.1313840091682961   -0.3619505704502801\n  -1.1192038984510477   -0.4208970048993792    5.1398049954317715\nK O H\n1 1 1\ndirect\n   0.9582953647173874    0.4059133605480281    0.8710446665320044 K\n   0.9647382267605470    0.4156371613162979    0.3756035472371971 O\n   0.8631004728876779    0.9125072491189585    0.9184125429786147 H\n",
+      "rationale": "Apply symmetry-preserving lattice scaling.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.616,
+        "min_radius_ratio": 0.8449,
+        "volume_per_atom": 28.0398,
+        "density": 1.1075,
+        "formula": "KHO",
+        "elements": [
+          "K",
+          "O",
+          "H"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -2.97667,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\KHO_g2_4e9f73e1d8be.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\KHO_g2_4e9f73e1d8be.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\KHO_g2_4e9f73e1d8be.json"
+      }
+    },
+    {
+      "candidate_id": "g2_3c891a0045f2",
+      "fingerprint": "236a78eb267c",
+      "formula": "KHO",
+      "full_formula": "K1 H1 O1",
+      "elements": [
+        "K",
+        "O",
+        "H"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 2,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "lattice_strain",
+      "mutation_strength": 0.8464,
+      "parent_ids": [
+        "g0_96be2a743572"
+      ],
+      "fitness": 0.39337,
+      "fitness_components": {
+        "energy_score": 0.335,
+        "force_score": 0.96492,
+        "novelty_score": 0.08067,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -2.97636,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.03571,
+      "novelty_score": 0.0807,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_outcome": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 84.3164,
+        "final_volume": 84.4556,
+        "volume_change_pct": 0.165,
+        "energy_delta_per_atom": -0.00851,
+        "force_reduction_pct": 39.45,
+        "max_atomic_displacement_angstrom": 0.1217,
+        "steps_run": 17,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.05898,
+        "final_max_force": 0.03571,
+        "termination_reason": "converged (fmax=0.0357 <= 0.05 eV/A in 17 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 84.456,
+      "density": 1.1031,
+      "lattice": {
+        "a": 3.7111,
+        "b": 6.1978,
+        "c": 5.2842,
+        "alpha": 97.85,
+        "beta": 135.3,
+        "gamma": 87.36
+      },
+      "sites": [
+        {
+          "species": "K",
+          "frac_coords": [
+            0.96024,
+            0.40696,
+            0.8745
+          ],
+          "coords": [
+            1.99068,
+            2.20893,
+            2.4091
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.95648,
+            0.40934,
+            0.37094
+          ],
+          "coords": [
+            2.54517,
+            2.43894,
+            -0.17519
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.86942,
+            0.91776,
+            0.91962
+          ],
+          "coords": [
+            1.64216,
+            5.34381,
+            2.64041
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_KHO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.71114617\n_cell_length_b   6.19776492\n_cell_length_c   5.28424353\n_cell_angle_alpha   97.85339088\n_cell_angle_beta   135.30449434\n_cell_angle_gamma   87.35995047\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   KHO\n_chemical_formula_sum   'K1 H1 O1'\n_cell_volume   84.45559033\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  K  K0  1  0.96023710  0.40696136  0.87450055  1\n  O  O1  1  0.95647981  0.40933766  0.37094150  1\n  H  H2  1  0.86941716  0.91775875  0.91961871  1\n",
+      "poscar": "K1 H1 O1\n1.0\n   3.1099193157267839    0.0680741131636466   -2.0239500202298064\n  -0.0300341388535365    6.1871401197501097   -0.3615039305199515\n  -1.1244788266805070   -0.4280918416121857    5.1454362690631648\nK O H\n1 1 1\ndirect\n   0.9602371011716428    0.4069613590670879    0.8745005460411378 K\n   0.9564798139555235    0.4093376609732177    0.3709414993922850 O\n   0.8694171558853050    0.9177587506168724    0.9196187142918278 H\n",
+      "rationale": "Explore anisotropic lattice relaxation around candidate basin.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.5994,
+        "min_radius_ratio": 0.8434,
+        "volume_per_atom": 28.1519,
+        "density": 1.1031,
+        "formula": "KHO",
+        "elements": [
+          "K",
+          "O",
+          "H"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -2.97636,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\KHO_g2_3c891a0045f2.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\KHO_g2_3c891a0045f2.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\KHO_g2_3c891a0045f2.json"
+      }
+    },
+    {
+      "candidate_id": "g1_41507663f01f",
+      "fingerprint": "444870369487",
+      "formula": "KHO",
+      "full_formula": "K1 H1 O1",
+      "elements": [
+        "K",
+        "O",
+        "H"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 1,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "lattice_strain",
+      "mutation_strength": 0.92,
+      "parent_ids": [
+        "g0_96be2a743572"
+      ],
+      "fitness": 0.38599,
+      "fitness_components": {
+        "energy_score": 0.3351,
+        "force_score": 0.96941,
+        "novelty_score": 0.03901,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -2.97731,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.03107,
+      "novelty_score": 0.039,
+      "is_valid": true,
+      "relaxation_status": "converged",
+      "relaxation_outcome": "converged",
+      "relaxation_comparison": {
+        "initial_volume": 80.7229,
+        "final_volume": 83.6198,
+        "volume_change_pct": 3.589,
+        "energy_delta_per_atom": -0.01452,
+        "force_reduction_pct": 15.85,
+        "max_atomic_displacement_angstrom": 0.1205,
+        "steps_run": 25,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.03692,
+        "final_max_force": 0.03107,
+        "termination_reason": "converged (fmax=0.0311 <= 0.05 eV/A in 25 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 83.62,
+      "density": 1.1142,
+      "lattice": {
+        "a": 3.7209,
+        "b": 6.1364,
+        "c": 5.298,
+        "alpha": 98.74,
+        "beta": 135.43,
+        "gamma": 87.09
+      },
+      "sites": [
+        {
+          "species": "K",
+          "frac_coords": [
+            0.95981,
+            0.40669,
+            0.87278
+          ],
+          "coords": [
+            1.98332,
+            2.15797,
+            2.37587
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.96162,
+            0.41157,
+            0.37437
+          ],
+          "coords": [
+            2.55275,
+            2.41742,
+            -0.19923
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.86471,
+            0.9158,
+            0.91791
+          ],
+          "coords": [
+            1.61247,
+            5.24686,
+            2.58737
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_KHO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.72086718\n_cell_length_b   6.13639429\n_cell_length_c   5.29797196\n_cell_angle_alpha   98.73761363\n_cell_angle_beta   135.42967209\n_cell_angle_gamma   87.08665460\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   KHO\n_chemical_formula_sum   'K1 H1 O1'\n_cell_volume   83.61981025\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  K  K0  1  0.95981340  0.40668946  0.87277975  1\n  O  O1  1  0.96161531  0.41157117  0.37437228  1\n  H  H2  1  0.86470537  0.91579714  0.91790873  1\n",
+      "poscar": "K1 H1 O1\n1.0\n   3.1150060242490953    0.0730409245190382   -2.0337785249693030\n  -0.0461774964444553    6.1217284622463790   -0.4214774013536666\n  -1.1317030331463123   -0.4603473778057172    5.1551755952575338\nK O H\n1 1 1\ndirect\n   0.9598134028748909    0.4066894624049196    0.8727797528287273 K\n   0.9616153067551164    0.4115711707593009    0.3743722823264353 O\n   0.8647053666177157    0.9157971377611223    0.9179087342190572 H\n",
+      "rationale": "Explore anisotropic lattice relaxation around candidate basin.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.6092,
+        "min_radius_ratio": 0.8457,
+        "volume_per_atom": 27.8733,
+        "density": 1.1142,
+        "formula": "KHO",
+        "elements": [
+          "K",
+          "O",
+          "H"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -2.97731,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\KHO_g1_41507663f01f.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\KHO_g1_41507663f01f.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\KHO_g1_41507663f01f.json"
+      }
+    },
+    {
+      "candidate_id": "g1_a89d63e3b249",
+      "fingerprint": "a89d63e3b249",
+      "formula": "KHO",
+      "full_formula": "K1 H1 O1",
+      "elements": [
+        "K",
+        "O",
+        "H"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 1,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "atomic_displacement",
+      "mutation_strength": 0.92,
+      "parent_ids": [
+        "g0_96be2a743572"
+      ],
+      "fitness": 0.34714,
+      "fitness_components": {
+        "energy_score": 0.33394,
+        "force_score": 0.81736,
+        "novelty_score": 0.0,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -2.96574,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.20168,
+      "novelty_score": 0.0,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 81.3222,
+        "final_volume": 56.0188,
+        "volume_change_pct": -31.115,
+        "energy_delta_per_atom": -1.69754,
+        "force_reduction_pct": 14.04,
+        "max_atomic_displacement_angstrom": 1.0358,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.20168,
+        "final_max_force": 0.17336,
+        "termination_reason": "max_steps_reached (fmax=0.1734 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 81.322,
+      "density": 1.1456,
+      "lattice": {
+        "a": 3.6863,
+        "b": 5.8992,
+        "c": 5.191,
+        "alpha": 96.43,
+        "beta": 133.5,
+        "gamma": 87.02
+      },
+      "sites": [
+        {
+          "species": "K",
+          "frac_coords": [
+            0.95765,
+            0.40436,
+            0.86715
+          ],
+          "coords": [
+            2.10785,
+            2.15882,
+            2.4307
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.94607,
+            0.44845,
+            0.378
+          ],
+          "coords": [
+            2.58784,
+            2.58674,
+            -0.0393
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.87817,
+            0.89634,
+            0.92346
+          ],
+          "coords": [
+            1.82409,
+            5.03239,
+            2.74085
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_KHO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.68631841\n_cell_length_b   5.89923804\n_cell_length_c   5.19101545\n_cell_angle_alpha   96.42542339\n_cell_angle_beta   133.49959837\n_cell_angle_gamma   87.01538229\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   KHO\n_chemical_formula_sum   'K1 H1 O1'\n_cell_volume   81.32215223\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  K  K0  1  0.95765313  0.40436233  0.86715019  1\n  O  O1  1  0.94606503  0.44845254  0.37799620  1\n  H  H2  1  0.87816906  0.89633977  0.92346405  1\n",
+      "poscar": "K1 H1 O1\n1.0\n   3.1318205995946311    0.0787980012421357   -1.9427902690474386\n   0.0494978618955077    5.8931197522960082   -0.2640055742981117\n  -1.0509833865346883   -0.3454921933779505    5.0717561567327998\nK O H\n1 1 1\ndirect\n   0.9576531296285342    0.4043623329663281    0.8671501879044481 K\n   0.9460650336670275    0.4484525393193002    0.3779962009208723 O\n   0.8781690552119380    0.8963397652328637    0.9234640521840390 H\n",
+      "rationale": "Fine-tune internal fractional coordinates.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.5523,
+        "min_radius_ratio": 0.8378,
+        "volume_per_atom": 27.1074,
+        "density": 1.1456,
+        "formula": "KHO",
+        "elements": [
+          "K",
+          "O",
+          "H"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -2.96574,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\KHO_g1_a89d63e3b249.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\KHO_g1_a89d63e3b249.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\KHO_g1_a89d63e3b249.json"
+      }
+    },
+    {
+      "candidate_id": "g2_223f78caf593",
+      "fingerprint": "223f78caf593",
+      "formula": "KHO",
+      "full_formula": "K1 H1 O1",
+      "elements": [
+        "K",
+        "O",
+        "H"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 2,
+      "origin": "crossover",
+      "operation": "crossover",
+      "mutation_strength": 0.8464,
+      "parent_ids": [
+        "g1_5ba4a40a9f2a",
+        "g0_96be2a743572"
+      ],
+      "fitness": 0.34697,
+      "fitness_components": {
+        "energy_score": 0.33453,
+        "force_score": 0.79729,
+        "novelty_score": 0.01761,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -2.97165,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.22653,
+      "novelty_score": 0.0176,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 82.9249,
+        "final_volume": 63.6583,
+        "volume_change_pct": -23.234,
+        "energy_delta_per_atom": -1.67719,
+        "force_reduction_pct": 26.04,
+        "max_atomic_displacement_angstrom": 0.7864,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.22653,
+        "final_max_force": 0.16755,
+        "termination_reason": "max_steps_reached (fmax=0.1675 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 82.925,
+      "density": 1.1235,
+      "lattice": {
+        "a": 3.6932,
+        "b": 6.0559,
+        "c": 5.216,
+        "alpha": 97.52,
+        "beta": 134.14,
+        "gamma": 86.56
+      },
+      "sites": [
+        {
+          "species": "K",
+          "frac_coords": [
+            0.94149,
+            0.40528,
+            0.87055
+          ],
+          "coords": [
+            2.38882,
+            2.43089,
+            1.79815
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.96177,
+            0.3829,
+            0.36301
+          ],
+          "coords": [
+            2.44845,
+            2.29664,
+            -0.8836
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.88605,
+            0.90282,
+            0.91367
+          ],
+          "coords": [
+            2.11092,
+            5.41514,
+            1.77123
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_KHO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.69322429\n_cell_length_b   6.05591661\n_cell_length_c   5.21597305\n_cell_angle_alpha   97.52145410\n_cell_angle_beta   134.13621634\n_cell_angle_gamma   86.56248225\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   KHO\n_chemical_formula_sum   'K1 H1 O1'\n_cell_volume   82.92489489\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  K  K0  1  0.94148964  0.40528097  0.87055166  1\n  O  O1  1  0.96176673  0.38289850  0.36300633  1\n  H  H2  1  0.88605029  0.90281902  0.91366956  1\n",
+      "poscar": "K1 H1 O1\n1.0\n   2.6505763748503068    0.0000000000000000   -2.5718379757899954\n  -0.2632064212209285    5.9980387602429053   -0.7927038866233305\n   0.0000000000000000    0.0000000000000000    5.2159730533128918\nK O H\n1 1 1\ndirect\n   0.9414896440844804    0.4052809697284751    0.8705516553936808 K\n   0.9617667271271615    0.3828984989769728    0.3630063262863743 O\n   0.8860502871397392    0.9028190225618472    0.9136695631698575 H\n",
+      "rationale": "Cut-and-splice crossover (z_cut=0.58, lattice_blend=0.64).",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.5385,
+        "min_radius_ratio": 0.8394,
+        "volume_per_atom": 27.6416,
+        "density": 1.1235,
+        "formula": "KHO",
+        "elements": [
+          "K",
+          "O",
+          "H"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -2.97165,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\KHO_g2_223f78caf593.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\KHO_g2_223f78caf593.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\KHO_g2_223f78caf593.json"
+      }
+    },
+    {
+      "candidate_id": "g2_11d2bba13be5",
+      "fingerprint": "11d2bba13be5",
+      "formula": "KHO",
+      "full_formula": "K1 H1 O1",
+      "elements": [
+        "K",
+        "O",
+        "H"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 2,
+      "origin": "crossover",
+      "operation": "crossover",
+      "mutation_strength": 0.8464,
+      "parent_ids": [
+        "g1_5ba4a40a9f2a",
+        "g0_96be2a743572"
+      ],
+      "fitness": 0.34562,
+      "fitness_components": {
+        "energy_score": 0.33439,
+        "force_score": 0.79093,
+        "novelty_score": 0.01761,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -2.97025,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.23455,
+      "novelty_score": 0.0176,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 82.174,
+        "final_volume": 63.73,
+        "volume_change_pct": -22.445,
+        "energy_delta_per_atom": -1.67849,
+        "force_reduction_pct": 50.19,
+        "max_atomic_displacement_angstrom": 0.7875,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.23455,
+        "final_max_force": 0.11683,
+        "termination_reason": "max_steps_reached (fmax=0.1168 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 82.174,
+      "density": 1.1338,
+      "lattice": {
+        "a": 3.6899,
+        "b": 5.9815,
+        "c": 5.2041,
+        "alpha": 97.0,
+        "beta": 133.83,
+        "gamma": 86.78
+      },
+      "sites": [
+        {
+          "species": "K",
+          "frac_coords": [
+            0.94149,
+            0.40528,
+            0.87055
+          ],
+          "coords": [
+            2.41124,
+            2.40423,
+            1.82898
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.96177,
+            0.3829,
+            0.36301
+          ],
+          "coords": [
+            2.47045,
+            2.27145,
+            -0.84784
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.88605,
+            0.90282,
+            0.91367
+          ],
+          "coords": [
+            2.14734,
+            5.35576,
+            1.83233
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_KHO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.68994255\n_cell_length_b   5.98146151\n_cell_length_c   5.20411297\n_cell_angle_alpha   97.00061020\n_cell_angle_beta   133.83368961\n_cell_angle_gamma   86.77770453\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   KHO\n_chemical_formula_sum   'K1 H1 O1'\n_cell_volume   82.17402615\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  K  K0  1  0.94148964  0.40528097  0.87055166  1\n  O  O1  1  0.96176673  0.38289850  0.36300633  1\n  H  H2  1  0.88605029  0.90281902  0.91366956  1\n",
+      "poscar": "K1 H1 O1\n1.0\n   2.6617516001264581    0.0000000000000000   -2.5555340884927431\n  -0.2338347623450647    5.9322620387780569   -0.7290200138987790\n   0.0000000000000000    0.0000000000000000    5.2041129720572901\nK O H\n1 1 1\ndirect\n   0.9414896440844804    0.4052809697284751    0.8705516553936808 K\n   0.9617667271271615    0.3828984989769728    0.3630063262863743 O\n   0.8860502871397392    0.9028190225618472    0.9136695631698575 H\n",
+      "rationale": "Cut-and-splice crossover (z_cut=0.69, lattice_blend=0.34).",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.5315,
+        "min_radius_ratio": 0.8386,
+        "volume_per_atom": 27.3913,
+        "density": 1.1338,
+        "formula": "KHO",
+        "elements": [
+          "K",
+          "O",
+          "H"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -2.97025,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\KHO_g2_11d2bba13be5.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\KHO_g2_11d2bba13be5.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\KHO_g2_11d2bba13be5.json"
+      }
+    },
+    {
+      "candidate_id": "g1_72c29120aed1",
+      "fingerprint": "72c29120aed1",
+      "formula": "KHO",
+      "full_formula": "K1 H1 O1",
+      "elements": [
+        "K",
+        "O",
+        "H"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 1,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "atomic_displacement",
+      "mutation_strength": 0.92,
+      "parent_ids": [
+        "g0_96be2a743572"
+      ],
+      "fitness": 0.3406,
+      "fitness_components": {
+        "energy_score": 0.33374,
+        "force_score": 0.7852,
+        "novelty_score": 0.0,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -2.96378,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.24182,
+      "novelty_score": 0.0,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 81.3222,
+        "final_volume": 38.2303,
+        "volume_change_pct": -52.989,
+        "energy_delta_per_atom": -1.598,
+        "force_reduction_pct": -606.32,
+        "max_atomic_displacement_angstrom": 0.8456,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.24182,
+        "final_max_force": 1.70803,
+        "termination_reason": "max_steps_reached (fmax=1.7080 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 81.322,
+      "density": 1.1456,
+      "lattice": {
+        "a": 3.6863,
+        "b": 5.8992,
+        "c": 5.191,
+        "alpha": 96.43,
+        "beta": 133.5,
+        "gamma": 87.02
+      },
+      "sites": [
+        {
+          "species": "K",
+          "frac_coords": [
+            0.92579,
+            0.42146,
+            0.88486
+          ],
+          "coords": [
+            1.9903,
+            2.25096,
+            2.57792
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.95981,
+            0.4467,
+            0.38944
+          ],
+          "coords": [
+            2.61876,
+            2.57353,
+            -0.00749
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.87024,
+            0.9096,
+            0.89603
+          ],
+          "coords": [
+            1.82875,
+            5.11941,
+            2.61359
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_KHO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.68631841\n_cell_length_b   5.89923804\n_cell_length_c   5.19101545\n_cell_angle_alpha   96.42542339\n_cell_angle_beta   133.49959837\n_cell_angle_gamma   87.01538229\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   KHO\n_chemical_formula_sum   'K1 H1 O1'\n_cell_volume   81.32215223\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  K  K0  1  0.92579364  0.42146189  0.88486303  1\n  O  O1  1  0.95980910  0.44669902  0.38944172  1\n  H  H2  1  0.87023931  0.90960404  0.89602612  1\n",
+      "poscar": "K1 H1 O1\n1.0\n   3.1318205995946311    0.0787980012421357   -1.9427902690474386\n   0.0494978618955077    5.8931197522960082   -0.2640055742981117\n  -1.0509833865346883   -0.3454921933779505    5.0717561567327998\nK O H\n1 1 1\ndirect\n   0.9257936358171266    0.4214618924659512    0.8848630270055735 K\n   0.9598091021191865    0.4466990168959099    0.3894417152883759 O\n   0.8702393058226876    0.9096040369889652    0.8960261233146039 H\n",
+      "rationale": "Fine-tune internal fractional coordinates.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.5221,
+        "min_radius_ratio": 0.8378,
+        "volume_per_atom": 27.1074,
+        "density": 1.1456,
+        "formula": "KHO",
+        "elements": [
+          "K",
+          "O",
+          "H"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -2.96378,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\KHO_g1_72c29120aed1.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\KHO_g1_72c29120aed1.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\KHO_g1_72c29120aed1.json"
+      }
+    },
+    {
+      "candidate_id": "g2_28da84edebd8",
+      "fingerprint": "28da84edebd8",
+      "formula": "KHO",
+      "full_formula": "K1 H1 O1",
+      "elements": [
+        "K",
+        "O",
+        "H"
+      ],
+      "atom_count": 3,
+      "num_sites": 3,
+      "generation": 2,
+      "origin": "mutation:crystallographic_operator",
+      "operation": "atomic_displacement",
+      "mutation_strength": 0.8464,
+      "parent_ids": [
+        "g0_96be2a743572"
+      ],
+      "fitness": 0.32488,
+      "fitness_components": {
+        "energy_score": 0.33356,
+        "force_score": 0.6874,
+        "novelty_score": 0.0197,
+        "symmetry_score": 0.0
+      },
+      "fitness_formula": "0.55*E_chgnet + 0.20*Force + 0.20*Novelty + 0.05*Symmetry",
+      "fitness_weights": {
+        "energy_score": 0.55,
+        "force_score": 0.2,
+        "novelty_score": 0.2,
+        "symmetry_score": 0.05
+      },
+      "energy_per_atom": -2.96191,
+      "e_above_hull": null,
+      "e_hull_status": "unavailable",
+      "max_force": 0.37484,
+      "novelty_score": 0.0197,
+      "is_valid": true,
+      "relaxation_status": "max_steps_reached",
+      "relaxation_outcome": "not_converged",
+      "relaxation_comparison": {
+        "initial_volume": 81.3222,
+        "final_volume": 55.2291,
+        "volume_change_pct": -32.086,
+        "energy_delta_per_atom": -1.6729,
+        "force_reduction_pct": -557.2,
+        "max_atomic_displacement_angstrom": 0.9916,
+        "steps_run": 52,
+        "max_steps_limit": 50,
+        "fmax_threshold": 0.05,
+        "initial_max_force": 0.37484,
+        "final_max_force": 2.46342,
+        "termination_reason": "max_steps_reached (fmax=2.4634 > 0.05 eV/A after 52 steps)"
+      },
+      "backend_used": "chgnet",
+      "chgnet_compatible": true,
+      "chgnet_evaluation_failed": false,
+      "compatibility_reasons": [],
+      "validation_reasons": [],
+      "spacegroup_symbol": "P1",
+      "spacegroup_number": 1,
+      "volume": 81.322,
+      "density": 1.1456,
+      "lattice": {
+        "a": 3.6863,
+        "b": 5.8992,
+        "c": 5.191,
+        "alpha": 96.43,
+        "beta": 133.5,
+        "gamma": 87.02
+      },
+      "sites": [
+        {
+          "species": "K",
+          "frac_coords": [
+            0.94768,
+            0.41227,
+            0.87784
+          ],
+          "coords": [
+            2.06576,
+            2.20093,
+            2.50224
+          ]
+        },
+        {
+          "species": "O",
+          "frac_coords": [
+            0.99485,
+            0.41908,
+            0.37217
+          ],
+          "coords": [
+            2.74529,
+            2.41949,
+            -0.15587
+          ]
+        },
+        {
+          "species": "H",
+          "frac_coords": [
+            0.87227,
+            0.91325,
+            0.93278
+          ],
+          "coords": [
+            1.79667,
+            5.12833,
+            2.79509
+          ]
+        }
+      ],
+      "cif": "# generated using pymatgen\ndata_KHO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.68631841\n_cell_length_b   5.89923804\n_cell_length_c   5.19101545\n_cell_angle_alpha   96.42542339\n_cell_angle_beta   133.49959837\n_cell_angle_gamma   87.01538229\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   KHO\n_chemical_formula_sum   'K1 H1 O1'\n_cell_volume   81.32215223\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  K  K0  1  0.94767588  0.41226771  0.87784459  1\n  O  O1  1  0.99484795  0.41907799  0.37216830  1\n  H  H2  1  0.87227474  0.91324632  0.93278081  1\n",
+      "poscar": "K1 H1 O1\n1.0\n   3.1318205995946311    0.0787980012421357   -1.9427902690474386\n   0.0494978618955077    5.8931197522960082   -0.2640055742981117\n  -1.0509833865346883   -0.3454921933779505    5.0717561567327998\nK O H\n1 1 1\ndirect\n   0.9476758812060355    0.4122677073775720    0.8778445933325982 K\n   0.9948479478715953    0.4190779852903392    0.3721682984732153 O\n   0.8722747423959591    0.9132463222272051    0.9327808061410368 H\n",
+      "rationale": "Fine-tune internal fractional coordinates.",
+      "validation": {
+        "is_valid": true,
+        "reasons": [],
+        "warnings": [],
+        "min_distance": 2.4454,
+        "min_radius_ratio": 0.8378,
+        "volume_per_atom": 27.1074,
+        "density": 1.1456,
+        "formula": "KHO",
+        "elements": [
+          "K",
+          "O",
+          "H"
+        ],
+        "spacegroup_symbol": "P1",
+        "spacegroup_number": 1,
+        "composition_match": true,
+        "element_compatible": true,
+        "charge_balanced_heuristic": true
+      },
+      "stability": {
+        "predicted_energy_per_atom": -2.96191,
+        "e_above_hull": null,
+        "e_hull_status": "unavailable",
+        "stability_label": "hull_unavailable",
+        "availability_reason": "No compatible competing-phase reference energies provided; raw screening energy is not E_hull.",
+        "scientific_disclaimer": "ML interatomic potential / surrogate screening estimate only; not DFT and not proof of experimental synthesizability."
+      },
+      "export_paths": {
+        "cif_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\cif_files\\KHO_g2_28da84edebd8.cif",
+        "poscar_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\poscar_files\\KHO_g2_28da84edebd8.vasp",
+        "json_path": "C:\\Users\\Rahul\\OneDrive\\Pictures\\Documents\\Desktop\\Crystal_Structure_Discovery2\\results\\candidates\\KHO_g2_28da84edebd8.json"
+      }
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "population_size": 6,
+      "valid_count": 6,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.0,
+      "best_fitness": 0.47634,
+      "mean_fitness": 0.37155,
+      "min_energy_per_atom": -4.28671,
+      "mean_energy_per_atom": -3.153,
+      "diversity_score": 0.6341,
+      "mutation_rate": 0.432,
+      "mutation_strength": 0.92,
+      "adaptive_regime": "good_exploit_refine",
+      "unique_candidates_total": 6,
+      "evaluated_total": 6
+    },
+    {
+      "generation": 1,
+      "population_size": 6,
+      "valid_count": 6,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.1667,
+      "best_fitness": 0.47634,
+      "mean_fitness": 0.44178,
+      "min_energy_per_atom": -2.97719,
+      "mean_energy_per_atom": -2.78057,
+      "diversity_score": 0.4242,
+      "mutation_rate": 0.4147,
+      "mutation_strength": 0.8464,
+      "adaptive_regime": "good_exploit_refine",
+      "unique_candidates_total": 12,
+      "evaluated_total": 12
+    },
+    {
+      "generation": 2,
+      "population_size": 6,
+      "valid_count": 6,
+      "valid_rate": 1.0,
+      "relaxation_success_rate": 0.5,
+      "best_fitness": 0.47634,
+      "mean_fitness": 0.43955,
+      "min_energy_per_atom": -2.97719,
+      "mean_energy_per_atom": -2.85141,
+      "diversity_score": 0.3676,
+      "mutation_rate": 0.4147,
+      "mutation_strength": 0.8464,
+      "adaptive_regime": "steady",
+      "unique_candidates_total": 18,
+      "evaluated_total": 18
+    }
+  ],
+  "metrics": {
+    "total_candidates": 18,
+    "valid_rate": 1.0,
+    "relaxation_success_rate": 0.2222,
+    "unique_structure_count": 18,
+    "uniqueness_rate": 1.0,
+    "mean_novelty": 0.2625,
+    "diversity": 0.4759,
+    "best_fitness": 0.47634,
+    "mean_fitness": 0.38579,
+    "min_energy_per_atom": -4.28671,
+    "mean_energy_per_atom": -2.96431,
+    "min_e_above_hull": null,
+    "e_hull_available_count": 0,
+    "mean_max_force": 0.6599
+  },
+  "job_id": "job_1fa49224c7"
+}

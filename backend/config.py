@@ -44,7 +44,7 @@ class Settings:
 
     # Screening & relaxation (CHGNet pretrained potential, zero external LLM APIs)
     screening_backend: str = os.getenv("SCREENING_BACKEND", "auto")
-    max_relaxation_steps: int = int(os.getenv("MAX_RELAXATION_STEPS", "50"))
+    max_relaxation_steps: int = int(os.getenv("MAX_RELAXATION_STEPS", "25"))
     relaxation_fmax: float = float(os.getenv("RELAXATION_FMAX", "0.05"))
 
     # Evolution defaults

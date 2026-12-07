@@ -4,25 +4,21 @@ import { Atom } from "lucide-react";
 import { api } from "./services/api.js";
 import HomePage from "./pages/HomePage.jsx";
 import DiscoveryPage from "./pages/Discovery.jsx";
-import DatasetExplorer from "./pages/DatasetExplorer.jsx";
 import CrystalGallery from "./pages/CrystalGallery.jsx";
 import EvolutionPage from "./pages/EvolutionPage.jsx";
 import BenchmarkPage from "./pages/Benchmark.jsx";
 import AnalysisPage from "./pages/AnalysisPage.jsx";
 import DocumentationPage from "./pages/DocumentationPage.jsx";
-import SettingsPage from "./pages/SettingsPage.jsx";
 import CrystalDetailModal from "./components/CrystalDetailModal.jsx";
 
 const NAV_ITEMS = [
   { id: "home", label: "Home" },
   { id: "discovery", label: "Discovery" },
-  { id: "datasets", label: "Datasets" },
   { id: "gallery", label: "Crystal Gallery" },
   { id: "evolution", label: "Evolution" },
   { id: "benchmark", label: "Benchmark" },
   { id: "analysis", label: "Analysis" },
   { id: "documentation", label: "Documentation" },
-  { id: "settings", label: "Settings" },
 ];
 
 export default function App() {
@@ -135,18 +131,6 @@ export default function App() {
               );
             })}
           </nav>
-
-          <div
-            className={`px-3 py-1 rounded-full text-[11px] font-semibold border ${
-              health?.status === "ok"
-                ? "bg-emerald-500/10 text-emerald-300 border-emerald-500/35"
-                : "bg-rose-500/10 text-rose-300 border-rose-500/35"
-            }`}
-          >
-            {health?.status === "ok"
-              ? `API Online · CHGNet (${health.screening_backend}) · Adaptive Evolution`
-              : "API Offline"}
-          </div>
         </div>
       </header>
 
@@ -181,12 +165,6 @@ export default function App() {
                 autoSpinViewer={autoSpinViewer}
               />
             )}
-            {page === "datasets" && (
-              <DatasetExplorer
-                onSelectStructure={(s) => setSelectedCandidate(s)}
-                onOpenCrystal={openCrystalModal}
-              />
-            )}
             {page === "gallery" && (
               <CrystalGallery onOpenCrystal={openCrystalModal} />
             )}
@@ -207,12 +185,6 @@ export default function App() {
               />
             )}
             {page === "documentation" && <DocumentationPage />}
-            {page === "settings" && (
-              <SettingsPage
-                autoSpinViewer={autoSpinViewer}
-                onToggleAutoSpin={setAutoSpinViewer}
-              />
-            )}
           </motion.div>
         </AnimatePresence>
       </main>

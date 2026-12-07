@@ -56,6 +56,11 @@ class DiscoveryJobManager:
                 "status": "running",
                 "current_generation": 0,
                 "total_generations": req.generations,
+                "progress_percent": 1,
+                "stage_detail": "Searching crystal datasets & initializing structures...",
+                "evaluated_candidates": 0,
+                "expected_candidates": req.population_size * (req.generations + 1),
+                "live_best_candidate": None,
                 "history": [],
                 "error": None,
                 "result": None,
@@ -80,8 +85,24 @@ class DiscoveryJobManager:
                     job["current_generation"] = gen_rec["generation"]
                     job["history"].append(gen_rec)
 
+        def _on_status(st_update: Dict[str, Any]) -> None:
+            with self._lock:
+                job = self._jobs.get(job_id)
+                if job is not None:
+                    job["stage_detail"] = st_update.get("stage_detail", job.get("stage_detail"))
+                    job["progress_percent"] = st_update.get("progress_percent", job.get("progress_percent", 0))
+                    job["evaluated_candidates"] = st_update.get("evaluated_candidates", job.get("evaluated_candidates", 0))
+                    job["expected_candidates"] = st_update.get("expected_candidates", job.get("expected_candidates", 0))
+                    if "live_best_candidate" in st_update:
+                        job["live_best_candidate"] = st_update["live_best_candidate"]
+
         try:
-            result = engine.run(cfg, stop_event=stop_event, progress_callback=_on_progress)
+            result = engine.run(
+                cfg,
+                stop_event=stop_event,
+                progress_callback=_on_progress,
+                status_callback=_on_status,
+            )
             metrics = DiscoveryMetrics.compute(result.all_unique_candidates)
             payload = result.to_dict()
             payload["metrics"] = metrics
@@ -91,6 +112,8 @@ class DiscoveryJobManager:
             with self._lock:
                 job = self._jobs[job_id]
                 job["status"] = "stopped" if result.stopped_early else "completed"
+                job["progress_percent"] = 100
+                job["stage_detail"] = "Discovery complete."
                 job["result"] = payload
         except Exception as exc:
             logger.exception("Background discovery job %s failed", job_id)
